@@ -39089,6 +39089,53 @@
       ],
       "subcategory": "Glasse",
       "temperature": "Acqua a ebollizione; temperatura numerica non dichiarata."
+    },
+    {
+      "author": "Autore individuale non indicato",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min",
+      "description": "Biscotti veneziani ovali di mais e frumento, con uvetta ammollata nella grappa.",
+      "id": "SRC-dd4359bf708cb8f9",
+      "ingredients": [
+        "300 g farina di mais fioretto",
+        "200 g farina 00",
+        "150 g zucchero semolato",
+        "½ bustina di lievito per dolci",
+        "100 g burro",
+        "1 dl e ½ di latte",
+        "1 uovo",
+        "100 g uvetta sultanina",
+        "½ bicchierino di grappa",
+        "1 pizzico di sale",
+        "Zucchero a velo per la finitura (quantità non dichiarata)"
+      ],
+      "name": "Zaeti veneziani al mais fioretto e grappa",
+      "notes": "La fonte indica lo zucchero a velo nel procedimento senza specificarne la quantità. La resa non è dichiarata. Il tempo totale indicato include l'ammollo; non sommare di nuovo i tempi. La storia dell'origine è riportata secondo Il Cucchiaio d'Argento.",
+      "origin": "Italia, tradizione veneziana; la fonte riconduce la nascita dei biscotti al Seicento tra Belluno, Udine e Pordenone.",
+      "originalTimes": "Preparazione 50 min; ammollo almeno 30 min; cottura 20 min; totale dichiarato 1 h 20 min.",
+      "originalTitle": "Zaeti",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "50 min",
+      "publisher": "Il Cucchiaio d'Argento",
+      "rest": "Ammollo almeno 30 min",
+      "reviewedRecordSha256": "bbfa098ca8b4c91dfd1d63232d06da36078d26e11f8b91f8d25d625994eea8a5",
+      "serves": "Non dichiarata",
+      "source": "https://www.cucchiaio.it/ricetta/ricetta-zaeti/",
+      "sourceLabel": "Il Cucchiaio d'Argento",
+      "steps": [
+        "Lasciare l'uvetta nella grappa per almeno 30 minuti.",
+        "Setacciare le due farine insieme al lievito; unire zucchero e sale.",
+        "Scaldare il latte e sciogliervi il burro, quindi incorporare il liquido alle farine.",
+        "Lavorare brevemente a mano, aggiungere l'uovo e amalgamare.",
+        "Strizzare l'uvetta e distribuirla nell'impasto. Formare pezzi ovali di circa 6–8 cm e disporli su una teglia rivestita di carta forno.",
+        "Cuocere in forno a 180 °C per 20 minuti. All'uscita dal forno spolverare con zucchero a velo."
+      ],
+      "subcategory": "Biscotti",
+      "temperature": "180 °C; modalità del forno non dichiarata."
     }
   ]
 }
