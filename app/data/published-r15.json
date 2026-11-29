@@ -39053,6 +39053,42 @@
       ],
       "subcategory": "Bagne",
       "temperature": "La fonte indica sciroppo ancora bollente all’aggiunta del rum, a fornello spento; nessun valore numerico."
+    },
+    {
+      "author": "Alle 5 del pomeriggio (nome personale non dichiarato nella pagina)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "1 min",
+      "description": "Glassa semplice di zucchero a velo e acqua calda, da utilizzare per decorare dolci.",
+      "id": "SRC-affdf0551c0e9e6c",
+      "ingredients": [
+        "125 g zucchero a velo",
+        "20 ml acqua",
+        "Coloranti alimentari q.b. (facoltativi)"
+      ],
+      "name": "Glassa all’acqua",
+      "notes": "La resa è approssimativa e dipende dallo spessore della copertura. Conservazione e tempo di asciugatura non dichiarati. Fonte primaria: pagina del 13/05/2021, ingredienti e preparazione, righe 49–87 del lettore consultato il 29/11/2026; il lettore indicava una copia indicizzata, non una attestazione HTTP originaria.",
+      "origin": "Cucina italiana secondo classificazione della fonte; origine storica non dichiarata.",
+      "originalTimes": "Preparazione 5 minuti; cottura 1 minuto; nessun riposo dichiarato.",
+      "originalTitle": "Glassa all’acqua",
+      "originalYield": "Circa 20 biscotti, 10 muffin o una torta di 20 cm di diametro; varia secondo lo spessore della glassa.",
+      "photo": null,
+      "prep": "5 min",
+      "publisher": "Alle 5 del pomeriggio – GialloZafferano",
+      "rest": "Non dichiarato dalla fonte",
+      "reviewedRecordSha256": "55f7ee958fd8388112c3146ed7e8c28e0fed51b1e57bc7b77ac9ebc273c698d3",
+      "serves": "Circa 20 biscotti, 10 muffin o una torta di 20 cm di diametro; varia secondo lo spessore della glassa.",
+      "source": "https://blog.giallozafferano.it/alle5delpomeriggio/glassa-allacqua/",
+      "sourceLabel": "Alle 5 del pomeriggio – GialloZafferano",
+      "steps": [
+        "Portare l’acqua a ebollizione in un pentolino.",
+        "Versare l’acqua bollente sullo zucchero a velo già disposto in una ciotola e amalgamare con un cucchiaio.",
+        "Se desiderato, incorporare qualche goccia di colorante alimentare."
+      ],
+      "subcategory": "Glasse",
+      "temperature": "Acqua a ebollizione; temperatura numerica non dichiarata."
     }
   ]
 }
