@@ -39009,6 +39009,50 @@
       ],
       "subcategory": "Bagne",
       "temperature": "Riscaldamento senza temperatura numerica dichiarata."
+    },
+    {
+      "author": "Giovanni Castaldi",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "5 min nel riepilogo",
+      "description": "Sciroppo con rum aggiunto dopo aver spento il fornello.",
+      "id": "SRC-d473effd077204d2",
+      "ingredients": [
+        "250 g acqua",
+        "125 g zucchero",
+        "40 g rum"
+      ],
+      "name": "Bagna al rum per pan di Spagna",
+      "notes": "Contiene alcol. Nel finale del paragrafo alcolico la fonte scrive per errore analcolica: formula e rum restano quelli della sezione alcolica. Conservazione non dichiarata. La fonte propone limoncello o alchermes come alternative al rum, senza dosi separate dichiarate. Non presumere evaporazione completa dell'alcol.",
+      "origin": "Non dichiarata dalla fonte",
+      "originalTimes": "Riepilogo della pagina: preparazione 10 min, cottura 5 min; raffreddamento non quantificato.",
+      "originalTitle": "Bagna alcolica",
+      "originalYield": "Riepilogo della pagina: tre dischi di pan di Spagna da 24 cm; quantità finale non dichiarata.",
+      "photo": null,
+      "prep": "10 min nel riepilogo",
+      "publicationPreflight": {
+        "decision": "distinct_variant",
+        "reviewedDigest": "e24ccb4f9201912d47ed87db3b9ee7d338c4543b8e0a010764cea7e19e858901",
+        "reason": "Confronto del catalogo già verificato a 808a1f85 e del delta pubblico esatto 7a80eff3, che aggiunge soltanto la variante latte. Le formule arancia, latte e rum della stessa pagina sono autonome; resa e tempi di testata comuni non rendono equivalenti ingredienti e procedimento.",
+        "comparedAppIds": [
+          "SRC-8538729fb50f472b",
+          "SRC-d39eb54959546af3"
+        ]
+      },
+      "publisher": "Peccato di Gola – GialloZafferano",
+      "rest": "Raffreddamento completo; durata non dichiarata",
+      "reviewedRecordSha256": "e24ccb4f9201912d47ed87db3b9ee7d338c4543b8e0a010764cea7e19e858901",
+      "serves": "Riepilogo della pagina: tre dischi di pan di Spagna da 24 cm; quantità finale non dichiarata.",
+      "source": "https://blog.giallozafferano.it/peccatodigola/come-fare-la-bagna-per-torte/",
+      "sourceLabel": "Peccato di Gola – GialloZafferano",
+      "steps": [
+        "Scaldare acqua e zucchero mescolando finché lo zucchero è sciolto.",
+        "Spegnere il fornello, aggiungere il rum allo sciroppo ancora bollente come indicato dalla fonte e mescolare. Trasferire in un recipiente e raffreddare prima dell’impiego."
+      ],
+      "subcategory": "Bagne",
+      "temperature": "La fonte indica sciroppo ancora bollente all’aggiunta del rum, a fornello spento; nessun valore numerico."
     }
   ]
 }
