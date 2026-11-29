@@ -30,6 +30,62 @@ def check(value, name):
         raise AssertionError(name)
 
 
+def check_cold_recipe_links(browser, record, label, width, height, mobile):
+    """A new incognito context per URL proves the initial asynchronous load.
+
+    Navigating hashes in the already-loaded QA page cannot catch a lost pending
+    deep link. Use public release targets; never seed the catalog in this page.
+    """
+    record["cold_recipe_links"] = []
+    for target in (TARGET.get("recipes", [TARGET]) if TARGET else []):
+        source_id = target["source_id"]
+        encoded = quote(source_id, safe="")
+        if encoded == source_id:
+            continue
+        for form, value in (("raw", source_id), ("encoded", encoded)):
+            entry = {"id": source_id, "form": form, "ok": False}
+            record["cold_recipe_links"].append(entry)
+            cold_context = browser.new_context(
+                viewport={"width": width, "height": height}, is_mobile=mobile,
+                has_touch=mobile, device_scale_factor=2 if mobile else 1,
+            )
+            cold_page = cold_context.new_page()
+            errors = []
+            cold_page.on("pageerror", lambda error: errors.append(str(error)))
+            try:
+                response = cold_page.goto(URL + "#recipe=" + value,
+                                          wait_until="domcontentloaded", timeout=60000)
+                check(response is not None and response.status == 200, "cold deep link HTTP failure")
+                cold_page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'", timeout=20000)
+                cold_page.wait_for_function(
+                    "title => document.getElementById('recipeTitle')?.textContent === title",
+                    arg=target["title"], timeout=20000,
+                )
+                actual = cold_page.evaluate("id => RECIPES.filter(r => r.id === id)", source_id)
+                check(len(actual) == 1, "cold deep link missing or duplicated ID")
+                recipe = actual[0]
+                check(recipe["reviewedRecordSha256"] == target["reviewed_digest"], "cold deep link digest mismatch")
+                check(recipe["ingredients"] == target["ingredients"] and recipe["steps"] == target["steps"],
+                      "cold deep link culinary content mismatch")
+                check(cold_page.locator(".step").count() == len(target["steps"]), "cold deep link steps missing")
+                check(cold_page.locator("#ingredientTitle").is_visible(), "cold deep link ingredients missing")
+                check(not errors, "cold deep link JS errors: " + repr(errors[:3]))
+                if mobile:
+                    check(cold_page.evaluate("document.documentElement.scrollWidth - innerWidth") <= 2,
+                          "cold deep link mobile overflow")
+                entry.update(ok=True, digest=target["reviewed_digest"], http=response.status)
+            except Exception as exc:
+                entry["error"] = str(exc)
+                try:
+                    cold_page.screenshot(path=str(OUT / (label + "-cold-" + str(len(record["cold_recipe_links"])) + ".png")),
+                                         full_page=True, timeout=10000)
+                except Exception:
+                    pass
+                raise
+            finally:
+                cold_context.close()
+
+
 def run_mode(browser, label, width, height, mobile=False):
     context = browser.new_context(
         viewport={"width": width, "height": height},
@@ -227,6 +283,7 @@ def run_mode(browser, label, width, height, mobile=False):
             result = {"id":target["source_id"], "digest":target["reviewed_digest"], "ok":True}
             record.setdefault("published_recipes", []).append(result)
             record["published_recipe"] = result
+        check_cold_recipe_links(browser, record, label, width, height, mobile)
         if TARGET and TARGET.get("absent_ids"):
             check(page.evaluate("ids=>ids.every(id=>!RECIPES.some(r=>r.id===id))", TARGET["absent_ids"]), "quarantined recipe remains in live catalog")
         if mobile:

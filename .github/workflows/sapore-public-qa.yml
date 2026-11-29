@@ -10,6 +10,7 @@ on:
       - 'tools/sapore_pages_smoke_r16.py'
       - 'tools/test-deep-link.cjs'
       - 'tools/test-search-pantry.cjs'
+      - 'tools/test-catalog-loading.cjs'
       - 'tests/structural/**'
       - 'config/sapore-qa-regressions.json'
   workflow_dispatch:
@@ -78,6 +79,7 @@ jobs:
         run: |
           node tools/test-deep-link.cjs
           node tools/test-search-pantry.cjs
+          node tools/test-catalog-loading.cjs
           python -m unittest discover -s tests/structural -v
       - name: Prepare changed recipes from public snapshot
         env:

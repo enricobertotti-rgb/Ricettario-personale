@@ -106,12 +106,16 @@ async function loadReviewedRecipesR41(){
   }
   if(window.__saporeEditorialImport.status==='loaded')saporeRefreshCatalog();
 }
+function saporePendingRecipeId(hash){
+  const match=String(hash||'').match(/^#recipe=(.+)$/);if(!match)return null;
+  try{const id=decodeURIComponent(match[1]);return /^[A-Za-z0-9_:-]+$/.test(id)?id:null;}catch(_){return null;}
+}
 function loadSaporeCatalog(){
   if(saporeCatalogControl.inFlight)return saporeCatalogControl.inFlight;
   if(window.__saporeCatalogLoad?.status==='loaded'||saporeCatalogControl.attempts>=saporeCatalogControl.maxAttempts)return Promise.resolve(window.__saporeCatalogLoad);
   if(!saporeCatalogControl.attempts){
-    const hash=window.location?.hash||'',match=hash.match(/^#recipe=([A-Za-z0-9_-]+)$/);
-    if(match&&!RECIPES.some(r=>r.id===match[1]))saporeCatalogControl.pendingDeepLink=hash;
+    const hash=window.location?.hash||'',id=saporePendingRecipeId(hash);
+    if(id&&!RECIPES.some(r=>r.id===id))saporeCatalogControl.pendingDeepLink=hash;
   }
   saporeCatalogControl.attempts++;
   window.__saporeCatalogLoad={status:'loading',attempts:saporeCatalogControl.attempts,maxAttempts:saporeCatalogControl.maxAttempts,canRetry:false};
@@ -123,8 +127,8 @@ function loadSaporeCatalog(){
     }catch(error){console.error('Sapore catalog: loading stopped; available recipes retained.',error);}
     const complete=window.__saporeEditorialImport?.status==='loaded'&&window.__saporePublicationImport?.status==='loaded'&&!window.__saporePublicationImport.partial;
     window.__saporeCatalogLoad={status:complete?'loaded':'partial',attempts:saporeCatalogControl.attempts,maxAttempts:saporeCatalogControl.maxAttempts,canRetry:!complete&&saporeCatalogControl.attempts<saporeCatalogControl.maxAttempts};
-    const pending=saporeCatalogControl.pendingDeepLink,match=pending?.match(/^#recipe=([A-Za-z0-9_-]+)$/);
-    if(match&&window.location?.hash===pending&&RECIPES.some(r=>r.id===match[1])){saporeCatalogControl.pendingDeepLink=null;openRecipeDeepLink();}
+    const pending=saporeCatalogControl.pendingDeepLink,id=saporePendingRecipeId(pending);
+    if(id&&window.location?.hash===pending&&RECIPES.some(r=>r.id===id)){saporeCatalogControl.pendingDeepLink=null;openRecipeDeepLink();}
     return window.__saporeCatalogLoad;
   })().finally(()=>{saporeCatalogControl.inFlight=null;saporeCatalogStatus();});
   saporeCatalogControl.inFlight=promise;window.__saporeCatalogReady=promise;
@@ -133,8 +137,8 @@ function loadSaporeCatalog(){
 function retrySaporeCatalog(){return loadSaporeCatalog();}
 window.addEventListener('DOMContentLoaded',()=>{
   window.addEventListener('hashchange',()=>{
-    const hash=window.location?.hash||'',match=hash.match(/^#recipe=([A-Za-z0-9_-]+)$/);
-    saporeCatalogControl.pendingDeepLink=match&&!RECIPES.some(r=>r.id===match[1])?hash:null;
+    const hash=window.location?.hash||'',id=saporePendingRecipeId(hash);
+    saporeCatalogControl.pendingDeepLink=id&&!RECIPES.some(r=>r.id===id)?hash:null;
   });
   if(typeof document!=='undefined'){
     document.addEventListener('click',event=>{if(!event.target.closest?.('#saporeCatalogStatus'))saporeCatalogControl.pendingDeepLink=null;});

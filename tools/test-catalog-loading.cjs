@@ -63,18 +63,18 @@ function response(data, mode) {
 }
 
 function create(options = {}) {
-  const events = new Map(), calls = [], logs = [];
+  const events = new Map(), calls = [], logs = [], opened = [];
   const sandbox = {
     RECIPES: structuredClone(original),
     SAPORE_ORIGINAL_RECORDS: new Map(original.map(row => [row.id, structuredClone(row)])),
     CATEGORIES: ['Synthetic tests'], recipeSearchCache: null, pantryIndexCache: null,
-    draw() {}, openRecipeDeepLink() {}, crypto: webcrypto, TextEncoder, URL,
+    draw() {}, openRecipeDeepLink() { opened.push(sandbox.window.location.hash); }, crypto: webcrypto, TextEncoder, URL,
     AbortController, clearTimeout,
     setTimeout(callback, delay, ...args) {
       return setTimeout(callback, options.fastTimeout && delay === 12000 ? 1 : delay, ...args);
     },
     console: { warn: (...args) => logs.push(args), error: (...args) => logs.push(args), log() {} },
-    window: { addEventListener(name, callback) { events.set(name, callback); } },
+    window: { location: { hash: options.hash || '' }, addEventListener(name, callback) { events.set(name, callback); } },
     fetch(url, init) {
       calls.push(url);
       if (options.fetchOverride) {
@@ -90,7 +90,7 @@ function create(options = {}) {
   vm.runInContext(layout, sandbox, { filename: 'app/layout-r3.js' });
   assert.equal(typeof events.get('DOMContentLoaded'), 'function', 'production bootstrap registers a DOMContentLoaded listener');
   const started = events.get('DOMContentLoaded')();
-  return { sandbox, calls, logs, started };
+  return { sandbox, calls, logs, started, opened };
 }
 
 async function start(options = {}) {
@@ -118,6 +118,19 @@ function assertOriginal(env, exceptions = []) {
 
 (async () => {
   const checks = [];
+  for(const [hash,id,expected] of [
+    ['#recipe=gz:en:cold-load','gz:en:cold-load',1],
+    ['#recipe=gz%3Aen%3Acold-load','gz:en:cold-load',1],
+    ['#recipe=PUBLISHED-NEW','PUBLISHED-NEW',1],
+    ['#recipe=%','PUBLISHED-NEW',0],
+    ['#recipe=gz%2Fen%2Fcold-load','gz/en/cold-load',0]
+  ]) {
+    const cold=await start({hash,feed:[{...recipe(id,'publication'),reviewedRecordSha256:'c'.repeat(64)}]});
+    assert.equal(cold.opened.length,expected,'cold-load pending deep link: '+hash);
+    if(expected)assert.equal(cold.opened[0],hash,'preserve original encoded hash');
+    checks.push('cold-load link '+hash);
+  }
+
   for (const mode of ['http', 'network', 'json', 'manifest']) {
     const env = await start({ r41: mode });
     assert.ok(env.calls.includes(R15), 'R41 ' + mode + ' failure must not suppress the independent R15 request');
