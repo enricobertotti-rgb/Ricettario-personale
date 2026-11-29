@@ -122,7 +122,7 @@ function ingredientEntries(items){
  // In historical exports a section label can be repeated on every ingredient.
  const freq=Object.create(null);
  for(const line of lines){const m=line.match(/^([^:]{2,52}):\s*(.+)$/);if(m){const k=m[1].trim().toLocaleLowerCase('it');freq[k]=(freq[k]||0)+1;}}
- const sections=/^(?:aggiunte|meringa|marinata|frolla|biscotti|biscotto|crosta(?:\s+alle?\s+.+)?|chimichurri|condimento|cottura|stampi?|frittura(?:\s+e\s+finitura)?|ripieno(?:\s+e\s+sfogliatura)?|carne(?:\s+e\s+involucro)?|burro al miele|prefermento|pesce|impasto|farcitura|glassa|decorazione|assemblaggio|pasta(?:\s+.+)?|base(?:\s+.+)?|verdure|frutta(?:\s+e\s+.+)?|crema(?:\s+.+)?|ganache|ingredienti)$/i;
+ const sections=/^(?:aggiunte|meringa|marinata|frolla|biscotti|biscotto|crosta(?:\s+alle?\s+.+)?|chimichurri|condimento(?:\s+[^:]+)?|cottura|stampi?|frittura(?:\s+e\s+finitura)?|pastella(?:\s+e\s+[^:]+)?|ripieno(?:\s+e\s+[^:]+)?|rag[uù](?:\s+[^:]+)?|carne(?:\s+e\s+involucro)?|burro al miele|prefermento|pesce|impasto(?:\s+[^:]+)?|farcitura|glassa|decorazione|assemblaggio|pasta(?:\s+.+)?|base(?:\s+.+)?|verdure|frutta(?:\s+e\s+.+)?|crema(?:\s+.+)?|ganache|ingredienti)$/i;
  const products=/^(?:sale|pepe|acqua|farina(?:\s+\d+)?|zucchero|olio|burro|latte|uova?|tuorli?|albumi?|riso|spaghetti|pasta|lievito|cacao|vaniglia|miele|panna|pomodori?|patate)$/i;
  for(const raw of lines){
   let line=raw;
@@ -132,9 +132,11 @@ function ingredientEntries(items){
   const m=line.match(/^([^:]{2,52}):\s*(.*)$/);
   if(m){
    const label=m[1].trim(),body=m[2].trim(),key=label.toLocaleLowerCase('it');
-   const additional=sections.test(label)||(freq[key]>=2&&!products.test(label)&&body.length>0);
+   // A named, purchased product remains an ingredient even when its name begins with "pasta".
+   const standaloneIngredient=/^pasta\s+(?:fillo|sfoglia|fresca|secca|all['’]uovo|per\s+lasagne)(?:\s+.*)?$/i.test(label);
+   const additional=!standaloneIngredient&&(sections.test(label)||(freq[key]>=2&&!products.test(label)&&body.length>0));
    const onlyAmount=new RegExp('^(?:'+ING_AMOUNT+')(?:\\s*'+ING_UNITS+')?\\s*$','i').test(body)||/^(?:q\.\s*b\.?|quanto basta)$/i.test(body);
-   if(ingredientHeading(label,body)||(additional&&!onlyAmount)){
+   if(!standaloneIngredient&&(ingredientHeading(label,body)||(additional&&!onlyAmount))){
     rows.push({heading:label});
     if(body)for(const value of ingredientCommaParts(body))rows.push({value});
     continue;
@@ -160,7 +162,7 @@ function ingredientRows(items){
  return ingredientEntries(items).map(r=>{
   if(r.heading){
    const label=String(r.heading).trim(),key=label.replace(/\s+/g,' ').toLocaleLowerCase('it');
-   if(lastHeading===key)return '';
+   if(key==='ingredienti'||lastHeading===key)return '';
    lastHeading=key;return '<h4 class="ingSection">'+esc(label)+'</h4>';
   }
   const formatted=ingredientFormat(r.value);

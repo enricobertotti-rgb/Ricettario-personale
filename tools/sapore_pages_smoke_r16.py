@@ -57,6 +57,61 @@ def run_mode(browser, label, width, height, mobile=False):
         page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'", timeout=20000)
         check("Sapore" in page.title(), "wrong document title")
 
+        # Audit every loaded recipe, not only the release canary and screenshots.
+        record["ingredient_layout"] = page.evaluate(r"""(function(){
+ const report={loaded:RECIPES.length,visible:saporeVisibleRecipes().length,ingredients:0,sections:0,errors:[]};
+ const required={
+  "GZ-00022":["per 4 chupitos","per 16 fagottini"],
+  "GZ-00076":["riso","ripieno","pastella e frittura","finitura"],
+  "GZ-00078":["spaghetti","ragù"],
+  "GZ-03980":["ragù bianco"],
+  "SRC-cee57022ae788f69":["ripieno e copertura"],
+  "SRC-e0d82ce4287f95d7":["base","impasto cacao","impasto chiaro"],
+  "SRC-HIST-f51bde659a5f4c3b":["impasto","farcitura"]
+ };
+ const ids=new Set(),errors=report.errors;
+ const add=(id,kind,text)=>{if(errors.length<80)errors.push({id,kind,text:String(text).slice(0,150)});};
+ for(const recipe of RECIPES){
+  if(ids.has(recipe.id)){add(recipe.id,"duplicate_id","duplicate catalog ID");continue;}
+  ids.add(recipe.id);
+  const root=document.createElement("template");
+  root.innerHTML=ingredientRows(recipe.ingredients);
+  let currentHeading="",awaitingIngredient=false,headings=[];
+  for(const child of root.content.children){
+   if(child.classList.contains("ingSection")){
+    const section=(child.textContent||"").trim().toLocaleLowerCase("it");
+    report.sections++;
+    if(awaitingIngredient)add(recipe.id,"empty_group",section);
+    if(section===currentHeading)add(recipe.id,"repeated_group",section);
+    if(section==="ingredienti"||section==="pasta fillo")add(recipe.id,"wrong_group",section);
+    currentHeading=section;awaitingIngredient=true;headings.push(section);
+   }else if(child.classList.contains("ing")){
+    report.ingredients++;awaitingIngredient=false;
+    const text=(child.textContent||"").trim();
+    if(/^(?:pastella e frittura|ripieno e copertura|impasto cacao|impasto chiaro|ragù bianco|condimento verdure)\s*:/i.test(text))
+      add(recipe.id,"section_as_ingredient",text);
+    if(/q\.\s*b\.?|quanto basta/i.test(text)&&!child.querySelector(".ingQuantity"))
+      add(recipe.id,"uncolored_qb",text);
+   }
+  }
+  if(awaitingIngredient)add(recipe.id,"trailing_group",currentHeading);
+  if(required[recipe.id]){
+   for(const label of required[recipe.id])if(!headings.includes(label))add(recipe.id,"missing_group",label);
+   if(recipe.id==="GZ-00022"&&!root.content.textContent.toLocaleLowerCase("it").includes("pasta fillo"))
+    add(recipe.id,"lost_ingredient","Pasta fillo");
+  }
+ }
+ report.inspected_ids=ids.size;
+ return report;
+})()""")
+        check(record["ingredient_layout"]["loaded"] == record["ingredient_layout"]["inspected_ids"],
+              "duplicate recipe identities in ingredient audit")
+        check(not record["ingredient_layout"]["errors"],
+              "ingredient layout regressions: " + str(record["ingredient_layout"]["errors"][:8]))
+        (OUT / (label + "-ingredient-layout.json")).write_text(
+            json.dumps(record["ingredient_layout"], ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+
         page.locator("#indexToggle").click()
         page.wait_for_selector("#indexCategories .categoryCard", timeout=20000)
         record["categories"] = page.locator("#indexCategories [data-macro]").count()
@@ -94,6 +149,13 @@ def run_mode(browser, label, width, height, mobile=False):
         page.wait_for_selector("#printRecipe", timeout=20000)
         record["steps"] = page.locator(".step").count()
         check(record["steps"] > 0, "recipe steps not rendered")
+        amounts = page.locator(".r3Ingredients .ingQuantity")
+        check(amounts.count() > 0, "quantities are not marked up in the rendered recipe")
+        record["quantity_colors"] = amounts.first.evaluate(
+            "(el) => ({amount: getComputedStyle(el).color, ingredient: getComputedStyle(el.closest('.ing')).color})"
+        )
+        check(record["quantity_colors"]["amount"] != record["quantity_colors"]["ingredient"],
+              "ingredient quantity is not visually distinguished by color")
 
         # Navigation from search must remain inside the search result set.
         # Known historical bug: it navigates full category instead.
