@@ -8,6 +8,10 @@ on:
       - '.github/workflows/sapore-public-qa.yml'
       - 'tools/sapore*qa.py'
       - 'tools/sapore_pages_smoke_r16.py'
+      - 'tools/test-deep-link.cjs'
+      - 'tools/test-search-pantry.cjs'
+      - 'tests/structural/**'
+      - 'config/sapore-qa-regressions.json'
   workflow_dispatch:
     inputs:
       public_commit:
@@ -70,6 +74,11 @@ jobs:
           if ! git diff --quiet HEAD^ HEAD -- app/layout-r3.js tools/test-r26-loader.cjs; then
             node tools/test-r26-loader.cjs
           fi
+      - name: Test deep links and QA target selection
+        run: |
+          node tools/test-deep-link.cjs
+          node tools/test-search-pantry.cjs
+          python -m unittest discover -s tests/structural -v
       - name: Prepare changed recipes from public snapshot
         env:
           SAPORE_QA_CANARY: 'true'

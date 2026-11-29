@@ -8,6 +8,7 @@ import hashlib
 import pathlib
 import sys
 import traceback
+from urllib.parse import quote
 from playwright.sync_api import sync_playwright
 
 URL = "https://enricobertotti-rgb.github.io/Ricettario-personale/app/"
@@ -144,6 +145,8 @@ def run_mode(browser, label, width, height, mobile=False):
         record["curry_results"] = results.count()
         check(record["curry_results"] > 0, "curry search has zero results")
         result_ids = results.evaluate_all("(nodes)=>nodes.map(n=>n.dataset.openid)")
+        check("GZ-03841" in result_ids, "curry title search omits Curry verde Thai")
+        record["title_search_regression"] = True
         chosen_id = result_ids[0]
         results.first.click()
         page.wait_for_selector("#printRecipe", timeout=20000)
@@ -206,7 +209,13 @@ def run_mode(browser, label, width, height, mobile=False):
         for target in (TARGET.get("recipes", [TARGET]) if TARGET else []):
             page.goto(URL + "#recipe=" + target["source_id"], wait_until="domcontentloaded", timeout=60000)
             page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'", timeout=20000)
-            check(page.locator("#recipeTitle").inner_text() == target["title"], "published recipe title missing")
+            page.wait_for_selector("#recipeTitle", timeout=20000)
+            check(page.locator("#recipeTitle").inner_text() == target["title"], "published recipe title missing: " + target["source_id"])
+            if quote(target["source_id"], safe="") != target["source_id"]:
+                page.goto(URL + "#recipe=" + quote(target["source_id"], safe=""), wait_until="domcontentloaded", timeout=60000)
+                page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'", timeout=20000)
+                page.wait_for_selector("#recipeTitle", timeout=20000)
+                check(page.locator("#recipeTitle").inner_text() == target["title"], "encoded recipe deep link missing")
             actual = page.evaluate("id=>RECIPES.filter(r=>r.id===id)", target["source_id"])
             check(len(actual) == 1, "published recipe missing or duplicated")
             recipe = actual[0]

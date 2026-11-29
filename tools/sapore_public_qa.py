@@ -36,6 +36,27 @@ def make_target(before, after):
     }
 
 
+def add_regression_targets(target, after, path=Path('config/sapore-qa-regressions.json')):
+    if not path.exists():
+        return target
+    config = json.loads(path.read_text())
+    if config.get('schema') != 'sapore.qa.regressions.v1':
+        raise ValueError('invalid QA regression configuration')
+    ids = config.get('recipe_ids')
+    if not isinstance(ids, list) or len(ids) > 30 or len(ids) != len(set(ids)):
+        raise ValueError('invalid QA regression IDs')
+    rows = index_feed(after)
+    if any(not isinstance(key, str) or key not in rows for key in ids):
+        raise ValueError('QA regression recipe absent from public feed')
+    selected = {row['source_id'] for row in target['recipes']}
+    extra = make_target({'schema': after['schema'], 'recipes': []},
+                        {'schema': after['schema'], 'recipes': [rows[key] for key in ids if key not in selected]})
+    target['recipes'].extend(extra['recipes'])
+    target['regression_ids'] = ids
+    target['scope'] = target.get('scope', 'release-delta') + '+regressions'
+    return target
+
+
 def git(*args):
     return subprocess.check_output(['git', *args])
 
@@ -57,6 +78,7 @@ def prepare():
         target['scope'] = 'installation-canary'
     else:
         target['scope'] = 'release-delta'
+    target = add_regression_targets(target, after)
     target.update(public_commit=commit, pages_run_id=os.environ.get('SAPORE_PAGES_RUN_ID'),
                   qa_repository=os.environ.get('GITHUB_REPOSITORY'),
                   qa_run_id=os.environ.get('GITHUB_RUN_ID'))

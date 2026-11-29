@@ -1,0 +1,12 @@
+{
+  "schema": "sapore.qa.regressions.v1",
+  "recipe_ids": [
+    "gz-en-cinnamon-pull-apart-bread",
+    "GZ-00612",
+    "gz-en-baci-di-frau-with-double-pistachio-and-maldon-salt",
+    "GZ-00610",
+    "gz:en:brioche-swirls",
+    "GZ-00736",
+    "SRC-5d42de9b1018b595"
+  ]
+}
