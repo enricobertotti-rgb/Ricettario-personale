@@ -38966,6 +38966,49 @@
         "Cuocere a bagnomaria in forno statico preriscaldato a 350 °F per 40 minuti, oppure ventilato a 320 °F per 30 minuti. Far raffreddare e sformare rovesciando gli stampi."
       ],
       "temperature": "350 °F statico; 320 °F ventilato"
+    },
+    {
+      "author": "Giovanni Castaldi",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "5 min nel riepilogo",
+      "description": "Formula con latte, acqua e zucchero.",
+      "id": "SRC-d39eb54959546af3",
+      "ingredients": [
+        "200 g latte intero",
+        "100 g acqua",
+        "75 g zucchero"
+      ],
+      "name": "Bagna al latte per pan di Spagna",
+      "notes": "Variante autonoma della pagina, distinta dalla bagna all’arancia già archiviata. Conservazione non dichiarata; nessuna durata inventata. Contiene latte. La fonte propone anche caffè di moka o liquore al caffè. Nota prudenziale del Curatore: refrigerare dopo il raffreddamento se non utilizzata subito.",
+      "origin": "Non dichiarata dalla fonte",
+      "originalTimes": "Riepilogo della pagina: preparazione 10 min, cottura 5 min; raffreddamento non quantificato.",
+      "originalTitle": "Bagna al latte",
+      "originalYield": "Riepilogo della pagina: tre dischi di pan di Spagna da 24 cm; quantità finale non dichiarata.",
+      "photo": null,
+      "prep": "10 min nel riepilogo",
+      "publicationPreflight": {
+        "decision": "distinct_variant",
+        "reviewedDigest": "15e26fecdc5a60eeff89c7f0a0d3e22715a0dfea8c53b12020af3abd277f70d7",
+        "reason": "Confronto della formula latte approvata con la formula arancia già presente al public HEAD 808a1f85e7f7410c38eaa4910ce22babe6e982e6; stessa pagina ma formulazioni e metodi distinti. Resa e tempi di testata condivisi, riposo e temperatura distinti.",
+        "comparedAppIds": [
+          "SRC-8538729fb50f472b"
+        ]
+      },
+      "publisher": "Peccato di Gola – GialloZafferano",
+      "rest": "Raffreddamento completo; durata non dichiarata",
+      "reviewedRecordSha256": "15e26fecdc5a60eeff89c7f0a0d3e22715a0dfea8c53b12020af3abd277f70d7",
+      "serves": "Riepilogo della pagina: tre dischi di pan di Spagna da 24 cm; quantità finale non dichiarata.",
+      "source": "https://blog.giallozafferano.it/peccatodigola/come-fare-la-bagna-per-torte/",
+      "sourceLabel": "Peccato di Gola – GialloZafferano",
+      "steps": [
+        "Riunire acqua, latte e zucchero in un pentolino. Scaldare mescolando fino a dissolvere lo zucchero.",
+        "Spegnere e attendere il raffreddamento completo prima di bagnare il dolce."
+      ],
+      "subcategory": "Bagne",
+      "temperature": "Riscaldamento senza temperatura numerica dichiarata."
     }
   ]
 }
