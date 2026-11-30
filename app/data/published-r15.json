@@ -39473,6 +39473,53 @@
         "Estrarre le cialde e farle raffreddare su una griglia; se necessario rifinire i bordi con forbici. Spolverare eventualmente di zucchero a velo dopo il raffreddamento."
       ],
       "temperature": "Non dichiarata; impostazioni della piastra secondo il produttore."
+    },
+    {
+      "author": "ricettandocondany",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "13–15 min (tempo indicato nella scheda: 15 min)",
+      "description": "Biscotti natalizi napoletani a forma di S, al miele e alle spezie, senza uova e dalla consistenza leggermente morbida e tenace.",
+      "id": "SRC-2f86df89dabb2ef1",
+      "ingredients": [
+        "250 g farina 0",
+        "250 g miele millefiori",
+        "100 g mandorle pelate",
+        "60 g zucchero",
+        "4 g pisto",
+        "2 g ammoniaca per dolci",
+        "24 mandorle per decorare"
+      ],
+      "name": "Susamielli napoletani al miele, mandorle e pisto",
+      "notes": "Il pisto è una miscela di cannella, chiodi di garofano, noce moscata, coriandolo, pepe nero e anice stellato; la fonte suggerisce una miscela pronta oppure spezie macinate senza specificare proporzioni. La fonte indica 12 porzioni da 50 g; il peso è indicativo. Secondo l'autrice si conservano in una scatola chiusa a temperatura ambiente fino a due settimane.",
+      "origin": "Campania; dolce della tradizione natalizia napoletana secondo la fonte.",
+      "originalTimes": {
+        "cook": "13–15 min (tempo indicato nella scheda: 15 min)",
+        "prep": "20 min",
+        "rest": "30 min"
+      },
+      "originalTitle": "Susamielli napoletani",
+      "originalYield": "12 pezzi",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "Ricettando con Dany (GialloZafferano blog)",
+      "rest": "30 min",
+      "reviewedRecordSha256": "9e004af4ef00d5afd1756e895fb5daabaf177500436a6db6a3dff2707fe46011",
+      "serves": "12 pezzi",
+      "source": "https://blog.giallozafferano.it/ricettandocondany/ricetta-susamielli-napoletani/",
+      "sourceLabel": "Ricettando con Dany (GialloZafferano blog)",
+      "steps": [
+        "Tritare finemente le mandorle pelate con lo zucchero fino a ottenere una polvere.",
+        "Riunire la polvere con la farina, l'ammoniaca per dolci e il pisto; mescolare.",
+        "Scaldare il miele fino a renderlo fluido, versarlo sugli ingredienti secchi e impastare a mano fino a ottenere un composto uniforme; se necessario terminare sulla spianatoia.",
+        "Coprire l'impasto con una ciotola capovolta e lasciarlo riposare circa 30 minuti.",
+        "Dividere in 12 porzioni da 50 g come indicato dalla fonte; formare cordoncini di circa 1 cm di diametro e piegarli a S.",
+        "Disporre i biscotti distanziati su una teglia rivestita di carta forno e collocare due mandorle negli incavi di ogni S.",
+        "Cuocere in forno statico preriscaldato a 180 °C per 13–15 minuti, fino a doratura. Lasciare raffreddare completamente sulla teglia."
+      ],
+      "temperature": "180 °C, forno statico preriscaldato"
     }
   ]
 }
