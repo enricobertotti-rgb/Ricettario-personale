@@ -39707,6 +39707,102 @@
         "Sollevare subito i biscotti con una spatola e adagiarli su un mattarello stabilizzato con un canovaccio. Premere delicatamente con un altro canovaccio per dare la curvatura. Lasciar raffreddare prima di staccarli."
       ],
       "temperature": "180 °C statico preriscaldato, ripiano centrale"
+    },
+    {
+      "author": "LuCake",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "7 min nocciole + 9 min baci dichiarati; metodo 7–8 e 9–10 min",
+      "description": "Dolcetti liguri a due gusci di nocciole e cacao uniti con ganache.",
+      "id": "SRC-99fcab8eaa6ba85a",
+      "ingredients": [
+        "Impasto: 250 g nocciole",
+        "50 g zucchero per le nocciole",
+        "30 g cacao amaro",
+        "80 g albumi a temperatura ambiente",
+        "110 g zucchero per gli albumi",
+        "15 g miele (facoltativo)",
+        "Ganache: 70 g panna fresca",
+        "70 g cioccolato fondente 50–55%"
+      ],
+      "name": "Baci di Alassio alle nocciole e cacao con ganache — LuCake",
+      "notes": "Fonte: nocciole già tostate ammesse; mandorle sostituibili a pari peso, da tostare. Teglia eventualmente unta per fissare la carta, dose e grasso non dichiarati. Preferire sac à poche in tela. Non omettere entrambi i riposi. Conservazione in frigo, coperti o ermetici, 3–4 giorni secondo l’autore.",
+      "origin": "Riviera ligure, Italia, secondo la fonte",
+      "originalTimes": {
+        "cook": "7 min nocciole + 9 min baci dichiarati; metodo 7–8 e 9–10 min",
+        "prep": "40 min",
+        "rest": "8 h dichiarate; primo riposo 4–12 h in frigo; ganache 30 min in frigo o 15 min freezer; riposo finale 3–4 h oppure una notte in frigo"
+      },
+      "originalTitle": "Baci di Alassio",
+      "originalYield": "14 biscotti farciti (28 gusci)",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "LuCake",
+      "rest": "8 h dichiarate; primo riposo 4–12 h in frigo; ganache 30 min in frigo o 15 min freezer; riposo finale 3–4 h oppure una notte in frigo",
+      "reviewedRecordSha256": "cd98a95d66e8c5df6fa937dac88944f423af7a52f5b19b1796e9ffc7cc6e7db2",
+      "serves": "14 biscotti farciti (28 gusci)",
+      "source": "https://www.lucake.it/baci-di-alassio/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Tostare le nocciole mescolandole in padella antiaderente oppure in forno statico a 180 °C per 7–8 minuti, al centro. Raffreddarle completamente.",
+        "Polverizzare nel mixer nocciole, 50 g di zucchero e cacao; trasferire in una ciotola.",
+        "Montare gli albumi a temperatura ambiente. Appena schiumosi, incorporare gradualmente 110 g di zucchero; fermarsi prima che diventino rigidi.",
+        "Amalgamare la montata alla polvere in 2–3 aggiunte, dal basso verso l’alto; aggiungere il miele.",
+        "Con bocchetta rigata da circa 9 mm formare 28 ciuffi su due teglie foderate. Refrigerare 4–12 ore.",
+        "Infornare direttamente dal frigo una teglia alla volta, a 180 °C statico, ripiano centrale, 9–10 minuti. Lasciar raffreddare.",
+        "Tritare il cioccolato, versarvi la panna bollente e mescolare con la frusta. Refrigerare 30 minuti o passare 15 minuti in freezer, mescolando a intervalli.",
+        "Con ganache malleabile, usare bocchetta liscia da 10 mm e circa 6 g per coppia. Accoppiare i gusci premendo leggermente.",
+        "Refrigerare 3–4 ore o tutta la notte: i gusci acquisiscono morbidezza."
+      ],
+      "temperature": "180 °C statico preriscaldato, ripiano centrale"
+    },
+    {
+      "author": "jecuoredifrolla (nome personale non dichiarato nella scheda)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min indicati nella scheda; circa 16 min nel metodo",
+      "description": "Biscotti ovali di frolla al limone con burro e olio extravergine.",
+      "id": "SRC-ad2897359c2c364b",
+      "ingredients": [
+        "300 g farina 0",
+        "1 pizzico di sale",
+        "150 g burro morbido",
+        "150 g zucchero semolato",
+        "Scorza di 1 limone",
+        "1 uovo",
+        "2 cucchiai olio extravergine di oliva",
+        "Farina q.b. per il piano di lavoro"
+      ],
+      "name": "Offelle di Parona al limone e olio extravergine — jecuoredifrolla",
+      "notes": "La fonte indica conservazione in recipiente ermetico per 7–8 giorni; durata non verificata sperimentalmente. Conservata la differenza tra tempo di cottura in scheda e nel procedimento.",
+      "origin": "Parona (Pavia), Lombardia, Italia; località indicata nel titolo della fonte",
+      "originalTimes": {
+        "cook": "20 min indicati nella scheda; circa 16 min nel metodo",
+        "prep": "30 min",
+        "rest": "Almeno 30 min in frigo; raffreddamento completo"
+      },
+      "originalTitle": "Offelle di Parona (Pavia)",
+      "originalYield": "20 biscotti",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "jecuoredifrolla",
+      "rest": "Almeno 30 min in frigo; raffreddamento completo",
+      "reviewedRecordSha256": "210c3b24cabdd0a553f1260a97e034032df2006967aad0413bd27c97129c38b7",
+      "serves": "20 biscotti",
+      "source": "https://www.jecuoredifrolla.it/offelle-di-parona-pavia/",
+      "sourceLabel": "jecuoredifrolla",
+      "steps": [
+        "Setacciare la farina e unirvi sale, burro morbido a dadini, zucchero e scorza di limone; lavorare con le dita fino a consistenza sabbiosa.",
+        "Incorporare uovo e olio, impastando fino a ottenere una massa uniforme. Formare un panetto appiattito, avvolgerlo e refrigerarlo per almeno 30 minuti.",
+        "Stendere sul piano leggermente infarinato a circa 5 mm. Ricavare ovali con uno stampo oppure con una sagoma di carta e un coltello.",
+        "Disporre sulla teglia foderata e cuocere in forno statico già caldo a 180 °C per circa 16 minuti, fermandosi alla doratura leggera.",
+        "Trasferire sulla gratella e lasciare raffreddare completamente."
+      ],
+      "temperature": "180 °C statico preriscaldato"
     }
   ]
 }
