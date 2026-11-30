@@ -39569,6 +39569,52 @@
         "Per la variante croccante, far asciugare i biscotti in forno a 130 °C per 30 minuti; ripetere a intervalli di 30 minuti fino alla croccantezza."
       ],
       "temperature": "180 °C, forno statico; variante croccante 130 °C"
+    },
+    {
+      "author": "Laura Rossi",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "circa 10 min",
+      "description": "Biscotti tradizionali alle mandorle profumati con limone e grappa.",
+      "id": "SRC-b9723d1a8e8558a7",
+      "ingredients": [
+        "100 g farina 00",
+        "100 g zucchero semolato",
+        "150 g mandorle spellate",
+        "30 g burro morbido",
+        "1 uovo",
+        "10 ml grappa",
+        "scorza grattugiata di 1/2 limone"
+      ],
+      "name": "Fave dei morti alle mandorle e grappa",
+      "notes": "La fonte specifica nelle risposte ai lettori che le mandorle non sono tostate; indica inoltre la farina di mandorle come alternativa e il limoncello in sostituzione della grappa. Resa e dimensione sono approssimative secondo la fonte; non sono state misurate. Nessun riposo indicato.",
+      "origin": "Italia; dolce tradizionale di Ognissanti e della commemorazione dei defunti, secondo la fonte.",
+      "originalTimes": {
+        "cook": "circa 10 min",
+        "prep": "non dichiarato separatamente",
+        "rest": "non dichiarato",
+        "total": "20 min"
+      },
+      "originalTitle": "Fave dei Morti",
+      "originalYield": "circa 30–35 biscotti (6 porzioni)",
+      "photo": null,
+      "prep": "non dichiarato separatamente",
+      "publisher": "Ricetta.it",
+      "rest": "non dichiarato",
+      "reviewedRecordSha256": "3fc501bebafd7d012e3046c19197d8d3d31aabae6a5f422116a4627d4202d55e",
+      "serves": "circa 30–35 biscotti (6 porzioni)",
+      "source": "https://ricetta.it/fave-dei-morti",
+      "sourceLabel": "Ricetta.it",
+      "steps": [
+        "Tritare finemente le mandorle insieme allo zucchero.",
+        "Trasferire in una ciotola; unire la farina setacciata e la scorza grattugiata del limone.",
+        "Aggiungere il burro ammorbidito, l'uovo e la grappa. Mescolare, quindi lavorare energicamente con le mani fino a ottenere un impasto compatto.",
+        "Formare palline di circa 1 cm, come indicato dalla fonte, e disporle su una teglia rivestita di carta da forno.",
+        "Cuocere nel forno ventilato già caldo a 180 °C per circa 10 minuti; sfornare."
+      ],
+      "temperature": "180 °C, forno ventilato preriscaldato"
     }
   ]
 }
