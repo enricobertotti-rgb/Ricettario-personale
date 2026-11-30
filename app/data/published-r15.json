@@ -39367,6 +39367,65 @@
         "Distribuire 1–2 cucchiaini di glassa su ogni biscotto freddo fino ai bordi; decorare 2–3 biscotti per volta prima che la glassa asciughi."
       ],
       "temperature": "350°F (unità originale)"
+    },
+    {
+      "author": null,
+      "baseRecordSha256": "7fd532b727307801daebfe526cabc9d6565b99da77ac8a173e1757a7c40502b8",
+      "categories": [
+        "Risotti, riso e cereali"
+      ],
+      "category": "Risotti, riso e cereali",
+      "cook": "1 h 30 min",
+      "description": "Fregola sarda artigianale allo zafferano, cotta come un risotto con vongole, datterini e lime.",
+      "id": "GZ-00157",
+      "ingredients": [
+        "FREGOLA FATTA IN CASA: semola grossa 500 g",
+        "Acqua tiepida 240 g",
+        "Zafferano 0,15 g (1 bustina)",
+        "Semola rimacinata q.b.",
+        "CONDIMENTO: vongole ben spurgate 1 kg",
+        "Pomodorini datterini 300 g",
+        "Aglio 4 spicchi (ripartizione incompleta, vedi nota)",
+        "Lime 1, succo e scorza",
+        "Peperoncino fresco 1 (ripartizione non dichiarata)",
+        "Prezzemolo q.b.",
+        "Acqua 400 g per il brodo",
+        "Olio extravergine di oliva q.b.",
+        "Sale fino q.b.",
+        "Mezzo bicchiere di acqua per aprire le vongole (indicato nel procedimento)"
+      ],
+      "name": "Fregola con vongole e pomodorini",
+      "notes": "La fonte elenca quattro spicchi d'aglio ma assegna esplicitamente solo due alle vongole e uno ai pomodori. Richiama inoltre il singolo peperoncino in entrambe le fasi senza indicarne la suddivisione: mantenute le quantità originali, senza aggiungere o attribuire dosi non documentate. La fonte consiglia acqua aggiunta gradualmente per granuli piccoli; limone come alternativa al lime; consumo immediato del piatto. Per la sola fregola essiccata la fonte indica conservazione fino a un mese in luogo fresco e asciutto (indicazione della fonte, non validazione indipendente). Precauzione distinta dalla formula, secondo FDA: acquistare molluschi di provenienza controllata, scartare quelli con guscio danneggiato, quelli vivi che non si chiudono al tocco e quelli che rimangono chiusi dopo cottura; cuocere adeguatamente. La cottura non elimina il rischio da biotossine.",
+      "origin": "Sardegna, Italia (tradizione descritta dalla fonte)",
+      "originalCategory": "Risotti, riso e cereali",
+      "originalTimes": "Preparazione 30 min; cottura 1 h 30 min complessiva, di cui circa 1 ora in forno per la fregola; raffreddamento della fregola (durata non dichiarata).",
+      "originalTitle": "Fregola with clams and cherry tomatoes",
+      "originalYield": "4 persone",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "9db9408abf35b5974336c252d2d8b6fa6a22316c10a8ae07d0e3ef359f4fa11a",
+        "previousAppSha256": "9db9408abf35b5974336c252d2d8b6fa6a22316c10a8ae07d0e3ef359f4fa11a",
+        "reviewedDigest": "9fb4b14ff69d2e274d0bfccdd2e16221ca8b9031b40285827e1e14b1f4eaa5b4"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Raffreddamento della fregola (durata non dichiarata)",
+      "reviewedRecordSha256": "9fb4b14ff69d2e274d0bfccdd2e16221ca8b9031b40285827e1e14b1f4eaa5b4",
+      "serves": "4 persone",
+      "source": "https://www.giallozafferano.com/recipes/fregola-with-clams-and-cherry-tomatoes.html",
+      "sourceOriginalId": "GZ-00157",
+      "sourceReviewRevision": "NIGHT30-20261130-07H-GZ-00157-01",
+      "steps": [
+        "Sciogliere lo zafferano nell'acqua tiepida. Mettere poca semola grossa nella scivedda; aggiungere l'acqua allo zafferano un cucchiaio alla volta, sfregando con le dita in senso circolare fino a ottenere granuli minuti. Lavorare gradualmente; spolverare di semola rimacinata e distribuire sulla teglia con carta forno.",
+        "Asciugare in forno ventilato a circa 120 °C per circa un'ora, fino a granuli asciutti e dorati. Sfornare e far raffreddare.",
+        "Scaldare bene una padella con olio, 2 spicchi d'aglio, peperoncino e gambi di prezzemolo. Alzare la fiamma, aggiungere le vongole spurgate e scolate, versare mezzo bicchiere d'acqua e coprire per qualche minuto fino all'apertura. Scolare le vongole raccogliendone il liquido.",
+        "Versare il liquido delle vongole in una pentola con i 400 g d'acqua per ottenere un brodo leggero. Sgusciare quasi tutte le vongole e conservarne alcune intere; tagliare i pomodorini in otto.",
+        "In una casseruola scaldare poco olio con uno spicchio d'aglio e peperoncino (vedi nota sulla ripartizione). Unire i pomodorini, cuocere a fiamma alta alcuni minuti e bagnare con un mestolo di brodo.",
+        "Aggiungere la fregola, un altro mestolo di brodo e sale. Portare a cottura come un risotto, aggiungendo altro brodo man mano che viene assorbito. Eliminare aglio e peperoncino alla fine.",
+        "A fuoco spento mantecare con un filo d'olio; unire le vongole, prezzemolo tritato, scorza e succo del lime. Mescolare e servire subito."
+      ],
+      "temperature": "120 °C circa, forno ventilato (248 °F nella fonte EN, già attestato in °C dalla versione DE)."
     }
   ]
 }
