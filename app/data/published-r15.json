@@ -39520,6 +39520,55 @@
         "Cuocere in forno statico preriscaldato a 180 °C per 13–15 minuti, fino a doratura. Lasciare raffreddare completamente sulla teglia."
       ],
       "temperature": "180 °C, forno statico preriscaldato"
+    },
+    {
+      "author": "Fernanda Michela Nicotra (ilcaldosaporedelsud)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min; eventuale essiccazione aggiuntiva in cicli di 30 min",
+      "description": "Biscotti lievitati siciliani profumati all'anice e alla cannella, a spirale; la stessa formula si presta a una versione soffice oppure essiccata.",
+      "id": "SRC-2597d4d0d5574a14",
+      "ingredients": [
+        "500 g farina",
+        "80 g strutto",
+        "100 g zucchero",
+        "1 cucchiaino cannella in polvere",
+        "10 g semi di anice",
+        "1 pizzico sale",
+        "5 g lievito di birra disidratato (oppure 15 g fresco)",
+        "200 g acqua tiepida"
+      ],
+      "name": "Biscotti siciliani di San Martino all'anice",
+      "notes": "La fonte non specifica il tipo di farina né la temperatura dell'ambiente di lievitazione. Le quantità sono conservate come dichiarate; porzioni e pezzatura sono indicative. La fonte indica nella descrizione tre passaggi in forno per la variante secca, mentre nel metodo prescrive cicli di 30 minuti a 130 °C fino alla croccantezza. Conservazione indicata: morbidi in giornata; secchi in scatola di latta per diversi giorni.",
+      "origin": "Palermo, Sicilia, Italia; dolce tradizionale di San Martino secondo la fonte.",
+      "originalTimes": {
+        "cook": "20 min; eventuale essiccazione aggiuntiva in cicli di 30 min",
+        "prep": "30 min",
+        "rest": "2 ore e 30 min indicati nella scheda; lievitazioni fino al raddoppio"
+      },
+      "originalTitle": "Biscotti siciliani di San Martino",
+      "originalYield": "25 pezzi",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "Il caldo sapore del sud (blog GialloZafferano)",
+      "rest": "2 ore e 30 min indicati nella scheda; lievitazioni fino al raddoppio",
+      "reviewedRecordSha256": "7f003ba504f5b12514fda3f2156d18d23cccfa5771b8ea1a34e0b7cde729364d",
+      "serves": "25 pezzi",
+      "source": "https://blog.giallozafferano.it/ilcaldosaporedelsud/ricetta-biscotti-siciliani-di-san-martino/",
+      "sourceLabel": "Il caldo sapore del sud (blog GialloZafferano)",
+      "steps": [
+        "Con planetaria o robot, riunire tutti gli ingredienti e lavorare fino a ottenere un impasto elastico e uniforme. Se si usa un robot tipo Bimby, eseguire due cicli di impasto separati da 10 minuti.",
+        "Per la lavorazione a mano, mettere la farina in una ciotola; sciogliere il lievito con parte dell'acqua, incorporarlo, poi aggiungere lo zucchero e altra parte dell'acqua. Incorporare infine l'acqua rimanente e gli altri ingredienti.",
+        "Per la versione a mano, lavorare alcuni minuti nella ciotola, coprire con un canovaccio per 10 minuti, poi trasferire sul piano e impastare fino a ottenere una massa liscia, omogenea ed elastica.",
+        "Riunire l'impasto a pagnotta e far lievitare al caldo fino al raddoppio.",
+        "Suddividere in pezzi da 35–40 g; formare cordoncini di circa 20 cm, appiattirli e avvolgerli a spirale.",
+        "Disporre sulla teglia e far lievitare nuovamente al caldo per circa 30 minuti, fino al raddoppio.",
+        "Cuocere in forno statico preriscaldato a 180 °C per 20 minuti o fino alla doratura desiderata. Servire morbidi se si preferisce questa consistenza.",
+        "Per la variante croccante, far asciugare i biscotti in forno a 130 °C per 30 minuti; ripetere a intervalli di 30 minuti fino alla croccantezza."
+      ],
+      "temperature": "180 °C, forno statico; variante croccante 130 °C"
     }
   ]
 }
