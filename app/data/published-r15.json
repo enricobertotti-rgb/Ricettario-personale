@@ -39803,6 +39803,52 @@
         "Trasferire sulla gratella e lasciare raffreddare completamente."
       ],
       "temperature": "180 °C statico preriscaldato"
+    },
+    {
+      "author": "LuCake",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15 min dichiarati; 8 min per rassodare le uova",
+      "description": "Biscotti friabili di frolla con tuorli sodi, sagoma a fiore e foro centrale.",
+      "id": "SRC-0e0dff970ef0405e",
+      "ingredients": [
+        "Impasto: 130 g burro freddo",
+        "70 g zucchero a velo",
+        "3 tuorli sodi",
+        "120 g farina 00",
+        "90 g fecola di patate",
+        "1 pizzico di sale",
+        "Decorazione: zucchero a velo q.b.",
+        "Farina per il piano, quantità non indicata nel metodo"
+      ],
+      "name": "Canestrelli con tuorli sodi e burro freddo — LuCake",
+      "notes": "Fonte: non sostituire i tuorli sodi con quelli crudi; burro freddo, lavorazione breve. I biscotti restano chiari a cottura ultimata. Riutilizzabili gli albumi sodi avanzati. Conservazione dichiarata: fino a 10 giorni in contenitore ermetico a temperatura ambiente; se conservati, spolverare al servizio. Nel commento del 30/01/2024 l'autore dà pesi dell'uovo intero, non del tuorlo: nessuna conversione adottata.",
+      "origin": "Liguria e Piemonte, Italia, secondo la fonte",
+      "originalTimes": {
+        "cook": "15 min dichiarati; 8 min per rassodare le uova",
+        "prep": "25 min",
+        "rest": "3 h dichiarate (2 h + 1 h in frigo); 10 min freezer per gli scarti se necessario; raffreddamento finale non quantificato"
+      },
+      "originalTitle": "Canestrelli",
+      "originalYield": "28 biscotti",
+      "photo": null,
+      "prep": "25 min",
+      "publisher": "LuCake",
+      "rest": "3 h dichiarate (2 h + 1 h in frigo); 10 min freezer per gli scarti se necessario; raffreddamento finale non quantificato",
+      "reviewedRecordSha256": "f2a4cb2ea31e346cb67aa7c58b46f992ec20076c872cbd51cd62c52a60ad8fba",
+      "serves": "28 biscotti",
+      "source": "https://www.lucake.it/canestrelli/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Portare le uova a bollore nell’acqua; cuocerle per 8 minuti. Raffreddarle in acqua fredda, sgusciarle, separare i tuorli e passarli attraverso un setaccio non troppo fine.",
+        "Impastare brevemente tuorli, burro freddo a dadini, zucchero, farine setacciate e sale, a mano o con foglia. Compattare, avvolgere e refrigerare circa 2 ore, finché la massa è stendibile.",
+        "Ammorbidire il panetto per pochi secondi senza scaldarlo; stendere su piano infarinato a 8–10 mm. Ricavare fiori o dischi di 5 cm con foro di circa 1,5 cm; recuperare i ritagli, eventualmente raffreddandoli 10 minuti in freezer.",
+        "Disporre distanziati su carta forno e refrigerare 1 ora. Cuocere a 175 °C statico preriscaldato, al centro, circa 15 minuti.",
+        "Raffreddare e finire con zucchero a velo."
+      ],
+      "temperature": "175 °C statico preriscaldato, ripiano centrale"
     }
   ]
 }
