@@ -39309,6 +39309,64 @@
       ],
       "subcategory": "Basi di pasticceria",
       "temperature": "Fiamma bassa; raffreddamento in acqua e ghiaccio e frigorifero; gradi non dichiarati"
+    },
+    {
+      "author": "Lydia Fournier",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15–17 min",
+      "description": "Biscotti morbidi ispirati ai biscotti italiani alla ricotta, con semola, aroma agrumato e glassa.",
+      "id": "SRC-a3b57e4179b180b6",
+      "ingredients": [
+        "IMPASTO",
+        "Farina di frumento all-purpose 150 g",
+        "Farina di semola 41 g",
+        "Lievito chimico 1 cucchiaino",
+        "Bicarbonato 1/4 cucchiaino",
+        "Sale fino 1/2 cucchiaino",
+        "Burro non salato a temperatura ambiente 85 g",
+        "Zucchero semolato 149 g",
+        "Uovo grande a temperatura ambiente 1",
+        "Ricotta intera o parzialmente scremata 227 g",
+        "Estratto di vaniglia 1 cucchiaino",
+        "Aroma Fiori di Sicilia 1/8 cucchiaino",
+        "GLASSA",
+        "Zucchero a velo 255 g",
+        "Vaniglia 1/2 cucchiaino",
+        "Latte (preferibilmente intero) 28–42 g",
+        "Codette, nonpareils o scorza di limone per decorare"
+      ],
+      "name": "Biscotti morbidi alla ricotta glassati",
+      "notes": "La fonte consente scorza di mezza arancia o un limone al posto dell'aroma; formula alternativa con 180 g di sola all-purpose, oppure 180 g di miscela senza glutine (eventuale cottura più lunga), non acquisite come varianti in questo ciclo. La fonte indica conservazione fino a 3 giorni in contenitore ermetico a temperatura ambiente e congelamento prima della glassatura per periodi più lunghi; indicazioni attribuite alla fonte.",
+      "origin": "Ispirazione ai classici biscotti italiani alla ricotta, come dichiarato dall'autrice; questa formula è di King Arthur Baking.",
+      "originalTimes": {
+        "bake": "15–17 min",
+        "prep": "15 min",
+        "rest": "almeno 2 h in frigorifero oppure tutta la notte",
+        "total": "3 h 15 min"
+      },
+      "originalTitle": "Glazed Ricotta Cookies",
+      "originalYield": "24 biscotti da 2 pollici",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "King Arthur Baking",
+      "rest": "almeno 2 h in frigorifero oppure tutta la notte",
+      "reviewedRecordSha256": "b669170e1a9b768cc036ed4ab701205f52ea72cf92e5326783f4bdc21bf5ba41",
+      "serves": "24 biscotti da 2 pollici",
+      "source": "https://www.kingarthurbaking.com/recipes/glazed-ricotta-cookies-recipe",
+      "sourceLabel": "King Arthur Baking",
+      "steps": [
+        "Mescolare le farine con lievito, bicarbonato e sale.",
+        "Lavorare burro e zucchero a velocità media 1–2 minuti fino a impasto liscio, senza montarlo; incorporare l'uovo, raccogliere il composto dalle pareti, unire ricotta, vaniglia e Fiori di Sicilia.",
+        "Aggiungere tutte le polveri insieme e mescolare lentamente fino a scomparsa della farina asciutta. Coprire e refrigerare almeno 2 ore o fino al giorno seguente.",
+        "Scaldare il forno a 350°F con griglia centrale; rivestire due teglie di carta forno.",
+        "Prelevare porzioni abbondanti da un cucchiaio, distribuirle distanziate (circa 12 per teglia). Cuocere 15–17 minuti, fino alla prima doratura dei bordi; raffreddare completamente.",
+        "Setacciare lo zucchero a velo, aggiungere la vaniglia e 28 g di latte; aggiungerne fino a 14 g ulteriori per una glassa densa come miele freddo.",
+        "Distribuire 1–2 cucchiaini di glassa su ogni biscotto freddo fino ai bordi; decorare 2–3 biscotti per volta prima che la glassa asciughi."
+      ],
+      "temperature": "350°F (unità originale)"
     }
   ]
 }
