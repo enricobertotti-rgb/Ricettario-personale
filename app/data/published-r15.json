@@ -39659,6 +39659,54 @@
         "Dopo breve asciugatura, tagliare porzioni di circa 3 cm con lama pulita; distanziare sulla carta forno. Cuocere a 175 °C statico preriscaldato circa 20 minuti: bordi dorati chiari, glassa ambrata, fondo asciutto. Abbassare di 10 °C se scurisce presto. Lasciare 10 minuti sulla teglia, poi riposare alcune ore, meglio fino al giorno dopo."
       ],
       "temperature": "175 °C statico preriscaldato; ridurre di 10 °C se la glassa scurisce troppo presto"
+    },
+    {
+      "author": "LuCake",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "10 min indicati; 10–11 min per teglia nel procedimento",
+      "description": "Cialde sottili di nocciole e mandorle, modellate ancora calde.",
+      "id": "SRC-8075fd879ba6ca64",
+      "ingredients": [
+        "60 g nocciole",
+        "60 g mandorle",
+        "50 g zucchero (per la frutta secca)",
+        "35 g burro",
+        "35 g farina 00",
+        "105 g albumi (3 albumi) a temperatura ambiente",
+        "70 g zucchero (per gli albumi)",
+        "Per ungere la teglia: quantità e grasso non dichiarati"
+      ],
+      "name": "Tegole valdostane alle nocciole e mandorle — LuCake",
+      "notes": "La fonte ammette tostatura della frutta secca seguita da raffreddamento completo. Se si usano farine già pronte, mantenere 60 g per tipo e aggiungere i 50 g di zucchero alla quota destinata agli albumi; è indicata anche la variante con 120 g di un solo tipo di frutta secca. Possibile sostituire i 35 g di farina con mix senza glutine. Per recuperare croccantezza suggerisce 1–2 minuti a 180 °C statico. Conservazione dichiarata 4–5 giorni a temperatura ambiente, protetti da pellicola; durata non validata qui.",
+      "origin": "Valle d’Aosta, Italia; variante ispirata alla ricetta regionale, secondo la fonte",
+      "originalTimes": {
+        "cook": "10 min indicati; 10–11 min per teglia nel procedimento",
+        "prep": "40 min",
+        "rest": "Raffreddamento sul mattarello; durata non dichiarata"
+      },
+      "originalTitle": "Tegole valdostane",
+      "originalYield": "22 biscotti",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "LuCake",
+      "rest": "Raffreddamento sul mattarello; durata non dichiarata",
+      "reviewedRecordSha256": "a88dcdcdbdf18f0a178337d5d5a4bf7729e0fd688a22c986760b6898cfa781ce",
+      "serves": "22 biscotti",
+      "source": "https://www.lucake.it/tegole-valdostane/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Ridurre nocciole, mandorle e i primi 50 g di zucchero a una polvere fine nel mixer; trasferire in una ciotola.",
+        "Fondere il burro a fuoco dolce o al microonde senza farlo friggere; incorporarlo tiepido alla polvere. Unire la farina setacciata e mescolare fino ad assorbimento.",
+        "Montare gli albumi a temperatura ambiente fino a ottenere una schiuma chiara ancora morbida. Aggiungere poco per volta i restanti 70 g di zucchero, fermandosi quando la massa è soffice.",
+        "Incorporare gli albumi al composto di frutta secca in due o tre aggiunte, con movimenti dal basso verso l’alto.",
+        "Ungere la teglia per fissare la carta forno. Distribuire il composto in dischi di 7–8 cm di diametro e circa 1,5 mm di spessore; preparare una teglia alla volta (l’autore ne dispone nove).",
+        "Cuocere a 180 °C in forno statico preriscaldato, sul ripiano centrale, per 10–11 minuti circa. Se necessario, spostare la teglia più in alto negli ultimi 2 minuti. Sfornare quando il bordo prende colore, prima che i dischi diventino troppo rigidi.",
+        "Sollevare subito i biscotti con una spatola e adagiarli su un mattarello stabilizzato con un canovaccio. Premere delicatamente con un altro canovaccio per dare la curvatura. Lasciar raffreddare prima di staccarli."
+      ],
+      "temperature": "180 °C statico preriscaldato, ripiano centrale"
     }
   ]
 }
