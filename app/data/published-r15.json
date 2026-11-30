@@ -39849,6 +39849,52 @@
         "Raffreddare e finire con zucchero a velo."
       ],
       "temperature": "175 °C statico preriscaldato, ripiano centrale"
+    },
+    {
+      "author": "LuCake",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min circa",
+      "description": "Biscotti piemontesi accoppiati con cioccolato fondente, preparati con frutta secca e frolla lavorata a freddo.",
+      "id": "SRC-c9ac3e56707cdf0c",
+      "ingredients": [
+        "IMPASTO: 150 g burro freddo",
+        "135 g zucchero",
+        "150 g farina 00",
+        "150 g farina di mandorle (o nocciole)",
+        "10–15 g albume",
+        "1 pizzico di sale",
+        "FARCITURA: 100 g cioccolato fondente"
+      ],
+      "name": "Baci di dama con burro freddo — LuCake",
+      "notes": "Secondo LuCake, usare burro freddo e non scaldare l'impasto; la variante con nocciole o altra frutta secca mantiene le dosi. Per farina casalinga, spellare, tostare e raffreddare la frutta secca, poi macinarla con 50 g dello zucchero totale, non aggiuntivi. Nei commenti l'autore suggerisce riposi più brevi solo se i pezzi sono ben freddi e sodi; non superare 160 °C. È possibile accelerare la presa del cioccolato in frigo; conservazione dichiarata a temperatura ambiente per una settimana in contenitore ermetico o sotto campana.",
+      "origin": "Tortona, Piemonte, Italia, secondo la fonte",
+      "originalTimes": {
+        "cook": "20 min circa",
+        "prep": "30 min",
+        "rest": "2–3 h in frigorifero (o una notte), poi 1 h dopo formatura; raffreddamento dichiarato 3 h, raffreddamento dopo cottura e solidificazione non quantificati"
+      },
+      "originalTitle": "Baci di dama",
+      "originalYield": "35 biscotti",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "LuCake",
+      "rest": "2–3 h in frigorifero (o una notte), poi 1 h dopo formatura; raffreddamento dichiarato 3 h, raffreddamento dopo cottura e solidificazione non quantificati",
+      "reviewedRecordSha256": "0a2026698bc5d6bc1c462a6f23c39ec24b1d0950b57baf75ef1c28c715ae08d7",
+      "serves": "35 biscotti",
+      "source": "https://www.lucake.it/baci-di-dama/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Amalgamare brevemente burro freddo, zucchero e sale a mano o con foglia della planetaria.",
+        "Incorporare albume, farina 00 setacciata e farina di mandorle o nocciole; compattare. Formare un panetto e refrigerare 2–3 ore oppure tutta la notte.",
+        "Porzionare in pezzi da circa 8 g, arrotondarli tra le mani e sistemarli su due teglie rivestite di carta forno. Refrigerare 1 ora.",
+        "Infornare a 160 °C statico preriscaldato, ripiano centrale, per circa 20 minuti; lasciare raffreddare.",
+        "Fondere il cioccolato a bagnomaria o nel microonde, lasciandolo intiepidire finché meno fluido. Dosare una goccia sulla base di metà dei biscotti con sac à poche o cornetto.",
+        "Quando il cioccolato comincia ad addensarsi, accoppiare le metà senza farle scivolare; attendere la completa solidificazione."
+      ],
+      "temperature": "160 °C statico preriscaldato, ripiano centrale"
     }
   ]
 }
