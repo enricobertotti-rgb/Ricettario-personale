@@ -39136,6 +39136,179 @@
       ],
       "subcategory": "Biscotti",
       "temperature": "180 °C; modalità del forno non dichiarata."
+    },
+    {
+      "author": "Cookist (autore individuale non indicato nel testo consultato)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Circa 15 min",
+      "description": "Versione domestica in frolla montata al solo frumento.",
+      "id": "SRC-39870e0104cc0af8",
+      "ingredients": [
+        "370 g farina 00",
+        "170 g burro morbido",
+        "160 g zucchero semolato",
+        "2 tuorli",
+        "1 uovo",
+        "1 cucchiaino estratto di vaniglia"
+      ],
+      "name": "Krumiri di frolla montata al frumento — Cookist",
+      "notes": "Il riepilogo della fonte dichiara 30 min di riposo, ma il metodo non indica né il momento né le condizioni; l’indicazione è conservata senza attribuirle un punto inventato. Metodo completo e impasto morbido da estrudere con attrezzatura resistente; i biscotti restano morbidi appena sfornati e prendono consistenza raffreddando. Aromi alternativi citati dalla fonte (agrumi, cannella, cacao) senza dosi. Conservazione dichiarata in latta chiusa a temperatura ambiente fino a una settimana; non validata indipendentemente.",
+      "origin": "Italia — Piemonte, Casale Monferrato",
+      "originalTimes": "Preparazione 10 min; cottura circa 15 min; riposo 30 min nel riepilogo ma non collocato nella procedura",
+      "originalTitle": "Krumiri",
+      "originalYield": "Circa 24 biscotti",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "Cookist",
+      "rest": "30 min nel riepilogo, non collocati nel metodo; raffreddamento finale",
+      "reviewedRecordSha256": "ab196db0ffe60a397e29c5436bea172df9741b59bd056a88ecfa707d85754f4d",
+      "serves": "Circa 24 biscotti",
+      "source": "https://www.cookist.it/krumiri-la-ricetta/",
+      "sourceLabel": "Cookist",
+      "steps": [
+        "Lavorare burro morbido e zucchero con fruste elettriche; incorporare prima l’uovo intero, poi i tuorli e l’estratto di vaniglia.",
+        "Aggiungere in più riprese la farina setacciata, iniziando con le fruste e terminando con la spatola; ottenere una massa morbida ma lavorabile.",
+        "Con sac à poche resistente o siringa e bocchetta stellata formare sulla carta forno bastoncini leggermente curvi lunghi circa 8–10 cm.",
+        "Cuocere in forno caldo a 180 °C per circa 15 minuti. Raffreddare completamente prima di servire; i biscotti acquisiscono consistenza raffreddandosi."
+      ],
+      "subcategory": "Biscotteria regionale",
+      "temperature": "180 °C; modalità non dichiarata"
+    },
+    {
+      "author": "Leyla (Dulcisss in forno), formula attribuita a Luca Montersino",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "Latte a bollore; durata non dichiarata",
+      "description": "Namelaka al cioccolato bianco — formula attribuita a Luca Montersino",
+      "id": "SRC-44de3f387001a659",
+      "ingredients": [
+        "340 g cioccolato bianco",
+        "400 ml panna fresca liquida",
+        "200 ml latte intero",
+        "10 g glucosio (oppure miele)",
+        "4 g gelatina in fogli"
+      ],
+      "name": "Namelaka al cioccolato bianco — formula attribuita a Luca Montersino",
+      "notes": "Attribuzione a Luca Montersino dichiarata dalla blogger, non confermata in fonte del pasticcere. Per porzioni ridotte la fonte suggerisce mezza dose. La stessa pagina documenta altre formule da conservare come varianti distinte secondo MULTI-ID: fondente 70% 250 g oppure cioccolato al latte 350 g, in entrambi i casi gelatina 5 g; non incluse nella formula bianca e non acquisite in questo ciclo. Nessuna durata di conservazione dichiarata.",
+      "origin": "Tecnica di scuola Valrhona, origine giapponese indicata dalla fonte",
+      "originalTimes": "Preparazione 10 min; gelatina circa 8 min; cristallizzazione 10–12 h; montatura facoltativa 4–5 min",
+      "originalTitle": "Namelaka al cioccolato bianco — formula attribuita a Luca Montersino",
+      "originalYield": "Due strati per torta da 24 cm o una cream tart",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "Dulcisss in forno",
+      "rest": "10–12 h; gelatina circa 8 min",
+      "reviewedRecordSha256": "98958739406a23d32b7546cfe7111ba552d24a23329e99ee0fd59671caa2a40d",
+      "serves": "Due strati per torta da 24 cm o una cream tart",
+      "source": "https://blog.giallozafferano.it/dulcisinforno/namelaka-al-cioccolato-bianco-ricetta/",
+      "sourceLabel": "Dulcisss in forno",
+      "steps": [
+        "Fondere il cioccolato tritato a bagnomaria dolce oppure al microonde a 500 W, 6–7 intervalli da 20 secondi mescolando fra loro; non oltre 45–50 °C.",
+        "Idratare la gelatina in acqua fredda circa 8 minuti. Bollire il latte, allontanarlo dal calore, sciogliervi glucosio e gelatina strizzata.",
+        "Incorporare il latte in tre frazioni uguali nel cioccolato, mescolando dal centro verso l'esterno dopo ogni aggiunta fino a ottenere un'emulsione elastica e lucida; inizialmente si addensa.",
+        "Unire la panna liquida. Emulsionare per circa un minuto con il mixer immerso e fermo sul fondo, evitando aria; rimuovere le bolle superficiali con il cucchiaio.",
+        "Coprire a contatto la crema fluida e refrigerare circa 10 ore o per la notte. Usarla tal quale oppure montarla 4–5 minuti per farciture sostenute."
+      ],
+      "subcategory": "Basi di pasticceria",
+      "temperature": "Cioccolato massimo 45–50 °C; latte a bollore; frigorifero, temperatura non dichiarata"
+    },
+    {
+      "author": "Redazione GialloZafferano",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "35 min (20 + circa 15)",
+      "description": "Biscotti alle mandorle sottoposti a due cotture.",
+      "id": "SRC-cfe87d2d5c83c8c6",
+      "ingredients": [
+        "100 g uova (circa 2 medie)",
+        "180 g zucchero",
+        "0,5 g ammoniaca per dolci",
+        "265 g farina 00",
+        "110 g mandorle",
+        "10 g Marsala o altro vino liquoroso",
+        "Scorza di 1 arancia (lista ingredienti; metodo indica mezza)",
+        "1 pizzico sale fino",
+        "30 g burro morbido",
+        "1 tuorlo per spennellare",
+        "Poca farina per lavorare sul piano (quantità non dichiarata)"
+      ],
+      "name": "Cantucci toscani alle mandorle e Marsala",
+      "notes": "Discordanza della redazione: lista con scorza di un’arancia, metodo con metà arancia non trattata; entrambe conservate senza stabilire dose univoca. Il tuorlo può essere diluito con poca acqua o panna se troppo denso. La fonte propone, come alternative non incluse, 2 g lievito per dolci al posto dell’ammoniaca (minore friabilità), oppure un tuorlo al posto del burro con farina regolata in base alla consistenza; limone o vaniglia come aromi. Conservazione suggerita dalla redazione: fino a 30 giorni in latta ben chiusa e asciutta; filoni crudi congelabili circa un mese, da scongelare in frigorifero. Nessuna attestazione indipendente della conservazione.",
+      "origin": "Toscana, Italia",
+      "originalTimes": "Preparazione 20 min; cottura 35 min (20 + circa 15); breve intiepidimento fra le cotture e raffreddamento finale.",
+      "originalTitle": "Cantucci",
+      "originalYield": "Circa 30 pezzi",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "GialloZafferano",
+      "rest": "Breve intiepidimento fra le cotture e raffreddamento finale",
+      "reviewedRecordSha256": "984bdebd7969fcf637fa82bdbff8efdd5606f4319e0d26fbf648c63f5fa65b05",
+      "serves": "Circa 30 pezzi",
+      "source": "https://ricette.giallozafferano.it/Cantucci.html",
+      "sourceLabel": "GialloZafferano",
+      "steps": [
+        "Amalgamare zucchero e uova con una spatola, senza montare, fino a sciogliere i cristalli.",
+        "Miscelare separatamente farina, ammoniaca e sale; unire le polveri alla massa di uova, poi incorporare il burro morbido.",
+        "Impastare a mano, aggiungere mandorle e Marsala; incorporare la scorza grattugiata (metà arancia non trattata secondo il metodo della fonte, vedi nota).",
+        "Formare un panetto, dividerlo in due sul piano leggermente infarinato e ricavare due filoni di circa 4 cm di larghezza.",
+        "Sistemarli distanziati su carta forno senza appiattire. Battere il tuorlo e spennellare.",
+        "Cuocere in forno statico preriscaldato a 200 °C per 20 minuti; lasciare intiepidire pochi minuti e affettare obliquamente a circa 1,5 cm.",
+        "Disporre le fette sulla teglia e biscottare a 180 °C in forno statico preriscaldato per circa 15 minuti; raffreddare."
+      ],
+      "subcategory": "Biscotti",
+      "temperature": "200 °C poi 180 °C, statico"
+    },
+    {
+      "author": "Stella — Il Ricettario Timo e Lavanda",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min (riepilogo); circa 5 min a fiamma bassa",
+      "description": "Crema diplomatica al cioccolato fondente 70%",
+      "id": "SRC-a90f9d122baf16d3",
+      "ingredients": [
+        "PASTICCERA: latte intero 250 g",
+        "Tuorli 100 g",
+        "Zucchero 60 g",
+        "Amido di mais 20 g",
+        "Vaniglia 1 baccello",
+        "Sale 1 pizzico",
+        "Cioccolato fondente 70% 120 g",
+        "CHANTILLY: panna fresca da montare 250 g",
+        "Zucchero a velo 60 g",
+        "Vaniglia 1 baccello"
+      ],
+      "name": "Crema diplomatica al cioccolato fondente 70%",
+      "notes": "La ricetta della pasticcera è ispirata a Massari secondo l’autrice, non l’intera diplomatica. La fonte indica rapporti variabili di panna secondo consistenza: si conserva la formula effettivamente riportata, non una dose dedotta dal testo introduttivo. Non è specificato quando rimuovere il baccello dal latte. Conservazione in frigorifero fino a 3 giorni dichiarata dalla fonte, non validazione indipendente; verificare eventuali sostituzioni e allergeni separatamente.",
+      "origin": "Italia (classificazione dichiarata dalla fonte)",
+      "originalTimes": "Preparazione 25 min; cottura 10 min (riepilogo); riposo almeno 3 ore",
+      "originalTitle": "Crema diplomatica al cioccolato",
+      "originalYield": "Resa non dichiarata",
+      "photo": null,
+      "prep": "25 min",
+      "publisher": "Il Ricettario Timo e Lavanda",
+      "rest": "Almeno 3 ore",
+      "reviewedRecordSha256": "e9f7dbf5ce4ac9cb6b6ab1524c764cb69f0b20e98fd540a001b1543f8a7caafa",
+      "serves": "Resa non dichiarata",
+      "source": "https://blog.giallozafferano.it/ilricettariotimoelavanda/ricetta-crema-diplomatica-al-cioccolato/",
+      "sourceLabel": "Il Ricettario Timo e Lavanda",
+      "steps": [
+        "Tritare il fondente. Separare i semi dal baccello destinato alla pasticcera; scaldare il latte con il baccello fino al bollore a fuoco basso.",
+        "Lavorare con la frusta tuorli, zucchero e semi; incorporare amido e sale. Unire al latte caldo mescolando e cuocere a fuoco basso circa 5 minuti.",
+        "Versare la massa calda sul fondente e amalgamare. Coprire a contatto, raffreddare rapidamente in acqua e ghiaccio e refrigerare almeno 3 ore.",
+        "Per la seconda massa, montare panna, zucchero a velo e semi del secondo baccello fino a consistenza lucida e parzialmente montata; tenere in frigo.",
+        "Incorporare alla pasticcera un terzo della panna con la frusta; aggiungere il secondo terzo e poi l'ultimo con la spatola, delicatamente dal basso. Tenere coperta a contatto in frigo fino all'impiego."
+      ],
+      "subcategory": "Basi di pasticceria",
+      "temperature": "Fiamma bassa; raffreddamento in acqua e ghiaccio e frigorifero; gradi non dichiarati"
     }
   ]
 }
