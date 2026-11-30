@@ -39615,6 +39615,50 @@
         "Cuocere nel forno ventilato già caldo a 180 °C per circa 10 minuti; sfornare."
       ],
       "temperature": "180 °C, forno ventilato preriscaldato"
+    },
+    {
+      "author": "Sonia Peronaci",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min circa",
+      "description": "Frolla sabbiata ai tuorli, ripieno con amarene intere e sciroppo, glassa e righe di confettura.",
+      "id": "SRC-532c2348297ccafa",
+      "ingredients": [
+        "FROLLA: 375 g farina 00; 180 g burro freddo a cubetti; 150 g zucchero a velo; 80 g tuorli (circa 4); 1 pizzico di sale fino; 1 cucchiaino di estratto di vaniglia; scorza grattugiata di 1 limone non trattato",
+        "RIPIENO: 350 g pan di Spagna sbriciolato; 150 g confettura di amarene; 120 g amarene sciroppate sgocciolate; 40 g cacao amaro; 20 g rum scuro oppure Strega; 50 g sciroppo delle amarene; 20 g farina di mandorle",
+        "GLASSA: 180 g zucchero a velo; 30 g albume (circa 1); qualche goccia di succo di limone",
+        "DECORAZIONE: confettura di amarene setacciata q.b.",
+        "Farina per il piano: quantità non dichiarata"
+      ],
+      "name": "Biscotti napoletani all’amarena, frolla sabbiata — Sonia Peronaci",
+      "notes": "La fonte consiglia di correggere un ripieno molle con pan di Spagna a cucchiaiate e almeno 1 h di frigo, non con farina cruda; senza liquore, 20 g di sciroppo in sostituzione. Varianti attribuite: 30 g nocciole tostate tritate oppure metà pan di Spagna sostituito da savoiardi, sciroppo secondo assorbimento. Conservazione indicata dalla fonte: tre giorni in contenitore ermetico a temperatura ambiente, congelabili dopo cottura. La durata non è qui validata. Formula distinta dalla GZ già in archivio SRC-022ebf709ac2e1b2: frolla sabbiata senza albumi, farcia con amarene intere, sciroppo, liquore e mandorle, riposi e dosi differenti.",
+      "origin": "Napoli, Campania, Italia (tradizione indicata dalla fonte)",
+      "originalTimes": {
+        "cook": "20 min circa",
+        "prep": "1 h 30 min",
+        "rest": "Scheda: 3 h; procedimento: frolla almeno 2 h, sfoglia circa 30 min, ripieno almeno 1 h (preparabile in parallelo); dopo cottura 10 min in teglia e alcune ore, preferibilmente fino al giorno successivo"
+      },
+      "originalTitle": "Biscotti all’amarena",
+      "originalYield": "10 porzioni",
+      "photo": null,
+      "prep": "1 h 30 min",
+      "publisher": "SoniaPeronaci.it",
+      "rest": "Scheda: 3 h; procedimento: frolla almeno 2 h, sfoglia circa 30 min, ripieno almeno 1 h (preparabile in parallelo); dopo cottura 10 min in teglia e alcune ore, preferibilmente fino al giorno successivo",
+      "reviewedRecordSha256": "b7c2591b328457518225a2ab30b139bef8c23ba221399a479c26f19529501b68",
+      "serves": "10 porzioni",
+      "source": "https://www.soniaperonaci.it/biscotti-allamarena/",
+      "sourceLabel": "SoniaPeronaci.it",
+      "steps": [
+        "Sabbiare farina e burro freddo con il cutter a impulsi brevi, senza scaldare; aggiungere zucchero, sale, vaniglia, limone e tuorli sbattuti. Compattare rapidamente, appiattire, avvolgere e refrigerare almeno 2 ore.",
+        "Stendere la frolla a circa 35 × 28 cm, spessore 5 mm, su piano infarinato; refrigerare su carta forno 30 minuti.",
+        "Amalgamare pan di Spagna sbriciolato, cacao, confettura, amarene tritate, farina di mandorle, sciroppo e liquore. Massa modellabile, umida ma non colante: se asciutta aggiungere sciroppo a cucchiaiate, attendendo l’assorbimento. Coprire e refrigerare almeno un’ora.",
+        "Formare un filone di circa 30 × 7–8 × 4 cm; avvolgerlo nella frolla sovrapponendo e sigillando i lembi longitudinali. Capovolgere con la chiusura sotto e le estremità aperte.",
+        "Mescolare zucchero a velo setacciato, albume e limone; glassa densa, correggibile con un cucchiaio di zucchero. Stendere sottile, attendere qualche minuto; incidere due solchi longitudinali distanti circa 3 cm, riempire con confettura setacciata ammorbidita.",
+        "Dopo breve asciugatura, tagliare porzioni di circa 3 cm con lama pulita; distanziare sulla carta forno. Cuocere a 175 °C statico preriscaldato circa 20 minuti: bordi dorati chiari, glassa ambrata, fondo asciutto. Abbassare di 10 °C se scurisce presto. Lasciare 10 minuti sulla teglia, poi riposare alcune ore, meglio fino al giorno dopo."
+      ],
+      "temperature": "175 °C statico preriscaldato; ridurre di 10 °C se la glassa scurisce troppo presto"
     }
   ]
 }
