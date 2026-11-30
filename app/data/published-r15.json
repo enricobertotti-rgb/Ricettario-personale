@@ -39426,6 +39426,53 @@
         "A fuoco spento mantecare con un filo d'olio; unire le vongole, prezzemolo tritato, scorza e succo del lime. Mescolare e servire subito."
       ],
       "temperature": "120 °C circa, forno ventilato (248 °F nella fonte EN, già attestato in °C dalla versione DE)."
+    },
+    {
+      "author": "PJ Hamel",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "45 s–2 min 30 s per cialda, secondo la piastra",
+      "description": "Cialde dolci e croccanti di tradizione natalizia italiana, in questa formula aromatizzate alla vaniglia.",
+      "id": "SRC-15e6c56aa9ecfcd7",
+      "ingredients": [
+        "Uova grandi 3",
+        "Zucchero semolato 149 g",
+        "Sale fino 3/8 cucchiaino",
+        "Estratto di vaniglia 1 cucchiaino",
+        "Farina di frumento all-purpose 210 g",
+        "Lievito chimico per dolci 2 cucchiaini",
+        "Burro non salato fuso 113 g",
+        "Zucchero a velo facoltativo, quantità non dichiarata nella lista"
+      ],
+      "name": "Pizzelle dolci alla vaniglia cotte nella piastra",
+      "notes": "La fonte propone anice in semi o estratto, limone, rum o aroma burro-rum; per gli estratti iniziare da 1/4 di cucchiaino e adattare all'intensità. Preferire il consumo immediato; secondo la fonte, conservare fino a una settimana in recipiente ermetico oppure congelare fino a un mese. Un lettore suggerisce di ungere le piastre con un panno e olio vegetale anziché spray; seguire comunque le indicazioni del produttore.",
+      "origin": "Tradizione natalizia italiana secondo la fonte; versione di PJ Hamel alla vaniglia.",
+      "originalTimes": {
+        "cook": "45 s–2 min 30 s per cialda, secondo la piastra",
+        "prep": "55 min di lavoro dichiarati",
+        "total": "55 min"
+      },
+      "originalTitle": "Pizzelle (Italian Christmas Cookies)",
+      "originalYield": "30–50 pizzelle, secondo la dimensione",
+      "photo": null,
+      "prep": "55 min di lavoro dichiarati",
+      "publisher": "King Arthur Baking",
+      "rest": "Non dichiarato",
+      "reviewedRecordSha256": "925056f7af711ead6afdfda87bc2fe63245dd18675e091a7839277bacc262eba",
+      "serves": "30–50 pizzelle, secondo la dimensione",
+      "source": "https://www.kingarthurbaking.com/recipes/pizzelle-italian-christmas-cookies-recipe",
+      "sourceLabel": "King Arthur Baking",
+      "steps": [
+        "Mescolare uova, zucchero, sale e vaniglia fino ad amalgamarli.",
+        "Incorporare farina e lievito chimico e lavorare fino a eliminare i grumi.",
+        "Unire il burro fuso: il composto deve risultare liscio, denso e morbido.",
+        "Scaldare la piastra per pizzelle e ungerla secondo le istruzioni del produttore; mentre si scalda, il composto si rassoda.",
+        "Cuocere nella piastra seguendo le indicazioni del modello; normalmente la doratura richiede da 45 secondi a 2 minuti e mezzo.",
+        "Estrarre le cialde e farle raffreddare su una griglia; se necessario rifinire i bordi con forbici. Spolverare eventualmente di zucchero a velo dopo il raffreddamento."
+      ],
+      "temperature": "Non dichiarata; impostazioni della piastra secondo il produttore."
     }
   ]
 }
