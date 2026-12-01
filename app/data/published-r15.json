@@ -40566,6 +40566,317 @@
         "Pennellare con tuorlo e latte. Infornare a 180 °C statico preriscaldato per 35–40 minuti, fino a doratura. Raffreddare completamente prima di sformare."
       ],
       "temperature": "180 °C statico preriscaldato"
+    },
+    {
+      "author": "Il Cucchiaio d'Argento (editore; autore personale non dichiarato)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "80 min (20 + 20 in casseruola, circa 40 in forno)",
+      "description": "Formula a base di acqua, senza latte, con due cotture in casseruola e mela renetta; differente dalle pinze al latte o con lievito di birra.",
+      "id": "SRC-4b5df329f1cdebd4",
+      "ingredients": [
+        "250 g farina bianca",
+        "250 g farina gialla",
+        "250 g zucchero semolato",
+        "100 g grappa",
+        "100 g uvetta",
+        "150 g burro fuso (riservarne 2 cucchiai per lo stampo)",
+        "1 bustina lievito in polvere",
+        "1 cucchiaino anice",
+        "10 fichi secchi",
+        "1 mela renetta",
+        "100 g pinoli",
+        "circa 500 ml acqua (indicata nel procedimento)"
+      ],
+      "name": "Pinza veneta di mais, mele e grappa",
+      "notes": [
+        "Formula a base di acqua, senza latte, con due cotture in casseruola e mela renetta; differente dalle pinze al latte o con lievito di birra. Il tempo totale editoriale di 95 minuti non include esplicitamente le 2 ore di ammollo.",
+        "La quantità di acqua è approssimativa come da procedimento; non specificata la modalità del forno."
+      ],
+      "origin": "Italia, Veneto",
+      "originalTimes": {
+        "cook": "80 min (20 + 20 in casseruola, circa 40 in forno)",
+        "prep": "15 min",
+        "rest": "2 ore di ammollo; raffreddamento a piacere"
+      },
+      "originalTitle": "Pinza veneta",
+      "originalYield": "6 persone",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "Il Cucchiaio d'Argento",
+      "rest": "2 ore di ammollo; raffreddamento a piacere",
+      "reviewedRecordSha256": "6533c0e68ebb6ed65e777de19025c8fe5d4ea8539d63ce6be1c3d52dfb568467",
+      "serves": "6 persone",
+      "source": "https://www.cucchiaio.it/ricetta/ricetta-pinza-veneta/",
+      "sourceLabel": "Il Cucchiaio d'Argento",
+      "steps": [
+        "Ammollare l'uvetta nella grappa per due ore. In casseruola riunire le due farine, il lievito e lo zucchero; versare l'acqua gradualmente mescolando.",
+        "Cuocere per 20 minuti senza smettere di mescolare. Incorporare il burro fuso tenendone due cucchiai da parte, l'uvetta con la sua grappa, l'anice, la mela pelata a dadini, i fichi a pezzetti e i pinoli.",
+        "Proseguire la cottura in casseruola per altri 20 minuti, mescolando continuamente.",
+        "Ungere con il burro riservato uno stampo rotondo di 20 cm di diametro e 7 cm di altezza, trasferirvi l'impasto e cuocere a 170 °C per circa 40 minuti, fino a formazione di una crosta bruna. Servire tiepida oppure fredda."
+      ],
+      "temperature": "170 °C, forno caldo"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "circa 12 min",
+      "description": "Rivisitazione degli shortbread dichiarata dall'autore, non attribuita a una tradizione italiana.",
+      "id": "SRC-b22d67f9b74f5012",
+      "ingredients": [
+        "50 g zucchero semolato",
+        "50 g pinoli",
+        "200 g burro salato",
+        "100 g zucchero a velo",
+        "3 tuorli",
+        "250 g farina 00"
+      ],
+      "name": "Frollini ai pinoli e burro salato",
+      "notes": [
+        "Rivisitazione degli shortbread dichiarata dall'autore, non attribuita a una tradizione italiana. Burro appena morbido (circa 10 min fuori frigo) e lavorazione breve per mantenere la forma.",
+        "Se serve più colore, l'autore consiglia il ripiano alto negli ultimi 2 minuti. Suggerisce anche altre frutte a guscio; conservazione in scatola chiusa 5–6 giorni."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "circa 12 min",
+        "prep": "20 min",
+        "rest": "3 ore in frigorifero (o una notte)"
+      },
+      "originalTitle": "Biscotti di frolla ai pinoli",
+      "originalYield": "50 biscotti",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "LuCake",
+      "rest": "3 ore in frigorifero (o una notte)",
+      "reviewedRecordSha256": "c7869cbf09f012944ec5b3a8edd59d29a41565b58eeee2b95baca2127d8f60d1",
+      "serves": "50 biscotti",
+      "source": "https://www.lucake.it/tronchetti-al-burro-salato-e-pinoli/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Frullare i pinoli insieme allo zucchero semolato fino a ottenere una polvere fine senza grumi.",
+        "Amalgamare il burro salato appena ammorbidito con lo zucchero a velo, poi incorporare i tuorli. Aggiungere la farina 00 e la miscela di pinoli; lavorare poco fino a formare una pasta uniforme.",
+        "Avvolgere il panetto e raffreddarlo in frigorifero per 3 ore o tutta la notte. Stenderlo a rettangolo con spessore di 8–10 mm.",
+        "Tagliare piccoli rettangoli uniformi e praticare forellini decorativi con uno stecchino. Disporre sulla teglia e cuocere a 175 °C per circa 12 minuti, fino a doratura."
+      ],
+      "temperature": "175 °C; modalità non dichiarata"
+    },
+    {
+      "author": "Eleonora Tiso",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "circa 60 min in forno",
+      "description": "Variante natalizia veneta a polentina di latte e acqua; diversa dalla formula al solo liquido acqua e dalla versione lievitata.",
+      "id": "SRC-fe984940fd5f2f68",
+      "ingredients": [
+        "500 ml latte intero",
+        "400 ml acqua",
+        "230 g farina di mais fioretto",
+        "100 g burro",
+        "100 g zucchero",
+        "40 ml grappa",
+        "1 cucchiaio semi di finocchio",
+        "100 g farina 00",
+        "1 bustina lievito per dolci",
+        "60 g fichi secchi",
+        "60 g uvetta",
+        "60 g canditi a cubetti",
+        "40 g pinoli"
+      ],
+      "name": "Pinza veneta al latte, canditi e finocchio",
+      "notes": [
+        "Variante natalizia veneta a polentina di latte e acqua; diversa dalla formula al solo liquido acqua e dalla versione lievitata. La fonte cita consumo tradizionale all'Epifania e diffusione anche in Friuli e Trentino. Conservazione in contenitore chiuso 3–4 giorni secondo l'autrice, non validazione di shelf life.",
+        "L'autrice suggerisce anche altri frutti secchi o gocce di cioccolato senza superare il peso complessivo previsto; farina fioretto o fumetto."
+      ],
+      "origin": "Italia, Veneto",
+      "originalTimes": {
+        "cook": "circa 60 min in forno",
+        "prep": "non dichiarato separatamente (90 min totali)",
+        "rest": "ammollo uvetta e raffreddamento, durata non dichiarata"
+      },
+      "originalTitle": "Pinza veneta",
+      "originalYield": "4 porzioni; teglia 20 × 30 cm",
+      "photo": null,
+      "prep": "non dichiarato separatamente (90 min totali)",
+      "publisher": "Ricetta.it",
+      "rest": "ammollo uvetta e raffreddamento, durata non dichiarata",
+      "reviewedRecordSha256": "1e7d5e64331108225cdcf286d23ba5c16192083c7a8ae594617da9e4dbe19152",
+      "serves": "4 porzioni; teglia 20 × 30 cm",
+      "source": "https://ricetta.it/pinza-veneta",
+      "sourceLabel": "Ricetta.it",
+      "steps": [
+        "Ridurre i fichi in pezzi e far rinvenire l'uvetta in acqua tiepida. Portare quasi a ebollizione acqua e latte in una pentola dal fondo spesso.",
+        "Fuori dal fuoco versare in una volta la farina di mais e lavorare con una frusta finché il composto si addensa. Passarlo in una grande ciotola; sciogliervi il burro a pezzi e lo zucchero mescolando.",
+        "Versare la grappa, mescolare e lasciare intiepidire. Aggiungere i semi di finocchio, poi la farina 00 setacciata insieme al lievito; amalgamare con spatola.",
+        "Incorporare l'uvetta strizzata, i fichi, i canditi e i pinoli. Distribuire in una teglia da 20 × 30 cm foderata di carta forno, livellando.",
+        "Infornare in statico a 180 °C per circa un'ora. Far intiepidire e trasferire su una gratella fino al completo raffreddamento; tagliare solo a freddo."
+      ],
+      "temperature": "180 °C statico"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "17–18 min",
+      "description": "La panna, non il latte, è confermata dall'autore nella risposta del 7/10/2020.",
+      "id": "SRC-602f59e5b1d3e499",
+      "ingredients": [
+        "200 g burro",
+        "200 g zucchero",
+        "30 g miele (1 cucchiaio)",
+        "1 uovo intero (60 g)",
+        "3 tuorli (60 g totali)",
+        "65 g panna fresca non zuccherata",
+        "500 g farina 00",
+        "6 g lievito per dolci",
+        "1 pizzico sale",
+        "30 g cacao amaro (metà scura)",
+        "30 g farina 00 (metà chiara)"
+      ],
+      "name": "Biscotti bicolori alla panna, cacao e miele",
+      "notes": [
+        "La panna, non il latte, è confermata dall'autore nella risposta del 7/10/2020. Resa dichiarata e peso dei pezzi non risultano perfettamente coerenti: conservati senza correzioni arbitrarie. La pasta è più morbida della frolla classica per la panna. Conservazione indicata dalla fonte 5–6 giorni in scatola o sacchetto.",
+        "La fonte precisa che la panna può essere fredda; mantenere la quantità indicata e annotare la discordanza di resa senza ricalcolarla."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "17–18 min",
+        "prep": "35 min",
+        "rest": "almeno 3 ore o tutta la notte + circa 30 min dopo formatura"
+      },
+      "originalTitle": "Biscotti abbracci",
+      "originalYield": "55 biscotti dichiarati (resa da ricontrollare: fonte indica pezzi da 12 g per ciascun colore)",
+      "photo": null,
+      "prep": "35 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 ore o tutta la notte + circa 30 min dopo formatura",
+      "reviewedRecordSha256": "400d1c93c19cef6333e92c2498ad4759daad28ccacdbcb31d367a5f992ee7f9d",
+      "serves": "55 biscotti dichiarati (resa da ricontrollare: fonte indica pezzi da 12 g per ciascun colore)",
+      "source": "https://www.lucake.it/abbracci/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Togliere il burro dal frigorifero dieci minuti prima. Amalgamare burro, zucchero, miele e sale; aggiungere tuorli, uovo e panna liquida fino ad assorbimento.",
+        "Setacciare i 500 g di farina con il lievito e impastare fino a consistenza di frolla. Dividere in due parti uguali (la fonte indica circa 500 g ciascuna); incorporare il cacao a una parte e i 30 g di farina all'altra.",
+        "Avvolgere separatamente i panetti e farli riposare almeno 3 ore in frigorifero, oppure tutta la notte. Porzionare ciascun colore in pezzi di 12 g e formare cordoncini di circa 7 cm; mantenere al fresco quelli non in lavorazione.",
+        "Appiattire leggermente le estremità del cordoncino scuro, sovrapporvi e premere le estremità del chiaro, creando un anello. Disporre sulla teglia con carta forno e raffreddare circa 30 minuti.",
+        "Cuocere a 180 °C in forno statico, al centro, per circa 17–18 minuti. Raffreddare."
+      ],
+      "temperature": "180 °C statico, ripiano centrale"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15–16 min",
+      "description": "Frolla con lievito e poco cacao, ispirata ai biscotti commerciali; non ricetta del produttore.",
+      "id": "SRC-7cb77845bf7291a7",
+      "ingredients": [
+        "150 g burro",
+        "120 g zucchero",
+        "1 uovo intero",
+        "2 tuorli",
+        "350 g farina 00",
+        "5 g cacao",
+        "1 cucchiaino lievito per dolci (circa 5 g)",
+        "1 pizzico sale",
+        "120 g gocce di cioccolato"
+      ],
+      "name": "Frollini a goccia con cioccolato",
+      "notes": [
+        "Frolla con lievito e poco cacao, ispirata ai biscotti commerciali; non ricetta del produttore. L'autore suggerisce burro tolto dal frigo 4–5 minuti prima e conservazione per una settimana in contenitore chiuso (indicazione della fonte).",
+        "La forma a goccia è ricavata da dischetti tondi; le gocce sono divise fra impasto e superficie."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "15–16 min",
+        "prep": "30 min",
+        "rest": "20–30 min congelatore per gocce; almeno 3–4 ore in frigo per frolla o tutta la notte"
+      },
+      "originalTitle": "Gocciole fatte in casa",
+      "originalYield": "40 biscotti",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "LuCake",
+      "rest": "20–30 min congelatore per gocce; almeno 3–4 ore in frigo per frolla o tutta la notte",
+      "reviewedRecordSha256": "90346f9eb859ac434e00873beba51bdd65e1f2f601b3737909cf2bd04e2427c3",
+      "serves": "40 biscotti",
+      "source": "https://www.lucake.it/biscotti-goccioloni-al-cioccolato/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Raffreddare le gocce in congelatore 20–30 minuti prima di impastare. Lavorare il burro piuttosto freddo con zucchero e sale a mano o con gancio a foglia.",
+        "Incorporare uovo e tuorli, poi le polveri setacciate (farina, cacao e lievito), ottenendo una pasta omogenea. Distribuire nell'impasto circa tre quarti delle gocce; riservare le altre per la superficie.",
+        "Avvolgere il panetto e far riposare in frigorifero almeno 3–4 ore, oppure una notte. Lavorarlo brevemente per ridargli elasticità e stenderlo su piano infarinato a 5–6 mm.",
+        "Ritagliare dischetti da circa 6 cm, pizzicarne un lato per formare la goccia; sistemare su carta forno e applicare le gocce tenute da parte.",
+        "Cuocere in forno statico a 180 °C per circa 15–16 minuti. Sfornare e raffreddare."
+      ],
+      "temperature": "180 °C statico"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "12–13 min",
+      "description": "Un solo impasto con molte decorazioni, non dieci ricette indipendenti.",
+      "id": "SRC-15addc109590a495",
+      "ingredients": [
+        "Impasto: 120 g burro",
+        "100 g zucchero",
+        "1 uovo medio intero (50 g)",
+        "100 g farina di noci",
+        "200 g farina 00",
+        "1 pizzico sale",
+        "cannella q.b.",
+        "Decorazioni: 80 g cioccolato fondente",
+        "80 g cioccolato bianco",
+        "gocce di cioccolato q.b.",
+        "confettura q.b. (albicocca, lampone, fragola…)",
+        "crema spalmabile alla nocciola o pistacchio q.b.",
+        "granella di frutta secca q.b.",
+        "cocco rapè q.b.",
+        "zucchero a velo e di canna q.b.",
+        "acqua per spennellare alcune forme, q.b. (procedimento)"
+      ],
+      "name": "Biscotti di frolla alle noci con decorazioni assortite",
+      "notes": [
+        "Un solo impasto con molte decorazioni, non dieci ricette indipendenti. La fonte ammette sostituire la farina di noci con altre farine di frutta secca in pari quantità; per farla in casa suggerisce tostare e raffreddare le noci e frullarle con 30–40 g di zucchero sottratti al totale. Conservazione indicata 6–7 giorni al riparo dall'umidità.",
+        "Il cocco rapè compare fra le decorazioni facoltative, ma l'autore non ne descrive un passaggio specifico. Non aggiunta una tecnica non documentata."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "12–13 min",
+        "prep": "45 min",
+        "rest": "almeno 3 ore in frigorifero o tutta la notte"
+      },
+      "originalTitle": "Biscotti alle noci",
+      "originalYield": "40 biscotti",
+      "photo": null,
+      "prep": "45 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 ore in frigorifero o tutta la notte",
+      "reviewedRecordSha256": "108bdbfad546cdaa3a43f420b9e87d35d6919e1c9fd3e57b35277b40691f1a0c",
+      "serves": "40 biscotti",
+      "source": "https://www.lucake.it/biscotti-alle-noci/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Lavorare burro a cubetti, zucchero e sale fino ad assorbimento dello zucchero. Incorporare l'uovo, quindi farina 00 setacciata, farina di noci e cannella; formare una pasta compatta.",
+        "Avvolgere il panetto e lasciarlo in frigorifero almeno 3 ore o tutta la notte. Lavorarlo brevemente, stenderlo su piano infarinato a 4–5 mm e ritagliare forme assortite.",
+        "Per le varianti di forma: spennellare alcune sagome con acqua e zucchero, curvare filoncini a ferro di cavallo, oppure incorporare gocce ai ritagli e ristendere per ricavare altri biscotti. Sistemare su carta forno.",
+        "Cuocere a 175 °C in statico preriscaldato per 12–13 minuti al centro. Lasciar raffreddare.",
+        "Fondere separatamente cioccolato bianco e fondente a bagnomaria o microonde; intingere parzialmente alcuni biscotti e applicare granella sul cioccolato ancora morbido, oppure decorare con cornetto di carta. Spolverare altri con zucchero a velo o accoppiarli con confettura o crema. Servire dopo farcitura e decorazione."
+      ],
+      "temperature": "175 °C statico preriscaldato, ripiano centrale"
     }
   ]
 }
