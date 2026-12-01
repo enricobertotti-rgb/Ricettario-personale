@@ -42000,6 +42000,242 @@
         "Cuocere una pitta alla volta a 220 °C statico, 15 minuti in basso e 10 minuti al centro; proteggere con alluminio se colora troppo. Raffreddare."
       ],
       "temperature": "220 °C statico"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min",
+      "description": "Crema al cioccolato senza glutine",
+      "id": "SRC-011f8574c8599eb5",
+      "ingredients": [
+        "500 g latte",
+        "120 g zucchero",
+        "100 g tuorli (circa 5–6)",
+        "25 g amido di mais (30 g per maggiore densità)",
+        "20 g amido di riso (25 g per maggiore densità)",
+        "30 g burro",
+        "150 g cioccolato fondente 50–55%",
+        "1 pizzico di sale"
+      ],
+      "name": "Crema pasticcera al cioccolato fondente — LuCake",
+      "notes": [
+        "Fonte: burro facoltativo; se si usa cioccolato al latte o gianduia ridurre lo zucchero di 20 g. Possibile sostituire l'amido di riso con pari quantità di amido di mais. Conservazione dichiarata 2–3 giorni in frigorifero con pellicola a contatto."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min",
+        "prep": "15 min",
+        "rest": "Almeno 3 h in frigorifero"
+      },
+      "originalTitle": "Crema pasticcera al cioccolato",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "Almeno 3 h in frigorifero",
+      "reviewedRecordSha256": "b563aba4db7aed5297e703f97fdd57ab843930d6acac76a38691589618ff99bc",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/crema-pasticcera-al-cioccolato/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Tritare il cioccolato. Portare il latte con sale a ebollizione.",
+        "Sbattere tuorli e zucchero fino a lieve spumosità; unire gli amidi setacciati.",
+        "Filtrare il latte bollente nella miscela, amalgamare e trasferire in casseruola pulita a fondo pesante.",
+        "Cuocere a fuoco medio mescolando senza interruzione fino alle prime bolle, circa 85 °C; togliere dal fuoco.",
+        "Incorporare burro e cioccolato tritato, mescolando finché fusi.",
+        "Trasferire in pirofila, proteggere con pellicola a contatto, raffreddare e refrigerare almeno 3 ore. Rimescolare brevemente prima dell'impiego."
+      ],
+      "temperature": "85 °C circa alla prima ebollizione"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "5 min sul fornello; 20–22 min in forno",
+      "description": "Bignè alla crema",
+      "id": "SRC-990f83af644b5834",
+      "ingredients": [
+        "50 g acqua",
+        "50 g latte",
+        "50 g burro",
+        "2 uova (100–110 g circa in totale)",
+        "75 g farina 00",
+        "1 pizzico di sale"
+      ],
+      "name": "Pasta choux con latte e acqua — LuCake",
+      "notes": [
+        "Formula neutra per impieghi dolci e salati. Fonte: preferire pentola a doppio fondo. Conservazione dichiarata: gusci non farciti 5–6 giorni in contenitore ermetico asciutto o congelati; farciti 2–3 giorni al massimo in frigorifero. Quantità della crema e decorazioni non dichiarate; non fanno parte della formula base."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "5 min sul fornello; 20–22 min in forno",
+        "prep": "25 min"
+      },
+      "originalTitle": "Pasta choux – Bignè",
+      "originalYield": "25 bignè",
+      "photo": null,
+      "prep": "25 min",
+      "publisher": "LuCake",
+      "rest": "non dichiarato",
+      "reviewedRecordSha256": "68e3d61a8e6be5b0389c870c8c7ab5c9284d19fea0214f0ad58d13a706c5ba64",
+      "serves": "25 bignè",
+      "source": "https://www.lucake.it/bigne-pasta-choux/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Portare a ebollizione acqua, latte, burro e sale. Incorporare la farina setacciata.",
+        "Lavorare sul fuoco energicamente per 2–3 minuti: l'impasto deve diventare sodo e lasciare una sottile patina chiara sul fondo.",
+        "Trasferire in planetaria con gancio o ciotola; mescolare fino a raffreddamento quasi completo e assenza di vapore. Incorporare le uova a temperatura ambiente una per volta, attendendo l'assorbimento; ottenere una massa uniforme.",
+        "Con bocchetta liscia da 10 mm formare porzioni di circa 3 cm ben distanziate su carta da forno; appiattire le punte con dito inumidito.",
+        "Cuocere a 200 °C statico sul ripiano centrale per 20–22 minuti, evitando aperture premature; sfornare e raffreddare.",
+        "Facoltativamente forare il fondo e farcire con crema scelta; decorare con zucchero a velo o cioccolato fuso."
+      ],
+      "temperature": "200 °C statico preriscaldato, ripiano centrale"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min sul fornello",
+      "description": "La crema al caffè perfetta per farcire dolci",
+      "id": "SRC-b3b6fcb533ff854b",
+      "ingredients": [
+        "200 g caffè ristretto",
+        "300 g latte",
+        "150 g zucchero",
+        "5 tuorli (90–100 g)",
+        "25 g amido di mais (30 g per maggiore densità)",
+        "20 g amido di riso (25 g per maggiore densità)",
+        "30 g burro (facoltativo secondo i consigli)"
+      ],
+      "name": "Crema pasticcera al caffè ristretto — LuCake",
+      "notes": [
+        "Nota del Curatore: la fonte indica il burro in due momenti del procedimento ma una sola dose di 30 g negli ingredienti, dichiarata facoltativa nei consigli. Si propone un solo inserimento, senza sommare le dosi.",
+        "La fonte consente latte vegetale, aumento degli amidi per maggiore densità e, se necessario, 1–2 cucchiai di latte per ammorbidire la crema fredda. Conservazione dichiarata 3–4 giorni in frigorifero."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min sul fornello",
+        "prep": "15 min",
+        "rest": "3 h nel riepilogo; almeno 3–4 h nel procedimento"
+      },
+      "originalTitle": "Crema pasticcera al caffè",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "3 h nel riepilogo; almeno 3–4 h nel procedimento",
+      "reviewedRecordSha256": "6314fef9cbe9563e572bf37b0356a7662d4f3d9b6fc08fbdaf59c518bf9affa1",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/crema-pasticcera-al-caffe/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Portare latte e caffè a ebollizione. Se si usa il burro, impiegare una sola dose facoltativa da 30 g, qui oppure a fine cottura.",
+        "Mescolare zucchero e tuorli; incorporare i due amidi. Versarvi il liquido bollente e amalgamare.",
+        "Trasferire in casseruola a doppio fondo; cuocere a intensità medio-alta mescolando sempre fino a ebollizione e addensamento.",
+        "Versare in una ciotola raffreddata in congelatore 10–15 minuti. Incorporare il burro soltanto se non già aggiunto al liquido iniziale.",
+        "Trasferire in pirofila, applicare pellicola a contatto, raffreddare e refrigerare almeno 3–4 ore."
+      ],
+      "temperature": "Ebollizione fino ad addensamento; temperatura numerica non dichiarata"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min",
+      "description": "La ricetta della crema pasticcera facile e veloce",
+      "id": "SRC-9d1872c750e265ee",
+      "ingredients": [
+        "500 g latte",
+        "90–100 g zucchero",
+        "5 tuorli (90 g)",
+        "30 g amido di mais",
+        "25 g amido di riso",
+        "180 g crema spalmabile al pistacchio",
+        "1 pizzico di sale"
+      ],
+      "name": "Crema pasticcera al pistacchio — LuCake",
+      "notes": [
+        "Fonte: amido di riso sostituibile a pari peso con mais; 30 g di riso per maggiore densità. Con pasta pura concentrata non zuccherata, zucchero a 150 g e pasta da dosare gradualmente secondo intensità (quantità non fissata). Conservazione dichiarata fino a 3 giorni in frigorifero con pellicola."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min",
+        "prep": "10 min",
+        "rest": "Almeno 3 h in frigorifero"
+      },
+      "originalTitle": "Crema pasticcera al pistacchio",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "LuCake",
+      "rest": "Almeno 3 h in frigorifero",
+      "reviewedRecordSha256": "9130c31289d7d2c009e488a58651200fc751078198f947c3ca88433be543bd6d",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/crema-pasticcera-al-pistacchio/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Portare a bollore latte e sale. Sbattere tuorli e zucchero per un minuto.",
+        "Incorporare i due amidi, poi il latte bollente; ottenere una miscela liscia.",
+        "Trasferire in casseruola pulita a fondo pesante e cuocere a fiamma media mescolando continuamente; mantenere l'ebollizione 1–2 minuti fino a consistenza densa.",
+        "Fuori dal fuoco incorporare la crema spalmabile di pistacchio fino a omogeneità.",
+        "Versare in pirofila, coprire a contatto, intiepidire e raffreddare in frigorifero almeno 3 ore; frustare brevemente prima dell'uso se necessario."
+      ],
+      "temperature": "Ebollizione per 1–2 min; temperatura numerica non dichiarata"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "non applicabile alla base cruda",
+      "description": "La ricetta della pasta sfoglia fatta in casa",
+      "id": "SRC-f16941a0ca7d7e8e",
+      "ingredients": [
+        "PASTELLO: 100 g farina manitoba",
+        "PASTELLO: 250 g farina 00",
+        "PASTELLO: 10 g sale",
+        "PASTELLO: 200 g acqua fredda",
+        "PANETTO: 500 g burro",
+        "PANETTO: 150 g farina 00"
+      ],
+      "name": "Pasta sfoglia con manitoba e pieghe 3–4–3–4 — LuCake",
+      "notes": [
+        "Non surriscaldare il burro; adattare i riposi alla consistenza e stagione. Conservazione dichiarata 2–3 giorni in frigo ben avvolta; congelabile e da scongelare in frigorifero dal giorno precedente, circa mezza giornata. Cottura specifica non applicabile alla base cruda; quantità finale non dichiarata nella scheda."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "prep": "70 min",
+        "rest": "4 h dichiarate; riposi dettagliati nel metodo"
+      },
+      "originalTitle": "Pasta sfoglia",
+      "originalYield": "Non dichiarata nella scheda principale",
+      "photo": null,
+      "prep": "70 min",
+      "publisher": "LuCake",
+      "rest": "4 h dichiarate; riposi dettagliati nel metodo",
+      "reviewedRecordSha256": "9f4425a920ab65cc99113bbb29f755731f2036f6589cbf43b0f389344197df3e",
+      "serves": "Non dichiarata nella scheda principale",
+      "source": "https://www.lucake.it/pasta-sfoglia/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Impastare il pastello fino a uniformità, formare una sfera, avvolgere e refrigerare almeno 30 minuti.",
+        "Estrarre il burro 5–10 minuti prima; lavorarlo a cubetti con la farina del panetto. Formare un rettangolo 15×20 cm, avvolgerlo, livellarlo e refrigerare circa 25 minuti.",
+        "Stendere il pastello a 25×30 cm, centrare il panetto, richiudere tutti i lati e sigillare. Appiattire con colpi leggeri di mattarello e allungare orizzontalmente.",
+        "Prima piega a tre: sovrapporre i due lembi laterali sul terzo centrale. Coprire e refrigerare almeno 45 minuti.",
+        "Stendere nuovamente; piega a quattro: accostare le due estremità al centro e richiudere a libro. Coprire e refrigerare 45 minuti.",
+        "Ripetere una piega a tre, riposo 45 minuti, quindi una piega a quattro. Avvolgere e refrigerare almeno un'ora prima dell'impiego."
+      ],
+      "temperature": "Acqua fredda; riposi in frigorifero; cottura secondo applicazione, non dichiarata nella formula"
     }
   ]
 }
