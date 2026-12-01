@@ -40144,6 +40144,62 @@
         "Lasciare raffreddare completamente. Servire spezzettando a mano."
       ],
       "temperature": "160 °C, forno preriscaldato; modalità non dichiarata"
+    },
+    {
+      "author": null,
+      "baseRecordSha256": "b6d16952ce4b1d5ee00390a974fb474469bdbe8ee329ef695de7eba5c126829b",
+      "categories": [
+        "Secondi di pesce"
+      ],
+      "category": "Secondi di pesce",
+      "cook": "Non prevista",
+      "description": "Filetti di alici a crudo con emulsione di limone, aglio, prezzemolo e olio; aceto aggiunto al termine.",
+      "id": "GZ-01460",
+      "ingredients": [
+        "Alici 500 g, idonee al consumo a crudo e sottoposte al trattamento antiparassitario verificato",
+        "Aglio 4 g",
+        "Succo di limone 150 g",
+        "Prezzemolo 20 g",
+        "Olio extravergine di oliva 140 g (3 cucchiai per il trito; il resto per l'emulsione)",
+        "Pepe nero q.b.",
+        "Aceto di vino bianco 20 g",
+        "Sale fino q.b."
+      ],
+      "name": "Alici marinate",
+      "notes": "Correzione di sicurezza esplicita: la fonte primaria EN indica almeno 5 ore a temperatura ambiente (riga 106); questa modalità non è riprodotta. La refrigerazione durante la marinatura segue FDA, Refrigerator Thermometers: Cold Facts about Food Safety (https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety). La durata di 5 ore è quella culinaria della fonte, non una durata di sicurezza validata. Il trattamento antiparassitario domestico segue il DM 17 luglio 2013 e le indicazioni sanitarie regionali (https://alimentiesalute.emilia-romagna.it/alimenti/prodotti-della-pesca/anisakis/). Limone, aceto e normale refrigerazione non sostituiscono il trattamento antiparassitario; il congelamento non elimina tutti i pericoli microbiologici. Evitare il consumo a crudo per persone vulnerabili. La fonte suggerisce peperoncino fresco facoltativo e consumo immediato; l'indicazione di conservazione fino a un giorno non è adottata come shelf life validata. Nessuna attestazione di sicurezza microbiologica della formula.",
+      "origin": "Non documentata per questa formula.",
+      "originalCategory": "Secondi di pesce",
+      "originalTimes": {
+        "cook": "Non prevista",
+        "prep": "30 min",
+        "rest": "Almeno 5 ore di marinatura in frigorifero (correzione prudenziale; durata della fonte, non convalida microbiologica)."
+      },
+      "originalTitle": "Marinated Anchovies",
+      "originalYield": "4 porzioni",
+      "pdfPage": 307,
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "faf57923fd921829e4dd16e5f7f1053b11bfc9c17e03202bc71d7733986d9d53",
+        "previousAppSha256": "faf57923fd921829e4dd16e5f7f1053b11bfc9c17e03202bc71d7733986d9d53",
+        "reviewedDigest": "74176131c5b6d459406ae5b22565b887ca29cc350fff862c95aea011b87c4356"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Almeno 5 ore di marinatura in frigorifero (correzione prudenziale; durata della fonte, non convalida microbiologica).",
+      "reviewedRecordSha256": "74176131c5b6d459406ae5b22565b887ca29cc350fff862c95aea011b87c4356",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/marinated-anchovies.html",
+      "sourceOriginalId": "GZ-01460",
+      "sourceReviewRevision": "NIGHT30-20261201-06H-GZ-01460-01",
+      "steps": [
+        "Prima di lavorare il pesce, verificare che sia idoneo al consumo a crudo e che abbia subito il trattamento antiparassitario appropriato. Se il trattamento è domestico, eviscerare prima e congelare per almeno 96 ore a -18 °C in un congelatore con almeno 3 stelle. Scongelare in frigorifero; non ricongelare senza cottura.",
+        "Frullare prezzemolo e aglio con 3 cucchiai dell'olio previsto dalla ricetta. Spremere i limoni; emulsionare il succo con l'olio rimanente, sale e pepe, quindi incorporare il trito mescolando con una frusta.",
+        "Eliminare testa, interiora eventualmente residue e lisca centrale delle alici, aprendole a libro senza separare i filetti. Sciacquare con delicatezza come indicato dalla fonte, evitando schizzi e contaminazione delle superfici; mantenere il pesce freddo e usare utensili puliti.",
+        "Disporre i filetti affiancati in un recipiente, versare la marinata e coprire. Lasciare insaporire per almeno 5 ore in frigorifero a 4 °C o meno, non a temperatura ambiente.",
+        "Aggiungere soltanto alla fine i 20 g di aceto di vino bianco, mescolare con delicatezza, sgocciolare leggermente e servire subito, mantenendo la catena del freddo."
+      ],
+      "temperature": "Frigorifero a 4 °C o meno; eventuale trattamento antiparassitario domestico a -18 °C per almeno 96 ore in congelatore idoneo con almeno 3 stelle."
     }
   ]
 }
