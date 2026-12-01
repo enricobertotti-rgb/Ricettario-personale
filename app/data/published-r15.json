@@ -40097,6 +40097,53 @@
         "Distribuire il gazpacho nei piatti fondi e guarnire con ciuffetti di crema di caprino, mandorle tostate, fiori eduli e una foglia di menta. Servire freddo."
       ],
       "temperature": null
+    },
+    {
+      "author": null,
+      "baseRecordSha256": "a148f31587da21f368008faa800b4eeb416a0123d6c6f8921fd43d6971c1266d",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Circa 1 ora",
+      "description": "Dolce veneto friabile di briciole di farina, zucchero e panna.",
+      "id": "SRC-b12834bf712c15e1",
+      "ingredients": [
+        "Farina 00 500 g",
+        "Zucchero semolato 150 g",
+        "Sale 1 cucchiaino",
+        "Panna fresca liquida 250 ml",
+        "Burro 1 noce per lo stampo"
+      ],
+      "name": "Torta fregolotta trevigiana alla panna",
+      "notes": "La testata dichiara 1 ora totale, incongruente con le fasi: si conservano i tempi separati. La fonte suggerisce di servire a pezzi, anche con passito veneto o creme. Mandorle, nocciole, burro nell'impasto, uova e limone sono citati per altre varianti e non appartengono alla formula principale. Conservazione non dichiarata. Licenza della foto non documentata.",
+      "origin": "Italia, Veneto, Marca Trevigiana (Treviso), secondo la fonte; chiamata anche rosegota.",
+      "originalCategory": "Dolci",
+      "originalTimes": {
+        "cook": "Circa 1 ora",
+        "prep": "20 min",
+        "rest": "Raffreddamento completo (durata non specificata)"
+      },
+      "originalTitle": "Torta fregolotta",
+      "originalYield": "6–8 persone; stampo a cerniera 24–26 cm",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "20 min",
+      "publisher": "Il Cucchiaio d'Argento",
+      "rest": "Raffreddamento completo (durata non specificata)",
+      "reviewedRecordSha256": "1aad637e52e3320358d2d566231efa4e6bf2e8955a3f14c467c2b5f9ea29e55b",
+      "serves": "6–8 persone; stampo a cerniera 24–26 cm",
+      "source": "https://www.cucchiaio.it/ricetta/ricetta-torta-fregolotta/",
+      "sourceLabel": "Il Cucchiaio d'Argento",
+      "sourceOriginalId": "SRC-b12834bf712c15e1",
+      "sourceReviewRevision": "NIGHT30-20261201-04H-FREGOLOTTA-01",
+      "steps": [
+        "Setacciare farina e sale in una ciotola; aggiungere lo zucchero e mescolare. Versare la panna in un recipiente separato e imburrare uno stampo a cerniera di 24–26 cm.",
+        "Inumidire le dita con la panna, raccogliere un poco di miscela secca e strofinare le mani sopra lo stampo per far cadere le briciole. Ripetere fino a esaurire l'impasto.",
+        "Distribuire uniformemente i grumi irregolari senza comprimerli. Cuocere nel forno preriscaldato a 160 °C per circa un'ora, fino a doratura della superficie.",
+        "Lasciare raffreddare completamente. Servire spezzettando a mano."
+      ],
+      "temperature": "160 °C, forno preriscaldato; modalità non dichiarata"
     }
   ]
 }
