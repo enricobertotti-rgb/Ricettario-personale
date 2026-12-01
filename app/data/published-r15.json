@@ -40453,6 +40453,119 @@
         "Rotolare nello zucchero di canna, distanziare su carta forno e cuocere a 180 °C statico per circa 25 minuti oppure 160 °C ventilato per circa 20 minuti. Raffreddare su griglia dopo la doratura."
       ],
       "temperature": "180 °C statico oppure 160 °C ventilato"
+    },
+    {
+      "author": "Adriana Manzo",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15 min; sciroppo 5 min",
+      "description": "Biscotti natalizi senesi con noci, canditi, anice e sciroppo al miele.",
+      "id": "SRC-8320df9ce1830375",
+      "ingredients": [
+        "Impasto: 330 g farina 00",
+        "Impasto: 170 g zucchero",
+        "Impasto: 30 g miele",
+        "Impasto: 150 g noci sgusciate e tritate",
+        "Impasto: 80 g arancia candita a pezzetti",
+        "Impasto: 130 ml acqua",
+        "Impasto: 8 g ammoniaca per dolci",
+        "Impasto: 1 cucchiaino anice in polvere",
+        "Impasto: 1 cucchiaino miscela di noce moscata, coriandolo e cannella",
+        "Copertura: 20 g farina 00",
+        "Copertura: 20 g zucchero a velo"
+      ],
+      "name": "Cavallucci di Siena con miele e sciroppo bollito",
+      "notes": [
+        "L'autrice indica 2 ore di riposo nel riepilogo; il metodo colloca il riposo dopo la cottura. L'introduzione contiene un riferimento al frigorifero non ripreso nel procedimento: non aggiunta una fase di refrigerazione.",
+        "Non prolungare la cottura oltre 15 minuti secondo la fonte. La ricetta con farina tipo 1 e sciroppo non bollito è una formula diversa."
+      ],
+      "origin": "Italia — Siena, Toscana",
+      "originalTimes": {
+        "cook": "15 min; sciroppo 5 min",
+        "prep": "15 min",
+        "rest": "2 ore nel riepilogo; qualche ora dopo cottura nel metodo"
+      },
+      "originalTitle": "Cavallucci di Siena dell'antica tradizione natalizia",
+      "originalYield": "12 pezzi dichiarati dalla fonte",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "Il mondo di Adry",
+      "rest": "2 ore nel riepilogo; qualche ora dopo cottura nel metodo",
+      "reviewedRecordSha256": "655d02d49a9dda805e4b7d0e84e63b15760b58052972f5f68d8070742a596000",
+      "serves": "12 pezzi dichiarati dalla fonte",
+      "source": "https://blog.giallozafferano.it/adryincucina/ricetta-cavallucci-di-siena/",
+      "sourceLabel": "Il mondo di Adry",
+      "steps": [
+        "Riunire farina, noci, canditi, ammoniaca, anice e spezie in una ciotola.",
+        "Far bollire acqua, miele e zucchero per 5 minuti; aggiungere lo sciroppo alla miscela secca e lavorare rapidamente con una spatola.",
+        "Ricavare un rotolo di circa 5 cm di diametro e dividerlo in pezzi di 3–4 cm, oppure porzionare a mano.",
+        "Infarinare con la miscela di farina e zucchero a velo, imprimere una lieve pressione al centro e disporre su carta forno.",
+        "Cuocere a 150 °C in forno statico per 15 minuti. Lasciare riposare qualche ora: i biscotti si rassodano raffreddandosi."
+      ],
+      "temperature": "150 °C, forno statico"
+    },
+    {
+      "author": "Isabella De Simone",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "50 min riepilogo; crema circa 10 min, confettura circa 5 min, forno 35–40 min",
+      "description": "Dolcetti salentini con frolla allo strutto, crema pasticcera e confettura di mirtilli.",
+      "id": "SRC-0758d97e12501b49",
+      "ingredients": [
+        "Frolla: 500 g farina",
+        "Frolla: 250 g strutto freddo",
+        "Frolla: 200 g zucchero",
+        "Frolla: 1 uovo intero e 2 tuorli",
+        "Frolla: scorza grattugiata di 1 limone",
+        "Frolla: 1 pizzico sale",
+        "Frolla: 1/2 cucchiaino ammoniaca per dolci",
+        "Crema: 500 ml latte intero",
+        "Crema: 150 g zucchero",
+        "Crema: 4 tuorli medi",
+        "Crema: 50 g frumina (amido di frumento)",
+        "Crema: 1 baccello vaniglia (il metodo ne indica un pezzetto)",
+        "Crema: scorza di 1 limone",
+        "Confettura: 300 g mirtilli freschi",
+        "Confettura: 60 g zucchero",
+        "Confettura: 1 cucchiaio Fruttapec",
+        "Finitura: 1 tuorlo",
+        "Finitura: 1 cucchiaio latte",
+        "Stampi: burro e farina q.b."
+      ],
+      "name": "Pasticciotti con frolla allo strutto, crema e confettura di mirtilli",
+      "notes": [
+        "La lista riporta un baccello di vaniglia e il metodo un pezzetto, senza dose più precisa. Conservata la discrepanza.",
+        "L'autrice sconsiglia mixer e sostituzione dello strutto; propone confettura pronta oppure amarene. I 50 minuti del riepilogo non sono la durata del solo forno."
+      ],
+      "origin": "Italia — Salento, Puglia",
+      "originalTimes": {
+        "cook": "50 min riepilogo; crema circa 10 min, confettura circa 5 min, forno 35–40 min",
+        "prep": "30 min indicati dalla fonte",
+        "rest": "Frolla almeno 1 ora in frigorifero; raffreddamento crema, confettura e dolci"
+      },
+      "originalTitle": "Pasticciotti leccesi con confettura al mirtillo",
+      "originalYield": "Circa 10 pezzi",
+      "photo": null,
+      "prep": "30 min indicati dalla fonte",
+      "publisher": "Piovono Ricette",
+      "rest": "Frolla almeno 1 ora in frigorifero; raffreddamento crema, confettura e dolci",
+      "reviewedRecordSha256": "5eb95e1b25ddce68514daa082178503967213dafbbe94df7542e2af7231fae36",
+      "serves": "Circa 10 pezzi",
+      "source": "https://blog.giallozafferano.it/piovonoricette/pasticciotti/",
+      "sourceLabel": "Piovono Ricette",
+      "steps": [
+        "Intiepidire il latte con la vaniglia incisa. Montare i tuorli della crema con lo zucchero, incorporando a più riprese amido setacciato e latte; aggiungere scorza e latte residuo.",
+        "Cuocere la crema mescolando a fuoco minimo circa 10 minuti, fino ai primi bollori e all'addensamento. Mescolare ancora brevemente fuori dal fuoco, coprire e raffreddare.",
+        "Unire farina, zucchero, sale, ammoniaca e strutto freddo a pezzetti; sfregare a mano con scorza di limone fino a consistenza sabbiosa. Incorporare le uova una alla volta, lavorare rapidamente, appiattire e refrigerare avvolto per almeno un'ora.",
+        "Per la confettura mescolare a freddo mirtilli scolati, zucchero e Fruttapec, poi portare a ebollizione mescolando e cuocere circa 5 minuti. Trasferire in un recipiente e raffreddare.",
+        "Stendere porzioni di frolla tra carta forno a circa 5 mm, mantenendo freddo il resto. Foderare gli stampi imburrati e infarinati, farcire con crema e qualche cucchiaio di confettura; coprire con altra frolla, sigillare e rifilare.",
+        "Pennellare con tuorlo e latte. Infornare a 180 °C statico preriscaldato per 35–40 minuti, fino a doratura. Raffreddare completamente prima di sformare."
+      ],
+      "temperature": "180 °C statico preriscaldato"
     }
   ]
 }
