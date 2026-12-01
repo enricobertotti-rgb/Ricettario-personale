@@ -40930,6 +40930,586 @@
         "Cuocere in forno preriscaldato a 180 °C per 45–50 minuti, verificando con uno stecchino. Lasciare 10 minuti nello stampo e poi raffreddare completamente su gratella. La fonte suggerisce di servire il giorno dopo, tagliata a quadrotti."
       ],
       "temperature": "180 °C preriscaldato; modalità non dichiarata"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "55 min",
+      "description": "La fonte presenta questa versione di dolce pasquale lucano; ammette ricotta ovina nella medesima quantità o aromi diversi. La ricotta deve essere ben scolata. Mantenuta frazione frolla indicata, non arrotondata.",
+      "id": "SRC-99663c0ff8f95799",
+      "ingredients": [
+        "¾ della dose base seguente (fonte https://www.lucake.it/pasta-frolla/): 250 g burro, 180 g zucchero semolato, 4 tuorli grandi (circa 75–80 g), 400 g farina 00, scorza di limone, un pizzico di sale",
+        "Ripieno: 750 g ricotta vaccina",
+        "130 g zucchero a velo",
+        "scorza di un limone bio",
+        "semi di un baccello di vaniglia",
+        "un pizzico cannella in polvere",
+        "3 tuorli"
+      ],
+      "name": "Crostata di ricotta lucana con cannella e limone",
+      "notes": [
+        "La fonte presenta questa versione di dolce pasquale lucano; ammette ricotta ovina nella medesima quantità o aromi diversi. La ricotta deve essere ben scolata. Mantenuta frazione frolla indicata, non arrotondata."
+      ],
+      "origin": "Italia, Basilicata",
+      "originalTimes": {
+        "cook": "55 min",
+        "prep": "40 min",
+        "rest": "almeno 3 h frolla; raffreddamento dichiarato 3 h"
+      },
+      "originalTitle": "Torta di ricotta lucana",
+      "originalYield": "12 fette; Ø24 cm, bordo 3–3,5 cm",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h frolla; raffreddamento dichiarato 3 h",
+      "reviewedRecordSha256": "26c8c1bd73e38a054e3c982fa14f169dbd66abe84efad8bce7723e21a2e5ded3",
+      "serves": "12 fette; Ø24 cm, bordo 3–3,5 cm",
+      "source": "https://www.lucake.it/torta-di-ricotta-lucana/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Per la frazione di frolla indicata, amalgamare il burro a cubetti tolto dal frigo 5 minuti prima con zucchero, limone e sale, senza scaldarlo; incorporare i tuorli, poi la farina. Appiattire in un panetto, avvolgere e refrigerare almeno 3 ore (anche tutta la notte).",
+        "Ammorbidire la frolla e stenderne circa tre quarti a 4 mm o poco meno. Conservare il resto in frigo. Rivestire uno stampo unto da 24 cm, alto 3–3,5 cm, e forare il fondo; conservare anche gli scarti.",
+        "Sgocciolare la ricotta, setacciarla se compatta e amalgamarla con zucchero, scorza, vaniglia e cannella; aggiungere i tuorli con frusta a mano.",
+        "Riempire e livellare. Stendere la frolla rimasta a quasi 4 mm, ricavare strisce da 1,5 cm e incrociarle sul ripieno.",
+        "Infornare a 175 °C statico sul ripiano basso per circa 55 minuti. Se serve, spostare più in alto negli ultimi 5 minuti per dorare le strisce. Raffreddare e sformare."
+      ],
+      "temperature": "175 °C statico"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "35 min",
+      "description": "Pane dolce pasquale, distinto dalle pinze venete di mais. La fonte indica circa 5 ore di lievitazione; i riposi dettagliati possono raggiungere 5½ ore.",
+      "id": "SRC-58aebc442b8c49f8",
+      "ingredients": [
+        "Lievitino: 100 g latte",
+        "18 g lievito di birra fresco (o 6 g secco)",
+        "20 g zucchero",
+        "100 g farina manitoba",
+        "Impasto: 200 g farina manitoba",
+        "240 g farina 00",
+        "150 g zucchero",
+        "2 uova",
+        "3 tuorli",
+        "50 g rum",
+        "scorza di 1 arancia bio",
+        "scorza di 1 limone bio",
+        "5 g sale",
+        "120 g burro morbido",
+        "Doratura: 1 tuorlo",
+        "25 g acqua"
+      ],
+      "name": "Pinza triestina con lievitino, rum e agrumi",
+      "notes": [
+        "Pane dolce pasquale, distinto dalle pinze venete di mais. La fonte indica circa 5 ore di lievitazione; i riposi dettagliati possono raggiungere 5½ ore."
+      ],
+      "origin": "Italia, Friuli-Venezia Giulia (Trieste e Gorizia)",
+      "originalTimes": {
+        "cook": "35 min",
+        "prep": "40 min",
+        "rest": "lievitino 1 h; impasto 2–2½ h; finali 2 h"
+      },
+      "originalTitle": "Pinza triestina",
+      "originalYield": "2 pagnotte",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "LuCake",
+      "rest": "lievitino 1 h; impasto 2–2½ h; finali 2 h",
+      "reviewedRecordSha256": "35e296aa2ee93c0ab5ff7f1016a9a6a0b344d825763cfee5cf046d788d985ff3",
+      "serves": "2 pagnotte",
+      "source": "https://www.lucake.it/pinza-triestina/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Sciogliere lievito e zucchero nel latte a temperatura ambiente; amalgamare la manitoba. Coprire la ciotola e far riposare circa un'ora.",
+        "Lavorare lievitino, farine, zucchero, uova, tuorli, rum e scorze; aggiungere il sale quando l'impasto comincia a formarsi.",
+        "Incorporare il burro a pomata in 2–3 aggiunte. Impastare fino a ottenere una massa lucida, liscia, ben incordata e che si stacca dalla ciotola.",
+        "Fare pieghe di rinforzo, arrotondare con chiusura in basso e mettere in ciotola unta, coperta. Lasciar raddoppiare a temperatura ambiente (2–2½ ore, prolungare se necessario).",
+        "Dividere in due pezzi da circa 550 g; fare pieghe e formare due pagnotte. Disporle distanziate su carta forno, coprire e far lievitare 2 ore.",
+        "Mescolare il tuorlo con l'acqua, spennellare e incidere ciascuna superficie a Y. Infornare sul primo ripiano dal basso a 175 °C statico preriscaldato per circa 35 minuti; se dorano troppo negli ultimi 10–15 minuti, proteggere con alluminio. Raffreddare prima del consumo."
+      ],
+      "temperature": "175 °C statico; burro a pomata 18–20 °C"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "50 min",
+      "description": "LuCake attribuisce la creazione a Luigi Gaviorno a Porto San Giorgio. In questa versione scorza d'arancia invece dei canditi citati per la ricetta storica. Glassa ondulata facoltativa.",
+      "id": "SRC-b11d1743d5eddfee",
+      "ingredients": [
+        "Impasto: 4 uova",
+        "220 g zucchero",
+        "scorza di un'arancia bio",
+        "qualche goccia aroma mandorla",
+        "un pizzico sale",
+        "250 g farina 00",
+        "16 g lievito per dolci",
+        "150 g burro",
+        "160 g mandorle con buccia",
+        "80 g fondente 55%",
+        "Glassa: 200 g fondente 55%",
+        "150 g panna fresca",
+        "Decorazione: 100 g granella nocciole o mandorle"
+      ],
+      "name": "Amandovolo marchigiano con mandorle e cioccolato",
+      "notes": [
+        "LuCake attribuisce la creazione a Luigi Gaviorno a Porto San Giorgio. In questa versione scorza d'arancia invece dei canditi citati per la ricetta storica. Glassa ondulata facoltativa."
+      ],
+      "origin": "Italia, Marche (Porto San Giorgio)",
+      "originalTimes": {
+        "cook": "50 min",
+        "prep": "40 min",
+        "rest": "raffreddamento completo e solidificazione glassa, non quantificati"
+      },
+      "originalTitle": "Amandovolo",
+      "originalYield": "12 fette; plumcake 25×10 cm",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "LuCake",
+      "rest": "raffreddamento completo e solidificazione glassa, non quantificati",
+      "reviewedRecordSha256": "5d10d8750d4b541aeac04daa75eddb984c3dc07203d001c1cc81a184aa575d0b",
+      "serves": "12 fette; plumcake 25×10 cm",
+      "source": "https://www.lucake.it/amandovolo/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Fondere il burro e intiepidirlo. Montare uova e zucchero almeno 5 minuti; aggiungere scorza, aroma e sale.",
+        "Incorporare farina e lievito setacciati, poi versare il burro a filo a bassa velocità. Tritare grossolanamente mandorle e cioccolato e unirli con spatola.",
+        "Versare in uno stampo da plumcake 25×10 cm unto e con carta sul fondo, livellare. Cuocere sul ripiano basso a 175 °C statico per circa 50 minuti, verificando con stecchino.",
+        "Raffreddare, sformare e livellare la cupola con coltello seghettato. Capovolgere su gratella.",
+        "Tritare il fondente per la glassa; versarvi panna bollente ed emulsionare. Colare a circa 35 °C sul dolce sopra una teglia, rivestendo anche i lati; a piacere tracciare onde con spatola dentata.",
+        "Far aderire la granella ai lati mentre la glassa è morbida e attendere che rapprenda."
+      ],
+      "temperature": "175 °C statico; glassa circa 35 °C"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "55 min",
+      "description": "Origine veronese; l'etimologia russa è riportata dalla fonte come ipotesi e non come fatto accertato. Formula LuCake, sfoglia pronta.",
+      "id": "SRC-ac050a463a37d054",
+      "ingredients": [
+        "1 rotolo rotondo pasta sfoglia pronta",
+        "100 g mandorle",
+        "30 g zucchero (per mandorle)",
+        "120 g amaretti",
+        "3 uova",
+        "90 g zucchero (per uova)",
+        "100 g burro",
+        "150 g farina 00",
+        "8 g lievito per dolci",
+        "1 cucchiaio liquore all'amaretto o rum (facoltativo)",
+        "un pizzico di sale",
+        "q.b. zucchero a velo"
+      ],
+      "name": "Torta russa di Verona in sfoglia con mandorle e amaretti",
+      "notes": [
+        "Origine veronese; l'etimologia russa è riportata dalla fonte come ipotesi e non come fatto accertato. Formula LuCake, sfoglia pronta."
+      ],
+      "origin": "Italia, Veneto (Verona)",
+      "originalTimes": {
+        "cook": "55 min",
+        "prep": "30 min",
+        "rest": "raffreddamento non quantificato"
+      },
+      "originalTitle": "Torta russa di Verona",
+      "originalYield": "8 fette; Ø20 cm",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "LuCake",
+      "rest": "raffreddamento non quantificato",
+      "reviewedRecordSha256": "e9723e9e6e048725eb013c3590cf4f7a2b65061410340f562fb55ac716e41bc2",
+      "serves": "8 fette; Ø20 cm",
+      "source": "https://www.lucake.it/torta-russa-di-verona/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Fondere il burro e lasciarlo intiepidire. Macinare finemente le mandorle insieme ai 30 g di zucchero; sminuzzare gli amaretti a mano lasciando una granella fine.",
+        "Montare per 5 minuti uova, 90 g di zucchero e sale finché la massa è spumosa e il segno lasciato in superficie resta visibile.",
+        "Amalgamare burro, mandorle macinate e amaretti. Aggiungere farina e lievito setacciati; incorporare eventualmente il liquore.",
+        "Rivestire con carta forno uno stampo apribile da 20 cm. Adagiarvi la sfoglia senza la sua carta, lasciando un bordo sporgente. Riempire e livellare; rifilare l'eccesso se necessario e ripiegare la sfoglia verso il centro.",
+        "Cuocere sul ripiano basso in forno statico preriscaldato a 180 °C per circa 55 minuti, controllando verso fine cottura. Raffreddare, sformare e spolverare di zucchero a velo."
+      ],
+      "temperature": "180 °C statico"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "45 min",
+      "description": "La scheda ingredienti dice zucchero, il procedimento specifica zucchero a velo: mantenere indicazione attribuita per Curatore. La dose base è collegata dalla fonte; la metà dose è esplicita, senza arrotondamenti. Stampo 22 cm può richiedere circa 5 min in più secondo autore.",
+      "id": "SRC-c5905856e287eebd",
+      "ingredients": [
+        "½ della dose base seguente (fonte https://www.lucake.it/pasta-frolla/): 250 g burro, 180 g zucchero semolato, 4 tuorli grandi (circa 75–80 g), 400 g farina 00, scorza di limone, un pizzico di sale",
+        "Ripieno: 500 g ricotta",
+        "120 g zucchero (la procedura specifica a velo)",
+        "1 baccello vaniglia",
+        "6 tuorli (circa 110–120 g)",
+        "40 g fecola di patate",
+        "Ganache: 140 g cioccolato fondente 50–55%",
+        "150 g panna fresca",
+        "20 g burro",
+        "1 cucchiaio miele"
+      ],
+      "name": "Torta Susanna parmigiana con ricotta e ganache",
+      "notes": [
+        "La scheda ingredienti dice zucchero, il procedimento specifica zucchero a velo: mantenere indicazione attribuita per Curatore. La dose base è collegata dalla fonte; la metà dose è esplicita, senza arrotondamenti. Stampo 22 cm può richiedere circa 5 min in più secondo autore."
+      ],
+      "origin": "Italia, Emilia-Romagna (Parma)",
+      "originalTimes": {
+        "cook": "45 min",
+        "prep": "45 min",
+        "rest": "3 h frolla; raffreddare torta, poi almeno 1 h frigo"
+      },
+      "originalTitle": "Torta Susanna",
+      "originalYield": "12 fette; Ø22–24 cm",
+      "photo": null,
+      "prep": "45 min",
+      "publisher": "LuCake",
+      "rest": "3 h frolla; raffreddare torta, poi almeno 1 h frigo",
+      "reviewedRecordSha256": "480a4a8525e7cd32e67002f85f732f1288d76237522e8a556d835161826e4342",
+      "serves": "12 fette; Ø22–24 cm",
+      "source": "https://www.lucake.it/torta-susanna/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Per la frazione di frolla indicata, amalgamare il burro a cubetti tolto dal frigo 5 minuti prima con zucchero, limone e sale, senza scaldarlo; incorporare i tuorli, poi la farina. Appiattire in un panetto, avvolgere e refrigerare almeno 3 ore (anche tutta la notte).",
+        "Ammorbidire brevemente e stendere a 4–5 mm. Rivestire tortiera unta da 22–24 cm con disco di carta sul fondo; rifilare il bordo a circa 3,5 cm e bucherellare il fondo.",
+        "Setacciare la ricotta; mescolare con zucchero a velo e semi di vaniglia. Aggiungere tuorli e fecola setacciata, lavorando con frusta a mano.",
+        "Versare il ripieno, livellare e cuocere sul ripiano basso a 175 °C statico preriscaldato per circa 45 minuti. Raffreddare completamente e sformare.",
+        "Portare panna, burro e miele a bollore; versare sul fondente tritato. Emulsionare con frusta, poi spatola per ridurre le bolle.",
+        "Colare la ganache ancora fluida sulla torta fredda, distribuire uniformemente e fare addensare in frigorifero almeno un'ora."
+      ],
+      "temperature": "175 °C statico"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "25–30 min + 50–60 min",
+      "description": "Dolce pasquale perugino; l'autore presenta il colorante come aggiunta facoltativa non tradizionale. La fonte associa rosso e bianco allo stemma cittadino.",
+      "id": "SRC-f3f967211d113207",
+      "ingredients": [
+        "Impasto: 3 uova",
+        "2 tuorli",
+        "180 g zucchero semolato",
+        "scorza di un limone",
+        "150 g alchermes",
+        "90 g burro",
+        "q.b. colorante rosso in gel (facoltativo)",
+        "350 g farina 00",
+        "16 g lievito per dolci",
+        "Meringa: 2 albumi",
+        "75 g zucchero semolato",
+        "75 g zucchero a velo",
+        "Decorazione: q.b. confettini colorati"
+      ],
+      "name": "Ciaramicola perugina all'alchermes con meringa",
+      "notes": [
+        "Dolce pasquale perugino; l'autore presenta il colorante come aggiunta facoltativa non tradizionale. La fonte associa rosso e bianco allo stemma cittadino."
+      ],
+      "origin": "Italia, Umbria (Perugia)",
+      "originalTimes": {
+        "cook": "25–30 min + 50–60 min",
+        "prep": "40 min",
+        "rest": "intiepidire tra le cotture; raffreddare completamente"
+      },
+      "originalTitle": "Ciaramicola",
+      "originalYield": "12 fette; ciambella Ø24 cm",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "LuCake",
+      "rest": "intiepidire tra le cotture; raffreddare completamente",
+      "reviewedRecordSha256": "41ec0ed4a3b98953aeb7058e656bad9f6428f7e252bc0d7a6e5945a3eea31c6e",
+      "serves": "12 fette; ciambella Ø24 cm",
+      "source": "https://www.lucake.it/ciaramicola/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Montare uova, tuorli, zucchero e scorza fino a ottenere una massa chiara. Fondere il burro senza soffriggerlo; unirlo a filo a bassa velocità, poi l'alchermes e, se desiderato, il colorante.",
+        "Incorporare farina e lievito setacciati a bassa velocità. Preparare uno stampo a ciambella da 24 cm con staccante (o burro e farina) e disco anulare di carta forno sul fondo; distribuirvi l'impasto.",
+        "Cuocere a 175 °C statico preriscaldato sul ripiano basso per 25–30 minuti. Verificare con lo stecchino: può restare appena umido in previsione della seconda cottura. Sfornare, intiepidire e abbassare il forno a 100 °C.",
+        "Montare gli albumi con il semolato; quando sono compatti, incorporare lo zucchero a velo e proseguire finché la meringa è soffice ma ancora spalmabile.",
+        "Sformare la ciambella ancora tiepida, togliere la carta dal fondo e trasferirla su teglia rivestita. Coprire con meringa in strato non troppo spesso, cospargere i confettini.",
+        "Rimettere in forno statico a 100 °C, ripiano centrale, per 50–60 minuti secondo spessore. Lasciare raffreddare del tutto."
+      ],
+      "temperature": "175 °C poi 100 °C, statico"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "10 min crema + 40 min forno",
+      "description": "Versione d'autore ispirata alla ricetta locale, non attestata come ricetta originale segreta. L'acqua della doratura è un cucchiaino in lista e un cucchiaio nel procedimento: segnalata discrepanza. Mantenuta frazione di crema senza arrotondare le dosi. Nota prudenziale: trattare come preparazione farcita con crema, conservazione da verificare.",
+      "id": "SRC-b8299fc33b0663b5",
+      "ingredients": [
+        "Lievitino: 100 g farina manitoba",
+        "100 g latte",
+        "15 g lievito di birra fresco (o 5 g secco)",
+        "Impasto: 180 g farina manitoba",
+        "250 g farina 00",
+        "90 g zucchero",
+        "50 g latte",
+        "3 uova medie (circa 160 g totali)",
+        "scorza di un limone",
+        "7 g sale",
+        "80 g burro morbido",
+        "Farcitura: ⅔ della dose base di crema seguente (https://www.lucake.it/crema-pasticcera/): 500 g latte, 150 g zucchero, 100 g tuorlo, 25 g amido di mais, 20 g amido di riso, 30 g burro, scorza di 1 limone, 1 stecca vaniglia, pizzico di cannella facoltativa, pizzico di sale (per crema più densa la fonte indica 30 g mais e 25 g riso nella dose intera)",
+        "150 g confettura di mirtilli",
+        "125 g mirtilli freschi o frutti di bosco",
+        "Superficie: 1 albume",
+        "1 cucchiaino acqua (procedimento dice cucchiaio)",
+        "q.b. zucchero semolato"
+      ],
+      "name": "Treccia mochena di brioche con crema e mirtilli",
+      "notes": [
+        "Versione d'autore ispirata alla ricetta locale, non attestata come ricetta originale segreta. L'acqua della doratura è un cucchiaino in lista e un cucchiaio nel procedimento: segnalata discrepanza. Mantenuta frazione di crema senza arrotondare le dosi. Nota prudenziale: trattare come preparazione farcita con crema, conservazione da verificare."
+      ],
+      "origin": "Italia, Trentino (Valle dei Mocheni)",
+      "originalTimes": {
+        "cook": "10 min crema + 40 min forno",
+        "prep": "1 h 15 min",
+        "rest": "1 h lievitino; 2–2½ h impasto; 30–45 min treccia; crema almeno 3 h frigo"
+      },
+      "originalTitle": "Treccia mochena",
+      "originalYield": "12 porzioni",
+      "photo": null,
+      "prep": "1 h 15 min",
+      "publisher": "LuCake",
+      "rest": "1 h lievitino; 2–2½ h impasto; 30–45 min treccia; crema almeno 3 h frigo",
+      "reviewedRecordSha256": "2c83032b0a5efee67dffaab3f4b541706006f59e0b3586db16e53c8d73573bd6",
+      "serves": "12 porzioni",
+      "source": "https://www.lucake.it/treccia-mochena/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Preparare il lievitino sciogliendo il lievito nel latte a temperatura ambiente e unendo la manitoba. Coprire e lasciar raddoppiare circa un'ora.",
+        "Preparare i ⅔ della crema collegata: scaldare latte con aromi e sale; mescolare tuorli e zucchero, unire amidi setacciati, stemperare con latte filtrato bollente e cuocere mescolando a fuoco medio fino alle prime bolle (85 °C). Trasferire in pirofila e a circa 50 °C incorporare il burro. Coprire a contatto, raffreddare e refrigerare almeno 3 ore.",
+        "Impastare lievitino, farine, zucchero, latte, uova e scorza. Inserire il sale quando gli ingredienti iniziano a unirsi e lavorare almeno 5 minuti. Incorporare il burro in 2–3 volte; lavorare altri 8–10 minuti fino a incordatura.",
+        "Fare pieghe su piano unto, arrotondare, coprire in ciotola unta e far raddoppiare 2–2½ ore. Stendere a 40×30 cm su carta forno, dividere idealmente in 3 colonne e tagliare sui lati strisce oblique da circa 2 cm in egual numero.",
+        "Rendere liscia la crema fredda, distribuirla nel centro; aggiungere confettura e frutti. Incrociare alternando le strisce laterali per chiudere. Trasferire su teglia, coprire e far gonfiare 30–45 minuti.",
+        "Spennellare con albume e acqua, cospargere zucchero. Cuocere a 170 °C statico sul ripiano basso per 30 minuti, coprire con alluminio e proseguire 10 minuti; lasciare intiepidire o raffreddare."
+      ],
+      "temperature": "170 °C statico; crema 85 °C, burro a circa 50 °C"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "12–13 min",
+      "description": "Per servire a persone celiache impiegare ingredienti certificati e prevenire contaminazioni. Non attesta sicurezza di una preparazione concreta.",
+      "id": "SRC-290e3f8d095f1a61",
+      "ingredients": [
+        "250 g burro",
+        "180 g zucchero di canna fine",
+        "1 cucchiaio miele",
+        "1 uovo (circa 55 g netto)",
+        "2 tuorli",
+        "300 g farina di grano saraceno",
+        "130 g farina di riso",
+        "130 g fecola di patate",
+        "½ cucchiaino lievito per dolci (circa 3 g)",
+        "un pizzico di sale",
+        "200–250 g confettura di mirtilli",
+        "q.b. zucchero di canna per superficie"
+      ],
+      "name": "Occhi di bue di grano saraceno, riso e mirtilli",
+      "notes": [
+        "Per servire a persone celiache impiegare ingredienti certificati e prevenire contaminazioni. Non attesta sicurezza di una preparazione concreta."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "12–13 min",
+        "prep": "30 min",
+        "rest": "almeno 3 h oppure una notte in frigo"
+      },
+      "originalTitle": "Biscotti di grano saraceno senza glutine",
+      "originalYield": "30–35 biscotti",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h oppure una notte in frigo",
+      "reviewedRecordSha256": "67460708f3c6da5e20c21753e2080cbd5e0b9b33abffe8a49105e9e9fc20b3c5",
+      "serves": "30–35 biscotti",
+      "source": "https://www.lucake.it/biscotti-di-grano-saraceno-senza-glutine/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Tagliare il burro freddo a cubetti 4–5 minuti dopo averlo tolto dal frigo. Mescolarlo con zucchero, miele e sale senza scaldarlo.",
+        "Incorporare uovo e tuorli, quindi le farine, la fecola e il lievito setacciato. Appena la massa è omogenea, formare un panetto basso, avvolgere e refrigerare.",
+        "Dopo almeno 3 ore, lavorare brevemente la frolla (1–2 minuti) e stenderla su farina di riso a circa 4 mm.",
+        "Ricavare dischi; forare al centro metà di essi. Spennellare d'acqua i dischi forati e far aderire zucchero di canna.",
+        "Cuocere sul ripiano centrale a 175 °C statico per 12–13 minuti, adattando allo spessore. Raffreddare, farcire i dischi interi con confettura e sovrapporre quelli forati."
+      ],
+      "temperature": "175 °C statico"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "40 min",
+      "description": "Specialità cosentina; la fonte descrive l'evoluzione dalla copertura di zucchero al cioccolato. Doppia glassatura facoltativa. La variante con strutto è menzionata ma non inserita come seconda formula: richiede confronto separato.",
+      "id": "SRC-ba3c46c2ee2953f2",
+      "ingredients": [
+        "½ della dose base seguente (fonte https://www.lucake.it/pasta-frolla/): 250 g burro, 180 g zucchero semolato, 4 tuorli grandi (circa 75–80 g), 400 g farina 00, scorza di limone, un pizzico di sale",
+        "Ripieno: 150 g mandorle da macinare fini",
+        "50 g zucchero per mandorle",
+        "200 g mandorle da ridurre in granella",
+        "200 g fondente 50–55%",
+        "2 albumi (circa 70–75 g)",
+        "50 g zucchero per albumi",
+        "Glassa: 120 g fondente 50–55%",
+        "120 g panna fresca"
+      ],
+      "name": "Varchiglie alla monacale con mandorle e doppia glassa",
+      "notes": [
+        "Specialità cosentina; la fonte descrive l'evoluzione dalla copertura di zucchero al cioccolato. Doppia glassatura facoltativa. La variante con strutto è menzionata ma non inserita come seconda formula: richiede confronto separato."
+      ],
+      "origin": "Italia, Calabria (Cosenza)",
+      "originalTimes": {
+        "cook": "40 min",
+        "prep": "1 h",
+        "rest": "almeno 3 h frolla; raffreddamento dichiarato 3 h"
+      },
+      "originalTitle": "Varchiglie alla monacale",
+      "originalYield": "10 pezzi; stampi ovali 10×6 cm alti 2 cm",
+      "photo": null,
+      "prep": "1 h",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h frolla; raffreddamento dichiarato 3 h",
+      "reviewedRecordSha256": "2661b7edcbecb7c16459cb54a2e5618780dc2eefee74d1758d4f190c7d99dbe1",
+      "serves": "10 pezzi; stampi ovali 10×6 cm alti 2 cm",
+      "source": "https://www.lucake.it/varchiglie-alla-monacale/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Per la frazione di frolla indicata, amalgamare il burro a cubetti tolto dal frigo 5 minuti prima con zucchero, limone e sale, senza scaldarlo; incorporare i tuorli, poi la farina. Appiattire in un panetto, avvolgere e refrigerare almeno 3 ore (anche tutta la notte).",
+        "Stendere a 3–4 mm; ungere dieci stampini ovali da 10×6 cm, alti 2 cm. Rivestirli con rettangoli di frolla, riutilizzando gli scarti.",
+        "Macinare 150 g di mandorle con 50 g zucchero fino a farina; tritare più grossolanamente le altre mandorle. Unire il cioccolato fuso caldo alle due frazioni di mandorla e mescolare.",
+        "Montare gli albumi con i restanti 50 g di zucchero. Unirli in due aggiunte al composto, con spatola dal basso. Dividere negli stampini, modellando cupolette.",
+        "Cuocere a 170 °C statico sul ripiano centrale per 40 minuti; raffreddare e sformare.",
+        "Versare la panna bollente sul fondente tritato per la glassa, emulsionare e intiepidire. Immergere le cupolette, lasciare sgocciolare; quando la glassa ha iniziato a rapprendersi, ripetere a piacere l'immersione. Far indurire prima del servizio."
+      ],
+      "temperature": "170 °C statico"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "9 min (1½ dose: 15 min)",
+      "description": "Base a montata di albumi con olio; pesare uova separatamente. Una dose produce una sfoglia sottile, 1½ dose una base più spessa. Fonte indica conservazione non farcita in frigo 2–3 giorni, coperta.",
+      "id": "SRC-5abe404f281b7044",
+      "ingredients": [
+        "150 g albume (circa 4 grandi)",
+        "70–80 g tuorlo (circa 4 grandi)",
+        "100 g zucchero",
+        "30 g farina 00",
+        "20 g fecola",
+        "50 g olio di semi",
+        "q.b. scorza di limone o semi di vaniglia (facoltativi)"
+      ],
+      "name": "Pasta biscotto elastica con olio di semi",
+      "notes": [
+        "Base a montata di albumi con olio; pesare uova separatamente. Una dose produce una sfoglia sottile, 1½ dose una base più spessa. Fonte indica conservazione non farcita in frigo 2–3 giorni, coperta."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "9 min (1½ dose: 15 min)",
+        "prep": "20 min",
+        "rest": "5–10 min sotto pellicola e panno umido"
+      },
+      "originalTitle": "Pasta biscotto",
+      "originalYield": "1 teglia 45×37 cm",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "LuCake",
+      "rest": "5–10 min sotto pellicola e panno umido",
+      "reviewedRecordSha256": "3ccc3fc4d29d5e2ff6003e7961f63e4be2cdc1903ff77fad7f90173f024f2b41",
+      "serves": "1 teglia 45×37 cm",
+      "source": "https://www.lucake.it/pasta-biscotto-classica/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Montare gli albumi con zucchero e aromi facoltativi, senza renderli troppo rigidi.",
+        "Incorporare con spatola i tuorli, poi farina e fecola setacciate e infine l'olio, evitando di smontare il composto.",
+        "Fissare con poco grasso la carta forno sul fondo di una teglia da circa 45×37 cm e stendere l'impasto in uno strato regolare. Cuocere al centro del forno statico a 190 °C per circa 9 minuti; per una dose e mezza la fonte indica 15 minuti. La superficie deve restare morbida.",
+        "Sfornare su un canovaccio pulito, bagnato e ben strizzato. Staccare la carta di cottura e coprire subito con pellicola per 5–10 minuti. Trasferire su carta forno nuova, eliminando se necessario la pellicina residua.",
+        "Farcire e arrotolare subito se destinato a rotolo, per evitare screpolature da essiccamento."
+      ],
+      "temperature": "190 °C statico"
+    },
+    {
+      "author": "LuCake (Luca)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "55–60 min",
+      "description": "Versione d'autore ispirata al dolce natalizio di Campobasso, la ricetta originale è descritta come segreta. La fonte ammette Strega al medesimo dosaggio oppure latte per variante analcolica. La pasta di nocciole dev'essere pura, non crema spalmabile.",
+      "id": "SRC-804e0cdc88da2ddd",
+      "ingredients": [
+        "Impasto: 125 g burro",
+        "5 tuorli",
+        "60 g zucchero per tuorli",
+        "½ scorza grattugiata di limone",
+        "1 baccello vaniglia",
+        "un pizzico sale",
+        "60 g liquore milk",
+        "100 g farina 00",
+        "70 g fecola patate",
+        "16 g lievito per dolci",
+        "70 g farina mandorle",
+        "5 albumi",
+        "100 g zucchero per albumi",
+        "Bagna: 80 g liquore milk",
+        "Glassa: 150 g panna fresca",
+        "30 g pasta pura di nocciole",
+        "200 g cioccolato bianco"
+      ],
+      "name": "Milk pan molisano al liquore milk e glassa di nocciole",
+      "notes": [
+        "Versione d'autore ispirata al dolce natalizio di Campobasso, la ricetta originale è descritta come segreta. La fonte ammette Strega al medesimo dosaggio oppure latte per variante analcolica. La pasta di nocciole dev'essere pura, non crema spalmabile."
+      ],
+      "origin": "Italia, Molise (Campobasso)",
+      "originalTimes": {
+        "cook": "55–60 min",
+        "prep": "35 min",
+        "rest": "raffreddamento non quantificato; glassa 10 min"
+      },
+      "originalTitle": "Milk pan",
+      "originalYield": "10 fette; stampo zuccotto Ø20 cm alto 10–11 cm",
+      "photo": null,
+      "prep": "35 min",
+      "publisher": "LuCake",
+      "rest": "raffreddamento non quantificato; glassa 10 min",
+      "reviewedRecordSha256": "07169a56480eee4f405e1ff42d1a8f0035fccdc1f2578c3d1cf35ff546290d1a",
+      "serves": "10 fette; stampo zuccotto Ø20 cm alto 10–11 cm",
+      "source": "https://www.lucake.it/milk-pan/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Fondere il burro senza farlo soffriggere, lasciarlo intiepidire. Montare tuorli e 60 g zucchero per 5–10 minuti; unire limone, vaniglia, sale, 60 g liquore e burro.",
+        "Incorporare farina, fecola e lievito setacciati e farina di mandorle, inizialmente a bassa velocità. Montare separatamente gli albumi con 100 g zucchero; incorporarli delicatamente in 2–3 riprese.",
+        "Ungere abbondantemente uno stampo da zuccotto da 20 cm, alto 10–11 cm; versarvi l'impasto. Stabilizzarlo con un anello metallico sul ripiano basso del forno statico a 160 °C per 55–60 minuti; fare prova stecchino.",
+        "Raffreddare, sformare su gratella e spennellare l'esterno con gli 80 g di liquore milk; la fonte ammette diluizione con poca acqua o latte.",
+        "Sciogliere il cioccolato bianco. Portare a bollore panna e pasta di nocciole mescolando, unire al cioccolato e rendere uniforme. Raffreddare la glassa a 35–40 °C, finché ricopre senza scivolare completamente.",
+        "Colare sul dolce sopra una teglia, far scolare battendo leggermente la gratella, attendere 10 minuti e trasferire sul piatto con due spatole."
+      ],
+      "temperature": "160 °C statico; glassa 35–40 °C"
     }
   ]
 }
