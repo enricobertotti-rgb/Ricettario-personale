@@ -1,1 +1,4 @@
-{"schema":"sapore.r28.run-signal.v1","nonce":"r28-apply-20261202-00H-curatore-curate-27d7e842"}
+{
+  "schema": "sapore.r28.run-signal.v1",
+  "nonce": "r28-apply-20261202-00H-curatore-preflight-27d7e842"
+}
