@@ -41510,6 +41510,496 @@
         "Colare sul dolce sopra una teglia, far scolare battendo leggermente la gratella, attendere 10 minuti e trasferire sul piatto con due spatole."
       ],
       "temperature": "160 °C statico; glassa 35–40 °C"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "65 min",
+      "description": "Parrozzo abruzzese con olio e glassa alla panna",
+      "id": "SRC-7110d15b88bdad93",
+      "ingredients": [
+        "Impasto: 2 uova intere",
+        "4 tuorli",
+        "90 g zucchero",
+        "scorza di 1 limone bio e 1 arancia bio",
+        "1 pizzico di sale",
+        "2 cucchiai di liquore amaretto",
+        "3–4 gocce di aroma mandorla amara",
+        "170 g farina di mandorle",
+        "150 g semolino",
+        "120 g olio di semi",
+        "4 albumi",
+        "90 g zucchero per gli albumi",
+        "Glassa: 200 g cioccolato fondente 50–55%",
+        "180 g panna fresca",
+        "Staccante o burro e farina q.b. per lo stampo"
+      ],
+      "name": "Parrozzo abruzzese con olio e glassa alla panna",
+      "notes": [
+        "Adattamento LuCake del dolce pescarese attribuito nella fonte a Luigi D'Amico; la glassa contiene panna. Conservazione dichiarata: 3–4 giorni in frigorifero, riportare a temperatura ambiente per servire.",
+        "Se si macinano le mandorle, l'autore usa 30 g da ciascuna delle due dosi di zucchero, non aggiuntivi."
+      ],
+      "origin": "Italia, Abruzzo (Pescara)",
+      "originalTimes": {
+        "cook": "65 min",
+        "prep": "35 min",
+        "rest": "raffreddamento completo e assestamento glassa, durata non dichiarata"
+      },
+      "originalTitle": "Parrozzo",
+      "originalYield": "10 fette, stampo semisferico Ø 22 cm, altezza 10–11 cm",
+      "photo": null,
+      "prep": "35 min",
+      "publisher": "LuCake",
+      "rest": "raffreddamento completo e assestamento glassa, durata non dichiarata",
+      "reviewedRecordSha256": "9fa50e45cde4097d0f27b54dac814b744e54e2b3ba3891d89bbcc99882bce41b",
+      "serves": "10 fette, stampo semisferico Ø 22 cm, altezza 10–11 cm",
+      "source": "https://www.lucake.it/parrozzo/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Montare uova intere, tuorli, prima dose di zucchero, aromi e sale per 7–8 minuti; versare a filo l'olio con la frusta in funzione.",
+        "Incorporare con spatola mandorle e semolino.",
+        "Montare gli albumi con il secondo zucchero fino a consistenza lucida, non asciutta; unirli in 2–3 riprese.",
+        "Ungere lo stampo, versare lasciando circa 2 cm dal bordo. Cuocere nel ripiano basso a 160 °C statico per circa 65 minuti; verificare con stecchino.",
+        "Intiepidire, sformare capovolgendo su gratella e lasciare raffreddare del tutto.",
+        "Scaldare la panna a bollore, unirla al cioccolato tritato, emulsionare con frusta e rifinire con spatola senza incorporare aria.",
+        "Quando la glassa è circa a 32 °C, colarla al centro del dolce sulla gratella sopra una teglia; assestare con piccoli colpi e trasferire con due spatole."
+      ],
+      "temperature": "160 °C statico; glassa circa 32 °C"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "non applicabile alla base cruda",
+      "description": "Pasta frolla senza glutine con mix universale e tuorli",
+      "id": "SRC-0eac8b0211f11626",
+      "ingredients": [
+        "175 g burro",
+        "125 g zucchero",
+        "3 tuorli (circa 55 g)",
+        "350 g mix universale farine senza glutine",
+        "scorza di 1 limone facoltativa",
+        "1 pizzico sale"
+      ],
+      "name": "Pasta frolla senza glutine con mix universale e tuorli",
+      "notes": [
+        "Conservazione fonte: cruda in frigo 3–4 giorni avvolta, congelabile 1 mese; scongelare in frigo dalla vigilia. Per variante cacao la fonte non indica quantità sostituita.",
+        "Per persone celiache utilizzare ingredienti idonei certificati ed evitare contaminazioni; nessuna attestazione di sicurezza della preparazione concreta."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "non applicabile alla base cruda",
+        "prep": "15 min",
+        "rest": "almeno 3 h frigorifero o notte"
+      },
+      "originalTitle": "Pasta frolla senza glutine",
+      "originalYield": "14–16 fette; crostata Ø 26–28 cm o 50 biscotti",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h frigorifero o notte",
+      "reviewedRecordSha256": "9557e18680d896bb53287c0797d485f1e0e8b19564a4265834ca484a8bbd69fd",
+      "serves": "14–16 fette; crostata Ø 26–28 cm o 50 biscotti",
+      "source": "https://www.lucake.it/pasta-frolla-senza-glutine/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Togliere il burro dal frigo al massimo 5 minuti prima; amalgamare burro a cubetti, zucchero, sale e scorza senza scaldarlo.",
+        "Incorporare i tuorli, poi il mix setacciato; impastare fino a consistenza omogenea.",
+        "Formare un panetto, avvolgerlo e refrigerare almeno 3 ore o tutta la notte.",
+        "Prima di stenderlo, lavorarlo brevemente con le mani senza scaldarlo; infarinare il piano con lo stesso mix."
+      ],
+      "temperature": "non dichiarata"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Dessert al cucchiaio e freddi"
+      ],
+      "category": "Dessert al cucchiaio e freddi",
+      "cook": "10 min fornello + 60–65 min forno",
+      "description": "Bonet piemontese con amaretti e liquore amaretto – LuCake",
+      "id": "SRC-c3d1836c9132c2f7",
+      "ingredients": [
+        "Caramello: 120 g zucchero",
+        "40 g acqua",
+        "Budino: 200 g amaretti",
+        "110 g zucchero",
+        "40 g cacao amaro",
+        "4 uova medie (220 g)",
+        "500 g latte",
+        "20 g liquore amaretto",
+        "1 pizzico sale",
+        "Decorazione: 7–8 amaretti"
+      ],
+      "name": "Bonet piemontese con amaretti e liquore amaretto – LuCake",
+      "notes": [
+        "Conservazione dichiarata: frigorifero 2–3 giorni. Distinta dalla formula Cooker Girl SRC-c1e7ae99daba7211: quattro uova senza tuorlo extra, 110 g zucchero, 40 g cacao, caramello 120/40, 20 g liquore.",
+        "La fonte ammette rum in pari quantità oppure l'omissione del liquore."
+      ],
+      "origin": "Italia, Piemonte",
+      "originalTimes": {
+        "cook": "10 min fornello + 60–65 min forno",
+        "prep": "30 min",
+        "rest": "raffreddamento ambiente, almeno 3 h frigorifero"
+      },
+      "originalTitle": "Bonet",
+      "originalYield": "10–12 porzioni, stampo 25×10×7 cm",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "LuCake",
+      "rest": "raffreddamento ambiente, almeno 3 h frigorifero",
+      "reviewedRecordSha256": "0baa2998953aee02df631528ee0591251334debaf75482632985681cd25ec59d",
+      "serves": "10–12 porzioni, stampo 25×10×7 cm",
+      "source": "https://www.lucake.it/bonet/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Portare acqua e zucchero a caramello dorato, non scuro; distribuirlo sul fondo dello stampo.",
+        "Sbriciolare grossolanamente gli amaretti. Mescolare uova, zucchero e liquore senza montare; incorporare cacao setacciato e briciole.",
+        "Scaldare latte e sale fino a bollore, versare caldo sul composto mescolando.",
+        "Versare nello stampo sul caramello rassodato; porre in teglia a bagnomaria con acqua profonda almeno 3–4 cm.",
+        "Cuocere nel ripiano basso in forno preriscaldato a 150 °C statico per 60–65 minuti; estrarre con cautela, raffreddare e refrigerare almeno 3 ore.",
+        "Scaldare l'esterno dello stampo con cannello o acqua tiepida per alcuni minuti; staccare se necessario con coltello, capovolgere, distribuire il caramello residuo e decorare."
+      ],
+      "temperature": "150 °C statico"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "non applicabile",
+      "description": "Marzapane con albume pastorizzato",
+      "id": "SRC-b46cfda852701966",
+      "ingredients": [
+        "125 g zucchero a velo",
+        "125 g farina di mandorle",
+        "30 g albume pastorizzato",
+        "colorante in gel facoltativo q.b."
+      ],
+      "name": "Marzapane con albume pastorizzato",
+      "notes": [
+        "Resa dichiarata circa 250 g, somma nominale ingredienti 280 g: mantenuta senza correzione. La fonte indica quantità di albume variabile con la farina; eventuale correzione con mandorle o gocce di albume. Conservazione fonte: 2–3 giorni in frigo avvolto; congelabile, scongelare in frigo dalla vigilia.",
+        "non dichiarata; uso siciliano nella fonte",
+        "Utilizzare albume pastorizzato idoneo al consumo senza cottura; eventuali correzioni solo con albume pastorizzato. La fonte suggerisce zucchero a velo per spolverare il piano."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "non applicabile",
+        "prep": "10 min",
+        "rest": "almeno 3 h in frigorifero"
+      },
+      "originalTitle": "Marzapane",
+      "originalYield": "circa 250 g dichiarati",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h in frigorifero",
+      "reviewedRecordSha256": "ff5a74a32573acaba7d0db062c4f391bb1624590e2a86c4fc9edb967f1bb6197",
+      "serves": "circa 250 g dichiarati",
+      "source": "https://www.lucake.it/marzapane/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Setacciare lo zucchero e mescolarlo alla farina di mandorle, incorporando l'albume progressivamente.",
+        "Lavorare prima con cucchiaio poi a mano fino a ottenere un panetto omogeneo; se desiderato aggiungere poco colorante per volta e amalgamare senza striature.",
+        "Avvolgere e refrigerare almeno 3 ore oppure tutta la notte. Lavorare solo quanto necessario."
+      ],
+      "temperature": "non dichiarata"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min fornello",
+      "description": "Crema pasticcera al mascarpone e panna montata",
+      "id": "SRC-47d940d7717837b0",
+      "ingredients": [
+        "Base: 300 g latte",
+        "100 g tuorli (circa 5–6)",
+        "180 g zucchero",
+        "25 g amido di mais",
+        "1 baccello vaniglia",
+        "1 pizzico sale",
+        "Finitura: 500 g mascarpone",
+        "250 g panna fresca"
+      ],
+      "name": "Crema pasticcera al mascarpone e panna montata",
+      "notes": [
+        "Usi fonte: tiramisù, pandoro, panettone, farciture. Conservazione dichiarata: frigo e consumo entro 2 giorni. Panna fresca non zuccherata.",
+        "Se si usa panna già zuccherata, l'autore suggerisce di ridurre lo zucchero di 20–30 g. Raffreddare prontamente e mantenere refrigerata."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min fornello",
+        "prep": "30 min",
+        "rest": "almeno 2 h base + almeno 1 h crema/dolce"
+      },
+      "originalTitle": "Crema pasticcera al mascarpone",
+      "originalYield": "teglia tiramisù 30×20 cm",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "LuCake",
+      "rest": "almeno 2 h base + almeno 1 h crema/dolce",
+      "reviewedRecordSha256": "4af66279df33325cd3b757b60acc6e5ed4d5fbb33c419b98b9084782e0d16558",
+      "serves": "teglia tiramisù 30×20 cm",
+      "source": "https://www.lucake.it/crema-pasticcera-al-mascarpone/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Scaldare il latte con sale e baccello fino a bollore. Mescolare tuorli, zucchero e semi di vaniglia senza montarli; incorporare amido setacciato.",
+        "Filtrare il latte bollente sul composto, amalgamare e trasferire in pentola pulita a fondo spesso. Cuocere mescolando fino a bollore.",
+        "Trasferire la crema in ciotola molto fredda, mescolare per fermare la cottura, distribuire in pirofila, coprire a contatto; raffreddare e passare in frigo almeno 2 ore.",
+        "Montare insieme mascarpone e panna liquida fino a consistenza spumosa ancora morbida.",
+        "Rendere liscia la crema pasticcera fredda con spatola e incorporarla delicatamente alla montata. Usare per farcire e lasciare il dolce in frigo almeno un'ora, oppure refrigerare la crema da servizio per lo stesso tempo."
+      ],
+      "temperature": "bollore; gradi non dichiarati"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min fornello",
+      "description": "Crema pasticcera al limone con amido di mais e riso",
+      "id": "SRC-e32fdd1906c3bdf7",
+      "ingredients": [
+        "450 g latte",
+        "scorza di 3 limoni bio",
+        "160 g zucchero",
+        "100 g tuorli (circa 5–6)",
+        "25 g amido di mais",
+        "25 g amido di riso",
+        "50 g succo di limone filtrato",
+        "1 pizzico sale"
+      ],
+      "name": "Crema pasticcera al limone con amido di mais e riso",
+      "notes": [
+        "Conservazione fonte: 3 giorni in frigo, pellicola a contatto. Differente dalla crema con farina 00 del Cucchiaio SRC-7fe1be8341efab33, anche per presenza di succo e proporzioni. Per consistenza più morbida la fonte suggerisce 5 g in meno di amido di mais.",
+        "Per utilizzo in forno la fonte suggerisce 5 g in meno di amido di mais; in risposta a un lettore ammette sostituzione dell'amido di riso con amido di mais in pari peso. Raffreddare prontamente e mantenere refrigerata."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min fornello",
+        "prep": "15 min",
+        "rest": "almeno 3 h in frigo o notte"
+      },
+      "originalTitle": "Crema al limone",
+      "originalYield": "non dichiarata",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h in frigo o notte",
+      "reviewedRecordSha256": "3888c65e803811518b3970636c3cd57227a88a14cba8d138dd96ccc7fa889c78",
+      "serves": "non dichiarata",
+      "source": "https://www.lucake.it/crema-al-limone/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Prelevare solo la parte gialla della scorza, scaldarla nel latte con sale fino a sfiorare il bollore.",
+        "Amalgamare tuorli e zucchero con frusta, aggiungere i due amidi.",
+        "Filtrare il latte caldo eliminando le scorze, incorporarlo e aggiungere il succo filtrato.",
+        "Trasferire in una pentola pulita a fondo spesso, mescolare a fuoco medio fino all'inizio del bollore; la fonte indica 82 °C se si usa termometro.",
+        "Rovesciare in una ciotola raffreddata in congelatore almeno 15 minuti; distribuire in pirofila e coprire a contatto, raffreddare e refrigerare almeno 3 ore. Rimescolare delicatamente prima dell'uso."
+      ],
+      "temperature": "82 °C dichiarati"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "non applicabile alla base cruda",
+      "description": "Pasta frolla al pistacchio con uovo intero",
+      "id": "SRC-9c9a67f657e3f303",
+      "ingredients": [
+        "120 g burro",
+        "100 g zucchero",
+        "1 uovo medio intero (50 g netto)",
+        "100 g farina di pistacchio (o altra frutta secca)",
+        "200 g farina 00",
+        "1 pizzico sale"
+      ],
+      "name": "Pasta frolla al pistacchio con uovo intero",
+      "notes": [
+        "Fonte: se si macina la frutta secca in casa, usare 30–40 g di zucchero prelevato dai 100 g totali. Conservazione: cruda 3–4 giorni in frigo, 1 mese congelata, scongelamento in frigo dalla vigilia. Cottura dipendente dall'utilizzo."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "non applicabile alla base cruda",
+        "prep": "15 min",
+        "rest": "almeno 3 h frigorifero o notte"
+      },
+      "originalTitle": "Pasta frolla al pistacchio",
+      "originalYield": "12 fette o 40 biscotti; stampo 34×10 cm o Ø 24 cm",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h frigorifero o notte",
+      "reviewedRecordSha256": "0a3516de5d1f6e40a3e444ce4fd363112a0d2e076245e81f2b71e52d86b38947",
+      "serves": "12 fette o 40 biscotti; stampo 34×10 cm o Ø 24 cm",
+      "source": "https://www.lucake.it/pasta-frolla-al-pistacchio/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Togliere il burro dal frigo al massimo 5 minuti prima; mescolare brevemente burro, zucchero e sale con foglia o a mano.",
+        "Incorporare completamente l'uovo, poi farina 00 setacciata e farina di pistacchio; amalgamare fino a massa compatta.",
+        "Appiattire in panetto rettangolare, avvolgere, refrigerare almeno 3 ore o tutta la notte.",
+        "Spezzettare e lavorare pochi secondi prima di stendere: 4–5 mm per crostate, 3–4 mm per biscotti e tartellette."
+      ],
+      "temperature": "non dichiarata"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "30 min",
+      "description": "Pan di Spagna alle mandorle con uova e tuorli montati",
+      "id": "SRC-ff13ee66ea0d0180",
+      "ingredients": [
+        "210 g zucchero",
+        "4 uova medie (210 g senza guscio)",
+        "4 tuorli (75 g)",
+        "90 g farina 00",
+        "50 g fecola",
+        "120 g farina di mandorle",
+        "1 pizzico sale",
+        "staccante o burro e farina q.b. per stampo"
+      ],
+      "name": "Pan di Spagna alle mandorle con uova e tuorli montati",
+      "notes": [
+        "Base per torte a strati. Fonte suggerisce uova a temperatura ambiente; farina 00 sostituibile con mix senza glutine in pari peso, mandorle sostituibili con altra frutta secca in pari peso. Conservazione fonte: avvolto, 3 giorni frigo o 1 mese congelatore, scongelare in frigo dalla vigilia.",
+        "Per torte a strati la fonte suggerisce di livellare la superficie, capovolgere e bagnare i dischi."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "30 min",
+        "prep": "25 min",
+        "rest": "5 min prima di sformare, poi raffreddamento completo"
+      },
+      "originalTitle": "Pan di spagna alle mandorle",
+      "originalYield": "14 porzioni, stampo Ø 26 cm",
+      "photo": null,
+      "prep": "25 min",
+      "publisher": "LuCake",
+      "rest": "5 min prima di sformare, poi raffreddamento completo",
+      "reviewedRecordSha256": "c2b35dbab2cbb99dc2b6d9dcc9ce1894916ff9d6366c8d67527445a2c41bf25c",
+      "serves": "14 porzioni, stampo Ø 26 cm",
+      "source": "https://www.lucake.it/pan-di-spagna-alle-mandorle/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Montare uova, tuorli, zucchero e sale per 10 minuti fino a ottenere una massa voluminosa.",
+        "Setacciare farina e fecola, incorporarle in due volte con spatola senza sgonfiare; aggiungere allo stesso modo la farina di mandorle.",
+        "Ungere lo stampo, rivestire il fondo con carta forno e, se si usa burro, infarinare i bordi. Versare e livellare.",
+        "Cuocere nel ripiano più basso del forno statico preriscaldato a 180 °C per 30 minuti. Verificare con stecchino, dopo 5 minuti capovolgere su gratella e raffreddare completamente."
+      ],
+      "temperature": "180 °C statico"
+    },
+    {
+      "author": "Il Cucchiaio d'Argento (autore individuale non dichiarato)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "25–30 min",
+      "description": "Bocconotti con strutto e confettura di ciliegie",
+      "id": "SRC-3c56b1863c156c7d",
+      "ingredients": [
+        "500 g farina 00",
+        "3 uova medie",
+        "150 g strutto",
+        "175 g zucchero semolato",
+        "scorza di 1 limone non trattato",
+        "1 bustina lievito per dolci (peso non dichiarato)",
+        "600 g confettura di ciliegie",
+        "2 tuorli per spennellare",
+        "burro e farina q.b. per gli stampi",
+        "zucchero a velo facoltativo q.b."
+      ],
+      "name": "Bocconotti con strutto e confettura di ciliegie",
+      "notes": [
+        "Autore individuale non dichiarato; conservazione non dichiarata. Riposo: mantenuta la differenza tra riepilogo e istruzione nel testo."
+      ],
+      "origin": "Italia meridionale; Calabria citata nella fonte",
+      "originalTimes": {
+        "cook": "25–30 min",
+        "prep": "30 min",
+        "rest": "scheda 8–24 h; procedimento mezza giornata o 24 h in frigorifero"
+      },
+      "originalTitle": "Bocconotti",
+      "originalYield": "24 pezzi, stampi da 7 cm",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "Il Cucchiaio d'Argento",
+      "rest": "scheda 8–24 h; procedimento mezza giornata o 24 h in frigorifero",
+      "reviewedRecordSha256": "618623c13f974f36ef12cd9a1ed4b867a26ee4c144f84bbde835329e8f7a60c5",
+      "serves": "24 pezzi, stampi da 7 cm",
+      "source": "https://www.cucchiaio.it/ricetta/bocconotti/",
+      "sourceLabel": "Il Cucchiaio d'Argento",
+      "steps": [
+        "Impastare farina, lievito, scorza, uova, strutto e zucchero fino a ottenere una pasta liscia; avvolgerla e refrigerare per mezza giornata o fino a 24 ore.",
+        "Riportare la pasta a temperatura ambiente, stenderla a pochi millimetri e ritagliare dischi di due dimensioni.",
+        "Rivestire con i dischi maggiori gli stampi imburrati e infarinati; riempire di confettura non oltre metà altezza e chiudere con dischi minori sigillando i bordi.",
+        "Spennellare con tuorli battuti; cuocere in forno preriscaldato a 170 °C per 25–30 minuti.",
+        "Raffreddare prima di sformare; a piacere spolverare di zucchero a velo."
+      ],
+      "temperature": "170 °C preriscaldato; modalità non dichiarata"
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "categories": [
+        "Pane, focacce e panini"
+      ],
+      "category": "Pane, focacce e panini",
+      "cook": "25 min ciascuna",
+      "description": "Pitta calabrese a ciambella con lievitazione in frigorifero",
+      "id": "SRC-b3b88addd68ce2ba",
+      "ingredients": [
+        "500 g farina 0",
+        "300 g farina Manitoba",
+        "500 g acqua",
+        "6 g lievito fresco oppure 2 g secco",
+        "17 g sale",
+        "10 g zucchero",
+        "50 g olio extravergine d'oliva",
+        "olio e farina q.b. per lavorazione"
+      ],
+      "name": "Pitta calabrese a ciambella con lievitazione in frigorifero",
+      "notes": [
+        "Conservazione fonte: preferibile in giornata, fino a 2 giorni o congelamento 1 mese. Temperatura del frigorifero non dichiarata."
+      ],
+      "origin": "Italia, Calabria",
+      "originalTimes": {
+        "cook": "25 min ciascuna",
+        "prep": "40 min",
+        "rest": "18 h: 14 h frigo, 2 h ambiente, 2 h lievitazione finale"
+      },
+      "originalTitle": "Pitta calabrese",
+      "originalYield": "2 pitte",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "LuCake",
+      "rest": "18 h: 14 h frigo, 2 h ambiente, 2 h lievitazione finale",
+      "reviewedRecordSha256": "9a6cf623eb244b9a5f6e84926112b632e5fa1e27846c359ade695bf5e2ff627a",
+      "serves": "2 pitte",
+      "source": "https://www.lucake.it/pitta-calabrese/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Sciogliere il lievito fresco in acqua a temperatura ambiente (se secco, unirlo alla farina). Iniziare a impastare le farine con l'acqua.",
+        "Quando l'impasto comincia a formarsi aggiungere sale e zucchero, poi olio; lavorare fino a ottenere struttura elastica.",
+        "Trasferire in ciotola unta, eseguire pieghe, coprire con pellicola e refrigerare 14 ore (la fonte ammette 16–17). Lasciare 2 ore a temperatura ambiente.",
+        "Dividere in due, formare filoni con pieghe e chiusura in basso, chiudere ciascuno ad anello su teglia con carta forno, sigillando le estremità.",
+        "Spolverare di farina, coprire e lasciare lievitare 2 ore.",
+        "Cuocere una pitta alla volta a 220 °C statico, 15 minuti in basso e 10 minuti al centro; proteggere con alluminio se colora troppo. Raffreddare."
+      ],
+      "temperature": "220 °C statico"
     }
   ]
 }
