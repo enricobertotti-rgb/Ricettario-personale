@@ -1,4 +1,7 @@
 name: Sapore - private serial writer on public runner R28
+run-name: >-
+  R28-W${{ github.run_number }}-A${{ github.run_attempt }} ·
+  ${{ (github.event_name == 'workflow_dispatch' && inputs.mode) || (github.event_name == 'schedule' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process private inbox R28' && 'apply') || 'audit' }}
 
 # No private source data or artefacts are checked into this public repository.
 # Disabled until the owner explicitly enables the repository variable below.
