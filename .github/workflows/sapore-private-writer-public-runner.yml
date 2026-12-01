@@ -54,7 +54,7 @@ jobs:
         (inputs.qa_run_id != '' && inputs.public_commit != '')
       ) &&
       (
-        (github.event_name == 'push' && github.event.head_commit.message != 'ops(sapore): process private inbox R28') ||
+        github.event_name == 'push' ||
         (github.event_name == 'workflow_dispatch' && inputs.mode == 'audit') ||
         vars.SAPORE_R28_ENABLED == 'true'
       )
