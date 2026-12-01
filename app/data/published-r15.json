@@ -40308,6 +40308,151 @@
         "Cuocere in forno statico preriscaldato a 230 °C per circa 15 minuti fino a doratura. Se il forno è particolarmente potente regolare il tempo di cottura. Lasciare intiepidire qualche minuto prima di tagliare."
       ],
       "temperature": "Forno statico preriscaldato a 230 °C"
+    },
+    {
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "25 min",
+      "description": "Torta bassa e fondente all'interno, senza lievito.",
+      "id": "SRC-56ba120d87b9b00a",
+      "ingredients": [
+        "Cioccolato fondente 55% 200 g",
+        "Burro 100 g",
+        "Uova medie 4",
+        "Zucchero 150 g",
+        "Farina 00 50 g",
+        "Zucchero a velo q.b. per finitura",
+        "Burro e farina q.b. per stampo (nel metodo)"
+      ],
+      "name": "Torta tenerina ferrarese al cioccolato",
+      "notes": [
+        "La fonte indica 3 giorni sotto campana a temperatura ambiente. Stampo 26 cm per una torta più bassa, 24 cm per una più alta; forno ventilato sconsigliato. Alternativa al bagnomaria: microonde."
+      ],
+      "origin": "Italia, Emilia-Romagna, Ferrara",
+      "originalTimes": {
+        "cook": "25 min",
+        "prep": "20 min",
+        "rest": "raffreddamento completo prima di sformare"
+      },
+      "originalTitle": "Torta tenerina",
+      "originalYield": "8 persone; stampo a cerniera 24–26 cm",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "GialloZafferano",
+      "rest": "raffreddamento completo prima di sformare",
+      "reviewedRecordSha256": "691f89192b841d763802b5caa453bdf31946c4d3893ea8a749e23830e89700f3",
+      "serves": "8 persone; stampo a cerniera 24–26 cm",
+      "source": "https://ricette.giallozafferano.it/Torta-tenerina.html",
+      "sourceLabel": "GialloZafferano",
+      "steps": [
+        "Tritare e fondere il cioccolato a bagnomaria, senza contatto del recipiente con l'acqua. Quando sciolto ma non troppo caldo, aggiungere il burro a pezzi mescolando fino a fusione; la fonte segnala circa 50 °C per il cioccolato e circa 32 °C per il burro, da non surriscaldare per evitare separazione. Lasciare intiepidire.",
+        "Separare le uova. Montare gli albumi con metà dello zucchero fino a neve stabile; montare i tuorli con il resto fino a schiarirli. Incorporare ai tuorli a filo il composto tiepido.",
+        "Amalgamare un terzo degli albumi; incorporare delicatamente il resto e poi la farina setacciata, preservando l'aria.",
+        "Versare nello stampo imburrato e infarinato; cuocere a 180 °C statico per 25 minuti. Raffreddare, sformare e spolverare."
+      ],
+      "temperature": "Forno statico 180 °C"
+    },
+    {
+      "author": "Eleonora Tiso",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "circa 16–17 min",
+      "description": "Biscotti morbidi di mandorla, riposo prolungato e cottura a tre temperature.",
+      "id": "SRC-57b8dbfd090a428e",
+      "ingredients": [
+        "2 albumi a temperatura ambiente",
+        "200 g zucchero a velo",
+        "200 g farina di mandorle",
+        "scorza grattugiata di 1 arancia",
+        "qualche goccia aroma alimentare di mandorla amara",
+        "1 cucchiaino estratto di vaniglia",
+        "zucchero a velo q.b. per finitura",
+        "acqua q.b. per inumidire (dal procedimento)"
+      ],
+      "name": "Ricciarelli senesi alle mandorle e arancia",
+      "notes": [
+        "La fonte riporta circa 30 pezzi, 6 porzioni e pezzi da circa 18–20 g: indicazioni approssimative non perfettamente riconciliabili, conservate senza correzioni arbitrarie.",
+        "Non montare gli albumi a neve. Possibile sostituire la farina con mandorle pelate finemente tritate. La fonte indica diversi giorni in scatola di latta, sconsiglia il congelamento."
+      ],
+      "origin": "Italia — Siena, Toscana",
+      "originalTimes": {
+        "cook": "circa 16–17 min",
+        "prep": "30 min indicati dalla fonte",
+        "rest": "almeno 24 ore in frigorifero; raffreddamento completo"
+      },
+      "originalTitle": "Ricciarelli senesi",
+      "originalYield": "Circa 30 pezzi; 6 porzioni dichiarate; pezzatura circa 18–20 g.",
+      "photo": null,
+      "prep": "30 min indicati dalla fonte",
+      "publisher": "Ricetta.it",
+      "rest": "almeno 24 ore in frigorifero; raffreddamento completo",
+      "reviewedRecordSha256": "3279608e1c54c313af588bb6280594e3a5dcd0d4b9dcd38820696e7283096ac1",
+      "serves": "Circa 30 pezzi; 6 porzioni dichiarate; pezzatura circa 18–20 g.",
+      "source": "https://ricetta.it/ricciarelli",
+      "sourceLabel": "Ricetta.it",
+      "steps": [
+        "Sbattere gli albumi con scorza d'arancia, vaniglia e aroma di mandorla. Unire farina di mandorle e zucchero a velo, mescolando fino a ottenere un impasto morbido.",
+        "Avvolgere e conservare in frigorifero almeno 24 ore.",
+        "Formare un cilindro su un piano ricoperto di zucchero a velo; tagliare porzioni da circa 18–20 g, appiattirle e sagomare le estremità per ottenere ovali.",
+        "Collocare su carta forno distanziando 3–4 cm. Inumidire appena la superficie con acqua e ricoprire abbondantemente con zucchero a velo.",
+        "Cuocere statico circa 6 minuti a 155 °C, 5 minuti a 175 °C e altri 5–6 minuti a 160 °C. Raffreddare del tutto."
+      ],
+      "temperature": "Forno statico 155 °C, 175 °C, 160 °C"
+    },
+    {
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "25 min statico / 20 min ventilato",
+      "description": "Biscotti lievitati, arricchiti di burro dopo il primo riposo e ricoperti di zucchero di canna.",
+      "id": "SRC-6c3aeb555669cab8",
+      "ingredients": [
+        "250 g farina 00",
+        "120 ml acqua tiepida",
+        "120 g burro a temperatura ambiente",
+        "50 g zucchero",
+        "2 g lievito di birra secco (alternativa dichiarata: 4 g fresco)",
+        "5 g sale fino",
+        "100 g zucchero di canna per la superficie",
+        "Farina 00 q.b. per il piano e, se necessario, per l'impasto appiccicoso (dal metodo)"
+      ],
+      "name": "Torcetti al burro piemontesi e valdostani",
+      "notes": [
+        "La resa indicata (26 pezzi da circa 15 g) non coincide con la massa teorica dell'impasto: conservate entrambe le indicazioni della fonte, senza inventare una correzione.",
+        "Fonte: conservare in barattolo chiuso fino a una settimana, sconsigliato congelare. Se asciutti, suggerisce burro fuso prima della ricopertura; se ingestibili, raffreddare almeno mezz'ora; per pezzi più piccoli indica 12–15 min di cottura."
+      ],
+      "origin": "Piemonte e Valle d'Aosta",
+      "originalTimes": {
+        "cook": "25 min statico / 20 min ventilato",
+        "prep": "60 min",
+        "rest": "due lievitazioni di circa 1 h; almeno 30 min in frigorifero"
+      },
+      "originalTitle": "Torcetti al burro",
+      "originalYield": "26 pezzi secondo la fonte; pezzatura indicata circa 15 g da verificare",
+      "photo": null,
+      "prep": "60 min",
+      "publisher": "GialloZafferano",
+      "rest": "due lievitazioni di circa 1 h; almeno 30 min in frigorifero",
+      "reviewedRecordSha256": "2384e2d89adf5b0c14068d43cebdab1e5353915211b9e518000ec6e80ce5d4ce",
+      "serves": "26 pezzi secondo la fonte; pezzatura indicata circa 15 g da verificare",
+      "source": "https://ricette.giallozafferano.it/Torcetti-al-burro.html",
+      "sourceLabel": "GialloZafferano",
+      "steps": [
+        "Sciogliere il lievito nell'acqua tiepida. Mescolare farina, sale e zucchero, poi versare l'acqua e impastare fino a una massa liscia.",
+        "Coprire e lievitare al riparo dalle correnti per circa un'ora, fino al raddoppio.",
+        "Lavorare con il gancio a velocità media aggiungendo il burro morbido poco alla volta; attendere che sia assorbito.",
+        "Dopo l'assorbimento del burro lasciare lievitare di nuovo circa un'ora fino al raddoppio; se molto appiccicoso aggiungere poca farina oppure infarinare la ciotola. Refrigerare almeno 30 minuti per rassodare il burro.",
+        "Infarinare leggermente il piano, ricavare palline di circa 15 g, formare filoncini di circa 15 cm e mezzo centimetro di diametro; torcerli e fissare le estremità incrociate a goccia.",
+        "Rotolare nello zucchero di canna, distanziare su carta forno e cuocere a 180 °C statico per circa 25 minuti oppure 160 °C ventilato per circa 20 minuti. Raffreddare su griglia dopo la doratura."
+      ],
+      "temperature": "180 °C statico oppure 160 °C ventilato"
     }
   ]
 }
