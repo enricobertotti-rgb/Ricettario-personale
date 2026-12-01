@@ -40246,6 +40246,68 @@
         "Sfornare e far raffreddare prima del servizio."
       ],
       "temperature": "Fiamma medio-bassa; forno statico preriscaldato a 140 °C, ripiano centrale"
+    },
+    {
+      "author": "Ezio Rocchi",
+      "categories": [
+        "Pane e focacce"
+      ],
+      "category": "Pane, focacce e panini",
+      "cook": "15 min",
+      "description": "Focaccia genovese secondo Ezio Rocchi, con salamoia e olio extravergine di oliva.",
+      "id": "GZ-02345",
+      "ingredients": [
+        "Impasto: 400 g farina 00 (W 280)",
+        "Impasto: 250 g farina Manitoba (W 400)",
+        "Impasto: 335 g acqua a temperatura ambiente",
+        "Impasto: 13 g sale fino",
+        "Impasto: 10 g malto",
+        "Impasto: 18 g lievito di birra fresco",
+        "Impasto: 30 g olio extravergine di oliva",
+        "Teglie: 30 g olio extravergine di oliva (15 g ciascuna)",
+        "Superficie: 60 g olio extravergine di oliva (30 g ciascuna)",
+        "Salamoia: 200 g acqua",
+        "Salamoia: 10 g sale fino",
+        "Farina per spolverare q.b. (indicata nel procedimento)"
+      ],
+      "name": "Focaccia (fügassa) alla genovese",
+      "notes": [
+        "La fonte indica 210 g di salamoia preparata, ma circa 90 g per teglia: mantenere entrambe le indicazioni senza attribuire una destinazione ai 30 g residui.",
+        "La massa nominale degli ingredienti dell'impasto è 1056 g; la fonte descrive due porzioni di circa 500 g, non pesi esatti.",
+        "Consigli dell'autore: sostituire eventualmente il malto con pari quantità di zucchero di canna; farina consigliata W 280–300. Per anticipare la preparazione, riporre l'impasto in frigorifero per 2–3 ore e riportare a temperatura ambiente fino al raddoppio prima di formare le fossette; l'autore propone anche precottura di 10 minuti a temperatura leggermente superiore, senza indicarne il valore.",
+        "Conservazione indicata dalla fonte: in sacchetto di carta fino a un giorno, oppure congelare la focaccia già cotta, non l'impasto crudo."
+      ],
+      "origin": "Italia, Liguria, Genova",
+      "originalTimes": {
+        "cook": "15 min",
+        "prep": "30 min",
+        "rest": "Circa 3 ore complessive; riposi e lievitazioni: 30 min, 20–30 min, 1 ora, 40–45 min"
+      },
+      "originalTitle": "Focaccia (fügassa) alla genovese (Genoa-style focaccia)",
+      "originalYield": "8 porzioni; 2 teglie da 30 × 40 cm",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "d29b8b084752e190c9c4239baa6251f31902d986780a643f7e9e6d96df691751",
+        "previousAppSha256": "d29b8b084752e190c9c4239baa6251f31902d986780a643f7e9e6d96df691751",
+        "reviewedDigest": "72ca5989753dd697584235af6719840be0d4e1611bae009c4ddf3f15341f45ad"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Circa 3 ore complessive; riposi e lievitazioni: 30 min, 20–30 min, 1 ora, 40–45 min",
+      "reviewedRecordSha256": "72ca5989753dd697584235af6719840be0d4e1611bae009c4ddf3f15341f45ad",
+      "serves": "8 porzioni; 2 teglie da 30 × 40 cm",
+      "source": "https://www.giallozafferano.com/recipes/focaccia-fugassa-alla-genovese-genoa-style-focaccia.html",
+      "sourceLabel": "GialloZafferano",
+      "steps": [
+        "Riunire le farine e incorporare quasi tutta l'acqua. Aggiungere malto e sale, quindi l'acqua restante. Unire il lievito sbriciolato e continuare a lavorare energicamente. Quando l'impasto diventa elastico, incorporare i 30 g di olio destinati all'impasto. Lavorare fino a ottenere una massa liscia e omogenea; la fonte indica 13–15 minuti di lavorazione manuale.",
+        "Se necessario lasciare riposare qualche minuto. Dividere in due porzioni di circa 500 g, appiattire ciascuna, piegare in tre e sistemare con la chiusura verso il basso. Spolverare leggermente, coprire e far riposare circa 30 minuti.",
+        "Ungere due teglie di 30 × 40 cm con 15 g di olio ciascuna. Allargare ciascun panetto con tre dita e poi con il matterello; trasferire sul dorso delle mani nella teglia fino a coprire inizialmente circa il 70–80% della superficie. Coprire e riposare 20–30 minuti.",
+        "Spolverare leggermente di farina e allargare con i polpastrelli fino agli angoli, creando un bordo e facendo aderire l'impasto alla teglia per evitare che la salamoia passi sotto. Uniformare con il palmo, coprire e lasciare lievitare un'ora.",
+        "Preparare la salamoia sciogliendo i 10 g di sale nei 200 g di acqua. Spolverare l'impasto lievitato; con tre dita inclinate formare le fossette a circa un centimetro l'una dall'altra, ruotando la teglia per completare la superficie.",
+        "Versare su ogni focaccia 30 g di olio e circa 90 g di salamoia, distribuendoli delicatamente nelle fossette. Lasciare lievitare scoperto per 40–45 minuti.",
+        "Cuocere in forno statico preriscaldato a 230 °C per circa 15 minuti fino a doratura. Se il forno è particolarmente potente regolare il tempo di cottura. Lasciare intiepidire qualche minuto prima di tagliare."
+      ],
+      "temperature": "Forno statico preriscaldato a 230 °C"
     }
   ]
 }
