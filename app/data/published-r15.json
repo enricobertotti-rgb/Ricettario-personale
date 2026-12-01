@@ -40877,6 +40877,59 @@
         "Fondere separatamente cioccolato bianco e fondente a bagnomaria o microonde; intingere parzialmente alcuni biscotti e applicare granella sul cioccolato ancora morbido, oppure decorare con cornetto di carta. Spolverare altri con zucchero a velo o accoppiarli con confettura o crema. Servire dopo farcitura e decorazione."
       ],
       "temperature": "175 °C statico preriscaldato, ripiano centrale"
+    },
+    {
+      "author": "Ilaria Cappellacci (a cura di)",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "45–50 min",
+      "description": "Formula con lievitazione biologica in due fasi, senza polentina precotta, diversa dalle due versioni con lievito per dolci.",
+      "id": "SRC-57750ff8890d1da9",
+      "ingredients": [
+        "200 g farina 00",
+        "200 g farina di mais fioretto",
+        "7 g lievito di birra secco",
+        "200 ml latte (50 ml per il lievito, resto nell'impasto)",
+        "50 ml grappa",
+        "150 g zucchero",
+        "80 g uvetta",
+        "8 fichi secchi",
+        "1 cucchiaio semi di finocchio",
+        "30 g pinoli",
+        "1 pizzico sale (nel procedimento)",
+        "acqua calda per ammollo uvetta, q.b."
+      ],
+      "name": "Pinza veneta lievitata con lievito di birra",
+      "notes": [
+        "Formula con lievitazione biologica in due fasi, senza polentina precotta, diversa dalle due versioni con lievito per dolci. Il tempo totale in testata non esplicita i riposi: seguire i passaggi. Tradizione epifanica veneta e falò del 5 gennaio secondo fonte.",
+        "La fonte propone anche canditi o altri frutti secchi e spezie in base alle abitudini locali; conservazione indicata 4–5 giorni. Modalità del forno non specificata."
+      ],
+      "origin": "Italia, Veneto",
+      "originalTimes": {
+        "cook": "45–50 min",
+        "prep": "30 min dichiarati",
+        "rest": "circa 60 min fino al raddoppio + 30 min in teglia + 10 min dopo cottura + raffreddamento"
+      },
+      "originalTitle": "Pinza veneta",
+      "originalYield": "8–10 persone; teglia 30 × 25 cm",
+      "photo": null,
+      "prep": "30 min dichiarati",
+      "publisher": "Cookist",
+      "rest": "circa 60 min fino al raddoppio + 30 min in teglia + 10 min dopo cottura + raffreddamento",
+      "reviewedRecordSha256": "cdaa408b06bf40c5831856b69d3b5e23f06e8d0d0a416cc64e06d5651eefef47",
+      "serves": "8–10 persone; teglia 30 × 25 cm",
+      "source": "https://www.cookist.it/pinza-veneta/",
+      "sourceLabel": "Cookist",
+      "steps": [
+        "Intiepidire il latte; prelevarne 50 ml e sciogliervi il lievito. Unire in una ciotola le farine, il sale e lo zucchero; aggiungere la grappa e il latte con il lievito.",
+        "Incorporare il latte rimanente usando la frusta, fino a consistenza di pastella densa. Coprire e far lievitare al caldo circa un'ora, fino al raddoppio (anche in forno spento con luce accesa).",
+        "Durante la prima lievitazione ammollare l'uvetta in acqua calda e tagliare i fichi. All'impasto lievitato aggiungere fichi, uvetta ben strizzata, pinoli e semi di finocchio, distribuendoli uniformemente.",
+        "Stendere e livellare il composto in una teglia 30 × 25 cm con carta forno, coprire e far riposare circa 30 minuti lontano da correnti d'aria.",
+        "Cuocere in forno preriscaldato a 180 °C per 45–50 minuti, verificando con uno stecchino. Lasciare 10 minuti nello stampo e poi raffreddare completamente su gratella. La fonte suggerisce di servire il giorno dopo, tagliata a quadrotti."
+      ],
+      "temperature": "180 °C preriscaldato; modalità non dichiarata"
     }
   ]
 }
