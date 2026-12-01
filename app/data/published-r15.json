@@ -42236,6 +42236,256 @@
         "Ripetere una piega a tre, riposo 45 minuti, quindi una piega a quattro. Avvolgere e refrigerare almeno un'ora prima dell'impiego."
       ],
       "temperature": "Acqua fredda; riposi in frigorifero; cottura secondo applicazione, non dichiarata nella formula"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min",
+      "description": "Chantilly italiana secondo LuCake; differente dalla Chantilly francese.",
+      "id": "SRC-653823e0856b9b46",
+      "ingredients": [
+        "BASE PASTICCERA: 500 g latte",
+        "BASE PASTICCERA: 150 g zucchero",
+        "BASE PASTICCERA: 100 g tuorli (circa 5–6)",
+        "BASE PASTICCERA: 25 g amido di mais (30 g per una consistenza più densa)",
+        "BASE PASTICCERA: 20 g amido di riso (25 g per una consistenza più densa)",
+        "BASE PASTICCERA: 30 g burro (omissibile secondo i consigli)",
+        "BASE PASTICCERA: scorza di 1 limone",
+        "BASE PASTICCERA: 1 baccello di vaniglia",
+        "BASE PASTICCERA: 1 pizzico di cannella in polvere (facoltativa)",
+        "BASE PASTICCERA: 1 pizzico di sale",
+        "FINITURA: 250 g panna fresca"
+      ],
+      "name": "Crema diplomatica italiana con panna montata e senza gelatina — LuCake",
+      "notes": [
+        "La pagina rimanda esplicitamente alla pasticcera LuCake, le cui dosi sono riportate per rendere completa la preparazione. Panna regolabile ±50–100 g. Per maggior sostegno, alternativa documentata: 5–7 g gelatina idratata in acqua fredda nella pasticcera calda, incorporare panna prima della gelificazione; oppure aggiungere 5 g di ciascun amido alla base. Opzioni da tenere distinte dalla formula principale. Conservare i dolci farciti in frigo per 2 giorni, pellicola a contatto.",
+        "La dose della pasticcera è quella della pagina collegata dall'autore. Per gelatina ridurre il riposo prima di unire la panna; non attendere che la base gelifichi."
+      ],
+      "origin": "Italia",
+      "originalTimes": {
+        "cook": "10 min",
+        "cool": "3 h",
+        "prep": "20 min"
+      },
+      "originalTitle": "Crema diplomatica",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "LuCake",
+      "rest": "3 h",
+      "reviewedRecordSha256": "39d9e5de48b1d87fc347183fa86c2e1d257ab1350c35d98438b3b5e2b4553d76",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/crema-diplomatica/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Aprire il baccello di vaniglia, prelevarne i semi e scaldare fino al bollore il latte con semi, baccello, scorza di limone, sale e cannella facoltativa.",
+        "Sbattere tuorli e zucchero fino a ottenere una lieve schiuma; amalgamare gli amidi dopo averli setacciati.",
+        "Filtrare il latte bollente sul composto di tuorli, mescolare e trasferire in una casseruola pulita dal fondo spesso.",
+        "Cuocere a calore medio, rimestando anche sul fondo, fino alle prime bolle (85 °C); trasferire in una pirofila.",
+        "A circa 50 °C incorporare il burro a cubetti, se previsto. Coprire la superficie con pellicola a contatto, raffreddare e refrigerare per almeno 3 ore.",
+        "Dopo il riposo lavorare delicatamente la pasticcera con una spatola finché è liscia.",
+        "Montare la panna fino a consistenza compatta; incorporarla alla pasticcera con movimenti delicati dal fondo verso la superficie.",
+        "Usare subito per farcire o comporre dolci."
+      ],
+      "temperature": "Base pasticcera: 85 °C, burro circa 50 °C"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min sul fornello",
+      "description": "Crema per tiramisù e accompagnamento di grandi lievitati, con sciroppo cotto.",
+      "id": "SRC-0703262b15ec3aa0",
+      "ingredients": [
+        "95–105 g tuorli già pastorizzati idonei al consumo senza ulteriore cottura e alla montata (equivalenti a circa 5 grandi o 6 medi)",
+        "180 g zucchero",
+        "40 g acqua",
+        "400 g mascarpone",
+        "400 g panna fresca"
+      ],
+      "name": "Crema al mascarpone con panna e pâte à bombe — LuCake",
+      "notes": [
+        "La fonte stessa avverte che lo sciroppo caldo non garantisce la pastorizzazione domestica: usare tuorli già pastorizzati, soprattutto per persone vulnerabili. Non confondere temperatura dello sciroppo e temperatura effettiva dei tuorli. Conservare in frigo coperta per 2 giorni. Attenzione allo sciroppo bollente.",
+        "Nota di sicurezza: usare tuorli commercialmente pastorizzati secondo etichetta. La temperatura di 121 °C riguarda lo sciroppo e non dimostra la pastorizzazione del composto di uova; non attribuire al metodo garanzia di sterilizzazione. Fonte: panna ben fredda, mascarpone compatto; lasciare al freddo prima del consumo."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min sul fornello",
+        "cool": "1 h",
+        "prep": "15 min"
+      },
+      "originalTitle": "Crema al mascarpone pastorizzata",
+      "originalYield": "Una ciotola media o teglia tiramisù 20×30 cm con due strati di crema e biscotti",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "1 h",
+      "reviewedRecordSha256": "4069e7f63a9d6e310bc3c0bcb3a66fd914773671b419c9e5d3895b816be6ec8d",
+      "serves": "Una ciotola media o teglia tiramisù 20×30 cm con due strati di crema e biscotti",
+      "source": "https://www.lucake.it/crema-al-mascarpone-pastorizzata/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Montare la panna fredda a consistenza sostenuta e conservarla in frigorifero.",
+        "Montare i tuorli per 5 min. Nel frattempo portare acqua e zucchero a 121 °C; l'autore suggerisce di allontanare dal calore a 118 °C tenendo conto dell'inerzia termica.",
+        "Versare lo sciroppo sui tuorli montati, miscelare subito a mano, poi con le fruste: inizialmente piano e quindi ad alta velocità per circa 5 min, fino a composto tiepido o a temperatura ambiente e più denso.",
+        "Incorporare brevemente il mascarpone senza lavorarlo in eccesso. Unire delicatamente la panna senza smontare il composto.",
+        "Utilizzare per il tiramisù o come accompagnamento; refrigerare per circa un'ora prima del consumo."
+      ],
+      "temperature": "Sciroppo 121 °C; ritiro a 118 °C suggerito per inerzia"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min sul fornello",
+      "description": "Crema vellutata senza farina; aromi di limone, vaniglia e cannella.",
+      "id": "SRC-63cd736cc24ccc14",
+      "ingredients": [
+        "500 g latte",
+        "150 g zucchero",
+        "100 g tuorli (circa 5–6)",
+        "25 g amido di mais (30 g per una consistenza più densa)",
+        "20 g amido di riso (25 g per una consistenza più densa)",
+        "30 g burro (omissibile secondo i consigli)",
+        "scorza di 1 limone",
+        "1 baccello di vaniglia",
+        "1 pizzico di cannella in polvere (facoltativa)",
+        "1 pizzico di sale"
+      ],
+      "name": "Crema pasticcera con amidi di mais e riso, vaniglia e cannella — LuCake",
+      "notes": [
+        "Per ridurre la dolcezza l'autore consente fino a 20 g di zucchero in meno. Conservazione dichiarata: 2–3 giorni in frigo; un mese congelata, scongelare in frigo per mezza giornata. Preferire scorza senza parte bianca; se compaiono grumi filtrare con setaccio fine. Le dosi di cioccolato delle varianti suggerite non sono definite nella pagina e non costituiscono nuove formule.",
+        "Fonte: miscela dei due amidi preferita per consistenza; è possibile usare un solo tipo di amido. Mantenere le dosi della formula esplicita, senza dedurre nuovi quantitativi. Evitare cottura eccessiva."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min sul fornello",
+        "cool": "3 h",
+        "prep": "15 min"
+      },
+      "originalTitle": "Crema pasticcera",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "3 h",
+      "reviewedRecordSha256": "d1b9c099ec5282a4424aca55f8f534ebfbb07876d4d973b1133709ad2bf258a1",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/crema-pasticcera/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Aprire il baccello di vaniglia, prelevarne i semi e scaldare fino al bollore il latte con semi, baccello, scorza di limone, sale e cannella facoltativa.",
+        "Sbattere tuorli e zucchero fino a ottenere una lieve schiuma; amalgamare gli amidi dopo averli setacciati.",
+        "Filtrare il latte bollente sul composto di tuorli, mescolare e trasferire in una casseruola pulita dal fondo spesso.",
+        "Cuocere a calore medio, rimestando anche sul fondo, fino alle prime bolle (85 °C); trasferire in una pirofila.",
+        "A circa 50 °C incorporare il burro a cubetti, se previsto. Coprire la superficie con pellicola a contatto, raffreddare e refrigerare per almeno 3 ore.",
+        "Prima di utilizzare, lavorare brevemente con una frusta per recuperare una consistenza cremosa."
+      ],
+      "temperature": "85 °C cottura; circa 50 °C per il burro"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "Secondo impiego, vedere procedimento",
+      "description": "Frolla senza lievito per crostate e biscotti.",
+      "id": "SRC-c8ec461b4200b09b",
+      "ingredients": [
+        "250 g burro",
+        "180 g zucchero semolato",
+        "4 tuorli grandi (circa 75–80 g)",
+        "360 g farina 00",
+        "40 g cacao amaro",
+        "1 pizzico di sale"
+      ],
+      "name": "Pasta frolla al cacao con burro freddo e zucchero semolato — LuCake",
+      "notes": [
+        "Per stampo Ø 22–24 cm l'autore suggerisce ¾ dose; cacao regolabile di circa 5 g. Lavorare brevemente senza scaldare. Conservare cruda in frigo 3–4 giorni o in freezer fino a 2 mesi; scongelare dal giorno prima in frigo.",
+        "Fonte: farina debole, burro freddo circa 10 °C; per tutte le crostate indicate usare il ripiano inferiore, per i biscotti quello centrale. Zucchero a velo come variante di consistenza, non formula principale."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "Secondo impiego, vedere procedimento",
+        "prep": "15 min",
+        "rest": "almeno 3 h, o una notte"
+      },
+      "originalTitle": "Pasta frolla al cacao",
+      "originalYield": "Crostata Ø 26–28 cm, 14 fette e 15–20 biscottini secondo spessore",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h, o una notte",
+      "reviewedRecordSha256": "706def609f052d818676e57425a020cab6948af3783bef6bf5eba2bda1db855e",
+      "serves": "Crostata Ø 26–28 cm, 14 fette e 15–20 biscottini secondo spessore",
+      "source": "https://www.lucake.it/pasta-frolla-al-cacao/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Amalgamare burro freddo a cubetti, zucchero e sale con foglia della planetaria o a mano.",
+        "Incorporare i tuorli, poi farina e cacao setacciati; fermarsi appena la massa è uniforme.",
+        "Compattare in un panetto rettangolare sottile, avvolgere e refrigerare per almeno 3 ore, preferibilmente una notte.",
+        "Prima dell'utilizzo spezzettare e lavorare a mano per circa un minuto; stendere su piano infarinato.",
+        "Per la cottura scegliere l'impiego: forno statico preriscaldato 175 °C, crostata in bianco circa 25 min, con confettura 30–35 min, ripieno umido 40–45 min (ripiano basso); biscotti circa 12 min sul ripiano centrale, secondo spessore."
+      ],
+      "temperature": "Burro circa 10 °C; forno statico generalmente 155–175 °C, massimo indicato 180 °C"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min",
+      "description": "Crema da farcitura con cioccolato bianco.",
+      "id": "SRC-7da56f17bfb7f978",
+      "ingredients": [
+        "500 g latte",
+        "90 g zucchero",
+        "100 g tuorli (circa 5–6)",
+        "25 g amido di mais (30 g per maggiore densità)",
+        "20 g amido di riso (25 g per maggiore densità)",
+        "30 g burro (facoltativo secondo i consigli)",
+        "180 g cioccolato bianco",
+        "1 pizzico di sale"
+      ],
+      "name": "Crema pasticcera al cioccolato bianco con amidi misti — LuCake",
+      "notes": [
+        "Frigo 2–3 giorni, congelatore un mese; scongelare in frigo mezza giornata prima dell'uso. La fonte distingue gli effetti dei due amidi e consiglia di non superare circa 85 °C.",
+        "Fonte: il burro si può omettere; se la crema presenta grumi passarla al setaccio fine. Latte intero usato dall'autore, anche parzialmente scremato ammesso nella sua risposta. Sostituendo l'amido di riso con mais, l'autore indica 45 g totali per la formula base."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min",
+        "cool": "3 h",
+        "prep": "15 min"
+      },
+      "originalTitle": "Crema al cioccolato bianco",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "3 h",
+      "reviewedRecordSha256": "2d802bd58782950eab0482b2d7dbc58a367c23ac840ddad6aa10e0aea10cd888",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/crema-al-cioccolato-bianco/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Tritare il cioccolato. Scaldare il latte con il sale.",
+        "Montare leggermente con frusta tuorli e zucchero, quindi unire gli amidi setacciati.",
+        "Versare il latte quasi bollente filtrandolo sui tuorli e amalgamare.",
+        "Cuocere nuovamente in casseruola pulita dal fondo spesso, a fuoco medio, mescolando continuamente; arrestare alle prime bolle, tra 82 e 85 °C.",
+        "Fuori dal fuoco incorporare burro e cioccolato tritato fino a scioglimento.",
+        "Trasferire in pirofila, proteggere con pellicola a contatto, raffreddare e refrigerare almeno 3 ore. Prima dell'uso rendere liscia con una frusta."
+      ],
+      "temperature": "82–85 °C"
     }
   ]
 }
