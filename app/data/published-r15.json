@@ -40035,6 +40035,68 @@
         "Cuocere in statico a 170–175 °C per circa 10–12 minuti. La fonte sposta la teglia più in alto negli ultimi 5–6 minuti per dorare; raffreddare dopo cottura."
       ],
       "temperature": "170–175 °C, forno statico"
+    },
+    {
+      "author": null,
+      "baseRecordSha256": "0514feb06d59c9a08ae229cb36f2b3776f339e52348fb4570c978fc572640e6a",
+      "categories": [
+        "Zuppe, minestre e vellutate"
+      ],
+      "category": "Zuppe, minestre e vellutate",
+      "cook": "1 min (testata della fonte; nel metodo le mandorle tostano per qualche minuto)",
+      "description": "Gazpacho freddo all'anguria e ortaggi, con crema di caprino e mandorle tostate.",
+      "id": "GZ-00997",
+      "ingredients": [
+        "Anguria 1,2 kg (450 g di polpa nella preparazione)",
+        "Pomodori a grappolo 300 g",
+        "Peperone rosso 100 g",
+        "Cipolla bianca 120 g",
+        "Aceto di vino rosso 15 g",
+        "Olio extravergine di oliva 25 g",
+        "Farina di mandorle 60 g",
+        "Sale fino q.b.",
+        "Pepe nero q.b.",
+        "PER GUARNIRE: caprino fresco 150 g",
+        "Panna fresca liquida 25 g",
+        "Mandorle a lamelle 25 g",
+        "Fiori eduli q.b.",
+        "Menta q.b."
+      ],
+      "name": "Gazpacho all'anguria",
+      "notes": "La fonte consiglia di consumarlo subito una volta pronto e sconsiglia la conservazione. Suggerisce come alternativa la farina di nocciole, che cambia il colore, oppure qualche goccia di Tabasco; da accompagnare con tarallini o pane casereccio. L'indicazione di 1 minuto di cottura nella testata convive con la tostatura per qualche minuto nel procedimento.",
+      "origin": "Non dichiarata per questa variante; la fonte presenta una reinterpretazione del gazpacho iberico.",
+      "originalCategory": "Zuppe, minestre e vellutate",
+      "originalTimes": {
+        "cook": "1 min (testata della fonte; nel metodo le mandorle tostano per qualche minuto)",
+        "prep": "30 min",
+        "rest": "Circa 1 ora in frigorifero"
+      },
+      "originalTitle": "Watermelon Gazpacho",
+      "originalYield": "4 persone",
+      "pdfPage": 371,
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "a1f3061d83993bb7e1c85c770cb14e37334971d03361e0eb57f618b82e69c293",
+        "previousAppSha256": "a1f3061d83993bb7e1c85c770cb14e37334971d03361e0eb57f618b82e69c293",
+        "reviewedDigest": "1c8b88ff4bc419104cebd02eb6e33a99cd986b84cd734af6815746dd5902fce6"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Circa 1 ora in frigorifero",
+      "reviewedRecordSha256": "1c8b88ff4bc419104cebd02eb6e33a99cd986b84cd734af6815746dd5902fce6",
+      "serves": "4 persone",
+      "source": "https://www.giallozafferano.com/recipes/watermelon-gazpacho.html",
+      "sourceOriginalId": "GZ-00997",
+      "sourceReviewRevision": "NIGHT30-20261201-02H-GZ-00997-01",
+      "steps": [
+        "Eliminare la scorza dell'anguria e tagliare 450 g di polpa. Lavare e asciugare i pomodori, privarli del picciolo e tagliarli; pulire e tagliare grossolanamente il peperone, sbucciare e tagliare la cipolla.",
+        "Frullare anguria, pomodori, peperone e cipolla fino a ottenere una purea. Passarla al setaccio per eliminare bucce e semi.",
+        "Unire aceto, olio, sale, pepe e farina di mandorle; amalgamare con una frusta e lasciare in frigorifero per circa un'ora.",
+        "Tostare le mandorle a lamelle in un padellino per qualche minuto. Mescolare caprino e panna fino a ottenere una crema liscia, quindi trasferirla in una sac à poche.",
+        "Distribuire il gazpacho nei piatti fondi e guarnire con ciuffetti di crema di caprino, mandorle tostate, fiori eduli e una foglia di menta. Servire freddo."
+      ],
+      "temperature": null
     }
   ]
 }
