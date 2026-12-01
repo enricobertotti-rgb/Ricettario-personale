@@ -40200,6 +40200,52 @@
         "Aggiungere soltanto alla fine i 20 g di aceto di vino bianco, mescolare con delicatezza, sgocciolare leggermente e servire subito, mantenendo la catena del freddo."
       ],
       "temperature": "Frigorifero a 4 °C o meno; eventuale trattamento antiparassitario domestico a -18 °C per almeno 96 ore in congelatore idoneo con almeno 3 stelle."
+    },
+    {
+      "author": "Luca Perego (LuCake)",
+      "baseRecordSha256": "f046bc1bb7d34e5d753f7249ad37a63a006ecac915d67422e32e20c24e35c07d",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "6–8 min sul fornello + circa 30 min in forno",
+      "description": "Biscotti di meringa e nocciole, con breve precottura in casseruola e successiva asciugatura al forno.",
+      "id": "SRC-73278e3ad7e9c91d",
+      "ingredients": [
+        "150 g zucchero",
+        "115 g albume (circa 3 albumi medi)",
+        "280 g nocciole pelate e tostate"
+      ],
+      "name": "Brutti ma buoni alle nocciole di LuCake",
+      "notes": "La fonte consiglia albumi a temperatura ambiente e ammette la sostituzione delle nocciole con altra frutta secca nella stessa quantità. Indica una settimana in scatola di latta o sacchetto ermetico (indicazione della fonte, non validazione di shelf life). La precottura serve ad asciugare il composto: conservare il controllo dell'umidità interna, senza dedurre tempi o temperature ulteriori.",
+      "origin": null,
+      "originalCategory": "Biscotti e piccola pasticceria",
+      "originalTimes": {
+        "cook": "6–8 min sul fornello + circa 30 min in forno",
+        "prep": "20 min",
+        "rest": "Raffreddamento prima del servizio, durata non dichiarata"
+      },
+      "originalTitle": "Brutti ma buoni",
+      "originalYield": "16–18 biscotti",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "20 min",
+      "publisher": "LuCake",
+      "rest": "Raffreddamento prima del servizio, durata non dichiarata",
+      "reviewedRecordSha256": "fd71fc2c50a3a632acfe49d207032ff37dea7aaae83c703b27d58671eeab61b4",
+      "serves": "16–18 biscotti",
+      "source": "https://www.lucake.it/brutti-ma-buoni/",
+      "sourceOriginalId": "SRC-73278e3ad7e9c91d",
+      "sourceReviewRevision": "NIGHT30-20261201-07H-BRUTTI-LUCAKE-01",
+      "steps": [
+        "Tritare le nocciole più finemente della granella abituale, evitando di trasformarle in farina.",
+        "Iniziare a montare gli albumi con le fruste; quando sono schiumosi ma non ancora montati completamente, incorporare lo zucchero in 2–3 aggiunte. Proseguire fino a una meringa soda e lucida.",
+        "Amalgamare le nocciole tritate alla meringa con movimenti delicati.",
+        "Scaldare in una casseruola a doppio fondo a fiamma medio-bassa per circa 6–8 minuti, fino a un lieve addensamento: il composto deve rimanere abbastanza morbido da essere porzionato con cucchiai.",
+        "Distribuire sulla teglia rivestita con carta forno usando due cucchiai. Cuocere a 140 °C in forno statico preriscaldato, al centro, per circa 30 minuti. Adattare il tempo alla dimensione e controllare doratura e umidità interna spezzando un biscotto.",
+        "Sfornare e far raffreddare prima del servizio."
+      ],
+      "temperature": "Fiamma medio-bassa; forno statico preriscaldato a 140 °C, ripiano centrale"
     }
   ]
 }
