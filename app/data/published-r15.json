@@ -39895,6 +39895,146 @@
         "Quando il cioccolato comincia ad addensarsi, accoppiare le metà senza farle scivolare; attendere la completa solidificazione."
       ],
       "temperature": "160 °C statico preriscaldato, ripiano centrale"
+    },
+    {
+      "author": "LuCake",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "18 min",
+      "description": "Frollini montati a quattro strisce alternate, con mandorle, amaretti e cacao.",
+      "id": "SRC-f86356e4d56711da",
+      "ingredients": [
+        "BASE: 160 g burro morbido a pomata",
+        "90 g zucchero a velo",
+        "1 uovo medio (50 g)",
+        "200 g farina 00",
+        "70 g farina di mandorle",
+        "100 g amaretti secchi",
+        "2–3 g lievito per dolci",
+        "1 pizzico di sale",
+        "PARTE CHIARA: 10 g fecola oppure farina 00",
+        "PARTE SCURA: 10 g cacao amaro"
+      ],
+      "name": "Ritornelli di frolla montata al cacao e mandorle — LuCake",
+      "notes": "LuCake raccomanda di pesare l’uovo esattamente a 50 g, togliendo eventualmente un poco di albume. Una sac à poche in tela è più robusta; con una sola bocchetta lasciare 1 cm fra le prime due strisce, lavare e riempire con il secondo impasto. Conservazione dichiarata 4–5 giorni a temperatura ambiente in contenitore ermetico o sacchetto al riparo dall’umidità.",
+      "origin": "Non dichiarata dalla fonte",
+      "originalTimes": {
+        "cook": "18 min",
+        "prep": "25 min",
+        "rest": "15–20 min in congelatore; burro fuori frigo almeno 1 h prima"
+      },
+      "originalTitle": "Ritornelli",
+      "originalYield": "25 biscotti",
+      "photo": null,
+      "prep": "25 min",
+      "publisher": "LuCake",
+      "rest": "15–20 min in congelatore; burro fuori frigo almeno 1 h prima",
+      "reviewedRecordSha256": "18fb1c636e9baf2e43ef5c5a044bf1e5aacb062340815f765518662498c1d0c8",
+      "serves": "25 biscotti",
+      "source": "https://www.lucake.it/ritornelli/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Portare il burro a consistenza cremosa, almeno un’ora fuori frigo. Montarlo con zucchero a velo e sale fino a massa chiara e vellutata; incorporare l’uovo a temperatura ambiente.",
+        "Polverizzare gli amaretti e aggiungerli insieme a farina di mandorle, farina 00 e lievito setacciato. Mescolare fino a uniformità.",
+        "Dividere a metà; incorporare a una parte il cacao e all’altra la fecola (o farina 00) con un cucchiaio.",
+        "Con due sac à poche e bocchette stellate formare quattro cordoni adiacenti alternando i due impasti su vassoi foderati. Congelare 15–20 minuti fino a indurimento, tagliare porzioni di circa 2,5 cm.",
+        "Distanziare i pezzi su teglia e cuocere in statico a 175 °C per circa 18 minuti; raffreddare."
+      ],
+      "temperature": "175 °C, forno statico"
+    },
+    {
+      "author": "LuCake",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "13–14 min",
+      "description": "Biscotti accoppiati di frolla alla nocciola con crema spalmabile.",
+      "id": "SRC-7bc82dc1f75fca9b",
+      "ingredients": [
+        "FROLLA: 120 g burro",
+        "100 g zucchero",
+        "3 tuorli (circa 55 g)",
+        "100 g farina di nocciole",
+        "200 g farina 00",
+        "1 pizzico di sale",
+        "FARCITURA: 200 g crema spalmabile alle nocciole e cacao (Nutella o altra crema alla nocciola)"
+      ],
+      "name": "Biscotti Baiocchi con frolla alla nocciola — LuCake",
+      "notes": "La fonte usa burro tolto dal frigo al massimo 5 minuti prima. Per la farina casalinga macina nocciole sgusciate e tostate con 30 g di zucchero sottratti al totale; il consiglio successivo indica 30–40 g da sottrarre, mantenendo comunque 100 g complessivi. Conservazione dichiarata: frolla cruda avvolta 3–4 giorni in frigorifero; biscotti una settimana a temperatura ambiente in contenitore chiuso.",
+      "origin": "Non dichiarata dalla fonte",
+      "originalTimes": {
+        "cook": "13–14 min",
+        "prep": "35 min",
+        "rest": "Almeno 3–4 h in frigorifero o una notte; raffreddamento dopo cottura non quantificato"
+      },
+      "originalTitle": "Biscotti baiocchi",
+      "originalYield": "30 biscotti",
+      "photo": null,
+      "prep": "35 min",
+      "publisher": "LuCake",
+      "rest": "Almeno 3–4 h in frigorifero o una notte; raffreddamento dopo cottura non quantificato",
+      "reviewedRecordSha256": "38cfb614b83b3d9de2eb784878a675df19f428f2f7e7dae2b7b272f1126e255d",
+      "serves": "30 biscotti",
+      "source": "https://www.lucake.it/biscotti-baiocchi/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Amalgamare burro freddo, zucchero e sale a mano o con foglia della planetaria. Incorporare i tuorli fino ad assorbimento.",
+        "Unire la farina 00 setacciata e quella di nocciole; lavorare fino a ottenere una massa uniforme. Formare un rettangolo di poco spessore, avvolgerlo e refrigerare almeno 3–4 ore, o tutta la notte.",
+        "Lavorare brevemente la frolla fredda per renderla elastica, stenderla a circa 4 mm. Ricavare dischi di 4 cm; segnare un cerchio interno di 3 cm senza tagliare fino in fondo e praticare cinque fori con una cannuccia.",
+        "Disporre su carta forno e cuocere in statico a 175 °C per circa 13–14 minuti; raffreddare.",
+        "Distribuire la crema su metà dei dischi con sac à poche o cornetto di carta; sovrapporre gli altri e premere appena."
+      ],
+      "temperature": "175 °C, forno statico"
+    },
+    {
+      "author": "LuCake",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "10–12 min",
+      "description": "Biscotti friabili di frolla montata aromatizzata con caffè concentrato.",
+      "id": "SRC-e5bd864bc73439d2",
+      "ingredients": [
+        "135 g burro",
+        "90 g zucchero a velo",
+        "1 uovo medio (50 g)",
+        "220 g farina 00",
+        "2 g lievito per dolci (circa ½ cucchiaino abbondante)",
+        "15 g caffè forte ristretto",
+        "¾ cucchiaino caffè solubile",
+        "1 pizzico di sale",
+        "Chicchi di caffè q.b. (facoltativi, decorazione)"
+      ],
+      "name": "Biscotti di frolla montata al caffè — LuCake",
+      "notes": "LuCake indica burro morbido ma non sciolto, circa 2 ore fuori frigo (1 in estate); uovo e caffè a temperatura ambiente, lavorazione breve dopo l’uovo. Un lieve aspetto separato può rientrare con la farina. Variante più dolce: 100 g di zucchero a velo invece di 90. Usare sac à poche robusta. Il chicco decorativo può essere tolto prima di mangiare. Conservazione dichiarata fino a 3 giorni protetti dall’umidità.",
+      "origin": "Non dichiarata dalla fonte",
+      "originalTimes": {
+        "cook": "10–12 min",
+        "prep": "20 min",
+        "rest": "Circa 1 h in frigorifero dopo formatura; burro ammorbidito 1–2 h prima"
+      },
+      "originalTitle": "Biscotti di frolla montata al caffè",
+      "originalYield": "35 biscotti",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "LuCake",
+      "rest": "Circa 1 h in frigorifero dopo formatura; burro ammorbidito 1–2 h prima",
+      "reviewedRecordSha256": "99f6ea6922a85687ed85bcca6e1a38b93882fc4d2a1ae24e4297e85d38b13e35",
+      "serves": "35 biscotti",
+      "source": "https://www.lucake.it/biscotti-di-frolla-montata-al-caffe/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Preparare un caffè molto forte, pesarne 15 g ancora bollente e sciogliervi il solubile. Raffreddare fino a temperatura ambiente.",
+        "Montare per almeno 5 minuti burro a pomata, zucchero a velo e sale fino a composto chiaro e spumoso. Aggiungere gradualmente il caffè, continuando a mescolare fino ad assorbimento.",
+        "Incorporare brevemente l’uovo a temperatura ambiente, poi farina e lievito setacciati, ottenendo una massa morbida uniforme.",
+        "Con sac à poche e bocchetta rigata formare piccoli biscotti distanziati su carta forno, decorare eventualmente con un chicco premuto in superficie. Refrigerare circa un’ora.",
+        "Cuocere in statico a 170–175 °C per circa 10–12 minuti. La fonte sposta la teglia più in alto negli ultimi 5–6 minuti per dorare; raffreddare dopo cottura."
+      ],
+      "temperature": "170–175 °C, forno statico"
     }
   ]
 }
