@@ -43535,6 +43535,127 @@
         "Spennellare con albume battuto e cuocere in forno statico preriscaldato a 180 °C per 40–50 minuti, fino a doratura. Lasciare intiepidire, sformare e terminare il raffreddamento su griglia."
       ],
       "temperature": "lievitazione circa 25 °C; forno statico 180 °C"
+    },
+    {
+      "author": "Tiziana Bellini",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "patate 30–40 min; strucchi circa 10 min",
+      "description": "Ravioli dolci delle Valli del Natisone con involucro di patate e ripieno di noci, uvetta e pangrattato.",
+      "id": "SRC-154a71a3371490de",
+      "ingredients": [
+        "Pasta: 200 g patate",
+        "Pasta: circa 250 g farina 00 (orientativo)",
+        "Pasta: 1 pizzico sale grosso",
+        "Ripieno e condimento: 200 g noci sgusciate",
+        "Ripieno: scorza grattugiata di 1 limone",
+        "Ripieno: 40 g zucchero semolato",
+        "Ripieno: 50 ml vino bianco secco (mezzo bicchierino)",
+        "Ripieno: 70 g uvetta",
+        "Ripieno e condimento: 100 g burro (metà nel ripieno)",
+        "Ripieno: 50 g pangrattato",
+        "Condimento: 1 cucchiaino cannella in polvere",
+        "Condimento: zucchero a velo q.b.",
+        "Facoltativi: pinoli tostati con pangrattato (dose non dichiarata) e 2–3 amaretti sbriciolati",
+        "Acqua per ammollo, chiusura e lessatura; quantità non dichiarata"
+      ],
+      "name": "Strucchi lessi delle Valli del Natisone con pasta di patate — Tiziana Bellini",
+      "notes": [
+        "Lingua italiana. Data pubblicazione non dichiarata nella pagina. Conservazione non dichiarata. La dose di farina dipende dall'umidità delle patate. Fonte riferisce tradizione locale, riconoscimento PAT e varianti di forma e involucro; questa formula usa patate, non pasta matta. Gli amaretti sono indicati facoltativi nella lista, senza inserimento specificato nel metodo.",
+        "Farina indicativa in funzione dell'umidità delle patate; la fonte non indica durata del riposo, resa o conservazione. Il burro è diviso a metà tra ripieno e condimento. Gli amaretti sono facoltativi ma la fase di aggiunta non è precisata. Nessun dato mancante inventato."
+      ],
+      "origin": "Italia — Friuli-Venezia Giulia, Valli del Natisone",
+      "originalTimes": {
+        "cook": "patate 30–40 min; strucchi circa 10 min",
+        "prep": "non dichiarato",
+        "rest": "durante preparazione del ripieno, durata non dichiarata"
+      },
+      "originalTitle": "Strucchi lessi delle valli",
+      "originalYield": "non dichiarata",
+      "photo": null,
+      "prep": "non dichiarato",
+      "publisher": "Lady FVG",
+      "rest": "durante preparazione del ripieno, durata non dichiarata",
+      "reviewedRecordSha256": "1de6da09e7b9d4150d1523f8c4d93cdef4cca5222bd2fb5bef6eec8e8a258ca5",
+      "serves": "non dichiarata",
+      "source": "https://www.tizianabellini-ladyfvg.it/ricette-del-friuli-venezia-giulia-e-oltre/dolci-del-friuli-venezia-giulia/strucchi-lessi-delle-valli/",
+      "sourceLabel": "Lady FVG",
+      "steps": [
+        "Lessare le patate intere con buccia in acqua salata 30–40 minuti, verificare la tenerezza, scolare, pelare a caldo e schiacciare. Incorporare farina gradualmente fino a impasto compatto ma stendibile e non colloso; coprire con pellicola e lasciare riposare durante la preparazione del ripieno.",
+        "Ammollare l'uvetta in acqua tiepida. Tritare le noci e unirle a scorza, zucchero e vino. Dorare il pangrattato con metà burro (eventuali pinoli); mescolare al composto con uvetta scolata.",
+        "Tirare la pasta a 2–3 mm; ricavare dischi da 6–7 cm, porre un cucchiaino di ripieno al centro. Inumidire il margine, sigillare evitando aria intrappolata.",
+        "Cuocere pochi pezzi alla volta in acqua salata a bollore moderato per circa 10 minuti; condire con burro caldo e zucchero a velo miscelato con cannella. Servire caldi."
+      ],
+      "temperature": "bollore dolce; valore numerico non dichiarato"
+    },
+    {
+      "author": "Eleonora Tiso",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "50 min",
+      "description": "Lievitato triestino arrotolato con ripieno di frutta secca, cioccolato e miele.",
+      "id": "SRC-9adb24f96fe345b9",
+      "ingredients": [
+        "Lievitino: 100 g farina 0",
+        "Lievitino: 100 g acqua tiepida",
+        "Lievitino: 20 g zucchero semolato",
+        "Lievitino: 20 g lievito di birra fresco",
+        "Secondo impasto: 100 g farina 0",
+        "Secondo impasto: 50 g zucchero semolato",
+        "Secondo impasto: 50 ml acqua",
+        "Secondo impasto: 1 uovo e 1 tuorlo",
+        "Terzo impasto: 400 g farina 0",
+        "Terzo impasto: 70 g zucchero semolato",
+        "Terzo impasto: 80 ml latte intero",
+        "Terzo impasto: 1 uovo e 1 tuorlo",
+        "Terzo impasto: scorza grattugiata di 1 arancia e 1 limone",
+        "Terzo impasto: 1 pizzico di sale",
+        "Ripieno: 100 g noci sgusciate",
+        "Ripieno: 50 g mandorle sgusciate",
+        "Ripieno: 150 g uvetta",
+        "Ripieno: 100 g cioccolato fondente",
+        "Ripieno: 70 g pinoli",
+        "Ripieno: 50 g biscotti secchi oppure pangrattato",
+        "Ripieno: 40 g miele",
+        "Ripieno: 20 g arancia candita a cubetti",
+        "Ripieno: 30 ml rum o altro liquore",
+        "Ripieno: 1 cucchiaino pisto (cannella, noce moscata, chiodi di garofano)",
+        "Finitura: 1 uovo",
+        "Farina per il piano, quantità non dichiarata"
+      ],
+      "name": "Putizza triestina a tre impasti — Eleonora Tiso",
+      "notes": [
+        "Lingua italiana. Data pubblicazione non dichiarata. Fonte dichiara conservazione sigillata 5–7 giorni a temperatura ambiente in luogo fresco e asciutto, e congelamento a fette separate da carta forno; non attestazione indipendente. Il tempo 3600 min in testata è discordante con le attese del procedimento, preservato senza correzione. Temperatura di lievitazione numerica non dichiarata.",
+        "La testata della fonte indica 3600 minuti, incompatibili con i riposi dettagliati: 40 + 40 + circa 120 + 40 minuti; cottura 50 minuti. Totale complessivo non determinabile senza i tempi di lavorazione. La fonte indica 6–8 persone e testata 8. Conservazione dichiarata dalla fonte, non verificata indipendentemente."
+      ],
+      "origin": "Italia — Friuli-Venezia Giulia, Trieste",
+      "originalTimes": {
+        "cook": "50 min",
+        "prep": "non dichiarato separatamente",
+        "rest": "40 min + 40 min + circa 2 h fino al raddoppio + 40 min; testata 3600 min discordante"
+      },
+      "originalTitle": "Putizza",
+      "originalYield": "6–8 persone, stampo 22–24 cm; testata 8 porzioni",
+      "photo": null,
+      "prep": "non dichiarato separatamente",
+      "publisher": "Ricetta.it",
+      "rest": "40 min + 40 min + circa 2 h fino al raddoppio + 40 min; testata 3600 min discordante",
+      "reviewedRecordSha256": "28dc9778bcc2faa00bd9f683756fa869530db71f24bceab05159fe8da1c99967",
+      "serves": "6–8 persone, stampo 22–24 cm; testata 8 porzioni",
+      "source": "https://ricetta.it/putizza",
+      "sourceLabel": "Ricetta.it",
+      "steps": [
+        "Amalgamare i componenti del lievitino; coprire per 40 minuti. Incorporare quelli del secondo impasto con foglia o mestolo; attendere altri 40 minuti.",
+        "Unire uovo e tuorlo del terzo impasto, poi latte, sale, farina, zucchero e scorze. Lavorare fino a ottenere massa elastica e non adesiva; formare una palla, coprire e far raddoppiare al tiepido, circa 2 ore.",
+        "Reidratare l'uvetta in acqua tiepida o rum. Tritare brevemente frutta secca, biscotti, uvetta strizzata e cioccolato. Unire canditi, spezie, miele e rum al trito granuloso; coprire.",
+        "Stendere la pasta su piano infarinato in rettangolo di circa 5 mm. Distribuire il ripieno, arrotolare, avvolgere il rotolo a spirale nello stampo da 22–24 cm rivestito di carta forno; attendere 40 minuti.",
+        "Pennellare con uovo battuto; cuocere 50 minuti a 175 °C e raffreddare."
+      ],
+      "temperature": "175 °C; modalità forno non dichiarata"
     }
   ]
 }
