@@ -14,5 +14,6 @@ for(const [id,entry]of Object.entries(photos)){
  assert.equal(sandbox.saporeRecoveredPhoto({...r,source:'https://example.invalid/another-recipe'}),null);
  const original=entry.src;entry.src='https://example.invalid/wrong.jpg';assert.equal(sandbox.saporeRecoveredPhoto(r),null);entry.src=original;
 }
+const helper=sandbox.saporeRecoveredPhoto;delete sandbox.saporeRecoveredPhoto;assert.doesNotThrow(()=>sandbox.photoMarkup(records.values().next().value),'mixed cache must not break recipe opening');sandbox.saporeRecoveredPhoto=helper;
 assert.equal(JSON.stringify([...records]),before,'recipe contents unchanged');
 console.log(JSON.stringify({status:'PASS',bindings:Object.keys(photos).length,assetHashes:assets.size,recordsUnchanged:true,sourceAndPathGuards:true}));

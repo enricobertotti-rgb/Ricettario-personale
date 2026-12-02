@@ -13,6 +13,7 @@ on:
       - 'tools/test-catalog-loading.cjs'
       - 'tools/test-recovered-photos.cjs'
       - 'tests/test_recovered_photos_browser.py'
+      - 'tests/test_photo_cache_browser.py'
       - 'tests/structural/**'
       - 'config/sapore-qa-regressions.json'
   workflow_dispatch:
@@ -59,6 +60,8 @@ jobs:
                   rows = [json.loads(subprocess.check_output(['gh', 'api', endpoint + '/' + requested]))]
               else:
                   rows = json.loads(subprocess.check_output(['gh', 'api', endpoint + '?head_sha=' + commit + '&per_page=100']))['workflow_runs']
+                  if not any(r.get('head_sha') == commit and r.get('name') == 'pages build and deployment' for r in rows):
+                      rows = json.loads(subprocess.check_output(['gh', 'api', endpoint + '?per_page=100']))['workflow_runs']
               pages = [r for r in rows if r['name'] == 'pages build and deployment' and r['head_sha'] == commit and r['head_branch'] == 'main']
               if pages:
                   r = max(pages, key=lambda row: row['id'])
@@ -97,7 +100,9 @@ jobs:
       - name: Verify recovered photographs and recipe bindings
         env:
           SAPORE_PHOTO_TEST_URL: https://enricobertotti-rgb.github.io/Ricettario-personale/app/
-        run: python tests/test_recovered_photos_browser.py
+        run: |
+          python tests/test_photo_cache_browser.py
+          python tests/test_recovered_photos_browser.py
       - name: Preserve public evidence
         if: always()
         uses: actions/upload-artifact@v4
