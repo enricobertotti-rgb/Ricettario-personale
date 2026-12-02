@@ -68,16 +68,23 @@ def prepare():
     if git('rev-parse', 'HEAD').decode().strip() != commit:
         raise ValueError('checkout does not match deployment')
     after = json.loads(Path(FEED).read_bytes())
-    # Parent must exist: no silent full-history fallback.
-    before = json.loads(git('show', 'HEAD^:' + FEED))
-    target = make_target(before, after)
-    # A QA-only installation checks one existing published card as a canary.
-    if not target['recipes'] and not target['absent_ids'] and os.environ.get('SAPORE_QA_CANARY') == 'true':
-        target = make_target({'schema': after['schema'], 'recipes': []},
-                             {'schema': after['schema'], 'recipes': after['recipes'][-1:]})
-        target['scope'] = 'installation-canary'
+    # Technical/signal commits do not end a release. Retain the latest
+    # semantic feed delta along the deployed commit's first-parent ancestry.
+    # The checkout includes at most 32 ancestors; an incomplete search must
+    # fail closed instead of silently reducing coverage to one canary.
+    cursor = commit
+    for _ in range(32):
+        parent = git('rev-parse', '--verify', cursor + '^').decode().strip()
+        before = json.loads(git('show', parent + ':' + FEED))
+        target = make_target(before, after)
+        if target['recipes'] or target['absent_ids']:
+            break
+        cursor = parent
     else:
-        target['scope'] = 'release-delta'
+        raise ValueError('release delta unavailable within bounded ancestry')
+    target['scope'] = 'release-delta'
+    target['release_commit'] = cursor
+    target['release_parent'] = parent
     target = add_regression_targets(target, after)
     target.update(public_commit=commit, pages_run_id=os.environ.get('SAPORE_PAGES_RUN_ID'),
                   qa_repository=os.environ.get('GITHUB_REPOSITORY'),
