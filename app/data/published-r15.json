@@ -42959,6 +42959,105 @@
         "Dopo raffreddamento e asciugatura, chiudere in un recipiente ermetico."
       ],
       "temperature": "170–180 °C; modalità del forno non dichiarata"
+    },
+    {
+      "author": "Martina Parenzan",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min + 5 min di biscottatura",
+      "description": "Biscotti liguri lievitati, aromatizzati con semi di finocchio e biscottati.",
+      "id": "SRC-6282b657045b73ac",
+      "ingredients": [
+        "200 g farina 00",
+        "200 g farina Manitoba",
+        "100 g zucchero",
+        "100 g burro",
+        "20 g lievito di birra (forma fresca o secca non specificata)",
+        "1/2 bicchiere d’acqua",
+        "Semi di finocchio q.b. (1 cucchiaino indicato nel procedimento)"
+      ],
+      "name": "Biscotti del Lagaccio genovesi al finocchio",
+      "notes": [
+        "Fonte del 02/04/2018, aggiornata il 01/12/2021. Tradizione genovese attribuita all’autrice. La fonte suggerisce la scatola di latta o il sottovuoto, senza durata.",
+        "Nota del Curatore: la fonte indica esplicitamente lievito di birra, ma non ne specifica la forma fresca o secca; non effettuare conversioni arbitrarie. Il burro va fuso separatamente. Il riposo totale dichiarato (1440 min) resta distinto da quello descritto nei passaggi."
+      ],
+      "origin": "Italia – Liguria, Genova",
+      "originalTimes": {
+        "cook": "20 min + 5 min di biscottatura",
+        "prep": "180 min dichiarati",
+        "rest": "1440 min dichiarati; metodo circa 2 h, 30 min e una notte"
+      },
+      "originalTitle": "Biscotti del Lagaccio, tradizione Ligure",
+      "originalYield": "6 persone",
+      "photo": null,
+      "prep": "180 min dichiarati",
+      "publisher": "Agrodolce",
+      "rest": "1440 min dichiarati; metodo circa 2 h, 30 min e una notte",
+      "reviewedRecordSha256": "9a84921a027ac7915bad7dbdb795ccefd7f0152b8a43bbea73cecc453a3bbc9f",
+      "serves": "6 persone",
+      "source": "https://www.agrodolce.it/ricette/biscotti-del-lagaccio",
+      "sourceLabel": "Agrodolce",
+      "steps": [
+        "Mescolare le farine setacciate con lo zucchero. Fondere separatamente il burro, sciogliere il lievito di birra nell’acqua tiepida e incorporare entrambi ai secchi.",
+        "Impastare a lungo fino a consistenza liscia ed elastica, quindi lasciare lievitare per circa 2 ore.",
+        "Incorporare i semi di finocchio, dividere in tre filoncini e fare riposare altri 30 minuti.",
+        "Cuocere a 180 °C per circa 20 minuti, fino a quando la superficie comincia a scurire.",
+        "Lasciare riposare una notte; affettare e ripassare a 180 °C per circa 5 minuti, quindi raffreddare."
+      ],
+      "temperature": "180 °C in entrambe le cotture"
+    },
+    {
+      "author": "Giorgio Loda",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "25 min dichiarati; metodo 22–25 min",
+      "description": "Biscotti tradizionali a forma di osso con vino bianco e fecola.",
+      "id": "SRC-1fe51b06d1d66e17",
+      "ingredients": [
+        "400 g farina 0",
+        "100 g fecola di patate",
+        "120 g zucchero",
+        "100 g burro morbido a temperatura ambiente",
+        "2 uova medie a temperatura ambiente",
+        "160 ml vino bianco secco",
+        "16 g lievito per dolci",
+        "Scorza di 1 limone",
+        "1 pizzico di sale",
+        "Farina 0 per il piano, q.b."
+      ],
+      "name": "Ossi da mordere trevigiani al vino bianco",
+      "notes": [
+        "Fonte pubblicata il 25/10/2026. La fonte indica 7–10 giorni in contenitore ermetico al riparo dall’umidità e congelamento da cotti fino a 2 mesi, con scongelamento a temperatura ambiente; indicazioni non validate indipendentemente. Variante facoltativa con arancia, cannella o zucchero a velo e possibile sostituzione di 100 g di farina 0 con integrale: non formule autonome. Tradizione trevigiana per Ognissanti secondo la fonte. La foto mostra una spolveratura facoltativa.",
+        "Nota del Curatore: la fonte consente lavorazione a mano o con planetaria; se troppo appiccicoso, aggiungere poca farina gradualmente, senza alterare la formula di base. Tempi di conservazione sono indicazioni dell’autore, non validazione indipendente."
+      ],
+      "origin": "Italia – Veneto, Treviso",
+      "originalTimes": {
+        "cook": "25 min dichiarati; metodo 22–25 min",
+        "prep": "40 min",
+        "rest": "non dichiarato"
+      },
+      "originalTitle": "Ossi da Mordere, Ricetta Tradizionale",
+      "originalYield": "60 biscotti",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "Il Club delle Ricette",
+      "rest": "non dichiarato",
+      "reviewedRecordSha256": "d4e65c1a0947f466ac18538b8650934efdc012e24a3990c59eff7b56467be4ec",
+      "serves": "60 biscotti",
+      "source": "https://www.ilclubdellericette.it/ricetta/ossi-da-mordere",
+      "sourceLabel": "Il Club delle Ricette",
+      "steps": [
+        "Setacciare farina, fecola e lievito. Lavorare il burro morbido con zucchero e scorza di limone.",
+        "Incorporare le uova una alla volta, quindi il sale e progressivamente le polveri.",
+        "Versare il vino poco per volta fino a ottenere un impasto morbido, simile per consistenza a quello degli gnocchi.",
+        "Preriscaldare il forno statico a 180 °C e preparare una teglia con carta da forno. Sul piano infarinato formare cordoncini spessi circa un mignolo, tagliarli a circa 10 cm e stringere la parte centrale lasciando le estremità più larghe.",
+        "Disporre i biscotti distanziati e cuocere 22–25 minuti a 180 °C fino a doratura. Raffreddare completamente su gratella."
+      ],
+      "temperature": "180 °C, forno statico"
     }
   ]
 }
