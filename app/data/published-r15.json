@@ -43058,6 +43058,62 @@
         "Disporre i biscotti distanziati e cuocere 22–25 minuti a 180 °C fino a doratura. Raffreddare completamente su gratella."
       ],
       "temperature": "180 °C, forno statico"
+    },
+    {
+      "author": "Cuochinprogress",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min; tostatura mandorle 5 min",
+      "description": "Biscotti tradizionali sardi a losanga con uvetta, mandorle e glassa.",
+      "id": "SRC-47b1ab96b98f509b",
+      "ingredients": [
+        "Impasto: 250 g farina 00",
+        "1 uovo medio",
+        "100 g zucchero",
+        "100 g strutto (oppure burro nella stessa quantità)",
+        "Scorza d’arancia, quantità non dichiarata",
+        "40 g latte tiepido",
+        "5 g ammoniaca alimentare per dolci",
+        "70 g uvetta",
+        "50 g mandorle pelate e tostate",
+        "Acqua per ammollo e farina per il piano, q.b.",
+        "Glassa: 1 albume (usare albume pastorizzato, nota di sicurezza)",
+        "100 g zucchero a velo",
+        "3 g liquore all’anice",
+        "Confettini colorati, quantità non dichiarata"
+      ],
+      "name": "Papassini sardi con uvetta, mandorle e glassa all’anice",
+      "notes": [
+        "La fonte indica la conservazione in scatola di latta, senza durata. L’albume della glassa non è sottoposto a trattamento termico dichiarato: controllo del Curatore necessario. Cannella, noci, anice o scorza di limone sono suggerimenti facoltativi non quantificati, non formule autonome. Tradizione sarda di Ognissanti e Natale; il nome viene associato dalla fonte all’uvetta. Data e nome personale dell’autore non dichiarati nella parte consultata.",
+        "Nota del Curatore — sicurezza alimentare: la glassa originale è a crudo. Usare albume pastorizzato idoneo al consumo senza cottura; il liquore e l’asciugatura non costituiscono una pastorizzazione. Usare esclusivamente ammoniaca alimentare per dolci. L’autore suggerisce alcune gocce di limone in alternativa al liquore, senza dose precisa. Non si attesta una durata di conservazione."
+      ],
+      "origin": "Italia – Sardegna",
+      "originalTimes": {
+        "cook": "20 min; tostatura mandorle 5 min",
+        "prep": "15 min (dichiarati)",
+        "rest": "almeno 2 h in frigorifero; ammollo 20 min"
+      },
+      "originalTitle": "Papassini sardi",
+      "originalYield": "24 pezzi",
+      "photo": null,
+      "prep": "15 min (dichiarati)",
+      "publisher": "Cuochinprogress – GialloZafferano",
+      "rest": "almeno 2 h in frigorifero; ammollo 20 min",
+      "reviewedRecordSha256": "1c417c955e9f7ee17b05af465c960a2dd6d227111b462c7e449f045643002855",
+      "serves": "24 pezzi",
+      "source": "https://blog.giallozafferano.it/cuochinprogress/ricetta-papassini-sardi/",
+      "sourceLabel": "Cuochinprogress – GialloZafferano",
+      "steps": [
+        "Ammollare l’uvetta in acqua fredda per 20 minuti; tostare le mandorle a 180 °C per 5 minuti, raffreddarle e tritarle grossolanamente.",
+        "Unire farina, zucchero, strutto e uovo; sciogliere l’ammoniaca nel latte tiepido e incorporarla insieme alla scorza d’arancia.",
+        "Aggiungere uvetta strizzata e mandorle; lavorare fino a ottenere un impasto morbido e omogeneo. Avvolgere e refrigerare per almeno 2 ore.",
+        "Stendere sul piano infarinato a 5 mm; ricavare losanghe di circa 30 g e disporle distanziate su carta da forno.",
+        "Cuocere nel forno statico preriscaldato a 170 °C per circa 20 minuti, fino a leggera doratura; raffreddare sulla gratella.",
+        "Montare l’albume pastorizzato, aggiungere poco per volta lo zucchero a velo e incorporare il liquore all’anice. Distribuire la glassa sui biscotti freddi, aggiungere i confettini prima che asciughi e lasciare asciugare."
+      ],
+      "temperature": "Mandorle 180 °C; biscotti 170 °C, forno statico"
     }
   ]
 }
