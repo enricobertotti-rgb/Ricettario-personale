@@ -42809,6 +42809,156 @@
         "Usare per farcire o servire al cucchiaio; lasciare in frigorifero almeno 2 ore."
       ],
       "temperature": "Frigorifero; temperatura numerica non dichiarata."
+    },
+    {
+      "author": "Cantina Do Spade (autore personale non dichiarato)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "30 min complessivi dichiarati; prima cottura 10 min, seconda durata non dichiarata",
+      "description": "Biscotti lievitati veneziani, affettati sottilmente dopo un riposo di 48 ore e biscottati.",
+      "id": "SRC-ce25c5340c5260ce",
+      "ingredients": [
+        "Primo impasto: 150 g farina 00",
+        "Primo impasto: 15 g lievito di birra",
+        "Primo impasto: acqua q.b.",
+        "Secondo impasto: 250 g farina (tipo non dichiarato in questa fase)",
+        "Secondo impasto: 50 g burro morbido",
+        "Secondo impasto: 50 g zucchero",
+        "Secondo impasto: 1 albume leggermente montato",
+        "Secondo impasto: 1 pizzico di sale"
+      ],
+      "name": "Baicoli veneziani a doppia cottura — Cantina Do Spade",
+      "notes": [
+        "La fonte riferisce la tradizione marinara veneziana e l'origine del nome dalla somiglianza con piccoli pesci. Conservazione descritta come lunga, senza durata precisa. Data di pubblicazione non dichiarata. Tipo di lievito non ulteriormente specificato.",
+        "Nota del Curatore: la fonte non specifica il tipo di lievito di birra né il tipo di farina del secondo impasto; non convertire le dosi. Lasciare raffreddare completamente i biscotti prima di riporli."
+      ],
+      "origin": "Italia, Veneto, Venezia",
+      "originalTimes": {
+        "cook": "30 min complessivi dichiarati; prima cottura 10 min, seconda durata non dichiarata",
+        "prep": "60 min dichiarati",
+        "rest": "Prima lievitazione fino al raddoppio; seconda circa 90 min; riposo 48 h dopo prima cottura"
+      },
+      "originalTitle": "I baicoli",
+      "originalYield": "4 persone, numero pezzi non dichiarato",
+      "photo": null,
+      "prep": "60 min dichiarati",
+      "publisher": "Cantina Do Spade",
+      "rest": "Prima lievitazione fino al raddoppio; seconda circa 90 min; riposo 48 h dopo prima cottura",
+      "reviewedRecordSha256": "b371f52e2bb1dfa57dfa215a6002d9649fc4596c3f709df52526aa1415e5dd50",
+      "serves": "4 persone, numero pezzi non dichiarato",
+      "source": "https://cantinadospade.com/ricetta/i-baicoli/",
+      "sourceLabel": "Cantina Do Spade",
+      "steps": [
+        "Stemperare il lievito in acqua tiepida, incorporarvi i 150 g di farina e lavorare fino a ottenere una palla uniforme.",
+        "Incidere una croce nell'impasto e lasciarlo coperto in una ciotola fino al raddoppio.",
+        "Preparare il secondo impasto con farina, burro morbido, zucchero, sale e albume. Unirlo al primo e impastare per circa 15 minuti.",
+        "Ricavare quattro filoncini e lasciarli lievitare coperti per circa 90 minuti.",
+        "Cuocere a 180 °C per 10 minuti; lasciare riposare 48 ore.",
+        "Affettare a 3–4 mm, disporre sulla placca e biscottare a 160 °C fino a doratura.",
+        "Riporre in scatola di latta o vaso di vetro per la conservazione."
+      ],
+      "temperature": "180 °C prima cottura; 160 °C biscottatura; acqua tiepida, temperature di lievitazione non dichiarate."
+    },
+    {
+      "author": "Maria Bonaccorso",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "30 min circa",
+      "description": "Frollini croccanti con ammoniaca per dolci e rivestimento integrale di sesamo tostato.",
+      "id": "SRC-5df57520bcc8dff8",
+      "ingredients": [
+        "500 g farina 00",
+        "150 g burro",
+        "150 g zucchero",
+        "1 uovo grande",
+        "4 g ammoniaca per dolci",
+        "Latte q.b. (circa 4–5 cucchiai nel procedimento)",
+        "1 busta vanillina",
+        "200 g semi di sesamo tostati"
+      ],
+      "name": "Biscotti Regina siciliani al sesamo tostato — Maria Bonaccorso",
+      "notes": [
+        "Pubblicazione 09/01/2013. Il latte dipende dall'uovo e dall'assorbimento; non trasformare la stima in quantità fissa. La fonte indica conservazione per settimane in contenitore ben chiuso. L'ammoniaca è quella alimentare per dolci, come specificato nel metodo.",
+        "Nota del Curatore: usare esclusivamente ammoniaca per dolci di grado alimentare; non sostituire con ammoniaca domestica. Il latte è indicativo e va regolato secondo assorbimento."
+      ],
+      "origin": "Italia, Sicilia",
+      "originalTimes": {
+        "cook": "30 min circa",
+        "prep": "30 min dichiarati",
+        "rest": "30 min in frigorifero; tostatura sesamo circa 2 min; totale dichiarato 1 h, non necessariamente comprensivo del riposo"
+      },
+      "originalTitle": "Biscotti Regina",
+      "originalYield": "50 biscotti",
+      "photo": null,
+      "prep": "30 min dichiarati",
+      "publisher": "Il Cuore in Pentola",
+      "rest": "30 min in frigorifero; tostatura sesamo circa 2 min; totale dichiarato 1 h, non necessariamente comprensivo del riposo",
+      "reviewedRecordSha256": "c400b6d174d314ea2d1ade30f17bee06ae546a195967325a728bb4e01e49d99f",
+      "serves": "50 biscotti",
+      "source": "https://www.ilcuoreinpentola.it/ricette/dolci/biscotti-regina/",
+      "sourceLabel": "Il Cuore in Pentola",
+      "steps": [
+        "Nel robot lavorare farina setacciata, zucchero, vanillina, ammoniaca e burro a pezzi per circa due minuti, fino a ottenere briciole fini.",
+        "Aggiungere l'uovo, lavorare circa 30 secondi e versare gradualmente il latte fino a ottenere briciole più grandi, poi compattare in una frolla soda.",
+        "Avvolgere la frolla e raffreddarla in frigorifero per 30 minuti.",
+        "Tostare il sesamo in una padella larga a fuoco basso per circa due minuti, fino a colore ambrato.",
+        "Suddividere la frolla e formare bastoncini spessi circa un dito; infarinare le mani se necessario.",
+        "Rotolare i bastoncini nel sesamo, tagliarli in pezzi da 4–5 cm e rivestire anche le estremità.",
+        "Disporre distanziati su carta da forno, cuocere sul ripiano medio in forno statico preriscaldato a 180 °C per circa 30 minuti, fino a doratura marcata.",
+        "Lasciare raffreddare e conservare ben chiusi."
+      ],
+      "temperature": "180 °C forno statico"
+    },
+    {
+      "author": "Antonio Rosa Salva (ricetta); Germana Cabrelle (articolo)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20–30 min secondo dimensione e spessore",
+      "description": "Frollini professionali a tuorli, rum e vaniglia, modellati ad anello oppure a S.",
+      "id": "SRC-86483abbff0e3b21",
+      "ingredients": [
+        "1 kg farina 00 debole",
+        "12 tuorli",
+        "650 g zucchero/zucchero a velo (dicitura della fonte)",
+        "300 g burro",
+        "Rum, quantità non dichiarata",
+        "Vaniglia, quantità non dichiarata"
+      ],
+      "name": "Buranelli di Antonio Rosa Salva — formula professionale",
+      "notes": [
+        "Pubblicazione 28/06/2025. La formula è attribuita direttamente al pasticcere intervistato. L'articolo descrive l'identità di impasto tra S e anello: una sola formula, non due ID. Le quantità degli aromi e la durata della conservazione non sono dichiarate. Zucchero/zucchero a velo è la dizione della fonte, non due ingredienti da sommare.",
+        "Nota del Curatore: la fonte non quantifica rum e vaniglia; i 650 g di zucchero sono una sola dose, indicata come zucchero/zucchero a velo. Le due forme non costituiscono formulazioni distinte."
+      ],
+      "origin": "Italia, Veneto, Burano e Venezia",
+      "originalTimes": {
+        "cook": "20–30 min secondo dimensione e spessore",
+        "prep": "Non dichiarato",
+        "rest": "Non dichiarato"
+      },
+      "originalTitle": "Buranelli, la ricetta di Antonio Rosa Salva",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "Non dichiarato",
+      "publisher": "La Cucina Italiana",
+      "rest": "Non dichiarato",
+      "reviewedRecordSha256": "466f8fa477001b5c9a8b71dbc1e1d9bc6b0eac7fe5ecc132091d1f2818606f5e",
+      "serves": "Non dichiarata",
+      "source": "https://www.lacucinaitaliana.it/article/biscotti-veneziani-buranelli-baicoli-esse-zaeti/",
+      "sourceLabel": "La Cucina Italiana",
+      "steps": [
+        "Amalgamare i tuorli con lo zucchero.",
+        "Incorporare burro e aromi, poi la farina, limitando la lavorazione.",
+        "Modellare i biscotti ad anello oppure a S e sistemarli sulla teglia.",
+        "Cuocere a 170–180 °C per 20–30 minuti, adattando il tempo a dimensioni e spessore.",
+        "Dopo raffreddamento e asciugatura, chiudere in un recipiente ermetico."
+      ],
+      "temperature": "170–180 °C; modalità del forno non dichiarata"
     }
   ]
 }
