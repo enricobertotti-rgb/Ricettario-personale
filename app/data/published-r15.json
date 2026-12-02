@@ -42486,6 +42486,329 @@
         "Trasferire in pirofila, proteggere con pellicola a contatto, raffreddare e refrigerare almeno 3 ore. Prima dell'uso rendere liscia con una frusta."
       ],
       "temperature": "82–85 °C"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "Non applicabile",
+      "description": "Frosting freddo al burro di arachidi senza uova.",
+      "id": "SRC-b5b537d00ff73b88",
+      "ingredients": [
+        "500 g mascarpone",
+        "330 g burro di arachidi puro non zuccherato",
+        "120 g zucchero a velo",
+        "100 g latte (dosabile per consistenza)",
+        "200 g panna fresca"
+      ],
+      "name": "Crema di arachidi e mascarpone per farciture e frosting",
+      "notes": [
+        "L'autore indica conservazione in frigo per 3 giorni; possibile sostituire mascarpone con formaggio spalmabile o usare metà di ciascuno (250 g). Per burro puro, arachidi non salate. Sostituzioni citate, non ricette autonome.",
+        "Nota del Curatore: le durate di conservazione sono indicazioni della fonte, non una validazione indipendente della sicurezza. Mantenere refrigerata la preparazione."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "Non applicabile",
+        "prep": "10 min",
+        "rest": "Almeno 2 h per dolci farciti"
+      },
+      "originalTitle": "Crema di arachidi",
+      "originalYield": "Farcitura di 1 torta americana oppure 20–25 cupcake.",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "LuCake",
+      "rest": "Almeno 2 h per dolci farciti",
+      "reviewedRecordSha256": "1ac511af8da44cebc13947dbcc36c3c0d536b071d538f2c025da8281a7053827",
+      "serves": "Farcitura di 1 torta americana oppure 20–25 cupcake.",
+      "source": "https://www.lucake.it/crema-di-arachidi/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Lavorare mascarpone, burro di arachidi e zucchero a velo con le fruste elettriche.",
+        "Incorporare gradualmente il latte fino alla consistenza desiderata.",
+        "Montare separatamente la panna, evitando di montarla eccessivamente.",
+        "Unire la panna con una spatola e movimenti delicati dal basso verso l'alto. Utilizzare subito; refrigerare i dolci farciti almeno 2 ore."
+      ],
+      "temperature": "Frigorifero; gradi non dichiarati."
+    },
+    {
+      "author": "LuCake (Luca, autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "5 min sul fornello",
+      "description": "Un'unica emulsione con due consistenze d'uso.",
+      "id": "SRC-2297bd295647e074",
+      "ingredients": [
+        "200 g cioccolato bianco",
+        "100 g panna fresca",
+        "1 pizzico di sale"
+      ],
+      "name": "Ganache al cioccolato bianco 2:1, salsa o montata — LuCake",
+      "notes": [
+        "Una sola formulazione, due usi con passaggi finali alternativi. L'autore indica 4–5 giorni in frigorifero con pellicola; condizioni termiche non dichiarate, da valutare dal Curatore. Risposta autore del 24/01/2017 conferma panna, non latte. Data di pubblicazione non dichiarata nella pagina consultata.",
+        "Nota del Curatore: le durate di conservazione sono indicazioni della fonte, non una validazione indipendente della sicurezza. Mantenere refrigerata la preparazione."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "5 min sul fornello",
+        "prep": "10 min",
+        "rest": "4–6 h in frigo per montare; consigliata mezza giornata"
+      },
+      "originalTitle": "Ganache al cioccolato bianco",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "LuCake",
+      "rest": "4–6 h in frigo per montare; consigliata mezza giornata",
+      "reviewedRecordSha256": "be5c8132fd7acfaabc5a96965ab826e190e150092a49e68edcda8b301197ec41",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/ganache-al-cioccolato-bianco/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Tritare il cioccolato e pesare la panna.",
+        "Portare a bollore la panna con il sale.",
+        "Versare la panna calda sul cioccolato in una ciotola; lavorare con una frusta fino a completa fusione e omogeneità.",
+        "Trasferire in una ciotola e lasciar intiepidire. Per glassare, attendere la densità adatta alla colatura.",
+        "Per decorazioni montate, applicare pellicola a contatto e refrigerare per almeno 4–6 ore; il consiglio dell'autore è mezza giornata o dalla vigilia.",
+        "Montare brevemente la ganache fredda con le fruste; fermarsi appena spumosa per non separare l'emulsione. Usare con sac à poche.",
+        "Se già rappresa in frigorifero ma necessaria come salsa, scaldarla per pochi secondi fino alla consistenza desiderata."
+      ],
+      "temperature": "Panna a bollore; temperatura numerica e temperatura frigo non dichiarate"
+    },
+    {
+      "author": "LuCake (Luca, autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "9 min circa",
+      "description": "Base sottile ed elastica per rotoli e stratificazioni.",
+      "id": "SRC-49f2ebf2260f0282",
+      "ingredients": [
+        "150 g albumi (circa 4 grandi)",
+        "70–80 g tuorli (circa 4 grandi)",
+        "100 g zucchero",
+        "30 g farina 00",
+        "20 g cacao amaro",
+        "50 g olio di semi",
+        "Poco burro oppure olio per fissare la carta alla teglia"
+      ],
+      "name": "Pasta biscotto al cacao con olio di semi — LuCake",
+      "notes": [
+        "Pesare le uova, non affidarsi al numero indicativo. Alternativa dichiarata: olio di oliva non extravergine; risposta dell'autore 17/03/2025: burro fuso in pari quantità. Conservazione secondo autore: base non farcita 2–3 giorni in frigo con pellicola; per dolce farcito 2–3 giorni secondo farcitura (frigo o ambiente); quest'ultima indicazione non è una validazione di sicurezza. Data di pubblicazione non dichiarata nella pagina consultata.",
+        "Nota del Curatore: refrigerare sempre il dolce se contiene farciture deperibili; la conservazione a temperatura ambiente non vale per ogni farcitura."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "9 min circa",
+        "prep": "20 min",
+        "rest": "5–10 min dopo cottura"
+      },
+      "originalTitle": "Pasta biscotto al cacao",
+      "originalYield": "Una teglia 45 × 37 cm; 1 dose sottile, 1½ dose più spessa",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "LuCake",
+      "rest": "5–10 min dopo cottura",
+      "reviewedRecordSha256": "def0686de4b0f5809b730e5c4fa543aeb9f2cbca0e56dc91b7300e0624dd77a6",
+      "serves": "Una teglia 45 × 37 cm; 1 dose sottile, 1½ dose più spessa",
+      "source": "https://www.lucake.it/pasta-biscotto/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Montare gli albumi con lo zucchero fino a ottenere una massa bianca e spumosa, senza irrigidirla troppo.",
+        "Incorporare i tuorli con una spatola, sollevando la massa per conservarne l'aria.",
+        "Setacciare farina e cacao insieme e integrarli con lo stesso movimento delicato.",
+        "Aggiungere l'olio pesandolo nella ciotola; amalgamare senza smontare.",
+        "Fissare la carta da forno alla teglia con poco grasso e distribuire l'impasto a spessore uniforme.",
+        "Cuocere sul ripiano centrale a 190 °C in forno statico per circa 9 minuti; per una dose e mezza prolungare almeno 3–4 minuti. La superficie deve restare morbida.",
+        "Sfornare e capovolgere subito su un canovaccio pulito, bagnato e ben strizzato. Staccare la carta, coprire con pellicola e attendere 5–10 minuti.",
+        "Togliere pellicola e canovaccio, trasferire su altra carta da forno ed eliminare eventuale crosticina residua con un coltello. Farcire subito se destinata a rotolo."
+      ],
+      "temperature": "190 °C statico"
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "15 min",
+      "description": "Base per creme, semifreddi e cioccolateria, distinta dalla pasta di nocciole pura.",
+      "id": "SRC-2de9c91669fe99b3",
+      "ingredients": [
+        "400 g nocciole (alternativa indicata: 200 g nocciole e 200 g mandorle)",
+        "400 g zucchero",
+        "50 g acqua"
+      ],
+      "name": "Pralinato di nocciole 50:50 con zucchero caramellato",
+      "notes": [
+        "Rapporto zucchero/frutta secca 1:1. L'autore indica almeno un mese in frigorifero in recipiente ermetico. Varianti per sostituzione di frutta secca menzionate dalla fonte, senza altri procedimenti autonomi.",
+        "Nota del Curatore: le durate di conservazione sono indicazioni della fonte, non una validazione indipendente della sicurezza. Mantenere refrigerata la preparazione."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "15 min",
+        "prep": "15 min",
+        "rest": "Fino a raffreddamento completo; durata non dichiarata"
+      },
+      "originalTitle": "Pralinato di nocciole",
+      "originalYield": "1 vasetto",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "Fino a raffreddamento completo; durata non dichiarata",
+      "reviewedRecordSha256": "c6b5cc395be784b4150aa3f3a512807f9a2eefbafdfcb3953bbfb7f7444137b8",
+      "serves": "1 vasetto",
+      "source": "https://www.lucake.it/pralinato-di-nocciole/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Portare acqua e zucchero a 118–121 °C; nel frattempo tostare separatamente le nocciole mescolando e senza bruciarle.",
+        "Unire le nocciole ancora calde allo sciroppo; mescolare fino a quando lo zucchero cristallizza e riveste la frutta secca di bianco.",
+        "Continuare la cottura mescolando, fino a sciogliere la crosta di zucchero e ottenere un colore caramellato dorato, evitando un'eccessiva cottura.",
+        "Stendere su una teglia con carta da forno e far raffreddare completamente.",
+        "Frullare il croccante con un mixer potente dalle lame affilate per circa 5 minuti, fino a ottenere una pasta liscia e fluida. Lasciare raffreddare se si è scaldata e conservare in vasetto."
+      ],
+      "temperature": "Sciroppo 118–121 °C; altre temperature non dichiarate."
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "10 min",
+      "description": "Base caramellata con panna e burro utilizzabile come salsa o crema montata.",
+      "id": "SRC-82fc534d912308f3",
+      "ingredients": [
+        "200 g panna fresca",
+        "160 g zucchero semolato",
+        "80 g burro",
+        "Poco meno di mezzo cucchiaino da caffè di fleur de sel (o sale comune; facoltativo)"
+      ],
+      "name": "Ganache al caramello salato, anche montata",
+      "notes": [
+        "La fonte indica conservazione coperta in frigo 4–5 giorni; preparazione il giorno prima consigliata. Due consistenze della stessa formula, non due identità.",
+        "La precisazione sullo spegnimento del fuoco è tratta dal chiarimento dell’autore.",
+        "Nota del Curatore: le durate di conservazione sono indicazioni della fonte, non una validazione indipendente della sicurezza. Mantenere refrigerata la preparazione."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "10 min",
+        "cool": "4–6 h indicati; consigliata almeno mezza giornata o una notte",
+        "prep": "10 min"
+      },
+      "originalTitle": "Ganache al caramello salato",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "LuCake",
+      "rest": "4–6 h indicati; consigliata almeno mezza giornata o una notte",
+      "reviewedRecordSha256": "97671d25c5785ee15c0ec88e49c671f512a6650dba2a1c27b6d3748255fc9de6",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/ganache-al-caramello-salato/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Tagliare il burro e unirvi il sale. Scaldare la panna fino a quando è fumante, prima del bollore.",
+        "Fondere a secco lo zucchero in una casseruola a fondo spesso a fuoco medio-basso: inizialmente non mescolare; intervenire leggermente quando le parti liquide iniziano a dorarsi, fino a un caramello dorato chiaro.",
+        "Spegnere il fuoco (come chiarito dall’autore nella risposta del 7 settembre 2016). Versare a filo la panna calda, mescolando con una frusta in acciaio; attenzione a vapore e schizzi.",
+        "Quando le bolle si attenuano e il composto è uniforme, incorporare il burro salato e farlo sciogliere. Trasferire in una ciotola, raffreddare a temperatura ambiente e poi coprire a contatto e refrigerare.",
+        "Utilizzare fluida come salsa, oppure montare brevemente ben fredda fino alla consistenza da sac à poche, senza eccedere per non separare il composto."
+      ],
+      "temperature": "Panna quasi a bollore; nessun valore numerico dichiarato."
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "Non applicabile",
+      "description": "Crema montata da farcitura e accompagnamento di dolci natalizi.",
+      "id": "SRC-736de63eb6e9cde4",
+      "ingredients": [
+        "500 g mascarpone",
+        "150 g torrone duro",
+        "35–40 g zucchero a velo",
+        "200 g panna fresca",
+        "3–4 cucchiai di latte, soltanto se occorre ammorbidire una crema troppo soda (rimedio indicato dalla fonte)"
+      ],
+      "name": "Crema al torrone duro con mascarpone e panna",
+      "notes": [
+        "Usare torrone duro e tritarlo al momento. La fonte indica conservazione coperta in frigorifero fino a 3 giorni.",
+        "Nota del Curatore: il torrone può contenere albume; verificare ingredienti e allergeni del prodotto utilizzato.",
+        "Nota del Curatore: le durate di conservazione sono indicazioni della fonte, non una validazione indipendente della sicurezza. Mantenere refrigerata la preparazione."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "Non applicabile",
+        "cool": "1 h",
+        "prep": "15 min"
+      },
+      "originalTitle": "Crema al torrone",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "15 min",
+      "publisher": "LuCake",
+      "rest": "1 h",
+      "reviewedRecordSha256": "03b57ebf9cbb77dd03a3451b83fd0f6f667150209a7a492adce5034371ef6e8e",
+      "serves": "Non dichiarata",
+      "source": "https://www.lucake.it/crema-al-torrone/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Spezzettare il torrone e tritarlo finemente, lasciando granelli e non riducendolo in polvere.",
+        "Con le fruste amalgamare mascarpone, torrone tritato e zucchero a velo.",
+        "Versare la panna liquida e montare fino alla consistenza necessaria: più sostenuta per farciture, più morbida per accompagnamento o dessert al cucchiaio. Evitare di montare troppo.",
+        "Se troppo soda, incorporare con delicatezza il latte previsto come rimedio. Raffreddare in frigorifero per 1 ora."
+      ],
+      "temperature": "Frigorifero; gradi non dichiarati."
+    },
+    {
+      "author": "LuCake (Luca; autore identificato dal sito)",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "Non applicabile",
+      "description": "Crema fredda da farcitura o dessert al cucchiaio, senza uova.",
+      "id": "SRC-8651caa3600bd6f4",
+      "ingredients": [
+        "250 g mascarpone",
+        "150–180 g crema spalmabile/confettura di pistacchio",
+        "200 g panna fresca non zuccherata",
+        "1 cucchiaino abbondante di zucchero a velo (circa 8–10 g; regolabile od omissibile)"
+      ],
+      "name": "Crema al mascarpone e pistacchio senza uova",
+      "notes": [
+        "Preferire mascarpone denso. Per un tiramisù in teglia con due strati di crema, l’autore consiglia 1,5–2 dosi secondo la pirofila. La fonte indica conservazione in frigo per 2–3 giorni al massimo; possibile sostituire la crema di pistacchio con quella di nocciole, senza una distinta formula dettagliata.",
+        "La crema di pistacchio è una crema spalmabile, non farina di pistacchio (chiarimento dell’autore).",
+        "Nota del Curatore: le durate di conservazione sono indicazioni della fonte, non una validazione indipendente della sicurezza. Mantenere refrigerata la preparazione."
+      ],
+      "origin": null,
+      "originalTimes": {
+        "cook": "Non applicabile",
+        "cool": "2 h",
+        "prep": "10 min"
+      },
+      "originalTitle": "Crema al mascarpone e pistacchio",
+      "originalYield": "Per farcire un pan di Spagna, coprire una crostata o 8–10 bicchierini di tiramisù.",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "LuCake",
+      "rest": "2 h",
+      "reviewedRecordSha256": "868c5032555d4d7b4938be78ed927dd79925d227816fc589be95f0e24caf97fd",
+      "serves": "Per farcire un pan di Spagna, coprire una crostata o 8–10 bicchierini di tiramisù.",
+      "source": "https://www.lucake.it/crema-al-mascarpone-e-pistacchio/",
+      "sourceLabel": "LuCake",
+      "steps": [
+        "Montare la panna in una ciotola separata.",
+        "Lavorare con le fruste mascarpone, crema di pistacchio e zucchero a velo fino a renderli omogenei.",
+        "Incorporare delicatamente la panna montata con una spatola, senza smontare il composto.",
+        "Usare per farcire o servire al cucchiaio; lasciare in frigorifero almeno 2 ore."
+      ],
+      "temperature": "Frigorifero; temperatura numerica non dichiarata."
     }
   ]
 }
