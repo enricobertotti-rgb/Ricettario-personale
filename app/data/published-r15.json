@@ -43356,6 +43356,185 @@
         "Infornare in statico già caldo a 180 °C per circa 20 minuti; raffreddare sulla gratella prima di servire."
       ],
       "temperature": "180 °C, forno statico"
+    },
+    {
+      "author": "Joëlle Néderlants (ricetta)",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "circa 30 min",
+      "description": "Versione della gubana friulana con un ripieno di frutta secca e disidratata comprendente pistacchi, datteri e mirtilli rossi.",
+      "id": "SRC-53f8a16650f0e447",
+      "ingredients": [
+        "Impasto: 250 g farina 0",
+        "90 g latte, più altro per la chiusura",
+        "35 g burro",
+        "35 g zucchero",
+        "10 g lievito di birra fresco",
+        "5 g sale",
+        "2 uova complessive (1 nell'impasto, l'altra per chiusura e finitura)",
+        "Ripieno: 90 g mirtilli rossi disidratati",
+        "90 g grappa",
+        "70 g noci",
+        "70 g biscotti secchi",
+        "55 g zucchero di canna",
+        "55 g nocciole",
+        "55 g mandorle bianche",
+        "50 g pistacchi sgusciati",
+        "50 g datteri secchi",
+        "15 g pinoli",
+        "1 arancia",
+        "1 pizzico di cannella",
+        "1 pizzico di sale"
+      ],
+      "name": "Gubana friulana con mirtilli rossi, datteri e pistacchi — Joëlle Néderlants",
+      "notes": [
+        "Lingua italiana. Pubblicazione 12/12/2022; foto attribuita a Riccardo Lettieri. Raffreddamento e conservazione non dichiarati. Le durate del procedimento sono mantenute separatamente dalla durata di testata. Differenze rispetto alla formula Marino: farina 0, proporzioni differenti e ripieno con mirtilli rossi, datteri, nocciole, pistacchi e biscotti secchi.",
+        "La durata in testata non comprende tutte le attese del procedimento: due lievitazioni di circa due ore e riposo del ripieno di 30 minuti. Formula distinta da Marino."
+      ],
+      "origin": "Italia — Friuli-Venezia Giulia",
+      "originalTimes": {
+        "cook": "circa 30 min",
+        "prep": "1 h 15 min riportati nell'intestazione; non rappresentano le attese complessive",
+        "rest": "prima lievitazione 2 h; ripieno 30 min; seconda lievitazione circa 2 h"
+      },
+      "originalTitle": "Gubana friulana",
+      "originalYield": "6–8 persone",
+      "photo": null,
+      "prep": "1 h 15 min riportati nell'intestazione; non rappresentano le attese complessive",
+      "publisher": "La Cucina Italiana",
+      "rest": "prima lievitazione 2 h; ripieno 30 min; seconda lievitazione circa 2 h",
+      "reviewedRecordSha256": "5ee2cc75b1851f55e97dfa9a7586326d555f77963dac68225d46cb5a2151a7e8",
+      "serves": "6–8 persone",
+      "source": "https://www.lacucinaitaliana.it/ricetta/dolci-e-dessert/gubana-friulana/",
+      "sourceLabel": "La Cucina Italiana",
+      "steps": [
+        "Mescolare un uovo con lo zucchero e aggiungere il lievito disciolto nel latte tiepido. Incorporare farina, burro morbido e sale. Lavorare per 10 minuti fino a elasticità, coprire con pellicola e lasciare lievitare 2 ore.",
+        "Tritare pistacchi, noci, mandorle, nocciole e biscotti. Aggiungere mirtilli rossi, pinoli, datteri spezzettati, zucchero di canna, grappa, scorza d'arancia, cannella e sale. Lasciare riposare 30 minuti.",
+        "Stendere l'impasto a circa 3 mm, coprire con il ripieno lasciando libero un bordo lungo. Arrotolare; saldare il bordo con parte del secondo uovo e poco latte, chiudere le estremità.",
+        "Disporre a spirale in uno stampo ad anello, fissare la coda con uovo battuto e lasciare lievitare ancora circa 2 ore.",
+        "Spennellare la superficie con l'uovo restante e cuocere a 180 °C per circa 30 minuti."
+      ],
+      "temperature": "180 °C; modalità forno non dichiarata"
+    },
+    {
+      "author": "Raffaella Caucci",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "40 min",
+      "description": "Dolce triestino a spirale con involucro sfogliato al burro e ripieno di frutta secca, cioccolato e rum.",
+      "id": "SRC-d88815feee8a1bc0",
+      "ingredients": [
+        "Sfoglia: 250 g farina 0",
+        "200 g burro morbido",
+        "75 ml acqua",
+        "Ripieno: 80 g noci",
+        "80 g mandorle",
+        "80 g uvetta",
+        "80 g cioccolato fondente",
+        "50 g biscotti",
+        "50 g rum",
+        "40 g arancia candita",
+        "40 g pinoli",
+        "3 cucchiai zucchero",
+        "1 cucchiaio cannella",
+        "Acqua: 2 cucchiai facoltativi (nel procedimento 1–2)",
+        "Finitura: 1 tuorlo",
+        "Farina q.b. per il piano"
+      ],
+      "name": "Presnitz triestino con sfoglia al burro — Raffaella Caucci",
+      "notes": [
+        "Lingua italiana. Data di pubblicazione non dichiarata nella pagina consultata. Conservazione dichiarata dalla fonte: 3 giorni a temperatura ambiente sotto campana; dato della fonte, non attestazione indipendente di sicurezza. Durata complessiva delle attese non dedotta dalla testata. La fonte non specifica esplicitamente lo scolamento del rum dopo l'ammollo.",
+        "La fonte indica 20 minuti per il panetto, 30 minuti dopo la prima piega a libro e 30 minuti per l’uvetta. Non quantifica il primo riposo del pastello né esplicitamente le attese delle due pieghe successive. Il tempo complessivo non è determinabile."
+      ],
+      "origin": "Italia — Friuli-Venezia Giulia, Trieste",
+      "originalTimes": {
+        "cook": "40 min",
+        "prep": "60 min in testata",
+        "rest": "testata: 1 h; procedimento: panetto 20 min, prima piega 30 min, uvetta 30 min; altre attese non quantificate"
+      },
+      "originalTitle": "Presnitz",
+      "originalYield": "10 persone",
+      "photo": null,
+      "prep": "60 min in testata",
+      "publisher": "Cookist",
+      "rest": "testata: 1 h; procedimento: panetto 20 min, prima piega 30 min, uvetta 30 min; altre attese non quantificate",
+      "reviewedRecordSha256": "3a4153f746d17dba725bd36aaffbba88454aa23bd497c7f0eb8a4e0038cf5097",
+      "serves": "10 persone",
+      "source": "https://www.cookist.it/presnitz-ricetta/",
+      "sourceLabel": "Cookist",
+      "steps": [
+        "Preparare il pastello con 150 g di farina e l'acqua, avvolgerlo e refrigerarlo. Amalgamare i restanti 100 g di farina con il burro morbido, formare un panetto e raffreddare 20 minuti.",
+        "Stendere il pastello, racchiudervi il panetto di burro e allungare la pasta senza lacerarla. Piegare le estremità verso il centro e poi a metà, a libro; refrigerare 30 minuti. Ripetere la piega altre due volte; la fonte non specifica la durata delle attese successive.",
+        "Tritare noci e mandorle; unirle a zucchero, cioccolato, pinoli, cannella, arancia candita e biscotti sbriciolati. Ammollare l'uvetta nel rum per 30 minuti e aggiungerla al composto. Se necessario, ammorbidire con 1–2 cucchiai d'acqua.",
+        "Stendere la sfoglia in una striscia lunga e sottile sul piano infarinato. Distribuire il ripieno nel senso della lunghezza, avvolgere e chiudere. Formare una spirale sulla teglia foderata di carta da forno.",
+        "Spennellare con il tuorlo battuto, infornare in forno statico preriscaldato a 180 °C per 40 minuti; lasciare raffreddare."
+      ],
+      "temperature": "forno statico preriscaldato 180 °C"
+    },
+    {
+      "author": "Fulvio Marino (articolo di Giada Bellegotti)",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "40–50 min",
+      "description": "Lievitato friulano arrotolato a chiocciola, ripieno di frutta secca, amaretti e grappa.",
+      "id": "SRC-6e35bb1cfc376976",
+      "ingredients": [
+        "Impasto: 600 g farina 00 W320, più quella per il piano",
+        "200 g latte",
+        "140 g uova (2–3)",
+        "100 g burro",
+        "50 g zucchero",
+        "20 g lievito di birra fresco",
+        "5 g sale",
+        "Finitura: 1 albume",
+        "Ripieno: 100 g noci",
+        "100 g mandorle",
+        "100 g uvetta",
+        "70 g pinoli",
+        "60 g grappa",
+        "50 g amaretti",
+        "50 g pangrattato",
+        "50 g zucchero",
+        "50 g burro",
+        "Scorza di 1 arancia non trattata",
+        "1 pizzico di cannella e 1 pizzico di noce moscata"
+      ],
+      "name": "Gubana delle Valli del Natisone — Fulvio Marino",
+      "notes": [
+        "Lingua italiana. Articolo datato 15/12/2025. Conservazione non dichiarata. La fonte attribuisce il dolce alle Valli del Natisone e riferisce una testimonianza del 1409; informazione storica attribuita all'articolo, non verificata indipendentemente.",
+        "La fonte precisa nel procedimento un pizzico di ciascuna spezia. L’albume serve alla finitura; porzioni non indicate. Formula distinta dalla Gubana di Néderlants."
+      ],
+      "origin": "Italia — Friuli-Venezia Giulia, Valli del Natisone",
+      "originalTimes": {
+        "cook": "40–50 min",
+        "prep": "non dichiarato complessivamente; impastamento 10 min",
+        "rest": "prima lievitazione circa 2 h; seconda circa 1 h; entrambe fino al raddoppio"
+      },
+      "originalTitle": "Gubana (ricetta di Fulvio Marino)",
+      "originalYield": "uno stampo di almeno 30 cm; porzioni non dichiarate",
+      "photo": null,
+      "prep": "non dichiarato complessivamente; impastamento 10 min",
+      "publisher": "La Cucina Italiana",
+      "rest": "prima lievitazione circa 2 h; seconda circa 1 h; entrambe fino al raddoppio",
+      "reviewedRecordSha256": "9886c9c00cf95dd8b1435cda6882256cd3b0893bd0ab2c2f002daf80caf95f11",
+      "serves": "uno stampo di almeno 30 cm; porzioni non dichiarate",
+      "source": "https://www.lacucinaitaliana.it/article/gubana-friuli-ricetta-fulvio-marino/",
+      "sourceLabel": "La Cucina Italiana",
+      "steps": [
+        "Intiepidire appena il latte e sciogliervi il lievito. Unire alla farina il latte con il lievito, il burro morbido, lo zucchero, il sale e le uova; lavorare circa 10 minuti fino a ottenere una pasta liscia.",
+        "Coprire con un panno umido e far crescere a circa 25 °C per 2 ore o fino al raddoppio.",
+        "Tritare grossolanamente noci e mandorle; amalgamare con uvetta, pinoli, grappa, zucchero, burro morbido, scorza d'arancia e spezie. Aggiungere amaretti sbriciolati e pangrattato.",
+        "Stendere la pasta in un rettangolo di circa 30 × 40 cm. Distribuire il ripieno lasciando 1–2 cm liberi ai bordi. Avvolgere dal lato lungo e sigillare le estremità.",
+        "Avvolgere il rotolo a spirale in uno stampo rivestito di carta da forno, coprire con panno umido e lasciare lievitare circa un'ora o fino al raddoppio.",
+        "Spennellare con albume battuto e cuocere in forno statico preriscaldato a 180 °C per 40–50 minuti, fino a doratura. Lasciare intiepidire, sformare e terminare il raffreddamento su griglia."
+      ],
+      "temperature": "lievitazione circa 25 °C; forno statico 180 °C"
     }
   ]
 }
