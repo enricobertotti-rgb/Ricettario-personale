@@ -11,6 +11,8 @@ on:
       - 'tools/test-deep-link.cjs'
       - 'tools/test-search-pantry.cjs'
       - 'tools/test-catalog-loading.cjs'
+      - 'tools/test-recovered-photos.cjs'
+      - 'tests/test_recovered_photos_browser.py'
       - 'tests/structural/**'
       - 'config/sapore-qa-regressions.json'
   workflow_dispatch:
@@ -80,6 +82,7 @@ jobs:
           node tools/test-deep-link.cjs
           node tools/test-search-pantry.cjs
           node tools/test-catalog-loading.cjs
+          node tools/test-recovered-photos.cjs
           python -m unittest discover -s tests/structural -v
       - name: Prepare changed recipes from public snapshot
         env:
@@ -91,12 +94,18 @@ jobs:
           google-chrome --version
       - name: Test live desktop and mobile
         run: python tools/sapore_pages_smoke_r16.py
+      - name: Verify recovered photographs and recipe bindings
+        env:
+          SAPORE_PHOTO_TEST_URL: https://enricobertotti-rgb.github.io/Ricettario-personale/app/
+        run: python tests/test_recovered_photos_browser.py
       - name: Preserve public evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: sapore-public-qa-${{ env.SAPORE_PUBLIC_COMMIT }}
-          path: qa-artifacts/
+          path: |
+            qa-artifacts/
+            photo-qa-artifacts/
           retention-days: 7
           if-no-files-found: warn
 
