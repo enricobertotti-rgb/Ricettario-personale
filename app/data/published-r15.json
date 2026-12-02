@@ -43260,6 +43260,102 @@
         "Lasciare piatte oppure arrotolare ancora calde per farcirle a piacere."
       ],
       "temperature": "non dichiarata; fiamma media"
+    },
+    {
+      "author": "lacucinapugliese (Rita Caputo, firma del blog)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "10 min",
+      "description": "Biscotti delle feste di Gravina, con cacao, agrumi e spezie, senza mandorle nell'elenco della formula.",
+      "id": "SRC-eb6c3d1d1ff8c752",
+      "ingredients": [
+        "200 ml vincotto (sciroppo di fichi)",
+        "500 g farina 00",
+        "30 g cacao amaro",
+        "10 g ammoniaca per dolci",
+        "Scorza grattugiata di arancia e limone, quantità non dichiarata",
+        "Cannella, quantità non dichiarata",
+        "Chiodi di garofano, quantità non dichiarata",
+        "Olio per ungere il cucchiaio, quantità e tipo non dichiarati"
+      ],
+      "name": "Sasanelli pugliesi al cacao e vincotto — La Cucina Pugliese",
+      "notes": [
+        "Pubblicata 9 novembre 2019; lingua italiana. Conservazione non dichiarata. Mandorle, uvetta e zucchero non compaiono nella formula principale; il testo introduttivo cita possibili guarnizioni, senza dosi. Distinta dalla formula Cookist per rapporto vincotto/farina, cacao, assenza di zucchero/mandorle/cioccolato nella lista e riposo non dichiarato. Nessun ingrediente aggiunto da altre versioni.",
+        "Nota del Curatore: le quantità di aromi e olio, la resa, il riposo e la modalità del forno non sono indicati dalla fonte; non aggiungere zucchero o mandorle alla formula. Usare esclusivamente ammoniaca per dolci. Conservare il tempo di cottura indicato dalla fonte, controllando la cottura effettiva."
+      ],
+      "origin": "Italia – Puglia",
+      "originalTimes": {
+        "cook": "10 min",
+        "prep": "non dichiarato; lavorare qualche minuto",
+        "rest": "non dichiarato"
+      },
+      "originalTitle": "Sasanelli pugliesi",
+      "originalYield": "non dichiarata",
+      "photo": null,
+      "prep": "non dichiarato; lavorare qualche minuto",
+      "publisher": "La Cucina Pugliese",
+      "rest": "non dichiarato",
+      "reviewedRecordSha256": "da4fc05da30989720541c25014e1928ecc96176290bafed3f4c78c54664f0581",
+      "serves": "non dichiarata",
+      "source": "https://www.lacucinapugliese.org/sasanelli-pugliesi/",
+      "sourceLabel": "La Cucina Pugliese",
+      "steps": [
+        "Intiepidire il vincotto e sciogliervi l'ammoniaca.",
+        "Unire gli altri ingredienti in una ciotola; versare poco a poco il vincotto e lavorare per alcuni minuti fino a ottenere una massa omogenea, non troppo liquida.",
+        "Con un cucchiaio leggermente oliato porzionare sulla teglia foderata di carta forno, aiutandosi con un dito.",
+        "Cuocere a 180 °C per 10 minuti; far intiepidire e trasferire sul vassoio."
+      ],
+      "temperature": "180 °C; modalità forno non dichiarata"
+    },
+    {
+      "author": "Silvia Ferrau (a cura di)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min",
+      "description": "Biscotti pugliesi morbidi di forma irregolare con vincotto di fichi, mandorle e cioccolato.",
+      "id": "SRC-44b957f46f5989c3",
+      "ingredients": [
+        "500 g farina 00",
+        "500 ml vincotto di fichi",
+        "250 g mandorle tostate",
+        "130 g cioccolato fondente",
+        "120 g zucchero semolato",
+        "10 g ammoniaca per dolci",
+        "5 g cannella in polvere",
+        "1 arancia (scorza)"
+      ],
+      "name": "Sasanelli di Gravina con mandorle e cioccolato — Silvia Ferrau",
+      "notes": [
+        "Conservazione indicata dalla fonte: fino a una settimana in scatola di latta, a temperatura ambiente. Opzioni riportate: uvetta, oppure lievito in polvere/cremor tartaro al posto dell'ammoniaca; non incluse nella formula principale. Data di pubblicazione non esposta nella lettura; lingua italiana. Fonte descrive il legame con festività e riconoscimento PAT; non verificato indipendentemente.",
+        "Nota del Curatore: conservare i 500 ml di vincotto e la resa di circa 36 biscotti; usare esclusivamente ammoniaca per uso alimentare. La formula con mandorle, cioccolato e zucchero è distinta dalla versione al cacao. Nessuna foto riutilizzata."
+      ],
+      "origin": "Italia – Puglia",
+      "originalTimes": {
+        "cook": "20 min",
+        "prep": "10 min",
+        "rest": "1 ora in frigorifero"
+      },
+      "originalTitle": "Sasanelli: la ricetta dei dolcetti tipici di Gravina",
+      "originalYield": "circa 36 biscotti",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "Cookist",
+      "rest": "1 ora in frigorifero",
+      "reviewedRecordSha256": "59828840ed6838a53f9aee58276c81d168a806785687830ddc9a89a4f4ce2785",
+      "serves": "circa 36 biscotti",
+      "source": "https://www.cookist.it/sasanelli/",
+      "sourceLabel": "Cookist",
+      "steps": [
+        "Tagliare grossolanamente mandorle e cioccolato; riunirli con farina, zucchero, ammoniaca, cannella e scorza d'arancia grattugiata.",
+        "Mescolare i secchi, incorporare il vincotto fino a ottenere una massa uniforme e morbida. Coprire e refrigerare per circa un'ora.",
+        "Porzionare con due cucchiai in palline irregolari, leggermente schiacciate; disporre distanziate su carta da forno.",
+        "Infornare in statico già caldo a 180 °C per circa 20 minuti; raffreddare sulla gratella prima di servire."
+      ],
+      "temperature": "180 °C, forno statico"
     }
   ]
 }
