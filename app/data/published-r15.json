@@ -43114,6 +43114,152 @@
         "Montare l’albume pastorizzato, aggiungere poco per volta lo zucchero a velo e incorporare il liquore all’anice. Distribuire la glassa sui biscotti freddi, aggiungere i confettini prima che asciughi e lasciare asciugare."
       ],
       "temperature": "Mandorle 180 °C; biscotti 170 °C, forno statico"
+    },
+    {
+      "author": "Felice Suma, con Pasquale Venerito e Gabriella Ciccarone",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15–20 min",
+      "description": "Dolcetto di mandorle locali, in parte tostate, ripieno di confettura.",
+      "id": "SRC-ea6c5641304fefdd",
+      "ingredients": [
+        "Impasto: 1 kg mandorle locali pelate (almeno 70% varietà Cegliese; circa metà tostate)",
+        "300 g zucchero",
+        "50 g miele vergine integrale locale",
+        "10 ml rosolio di agrumi",
+        "3–4 uova locali (elenco; procedimento: circa 2, secondo consistenza)",
+        "Scorza grattugiata di 1 limone",
+        "Ripieno: 120 g confettura di ciliegie o uva di varietà locali",
+        "Farina per teglia, q.b. (procedimento)",
+        "Glassa facoltativa (disciplinare del Consorzio): 1 kg zucchero, 100 ml acqua, circa 100 g cacao"
+      ],
+      "name": "Biscotto di Ceglie Messapica — ricetta unica del Consorzio",
+      "notes": [
+        "La fonte del Consorzio attesta il Presidio Slow Food. Data della ricetta non dichiarata. Tutti gli ingredienti tranne zucchero di provenienza locale. Conservazione non dichiarata nella pagina ricetta.",
+        "Nota del Curatore: la pagina ricetta riporta 3–4 uova tra gli ingredienti ma circa 2 nel metodo; aggiungerle progressivamente in funzione della consistenza soda, senza fissare una quantità diversa da quelle documentate. Per la glassatura opzionale, la pagina ricetta riporta 100 l d’acqua, mentre il disciplinare dello stesso Consorzio indica 100 ml per 1 kg di zucchero. La dose del disciplinare è riportata con attribuzione, senza alterare la fonte originale archiviata. La versione del Consorzio del 6 marzo 2023 conferma la formula di base e la consistenza."
+      ],
+      "origin": "Italia – Puglia, Ceglie Messapica",
+      "originalTimes": {
+        "cook": "15–20 min",
+        "prep": "non dichiarato",
+        "rest": "non dichiarato"
+      },
+      "originalTitle": "Biscotto di Ceglie Messapica, ricetta unica",
+      "originalYield": "non dichiarata",
+      "photo": null,
+      "prep": "non dichiarato",
+      "publisher": "Consorzio del Biscotto di Ceglie Messapica",
+      "rest": "non dichiarato",
+      "reviewedRecordSha256": "9e00d591a925d345f896a48f59629581825e6f82e363dee46b21c828dc214007",
+      "serves": "non dichiarata",
+      "source": "https://biscottodiceglie.it/la-ricetta/",
+      "sourceLabel": "Consorzio del Biscotto di Ceglie Messapica",
+      "steps": [
+        "Sbollentare le mandorle per alcuni minuti, pelarle e asciugarle. Tostarne circa metà, quindi macinarle tutte senza uniformare completamente la granella.",
+        "Impastare con zucchero, miele, limone, rosolio e uova fino a ottenere una massa piuttosto soda.",
+        "Formare a mano strisce di 12–14 × 35–40 cm, spesse 1,5 cm. Distribuire la confettura lungo il bordo, ripiegare e arrotolare per racchiuderla.",
+        "Tagliare pezzi di circa 5 cm, disporli su teglia leggermente infarinata e cuocere in forno preriscaldato per 15–20 minuti a 160–180 °C.",
+        "Per la glassatura facoltativa, scaldare acqua e zucchero secondo le dosi del disciplinare fino a circa 120 °C. Lasciare raffreddare, montare fino a ottenere una glassa bianca, scioglierla a bagnomaria con il cacao, rivestire i biscotti e lasciarli asciugare 3–5 minuti."
+      ],
+      "temperature": "160–180 °C; 120 °C per glassa facoltativa"
+    },
+    {
+      "author": "Badalù (firma del blog)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "circa 1 min prima di girare; durata del secondo lato non dichiarata",
+      "description": "Cialde tradizionali cotte al ferro, con impasto sodo e anice.",
+      "id": "SRC-1e6e2e65f86937a2",
+      "ingredients": [
+        "3 uova",
+        "6 cucchiai zucchero",
+        "6 cucchiai olio extravergine d'oliva (oppure strutto)",
+        "circa 500 g farina (tipo non dichiarato)",
+        "Semi di anice, dose non dichiarata",
+        "Aroma di anice, dose non dichiarata",
+        "Olio o strutto per ungere, q.b."
+      ],
+      "name": "Ferratelle abruzzesi di impasto sodo all'anice — Badalù",
+      "notes": [
+        "Pubblicazione 30/08/2022; alternativa aromatica cannella o limone, senza liquore per evitare eccesso di umidità secondo autori. Conservazione non dichiarata. Il ferro può essere tradizionale o elettrico.",
+        "Nota del Curatore: il tipo di farina, le quantità di semi e aroma e la durata del secondo lato non sono precisati. Conservare l'indicazione di consistenza e doratura; non convertire le dosi a cucchiaio. Formula soda senza liquore, distinta dalla versione sottile al mistrà."
+      ],
+      "origin": "Italia – Abruzzo",
+      "originalTimes": {
+        "cook": "circa 1 min prima di girare; durata del secondo lato non dichiarata",
+        "prep": "non dichiarato",
+        "rest": "circa 1 ora in frigorifero"
+      },
+      "originalTitle": "Ferratelle abruzzesi",
+      "originalYield": "circa 20 cialde",
+      "photo": null,
+      "prep": "non dichiarato",
+      "publisher": "Badalù – GialloZafferano",
+      "rest": "circa 1 ora in frigorifero",
+      "reviewedRecordSha256": "d8177a9cd81eb5a72d5a2edc2b46ee177282f1c08ef81caa75fd4931640480f2",
+      "serves": "circa 20 cialde",
+      "source": "https://blog.giallozafferano.it/badalu/ferratelle-abruzzesi-ricetta-della-tradizione/",
+      "sourceLabel": "Badalù – GialloZafferano",
+      "steps": [
+        "Battere leggermente le uova, unire zucchero, olio, semi e aroma di anice.",
+        "Incorporare gradualmente la farina fino a consistenza simile a quella degli gnocchi; coprire e refrigerare circa un'ora.",
+        "Scaldare il ferro, ungerlo leggermente con olio o strutto e tamponare l'eccesso.",
+        "Inserire un cucchiaino colmo di impasto, chiudere il ferro e girarlo dopo circa un minuto; prolungare di qualche secondo per più croccantezza.",
+        "Lasciare raffreddare su gratella o tagliere; servire semplici o con zucchero a velo o crema spalmabile."
+      ],
+      "temperature": "non dichiarata; ferro ben caldo"
+    },
+    {
+      "author": "spadellandoperilmondo (firma del blog)",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min complessivi dichiarati; circa 1 min per lato",
+      "description": "Cialde sottili con liquore all'anice e scorza di limone; possono essere arrotolate.",
+      "id": "SRC-413256f0aeaf6d71",
+      "ingredients": [
+        "3 uova",
+        "50 g zucchero",
+        "12 g mistrà (liquore all'anice)",
+        "25 g olio di semi di girasole",
+        "200 g farina 00",
+        "3 g scorza di limone grattugiata",
+        "Olio d'oliva per ungere la piastra, q.b. (procedimento)"
+      ],
+      "name": "Ferratelle abruzzesi sottili croccanti al mistrà — Spadellando per il mondo",
+      "notes": [
+        "Pubblicazione 27/03/2021, aggiornamento indicato 03/06/2022. Conservazione non dichiarata. Formula diversa da Badalù: 200 g contro circa 500 g di farina per 3 uova, presenza di mistrà, olio di semi e riposo breve; impasto non modellato a gnocco.",
+        "Nota del Curatore: i 20 minuti sono il tempo di cottura complessivo dichiarato, distinto dal minuto circa per lato. Formula con mistrà e 200 g di farina, distinta dalla versione Badalù. Nessuna temperatura numerica o durata di conservazione dichiarata."
+      ],
+      "origin": "Italia – Abruzzo",
+      "originalTimes": {
+        "cook": "20 min complessivi dichiarati; circa 1 min per lato",
+        "prep": "5 min",
+        "rest": "15 min"
+      },
+      "originalTitle": "Ferratelle Croccanti abruzzesi",
+      "originalYield": "20 ferratelle sottili",
+      "photo": null,
+      "prep": "5 min",
+      "publisher": "Spadellando per il mondo – GialloZafferano",
+      "rest": "15 min",
+      "reviewedRecordSha256": "6ea6454b13a45c620c6be8d11665115354cff851a009946255b4b5e740d775bb",
+      "serves": "20 ferratelle sottili",
+      "source": "https://blog.giallozafferano.it/spadellandoperilmondo/ferratelle-croccanti-abruzzesi/",
+      "sourceLabel": "Spadellando per il mondo – GialloZafferano",
+      "steps": [
+        "Montare leggermente uova e zucchero con una frusta; aggiungere l'olio di semi, quindi la farina setacciata poco a poco.",
+        "Unire mistrà e scorza di limone; amalgamare fino a ottenere una massa liscia e densa. Riposare 15 minuti.",
+        "Ungere la piastra con olio d'oliva, scaldarla e porre al centro mezzo cucchiaio d'impasto.",
+        "Chiudere la piastra, rimuovere l'eventuale eccedenza e cuocere a fiamma media circa un minuto per lato, controllando la cottura.",
+        "Lasciare piatte oppure arrotolare ancora calde per farcirle a piacere."
+      ],
+      "temperature": "non dichiarata; fiamma media"
     }
   ]
 }
