@@ -43656,6 +43656,55 @@
         "Pennellare con uovo battuto; cuocere 50 minuti a 175 °C e raffreddare."
       ],
       "temperature": "175 °C; modalità forno non dichiarata"
+    },
+    {
+      "author": "Chiara Selenati",
+      "baseRecordSha256": "268ea7bf76de93d116aec0d51c7f998870c33a313a5789ea272381183f914c94",
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15 min circa",
+      "description": "Biscotti della Carnia modellati a S, con vaniglia e frolla lavorata a burro morbido.",
+      "id": "SRC-66066df3cdbe47df",
+      "ingredients": [
+        "100 g zucchero",
+        "100 g burro morbido",
+        "1 pizzico sale",
+        "½ baccello vaniglia",
+        "1 uovo medio",
+        "200 g farina per dolci",
+        "4 g lievito per dolci",
+        "Farina per il piano e per la finitura, quantità non dichiarata"
+      ],
+      "name": "Esse di Raveo con burro morbido e riposo a freddo — Chiara Selenati",
+      "notes": "Resa, tempi e pezzatura sono quelli dichiarati dall'autrice; non ricalcolati. Conservazione indicata dalla fonte: 2–3 settimane in latta o vetro ermetico, lontano da calore e umidità; non è una validazione indipendente.",
+      "origin": "Italia — Friuli-Venezia Giulia",
+      "originalCategory": "Dolci",
+      "originalTimes": {
+        "cook": "15 min circa",
+        "prep": "15 min",
+        "rest": "almeno 2 h in frigorifero",
+        "total": "2 h 30 min dichiarati"
+      },
+      "originalTitle": "Biscotti Esse di Raveo",
+      "originalYield": "20 pezzi; circa 20 g per pezzo",
+      "photo": null,
+      "prep": "15 min",
+      "rest": "almeno 2 h in frigorifero",
+      "reviewedRecordSha256": "4a5c271010ad2d3accef3a305cbe9e8168aa43909ccfd3bde0474e2515950343",
+      "serves": "20 pezzi; circa 20 g per pezzo",
+      "source": "https://blogthatsamore.it/2018/12/esse-di-raveo.html",
+      "sourceOriginalId": "SRC-66066df3cdbe47df",
+      "sourceReviewRevision": "CUR-STAB03-20261203-ESSE-RAVEO-SELENATI-R1",
+      "steps": [
+        "Amalgamare burro morbido, zucchero, sale e semi della vaniglia fino a ottenere una crema.",
+        "Incorporare l'uovo, quindi farina e lievito setacciati insieme. Mescolare rapidamente fino a uniformare l'impasto.",
+        "Formare un panetto e riporlo in frigorifero per almeno 2 ore.",
+        "Dividere in porzioni di circa 20 g. Sul piano leggermente infarinato allungare ogni porzione a cordoncino e piegarla a S lunga e stretta.",
+        "Infarinare appena le S e appiattirle delicatamente con un tagliere.",
+        "Trasferire i biscotti su una teglia coperta di carta forno.",
+        "Cuocere nel forno già caldo a 170 °C per circa 15 minuti, proseguendo fino alla doratura. La fonte non precisa la modalità del forno.",
+        "Lasciare raffreddare i biscotti su una gratella prima di servirli."
+      ],
+      "temperature": "170 °C; modalità forno non dichiarata"
     }
   ]
 }
