@@ -8,6 +8,7 @@ on:
       - '.github/workflows/sapore-public-qa.yml'
       - 'tools/sapore*qa.py'
       - 'tools/sapore_pages_smoke_r16.py'
+      - 'tools/test-r26-loader.cjs'
       - 'tools/test-deep-link.cjs'
       - 'tools/test-search-pantry.cjs'
       - 'tools/test-catalog-loading.cjs'
@@ -75,21 +76,14 @@ jobs:
           else:
               raise RuntimeError('No successful Pages deployment within five minutes')
           PY
-      - name: Test update contract when loader changes
-        run: |
-          if ! git diff --quiet HEAD^ HEAD -- app/layout-r3.js tools/test-r26-loader.cjs; then
-            node tools/test-r26-loader.cjs
-          fi
       - name: Test deep links and QA target selection
         run: |
           node tools/test-deep-link.cjs
           node tools/test-search-pantry.cjs
-          node tools/test-catalog-loading.cjs
+          node tools/test-r26-loader.cjs
           node tools/test-recovered-photos.cjs
           python -m unittest discover -s tests/structural -v
       - name: Prepare changed recipes from public snapshot
-        env:
-          SAPORE_QA_CANARY: 'true'
         run: python tools/sapore_public_qa.py
       - name: Install browser runtime
         run: |

@@ -1,0 +1,46 @@
+name: Sapore - read-only code regressions
+
+on:
+  pull_request:
+    paths:
+      - 'app/**'
+      - 'tools/**'
+      - 'tests/**'
+      - 'config/sapore-qa-regressions.json'
+      - '.github/workflows/**'
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'tools/**'
+      - 'tests/**'
+      - 'config/sapore-qa-regressions.json'
+      - '.github/workflows/**'
+
+permissions:
+  contents: read
+
+jobs:
+  code-regressions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check QA targets and writer admission without live mutations
+        run: |
+          python -m unittest discover -s tests/structural -v
+          python -m unittest discover -s tests/transport -v
+      - name: Check catalog, navigation, pantry and photograph contracts
+        run: |
+          node tools/test-r26-loader.cjs
+          node tools/test-deep-link.cjs
+          node tools/test-search-pantry.cjs
+          node tools/test-recovered-photos.cjs

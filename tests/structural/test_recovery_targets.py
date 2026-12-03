@@ -48,7 +48,7 @@ class RecoveryTargetsTest(unittest.TestCase):
         commit = self.git('rev-parse', 'HEAD')
         for path in ['app/data/approved-r4-1.json','app/index.html','app/layout-r3.js','app/layout-r3.css','app/category-index.js','app/category-index.css','app/data/recovered-photos.js']:
             Path(path).write_text('fixture')
-        with patch.dict(os.environ, {'SAPORE_PUBLIC_COMMIT':commit,'SAPORE_QA_CANARY':'true'}):
+        with patch.dict(os.environ, {'SAPORE_PUBLIC_COMMIT':commit}):
             return qa.prepare()
     def test_signal_descendant_keeps_entire_release(self):
         self.release(); self.technical(1)

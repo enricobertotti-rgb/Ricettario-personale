@@ -2,7 +2,7 @@ import copy
 import sys
 from pathlib import Path
 import unittest
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'tools'))
 from sapore_public_qa import make_target, index_feed
 
 
