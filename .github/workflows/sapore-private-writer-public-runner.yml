@@ -57,7 +57,7 @@ jobs:
         (inputs.qa_run_id != '' && inputs.public_commit != '')
       ) &&
       (
-        github.event_name == 'push' ||
+        (github.event_name == 'push' && github.event.head_commit.message != 'ops(sapore): process private inbox R28') ||
         (github.event_name == 'workflow_dispatch' && inputs.mode == 'audit') ||
         vars.SAPORE_R28_ENABLED == 'true'
       )
@@ -149,6 +149,11 @@ jobs:
           for attempt in 1 2 3; do
             if ! (git fetch origin main && git checkout main && git reset --hard origin/main) >>"$LOG" 2>&1; then
               echo "::error::Unable to refresh private HEAD"
+              exit 1
+            fi
+            HEAD_SHA="$(git rev-parse HEAD)"
+            if [[ -n "$SAPORE_EXPECTED_PRIVATE_HEAD" && "$HEAD_SHA" != "$SAPORE_EXPECTED_PRIVATE_HEAD" ]]; then
+              echo "::error::Private HEAD differs from supplied expected SHA after refresh; no writer called"
               exit 1
             fi
             if ! python tools/r14_inbox.py >>"$LOG" 2>&1; then
@@ -253,3 +258,4 @@ jobs:
             exit 1
           fi
           echo "Publication chain completed or deferred safely; no private artefacts exposed"
+
