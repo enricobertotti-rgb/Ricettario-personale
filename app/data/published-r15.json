@@ -8046,6 +8046,7 @@
     },
     {
       "author": null,
+      "baseRecordSha256": "6e22f326da45f31436fa2c4c670dfbe1801da8dd78afb868f3eb68c08c34236f",
       "categories": [
         "Antipasti e aperitivi"
       ],
@@ -8065,7 +8066,8 @@
       "name": "Albicocche in sfoglia",
       "notes": [
         "La fonte propone il gorgonzola come sostituzione facoltativa della scamorza.",
-        "Autore individuale e origine geografica specifica non dichiarati dalla fonte."
+        "Autore individuale e origine geografica specifica non dichiarati dalla fonte.",
+        "Secondo la fonte, è preferibile consumarli appena pronti: il frigorifero compromette la croccantezza della sfoglia."
       ],
       "originalTimes": {
         "cook": "18 min",
@@ -8078,20 +8080,24 @@
       "prep": "10 min",
       "publicationUpdate": {
         "baseAppSha256": "dbbe739908eba9db0589ec8c048a3819f099960ef7b253f058cce941f69e8b47",
-        "previousAppSha256": "dbbe739908eba9db0589ec8c048a3819f099960ef7b253f058cce941f69e8b47",
-        "reviewedDigest": "ff56752fe52ef43c2a55de99f98366cbfcce69c30d57edde24b708ac5d3bf540"
+        "previousAppSha256": "a947d797f661817cb0f80f633b8fa4cb35e592eab45aea90a1374902e99319cc",
+        "reviewedDigest": "a3f5c5d5e2fbdc4dd082b52262e55f9d5db971a24e720bebf609024fb78ee71c"
       },
       "rest": "",
-      "reviewedRecordSha256": "ff56752fe52ef43c2a55de99f98366cbfcce69c30d57edde24b708ac5d3bf540",
+      "reviewedRecordSha256": "a3f5c5d5e2fbdc4dd082b52262e55f9d5db971a24e720bebf609024fb78ee71c",
       "serves": "6 pezzi",
       "source": "https://www.giallozafferano.com/recipes/apricots-in-puff-pastry.html",
+      "sourceReviewRevision": "CUR-CONSOLIDATION04-20261204-GZ-03895-R1",
       "steps": [
-        "Tagliare la scamorza a cubetti. Lavare le albicocche, asciugarle, dividerle a metà e togliere il nocciolo.",
-        "Ricavare sei dischi di pasta sfoglia di circa 10 cm di diametro.",
-        "Sistemare metà albicocca al centro di ogni disco, riempire la cavità con scamorza e richiudere con l'altra metà.",
-        "Avvolgere ciascun frutto nella sfoglia sigillando le giunzioni, disporre su una teglia con carta forno e spennellare con tuorlo e latte.",
-        "Praticare piccoli fori in superficie, cospargere con semi di lino e pepe rosa e cuocere in forno statico a 200 °C per 15–18 minuti, fino a doratura.",
-        "Lasciare intiepidire brevemente prima di servire."
+        "Ridurre la scamorza in dadini. Lavare e asciugare bene le albicocche; aprirle a metà e privarle del nocciolo.",
+        "Ritagliare sei cerchi dalla sfoglia con un coppapasta di circa 10 cm.",
+        "Appoggiare mezza albicocca al centro di ogni cerchio, con la parte curva rivolta verso la pasta.",
+        "Riempire la cavità con il formaggio e ricomporre il frutto con l'altra metà.",
+        "Raccogliere la sfoglia intorno al frutto, sovrapporre i lembi su tutti i lati e premere leggermente le giunzioni.",
+        "Trasferire sulla teglia foderata di carta forno; spennellare con tuorlo sbattuto insieme al latte.",
+        "Forare la superficie con i rebbi di una forchetta. Mescolare i semi di lino al pepe rosa e distribuire sui fagottini.",
+        "Infornare sul ripiano centrale a 200 °C, forno statico preriscaldato, per 15–18 minuti fino a doratura.",
+        "Sfornare e servire dopo aver lasciato intiepidire."
       ],
       "temperature": "Forno statico preriscaldato a 200 °C (392 °F), ripiano centrale; 15–18 minuti."
     },
@@ -12391,12 +12397,13 @@
     },
     {
       "author": null,
+      "baseRecordSha256": "4c472a793dd039c9aa3e85aca40e80f3a3511c8de590e808e580e3736b958393",
       "categories": [
         "Biscotti e piccola pasticceria"
       ],
       "category": "Biscotti e piccola pasticceria",
       "cook": "35 min",
-      "description": "Ricetta recuperata e verificata nel ricettario personale; ingredienti e procedimento rielaborati dalla fonte editoriale.",
+      "description": "Biscotti a doppia cottura con pistacchi tostati, cioccolato bianco e panna.",
       "id": "GZ-04000",
       "ingredients": [
         "Pistacchi sgusciati non salati 150 g",
@@ -12411,7 +12418,7 @@
       ],
       "name": "Cantucci al pistacchio e cioccolato bianco",
       "notes": [
-        "Conservazione in scatola fino a due settimane; abbinamento suggerito Vin Santo."
+        "La fonte indica la conservazione fino a due settimane in contenitore ermetico o scatola di latta, e suggerisce l'abbinamento al Vin Santo."
       ],
       "origin": null,
       "originalTimes": {
@@ -12426,20 +12433,26 @@
       "prep": "30 min",
       "publicationUpdate": {
         "baseAppSha256": "656ca845c9e27712bf5f6542b9e52ea3670292051dd37cb52f126740bed400ab",
-        "previousAppSha256": "656ca845c9e27712bf5f6542b9e52ea3670292051dd37cb52f126740bed400ab",
-        "reviewedDigest": "b1b6a2f78b96848e535367e05b6809b0f593aaa230423977f6c83168672db8c7"
+        "previousAppSha256": "8ccb52fd0eb4482ecddb52a9728b85c40d7797f5da62864d159f0564d41f08b6",
+        "reviewedDigest": "e3d1855bda6e09be90f53590c72b015240790e0fe5c0782a4580a599ac6252d9"
       },
       "publisher": "GialloZafferano",
       "rest": "",
-      "reviewedRecordSha256": "b1b6a2f78b96848e535367e05b6809b0f593aaa230423977f6c83168672db8c7",
+      "reviewedRecordSha256": "e3d1855bda6e09be90f53590c72b015240790e0fe5c0782a4580a599ac6252d9",
       "serves": "30 biscotti",
       "source": "https://www.giallozafferano.com/recipes/pistachio-and-white-chocolate-cantucci.html",
+      "sourceReviewRevision": "CUR-CONSOLIDATION04-20261204-GZ-04000-R1",
       "steps": [
-        "Tosta i pistacchi a 320 °F statico 20 minuti oppure 285 °F ventilato 15 minuti senza farli scurire.",
-        "Fondi il bianco a bagnomaria senza contatto con l'acqua; porta la panna a bollore, incorporala al cioccolato, amalgama e lascia intiepidire.",
-        "Monta le due uova con zucchero, aggiungi la crema tiepida. Unisci a cucchiaiate farina, lievito e sale setacciati; con la foglia incorpora i pistacchi.",
-        "Forma due filoni da circa 14 pollici, spennella con l'uovo e cuoci a 375 °F statico 20 minuti oppure 340 °F ventilato 10–15 minuti.",
-        "Affetta ancora caldi in diagonale, spessore circa 0,4 pollici; cuoci di nuovo a 340 °F statico 15 minuti oppure 300 °F ventilato 8–10 minuti. Raffredda su griglia."
+        "Distribuire i pistacchi su carta forno; tostare nel forno preriscaldato a 320 °F statico per 20 minuti (285 °F ventilato per 15). Se scuriscono, estrarli subito e trasferirli in una ciotola.",
+        "Spezzettare grossolanamente il cioccolato bianco; fonderlo a bagnomaria senza contatto tra acqua e recipiente superiore, oppure al microonde alla potenza minima.",
+        "Portare la panna a bollore in un pentolino; versarla sul cioccolato fuso e mescolare fino a ottenere una crema omogenea. Lasciare intiepidire.",
+        "Montare uova intere e zucchero con la frusta della planetaria; incorporare la crema tiepida.",
+        "Setacciare farina, lievito e sale separatamente; incorporarli gradualmente a cucchiaiate.",
+        "Sostituire la frusta con la foglia e aggiungere i pistacchi tostati, amalgamando.",
+        "Rovesciare sul piano leggermente infarinato; dividere in due con una spatola, formare filoni lunghi circa 14 pollici e adagiarli sulla teglia rivestita.",
+        "Spennellare con uovo sbattuto; prima cottura in forno preriscaldato a 375 °F statico per 20 minuti (340 °F ventilato per 10–15 minuti).",
+        "Trasferire un filone alla volta sul tagliere; affettare diagonalmente con coltello affilato e taglio netto. Ottenere circa 30 fette spesse 0,4 pollici.",
+        "Disporre le fette affiancate sulla teglia con la superficie tagliata verso l'alto. Seconda cottura: 340 °F statico 15 minuti (300 °F ventilato 8–10). Raffreddare completamente su griglia."
       ],
       "temperature": "320 °F statico 20 min tostatura; 375 °F statico 20 min e 340 °F statico 15 min"
     },
