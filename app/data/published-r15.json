@@ -15904,6 +15904,7 @@
     },
     {
       "author": null,
+      "baseRecordSha256": "04aa15097fc693e12e6e3ffb8056928ed85e5e8c5d7e9639e42aa357ca88ea77",
       "categories": [
         "Pane, focacce e panini"
       ],
@@ -15940,20 +15941,26 @@
       "prep": "30 min",
       "publicationUpdate": {
         "baseAppSha256": "21c38225934f2cbb54fe53f1f722dfa8faaeba9793432a642f9079f4f1ab49c1",
-        "previousAppSha256": "21c38225934f2cbb54fe53f1f722dfa8faaeba9793432a642f9079f4f1ab49c1",
-        "reviewedDigest": "327c752ede38f6668455be5a3e50f2dc785c9f4dddcca7e152f3b60ca726d9ed"
+        "previousAppSha256": "863d718973224cf36649803324a2a48d5f8e03c387d9f22c964384bcbf61fe4a",
+        "reviewedDigest": "63d9c8db1007fa6734012b1aab351f75e2b21b744a44d19d393bb58b02797a20"
       },
       "publisher": "GialloZafferano",
       "rest": "circa 4 ore + 10 min + 40–50 min",
-      "reviewedRecordSha256": "327c752ede38f6668455be5a3e50f2dc785c9f4dddcca7e152f3b60ca726d9ed",
+      "reviewedRecordSha256": "63d9c8db1007fa6734012b1aab351f75e2b21b744a44d19d393bb58b02797a20",
       "serves": "6 pezzi da circa 90 g",
       "source": "https://ricette.giallozafferano.it/Bagels.html",
+      "sourceOriginalId": "GZ-02317",
+      "sourceReviewRevision": "CUR-ROLES04-20261204-GZ-02317-R1",
       "steps": [
-        "Setacciare la farina, mescolare lievito e malto. Versare l'acqua a filo impastando; quando il composto è omogeneo incorporare il sale. Lavorare sul piano 5–6 minuti fino a impasto liscio.",
-        "Coprire e lasciare a 28–30 °C circa 4 ore, fino al triplo del volume; anche sotto una ciotola capovolta o in forno spento con luce accesa, evitando che la superficie secchi.",
-        "Formare un filone, ricavare sei porzioni da 90 g, arrotondarle con leggera pressione sul piano. Coprire con canovaccio per 10 minuti. Aprire al centro e allargare in anelli di circa 10 cm.",
-        "Disporre su carta forno; lievitare ancora 40–50 minuti a 28–30 °C fino al raddoppio. Portare acqua a bollore; ritagliare la carta intorno ai pezzi, tuffarli uno alla volta e rimuovere la carta con pinza.",
-        "Bollire 20 secondi per lato, scolare con schiumarola e sistemare sulla leccarda foderata. Distribuire sesamo e cuocere in statico preriscaldato a 220 °C per 30 minuti, fino a doratura. Intiepidire."
+        "In una ciotola setacciare la farina, quindi aggiungere il lievito secco e il malto.",
+        "Versare gradualmente l’acqua a temperatura ambiente e impastare a mano. Quando la massa è uniforme, incorporare il sale e lavorare finché è completamente assorbito.",
+        "Spostare l’impasto sul piano e lavorarlo per circa 5–6 minuti, fino a renderlo liscio e uniforme. Metterlo in una ciotola capiente, coprirlo con pellicola e farlo lievitare per circa 4 ore a 28–30 °C: va bene anche il forno spento con la luce accesa. In alternativa alla pellicola, lasciare l’impasto sul tagliere coperto da una ciotola ampia, proteggendolo dall’aria per evitare che si formi una crosta.",
+        "Quando il volume è triplicato, aiutarsi con un tarocco per trasferire l’impasto sul piano. Modellarlo con le mani a forma di filone.",
+        "Dividere il filone con un tarocco o un coltello affilato in 6 porzioni da circa 90 g. Arrotondare ogni porzione facendo ruotare il palmo sul piano con una lieve pressione. Coprire le palline con un canovaccio e attendere circa 10 minuti.",
+        "Inserire le dita nel centro di ciascuna pallina e allargare verso l’esterno, formando anelli di circa 10 cm di diametro. Appoggiarli su un vassoio rivestito di carta forno. Farli lievitare ancora 40–50 minuti a 28–30 °C, anche nel forno spento con luce accesa, fino al raddoppio. Intanto portare a bollore un tegame d’acqua.",
+        "Tagliare la carta forno attorno ai singoli bagel formando dei quadrati. Usarla per sollevarli e immergerli nell’acqua bollente uno alla volta; appena la carta si stacca, toglierla con una pinza da cucina.",
+        "Lessare ciascun bagel per circa 20 secondi su ogni lato. Prelevarlo con una schiumarola, lasciar scolare l’acqua e appoggiarlo su una leccarda rivestita di carta forno.",
+        "Distribuire il sesamo sulla superficie. Infornare in forno statico già caldo a 220 °C e cuocere per 30 minuti. Sfornare i bagel ben dorati e lasciarli intiepidire prima di servirli."
       ],
       "temperature": "28–30 °C lievitazione; 220 °C statico"
     },
