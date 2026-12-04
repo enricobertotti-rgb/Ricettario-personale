@@ -1,6 +1,11 @@
 """Evaluate the actual R28 workflow expressions for every supported entry point."""
 
 import unittest
+import os
+import subprocess
+import tempfile
+import textwrap
+import json
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -28,6 +33,21 @@ def evaluate(expression, context):
     return eval(expression, {'__builtins__': {}}, context)
 
 
+def observe(mode, enabled):
+    text = WORKFLOW.read_text()
+    start = text.index("          import datetime, json, os, pathlib")
+    end = text.index("          PY", start)
+    code = textwrap.dedent(text[start:end])
+    with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        env = dict(os.environ, SAPORE_MODE=mode, SAPORE_R28_ENABLED='true' if enabled else 'false',
+            GITHUB_REPOSITORY='enricobertotti-rgb/Ricettario-personale', GITHUB_SHA='a'*40,
+            GITHUB_RUN_ID='123', GITHUB_RUN_ATTEMPT='1', RUNNER_ADMISSION_PATH=str(root/'observation'),
+            GITHUB_OUTPUT=str(root/'outputs'), GITHUB_STEP_SUMMARY=str(root/'summary'))
+        subprocess.run(['python', '-c', code], env=env, check=True, capture_output=True)
+        return json.loads((root/'observation').read_text()), (root/'outputs').read_text() == 'execute=true\n'
+
+
 class WorkflowGates(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -44,6 +64,8 @@ class WorkflowGates(unittest.TestCase):
         }
         admitted = bool(evaluate(self.gate, context))
         actual = evaluate(self.mode, context) if admitted else None
+        if actual and not observe(actual, enabled)[1]:
+            actual = None
         self.assertEqual(expected, actual)
 
     def test_signal_push_needs_enabled_gate(self):
@@ -73,6 +95,26 @@ class WorkflowGates(unittest.TestCase):
     def test_repository_and_branch_guards_remain(self):
         self.check('push', True, None, message=SIGNAL, repository='another/repository')
         self.check('push', True, None, message=SIGNAL, ref='refs/heads/another')
+
+    def test_status_observes_closed_gate_without_private_execution(self):
+        for enabled in (False, True):
+            observation, execute = observe('status', enabled)
+            self.assertFalse(execute)
+            self.assertIs(observation['gate_enabled'], enabled)
+            self.assertFalse(observation['writer_admitted'])
+            self.assertEqual(set(observation), {'schema', 'repository', 'workflow',
+                'public_commit', 'run_id', 'run_attempt', 'observed_at', 'mode',
+                'gate_enabled', 'writer_admitted'})
+
+    def test_secrets_and_execution_are_guarded_by_actual_observation(self):
+        text = WORKFLOW.read_text()
+        for name in ('Require existing private secret', 'Checkout only private canonical repository',
+                     'Execute consolidated runner under the R28 lock'):
+            step = text.split('      - name: ' + name + '\n', 1)[1].split('      - ', 1)[0]
+            self.assertIn("if: steps.admission.outputs.execute == 'true'", step)
+        self.assertIn('python -m tools.sapore_runner --mode "$SAPORE_MODE"', text)
+        for obsolete in ('git reset --hard', 'python tools/r14_inbox.py', 'python -m tools.r30_pipeline'):
+            self.assertNotIn(obsolete, text)
 
 
 if __name__ == '__main__':
