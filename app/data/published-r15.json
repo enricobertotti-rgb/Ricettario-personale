@@ -20359,6 +20359,7 @@
     },
     {
       "author": "Lulù Gargari",
+      "baseRecordSha256": "6fa176c601dbe05298e43f66f93b3c6ead6825e67a13e7b408965e9f4a1c4fcb",
       "categories": [
         "Primi piatti, pasta e gnocchi"
       ],
@@ -20377,9 +20378,7 @@
         "Taleggio 100 g"
       ],
       "name": "Gnocchetti di barbabietola con fonduta di Taleggio",
-      "notes": [
-        "La lista ingredienti indica un cucchiaino di sale; il procedimento parla di un pizzico. Si conserva la dose dichiarata senza inventarne una diversa. La fonte indica conservazione in frigorifero in contenitore chiuso fino a 2 giorni e riscaldamento dolce con latte o panna; propone stracchino, crescenza o aggiunta di gorgonzola."
-      ],
+      "notes": "Nota editoriale attribuita a GialloZafferano (fonte spagnola, dossier verificato il 2 dicembre 2026): la lista degli ingredienti indica un cucchiaino di sale, mentre il procedimento parla di un pizzico. Si conserva la dose dichiarata senza inventarne una diversa. La fonte consiglia di consumare gli gnocchetti appena preparati e di riscaldare gli avanzi in padella a fuoco basso, aggiungendo poco latte o panna alla fonduta per ridarle cremosità.",
       "origin": null,
       "originalTimes": {
         "cook": "40 min",
@@ -20393,22 +20392,26 @@
       "prep": "30 min",
       "publicationUpdate": {
         "baseAppSha256": "9dc3ace694f694f31ef57f63bda46d2d946cb200bfa702d25ecc78f260cbebcc",
-        "previousAppSha256": "9dc3ace694f694f31ef57f63bda46d2d946cb200bfa702d25ecc78f260cbebcc",
-        "reviewedDigest": "0f124e94e313b9d25366a8a1f992fb603139083f5a379eae8cc03205b8917443"
+        "previousAppSha256": "0e937d72e5e0b1d4d330deed9d2bcbb60771e820d7368073a8621bd6757d7691",
+        "reviewedDigest": "dee4a1a933409039203e891a42ceabff806c2272fe640d4bd1c95e28ea99da73"
       },
       "publisher": "GialloZafferano",
       "rest": "Non dichiarato dalla fonte",
-      "reviewedRecordSha256": "0f124e94e313b9d25366a8a1f992fb603139083f5a379eae8cc03205b8917443",
+      "reviewedRecordSha256": "dee4a1a933409039203e891a42ceabff806c2272fe640d4bd1c95e28ea99da73",
+      "safety_notes": "Secondo la fonte, conservare gli avanzi in frigorifero in un recipiente chiuso per un massimo di 2 giorni.",
       "serves": "4 persone",
       "source": "https://www.giallozafferano.es/recetas/gnocchetti-de-remolacha-sobre-fondue-de-taleggio.html",
+      "sourceOriginalId": "GZ-03685",
+      "sourceReviewRevision": "CUR-ROLES04-20261204-GZ-03685-R1",
       "steps": [
-        "Lessare le patate per circa 30 minuti, fino a quando sono morbide. Frullare le barbabietole fino a ottenere una crema liscia.",
-        "Schiacciare le patate, unire le barbabietole, sale e farina e impastare fino a ottenere un composto lavorabile.",
-        "Dividere l'impasto e, aiutandosi con poca farina, formare filoncini di circa 2 cm e tagliare gli gnocchetti.",
-        "Lessare in acqua salata per pochi minuti, scolare e saltare per qualche minuto con olio e rucola.",
-        "Nel frattempo scaldare latte e Taleggio, portare a ebollizione e sciogliere il formaggio. Distribuire la fonduta nei piatti e adagiarvi gli gnocchetti."
+        "Lessare le patate in acqua bollente per circa 30 minuti o finché sono morbide. Nel frattempo frullare la barbabietola già cotta fino a ottenere una crema omogenea.",
+        "Schiacciare le patate direttamente sul piano di lavoro, unire barbabietola, sale e farina e impastare fino a formare un panetto.",
+        "Dividere il panetto in pezzi per lavorarlo più facilmente; aiutarsi con un po' di farina per ricavare filoncini di circa 2 cm di diametro, poi tagliarli a gnocchetti.",
+        "Tuffare in abbondante acqua bollente salata e cuocere per pochi minuti. Scolare, trasferire in una padella con un filo d'olio, aggiungere la rucola e saltare per qualche minuto.",
+        "Nel frattempo mettere latte e Taleggio in un pentolino, portare a bollore e lasciare sciogliere completamente il formaggio. Distribuire la fonduta sul fondo dei piatti e adagiare sopra gli gnocchetti; servire appena preparati."
       ],
-      "temperature": "Non dichiarata dalla fonte"
+      "temperature": "Non dichiarata dalla fonte",
+      "variants": "Secondo la fonte, stracchino o crescenza possono sostituire il Taleggio; per un gusto più intenso si può aggiungere gorgonzola alla fonduta. Non sono indicate ulteriori dosi."
     },
     {
       "author": null,
