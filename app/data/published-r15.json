@@ -10960,6 +10960,7 @@
     },
     {
       "author": null,
+      "baseRecordSha256": "49070088a23f7c1b8172a46c36521c07f0759afff3918c2feaa2a3e357a962ed",
       "categories": [
         "Bevande e cocktail"
       ],
@@ -10973,9 +10974,7 @@
         "ghiaccio q.b."
       ],
       "name": "Bellini cocktail",
-      "notes": [
-        "Per la purea fresca sono suggeriti limone e sciroppo di zucchero senza dosi. La presentazione attribuisce il cocktail a Giuseppe Cipriani, Venezia, 1948; non è l'autore della scheda."
-      ],
+      "notes": "La fonte GialloZafferano attribuisce il cocktail a Giuseppe Cipriani, Venezia, 1948; non è l’autore della scheda. Per la purea fresca estiva suggerisce di frullare la polpa di pesca bianca con succo di limone e zucchero liquido, anche preparato come sciroppo di acqua e zucchero, senza indicarne le dosi.",
       "origin": "Italia, Venezia",
       "originalTimes": {
         "cook": "Non applicabile",
@@ -10989,20 +10988,23 @@
       "prep": "10 min",
       "publicationUpdate": {
         "baseAppSha256": "05e3200507685ae8ee3faa49d57b629dad0ac0f17841dc02b165eb187746db06",
-        "previousAppSha256": "05e3200507685ae8ee3faa49d57b629dad0ac0f17841dc02b165eb187746db06",
-        "reviewedDigest": "911648c652d3a387968690da3d601f9d2c11f943c0b3ae276b0d0760259ed67a"
+        "previousAppSha256": "4a811082f49db7de945f1004124fcdbaea73a3eff2b882b46e89a733db64495a",
+        "reviewedDigest": "89c4b6d852066fdfd5b9088a57339fd5ec6e217f5d73d9c726f31e6fdfd756df"
       },
       "publisher": "GialloZafferano",
       "rest": "Non applicabile",
-      "reviewedRecordSha256": "911648c652d3a387968690da3d601f9d2c11f943c0b3ae276b0d0760259ed67a",
+      "reviewedRecordSha256": "89c4b6d852066fdfd5b9088a57339fd5ec6e217f5d73d9c726f31e6fdfd756df",
       "serves": "1 flute",
       "source": "https://ricette.giallozafferano.it/Bellini-cocktail.html",
+      "sourceOriginalId": "GZ-03805",
+      "sourceReviewRevision": "CUR-ROLES04-20261204-GZ-03805-R1",
       "steps": [
-        "Raffreddare il flute con 2–3 cubetti di ghiaccio e rimuoverli.",
-        "Dosare la purea nel bicchiere e aggiungere metà prosecco.",
-        "Mescolare con cucchiaio da bar dall'alto verso il basso; aggiungere il prosecco restante senza mescolare ancora. Servire subito."
+        "Raffreddare il flûte con 2–3 cubetti di ghiaccio, poi toglierli. Misurare 5 cl di purea di pesca bianca nel jigger e versarla nel flûte.",
+        "Versare metà dei 10 cl di Prosecco brut; miscelare con il cucchiaio da bar muovendolo dall’alto al basso.",
+        "Completare con il Prosecco restante fino al riempimento, senza mescolare nuovamente. Consumare appena pronto."
       ],
-      "temperature": null
+      "temperature": null,
+      "variants": "Quando mancano le pesche, la redazione di GialloZafferano (22/08/2022) suggerisce succhi possibilmente polposi; non indica equivalenza o dosi diverse."
     },
     {
       "author": null,
