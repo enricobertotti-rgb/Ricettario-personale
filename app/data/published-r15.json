@@ -5166,16 +5166,11 @@
       "notes": "Attenersi alla confezione dei noodles: 30 secondi è il tempo specificato dalla fonte per quelli impiegati nella prova. Le dosi di tamari e sake sono elevate ma riportate come pubblicate; non sono state ridotte arbitrariamente.\n\nMantenute le quantità importanti della fonte (tamari 1,5 L, sake 640 g, mirin 480 g); 30 secondi per noodles sono quelli usati nella preparazione originale, seguire confezione se differenti."
     },
     {
-      "id": "SAP-GZ-EN-SAVORY_OLIVE_MADELEINES",
-      "name": "Madeleine salate alle olive e Parmigiano",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/savory-olive-madeleines.html",
       "author": "Costantina Vinciguerra",
-      "originalTitle": "Savory olive madeleines",
-      "originalYield": "24 madeleine",
-      "originalTimes": "Preparazione 8 minuti, cottura 20 minuti e riposo aggiuntivo dell'impasto in frigorifero per almeno un'ora.",
-      "temperature": "Forno statico preriscaldato a 392 °F (200 °C), 10 minuti sul ripiano inferiore e 10 minuti sul ripiano superiore.",
-      "serves": "24 madeleine",
+      "baseRecordSha256": "c327b7252c0fbf59e19bc1fb8714520db778b15d08dc0b830e5fcbf68ffe9ca0",
+      "category": "Antipasti e aperitivi",
+      "description": "Piccole madeleine soffici e salate con Parmigiano Reggiano, olive verdi, latte e olio di mais, da servire come antipasto o aperitivo.",
+      "id": "SAP-GZ-EN-SAVORY_OLIVE_MADELEINES",
       "ingredients": [
         "75 g di latte intero",
         "200 g di farina di frumento tipo 00",
@@ -5186,20 +5181,40 @@
         "5 g di sale fino",
         "2 g di lievito istantaneo per preparazioni salate"
       ],
-      "steps": [
-        "Mescolare la farina 00 con il lievito istantaneo per salati, il Parmigiano grattugiato e il sale.",
-        "Sbattere leggermente le uova e unirle alla miscela secca, mescolando.",
-        "Aggiungere latte e olio di mais, lavorando il composto fino a renderlo omogeneo.",
-        "Affettare le olive verdi ad anelli e distribuirle uniformemente nell'impasto.",
-        "Ungere gli stampini per madeleine con burro, come indicato soltanto nel procedimento della fonte, e riempirli con l'impasto. La fonte non elenca il burro tra gli ingredienti né ne indica la quantità.",
-        "Trasferire gli stampini con l'impasto in frigorifero e lasciar riposare almeno un'ora.",
-        "Cuocere in forno statico già caldo a 200 °C per 10 minuti sul ripiano basso, quindi spostare sul ripiano alto per altri 10 minuti. Intiepidire prima di sformare."
-      ],
-      "photo": null,
-      "reviewedRecordSha256": "1dbf485b3fdfc5b299726257ee61be43c68afa0fee2ec167d38648c8c41191bc",
-      "description": "Piccole madeleine soffici e salate con Parmigiano Reggiano, olive verdi, latte e olio di mais, da servire come antipasto o aperitivo.",
+      "name": "Madeleine salate alle olive e Parmigiano",
+      "notes": "La fonte GialloZafferano di Costantina Vinciguerra indica di imburrare lo stampo, senza dichiarare una quantità di burro. Nota editoriale: la precedente scheda indicava forno statico; la fonte originale in inglese indica temperatura e tempi, ma non specifica la modalità del forno.",
       "origin": "Variante salata delle madeleine francesi, presentata da GialloZafferano; la fonte cita Commercy per le madeleine dolci, non come luogo d'origine certo di questa variante salata.",
-      "notes": "Fonte originale direttamente controllata il 20/11/2026. Autrice Costantina Vinciguerra; 8 ingredienti espliciti, 24 pezzi, 8min prep, 20min forno statico200°C con cambio di ripiano a metà, almeno 1h frigorifero. Burro per stampo citato esclusivamente nel metodo senza dose, conservato nel passaggio ma NON aggiunto agli ingredienti. Nessuna fotografia riprodotta."
+      "originalTimes": "Preparazione 8 minuti, cottura 20 minuti e riposo aggiuntivo dell'impasto in frigorifero per almeno un'ora.",
+      "originalTitle": "Savory olive madeleines",
+      "originalYield": "24 madeleine",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "9f5b3dd9725aaca057e394c7646457910661b54310a6b1d7f5d00677a8374477",
+        "previousAppSha256": "9f5b3dd9725aaca057e394c7646457910661b54310a6b1d7f5d00677a8374477",
+        "reviewedDigest": "bafd5970e4ad5b23f6dcac130e71b9fde509eb5275d0d900b4786107310639db"
+      },
+      "reviewedRecordSha256": "bafd5970e4ad5b23f6dcac130e71b9fde509eb5275d0d900b4786107310639db",
+      "safety_notes": "Allergeni principali: latte e derivati (latte e Parmigiano), uova, glutine della farina. La fonte raccomanda conservazione per 1–2 giorni sotto campana; congelamento possibile soltanto se sono stati usati ingredienti freschi non precedentemente scongelati. Attenzione al forno e allo stampo caldi.",
+      "serves": "24 madeleine",
+      "source": "https://www.giallozafferano.com/recipes/savory-olive-madeleines.html",
+      "sourceOriginalId": "SAP-GZ-EN-SAVORY_OLIVE_MADELEINES",
+      "sourceReviewRevision": "CUR-ROLES04-20261204-MADELEINES-OLIVE-R1",
+      "steps": [
+        "In una ciotola unire farina, lievito istantaneo per salati, Parmigiano grattugiato e sale.",
+        "Sbattere leggermente le uova e versarle nella ciotola con gli ingredienti secchi.",
+        "Mescolare fino a rendere omogeneo il composto, prima di aggiungere i liquidi.",
+        "Aggiungere latte e olio; mescolare per incorporarli, poi mettere momentaneamente da parte.",
+        "Affettare le olive verdi ad anelli.",
+        "Unire le olive al composto e mescolare nuovamente.",
+        "Imburrare uno stampo da madeleine usando un pennello da cucina.",
+        "Distribuire il composto nelle cavità dello stampo con un cucchiaio.",
+        "Lasciare riposare lo stampo riempito in frigorifero per almeno un’ora.",
+        "Preriscaldare il forno a 392 °F, equivalenti a 200 °C.",
+        "Cuocere per 10 minuti sul ripiano inferiore; spostare sul ripiano superiore e proseguire per altri 10 minuti.",
+        "Sfornare e lasciare intiepidire prima di sformare e servire."
+      ],
+      "temperature": "Forno preriscaldato a 200 °C (392 °F); 10 minuti sul ripiano inferiore e 10 minuti sul ripiano superiore. La fonte in inglese non specifica la modalità del forno.",
+      "variants": "La fonte indica come possibile sostituzione il Pecorino al posto del Parmigiano, senza una dose differente; non sommare entrambi come ingredienti base. L'eventuale uso di altre erbe o pomodori secchi nella presentazione è descrittivo, non una variante quantificata da aggiungere."
     },
     {
       "id": "SAP-GZ-EN-SAVORY_POTATO_SCONES",
