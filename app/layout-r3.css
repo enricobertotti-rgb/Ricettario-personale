@@ -29,7 +29,7 @@
 .r3Steps{display:grid;grid-template-columns:minmax(0,1fr);list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
 .r3Steps .step{display:grid;grid-template-columns:32px minmax(0,1fr);gap:14px;align-items:start;font-size:15px;line-height:1.7;margin:0;padding:17px 0;border:0;border-bottom:1px solid var(--line);break-inside:avoid}
 .r3Steps .step i{width:29px;height:29px;font-size:11px}.r3Steps .step>span{display:block;overflow-wrap:anywhere;max-width:115ch}
-.r3Notes{margin-top:24px}.r3Notes p{font-size:13px;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}
+.r3Notes{margin-top:24px}.r3Notes p{font-size:13px;line-height:1.65;color:var(--muted);overflow-wrap:anywhere;white-space:pre-line}.r3Notes h2{break-after:avoid}.r3Notes p{orphans:3;widows:3}
 .r3Details{margin-top:20px;border-top:1px solid var(--line);font-size:13px;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}.r3Details summary{cursor:pointer;min-height:44px;padding:12px 0;color:var(--ink)}.r3Details summary:focus,.r3Details summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(min-width:961px){.r3Steps[data-columns="two"]{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}.r3Steps[data-columns="two"] .step{padding:18px 0;font-size:14px}.r3Steps[data-columns="two"] .step>span{max-width:none}}
 @media(min-width:761px) and (max-width:1000px){.recipe.r3Recipe{gap:28px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.r3Recipe .recipeHeader h1{font-size:30px}.r3Metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.r3Recipe .imageWrap{aspect-ratio:1.6/1;max-height:none}.r3Recipe>.r3Ingredients{padding:17px 18px}.r3Recipe .r3Ingredients .ing{font-size:13px;padding:10px 0}}

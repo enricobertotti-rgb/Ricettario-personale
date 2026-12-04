@@ -44,3 +44,4 @@ jobs:
           node tools/test-deep-link.cjs
           node tools/test-search-pantry.cjs
           node tools/test-recovered-photos.cjs
+          node tools/test-recipe-display.cjs

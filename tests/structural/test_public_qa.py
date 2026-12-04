@@ -35,5 +35,16 @@ class RegressionTargetsTest(unittest.TestCase):
     def test_missing_config_keeps_target(self):
         target={'recipes':[]}
         self.assertIs(qa.add_regression_targets(target,self.feed,self.path),target)
+    def test_optional_display_fields_are_bound_to_the_public_snapshot(self):
+        row = self.feed['recipes'][0]
+        row.update(notes=['First', 'Second'], safety_notes='Keep cool', variants='Alternative',
+                   originalTimes='Preparation 8 minutes; rest one hour')
+        target = qa.make_target({'schema': self.feed['schema'], 'recipes': []}, self.feed)
+        display = target['recipes'][0]['display_fields']
+        self.assertEqual(display['notes'], ['First', 'Second'])
+        self.assertEqual(display['safety_notes'], 'Keep cool')
+        self.assertEqual(display['variants'], 'Alternative')
+        self.assertEqual(display['originalTimes'], row['originalTimes'])
+        self.assertIsNone(display['prep'])
 
 if __name__ == '__main__': unittest.main()

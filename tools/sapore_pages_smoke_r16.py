@@ -10,6 +10,7 @@ import sys
 import traceback
 from urllib.parse import quote
 from playwright.sync_api import sync_playwright
+from sapore_recipe_display_checks import assert_recipe_display
 
 URL = "https://enricobertotti-rgb.github.io/Ricettario-personale/app/"
 OUT = pathlib.Path("qa-artifacts")
@@ -279,6 +280,12 @@ def run_mode(browser, label, width, height, mobile=False):
             check(recipe["ingredients"] == target["ingredients"] and recipe["steps"] == target["steps"], "published culinary content differs")
             check(page.locator(".step").count() == len(target["steps"]), "published steps not rendered")
             check(page.locator("#ingredientTitle").is_visible(), "published ingredients not visible")
+            screen_fields = assert_recipe_display(page, recipe, target['display_fields'])
+            page.emulate_media(media="print")
+            print_fields = assert_recipe_display(page, recipe, target['display_fields'])
+            page.emulate_media(media="screen")
+            record.setdefault("recipe_display", []).append({"id": target["source_id"],
+                "screen": screen_fields, "print": print_fields, "ok": True})
             check(recipe.get("photo") is None, "unexpected published image")
             result = {"id":target["source_id"], "digest":target["reviewed_digest"], "ok":True}
             record.setdefault("published_recipes", []).append(result)

@@ -30,7 +30,9 @@ def make_target(before, after):
     return {
         'recipes': [{'source_id': row['id'], 'title': row['name'],
                      'reviewed_digest': row['reviewedRecordSha256'],
-                     'ingredients': row['ingredients'], 'steps': row['steps']}
+                     'ingredients': row['ingredients'], 'steps': row['steps'],
+                     'display_fields': {field: row.get(field) for field in (
+                         'notes', 'safety_notes', 'variants', 'prep', 'cook', 'rest', 'originalTimes')}}
                     for row in changed],
         'absent_ids': sorted(old.keys() - new.keys()),
     }
