@@ -124,7 +124,7 @@ jobs:
             exit 1
           fi
           if [[ "$SAPORE_MODE" == "audit" ]]; then
-          for suite in r13 r14 r15 r18 r21 r22 r26 r30; do
+          for suite in r13 r14 r15 r18 r21 r22 r26 r30 spec26 transport photo_index; do
             if ! python -m unittest discover -s "tests/$suite" -p 'test_*.py' >>"$LOG" 2>&1; then
               echo "::error::Private regression suite $suite failed; no data written"
               exit 1
