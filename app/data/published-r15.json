@@ -8753,6 +8753,7 @@
     },
     {
       "author": null,
+      "baseRecordSha256": "c771fefb7d77b0c83d597914513b31bffefdd2a58ebae011f12ddf3f10535dd5",
       "categories": [
         "Antipasti e aperitivi"
       ],
@@ -8787,9 +8788,11 @@
       ],
       "name": "Arancini al ragù bianco",
       "notes": [
-        "La fonte propone una variante distinta degli arancini classici: ragù bianco senza pomodoro, con manzo e maiale 50 g ciascuno. Non fondere con GZ-00005 che contiene passata e due ripieni.",
-        "La fonte descrive il raffreddamento del riso per un paio d'ore fuori dal frigorifero; la trascrizione non è una validazione delle condizioni igienico-sanitarie. Non estendere questa indicazione come regola generale.",
-        "Conservazione indicata dalla fonte: prodotto cotto due giorni in frigorifero; congelazione prima della frittura con ingredienti freschi. Alternativa facoltativa al caciocavallo: provolone o mozzarella ben sgocciolata."
+        "Variante siciliana con ragù bianco senza pomodoro, manzo e maiale; distinta dagli arancini con ragù al pomodoro.",
+        "Nota del Curatore — Raffreddamento: la Food Standards Agency spiega che le spore di Bacillus cereus possono sopravvivere alla cottura del riso; un'attesa prolungata a temperatura ambiente può favorire la formazione di tossine. Al posto delle due ore fuori frigo indicate dalla fonte, raffreddare rapidamente il riso, preferibilmente entro un'ora, in piccole porzioni e refrigerarlo. Fonte FSA (sezione Rice): https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker#rice",
+        "Conservazione: GialloZafferano indica due giorni in frigorifero per gli arancini cotti. La FSA raccomanda invece di consumare il riso cotto refrigerato entro 24 ore e di riscaldarlo una sola volta, fino a renderlo ben caldo in ogni parte. Per prudenza, Sapore consiglia di preparare e servire gli arancini freschi oppure rispettare il limite di 24 ore dalla cottura del riso, mantenendo la refrigerazione; non considerare i due giorni della fonte una raccomandazione di sicurezza. Fonte: https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker#rice",
+        "Congelazione: la fonte ammette di congelare gli arancini prima della frittura, con ingredienti freschi, e di friggere da congelati preferendo pezzi più piccoli. La FSA per il riso raccomanda raffreddamento rapido, congelazione entro un'ora dalla cottura e scongelamento in frigorifero prima di riscaldare bene in ogni parte. Per gli arancini si raccomanda la preparazione fresca; se congelati, seguire un metodo di raffreddamento/congelazione conforme e scongelare in frigorifero prima di friggere fino a ben caldi al cuore. Non è stato validato un tempo di frittura da congelati per questo prodotto. Fonte: https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker#rice",
+        "Alternativa al caciocavallo dichiarata dalla fonte: provolone o mozzarella ben sgocciolata."
       ],
       "origin": "Italia — Sicilia, tradizione dichiarata nella presentazione della fonte.",
       "originalTimes": {
@@ -8804,23 +8807,26 @@
       "prep": "60 min",
       "publicationUpdate": {
         "baseAppSha256": "9f35f57c83e09a3373b3a310c47881206216aca95d3279dffa1251f0d5003ace",
-        "previousAppSha256": "9f35f57c83e09a3373b3a310c47881206216aca95d3279dffa1251f0d5003ace",
-        "reviewedDigest": "8b745c1c7bb59b1e280f8df96474381cb82867c0b00233a6f7c78baf97f99e11"
+        "previousAppSha256": "ab3e2cb571e77a4fb18977a815be361214712eb916e78a9794d5aab18a2f8e40",
+        "reviewedDigest": "0cd0ce81562516acf21f10d3ed446df79ccd4e0aba2bf9628a3853cdd0e0cc16"
       },
       "publisher": "GialloZafferano",
-      "rest": "",
-      "reviewedRecordSha256": "8b745c1c7bb59b1e280f8df96474381cb82867c0b00233a6f7c78baf97f99e11",
+      "rest": "almeno un paio d'ore di raffreddamento del riso secondo la fonte",
+      "reviewedRecordSha256": "0cd0ce81562516acf21f10d3ed446df79ccd4e0aba2bf9628a3853cdd0e0cc16",
       "serves": "12 pezzi",
       "source": "https://www.giallozafferano.com/recipes/white-ragu-arancini.html",
+      "sourceOriginalId": "GZ-00003",
+      "sourceReviewRevision": "CUR-ROLES04-20261204-GZ-00003-R1",
       "steps": [
-        "Cuocere 500 g di riso Vialone Nano in 1200 g d'acqua bollente leggermente salata per circa 15 minuti, fino all'assorbimento dell'acqua.",
-        "Sciogliere lo zafferano con poca acqua calda, incorporarlo al riso, poi mantecare con burro e 100 g di caciocavallo grattugiato.",
-        "Stendere il riso su un vassoio basso, coprire la superficie e lasciar raffreddare completamente per almeno un paio d'ore, secondo la fonte.",
-        "Tritare sedano, carota e cipolla; farli appassire con poco olio circa 5 minuti a fuoco basso, poi aggiungere manzo e maiale macinati e rosolarli.",
-        "Sfumare con il vino bianco, salare e pepare, coprire e cuocere a fuoco basso almeno 15 minuti. A metà aggiungere i piselli; il ragù deve restare denso. Incorporare il Parmigiano e far raffreddare.",
-        "Con le mani bagnate modellare 12 porzioni di riso: formare un incavo, aggiungere poco ragù bianco e cubetti di caciocavallo, richiudere e dare forma appuntita.",
-        "Mescolare farina 00, acqua fredda e un pizzico di sale fino a ottenere una pastella liscia; immergere ciascun arancino e passarlo nel pangrattato.",
-        "Scaldare l'olio di semi di arachidi a circa 170 °C; friggere uno o al massimo due arancini per volta fino a doratura, scolare e servire caldi."
+        "Cuocere 500 g di riso in 1200 g d'acqua bollente salata per circa 15 minuti, finché il liquido è assorbito. La cottura per assorbimento conserva l'amido e lascia il riso asciutto e compatto.",
+        "Nel frattempo, grattugiare 100 g di caciocavallo e tagliare gli altri 50 g a cubetti per il ripieno. In una ciotolina sciogliere lo zafferano in poca acqua calda, mescolando fino a renderlo uniforme. Quando il riso ha assorbito tutta l’acqua, incorporare lo zafferano e mescolare.",
+        "Unire il burro freddo a pezzetti e il formaggio grattugiato; amalgamare e stendere in un vassoio largo e basso, livellando con il dorso di un cucchiaio.",
+        "Nella ricetta originale, il riso viene coperto con pellicola per evitare che la superficie si secchi e lasciato raffreddare per almeno un paio d'ore fuori dal frigorifero. Per sicurezza, non seguire questa attesa a temperatura ambiente: raffreddare rapidamente il riso, idealmente entro un'ora, dividendolo in porzioni piccole, quindi refrigerarlo. Vedere la nota del Curatore.",
+        "Nel frattempo preparare il ragù: tritare sedano, carota e cipolla e appassirli nell’olio a fuoco basso per 5 minuti, fino ad ammorbidirli. Aggiungere le due carni e rosolare a fuoco alto. Sfumare col vino, salare e pepare.",
+        "Cuocere coperto a fuoco basso almeno 15 minuti, unendo i piselli a metà cottura. Solo se necessario aggiungere poca acqua calda; ottenere un ragù denso. Aggiungere il Parmigiano e raffreddare.",
+        "A riso completamente freddo, tenere accanto una ciotola d’acqua per inumidire le mani e maneggiarlo meglio. Prelevare circa due cucchiai per volta, premere il riso al centro della mano creando un incavo e inserire un cucchiaino di ragù e qualche cubetto di formaggio. Chiudere la base con altro riso, modellare a punta e appoggiare man mano su un vassoio.",
+        "Quando tutti gli arancini sono formati, versare l’acqua fredda a filo nella farina con il pizzico di sale e mescolare con la frusta senza lasciare grumi. Immergere gli arancini uno alla volta nella pastella, coprendoli completamente; passarli nel pangrattato e appoggiarli sul vassoio.",
+        "In un tegame scaldare l’olio a circa 170 °C. Friggere uno o al massimo due arancini per volta per non abbassare la temperatura dell’olio. Quando sono dorati, scolarli su un vassoio foderato di carta assorbente e servirli caldi."
       ],
       "temperature": "Riso in acqua bollente; ragù a fuoco basso; frittura dell'olio a circa 170 °C."
     },
