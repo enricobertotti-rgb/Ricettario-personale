@@ -23362,6 +23362,7 @@
     },
     {
       "author": null,
+      "baseRecordSha256": "5b15c1fdaaab8f63d7a768d547569bf7291d0ca5c9ddfbf258aebe680e235c01",
       "categories": [
         "Salse, sughi e condimenti"
       ],
@@ -23378,10 +23379,7 @@
         "Tabasco 2 g"
       ],
       "name": "Finta maionese di avocado",
-      "notes": [
-        "Varianti della fonte: olio extravergine di oliva nella stessa quantità oppure latte di soia al posto del latte di riso.",
-        "La fonte indica conservazione in frigorifero in vasetto ermetico per 3–4 giorni e congelamento solo se tutti gli ingredienti sono freschi; per la variante agrodolce, poche gocce di sciroppo d'acero o agave."
-      ],
+      "notes": "Nota editoriale attribuita a GialloZafferano (fonte inglese, consultata il 4 dicembre 2026): la presentazione menziona il limone, ma ingredienti e preparazione indicano il lime. Si mantiene il succo di lime nelle dosi originali.",
       "origin": null,
       "originalTimes": {
         "cook": "Non applicabile",
@@ -23395,20 +23393,25 @@
       "prep": "10 min",
       "publicationUpdate": {
         "baseAppSha256": "a0158abdbc3e7e4099aa009c182f82b9de88aa12b3b961c161724a823cbc6984",
-        "previousAppSha256": "a0158abdbc3e7e4099aa009c182f82b9de88aa12b3b961c161724a823cbc6984",
-        "reviewedDigest": "045cf1b84e0cbf43bd0894fd83ae25e77cd5b3edf3e9dcc52419b121e17eee5d"
+        "previousAppSha256": "96590407d631f1b5616833b33e1902ac03230d1868785124ac2d7dfc9bd0c715",
+        "reviewedDigest": "ed0281429965115e31f67ea955bd5dc4d78b97b5c79515c44f549baf8283cea5"
       },
       "publisher": "GialloZafferano",
       "rest": "",
-      "reviewedRecordSha256": "045cf1b84e0cbf43bd0894fd83ae25e77cd5b3edf3e9dcc52419b121e17eee5d",
+      "reviewedRecordSha256": "ed0281429965115e31f67ea955bd5dc4d78b97b5c79515c44f549baf8283cea5",
+      "safety_notes": "La fonte indica la conservazione in un vasetto ermetico in frigorifero per 3–4 giorni e il congelamento se tutti gli ingredienti sono freschi. Allergene: sesamo; la variante con latte di soia contiene soia.",
       "serves": "6 porzioni, circa 14 oz",
       "source": "https://www.giallozafferano.com/recipes/fake-avocado-mayonnaise.html",
+      "sourceOriginalId": "GZ-03667",
+      "sourceReviewRevision": "CUR-ROLES04-20261204-GZ-03667-R1",
       "steps": [
-        "Scegliere un avocado maturo ma consistente, eliminare buccia e nocciolo e tagliare la polpa a cubetti.",
-        "Riunire polpa e succo di lime nel bicchiere del frullatore a immersione; aggiungere olio di sesamo, sale e latte di riso e frullare fino a una salsa liscia.",
-        "Unire il Tabasco e amalgamare, regolando secondo il gusto."
+        "Scegliere un avocado dalla polpa verde, consistente ma leggermente cedevole al tatto. Dividerlo, togliere il nocciolo e asportare la buccia con coltello a lama liscia.",
+        "Ridurre la polpa a cubetti: la fonte inglese indica 9 oz. Spremere il lime e versarne il succo nel bicchiere del frullatore a immersione insieme all’avocado.",
+        "Aggiungere olio di sesamo, sale e latte di riso nelle dosi indicate.",
+        "Frullare fino a consistenza completamente liscia. Incorporare il Tabasco, regolando la piccantezza secondo gusto, e mescolare."
       ],
-      "temperature": null
+      "temperature": null,
+      "variants": "La fonte propone olio extravergine di oliva nella stessa quantità in sostituzione dell’olio di sesamo, oppure latte di soia al posto del latte di riso. Per una variante agrodolce suggerisce poche gocce di sciroppo d’acero o agave."
     },
     {
       "author": null,
