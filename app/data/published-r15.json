@@ -23528,6 +23528,7 @@
     },
     {
       "author": null,
+      "baseRecordSha256": "97d591ca1d28ad5a3702ae794e5d73301c8531257080f68b3647082aa6950945",
       "categories": [
         "Salse, sughi e condimenti"
       ],
@@ -23562,10 +23563,7 @@
         "Sale fino 1 pizzico"
       ],
       "name": "Finta maionese senza uova",
-      "notes": [
-        "Formule alternative indipendenti: non sommare le dosi. Frigo coperta 4–5 giorni secondo la fonte; congelabile e scongelabile in frigo. Curcuma 1 cucchiaino facoltativa; variante non vegana con latte intero e olio d'oliva nelle medesime proporzioni.",
-        "La fonte dichiara 100 ml per l'erba cipollina accanto a un valore in cucchiai incongruente: mantenuta l'unità metrica dichiarata, senza conversione."
-      ],
+      "notes": "Nota editoriale attribuita a GialloZafferano (fonte inglese, 4 dicembre 2026): per l’olio della variante all’erba cipollina la fonte affianca 20,3 cucchiai a 100 ml, valori incongruenti. Conservati i 100 ml metrici espliciti, uguali alle altre quattro formule, senza inventare una conversione. Le cinque formule sono alternative, non dosi da sommare.",
       "origin": null,
       "originalTimes": {
         "cook": "Non previsto",
@@ -23579,22 +23577,26 @@
       "prep": "5 min",
       "publicationUpdate": {
         "baseAppSha256": "8668829872d347320d2cec986a8abbf68723624dd66ae8affbeea1bde477d049",
-        "previousAppSha256": "8668829872d347320d2cec986a8abbf68723624dd66ae8affbeea1bde477d049",
-        "reviewedDigest": "f209e3f507e32a3c46fabaca11478c5d1e7fd67bb6d5ac0a0c77e78655feaddc"
+        "previousAppSha256": "e910f27b54fbb24d3aaace76b57cc427f02fe679b58cf39b133dae3317cda6af",
+        "reviewedDigest": "f85f5b99151fe165bc9e7d00149ca1ae201b432d187ab71c0ee243d3a2bd33e9"
       },
       "publisher": "GialloZafferano",
       "rest": "Non previsto",
-      "reviewedRecordSha256": "f209e3f507e32a3c46fabaca11478c5d1e7fd67bb6d5ac0a0c77e78655feaddc",
+      "reviewedRecordSha256": "f85f5b99151fe165bc9e7d00149ca1ae201b432d187ab71c0ee243d3a2bd33e9",
+      "safety_notes": "Secondo GialloZafferano, conservare in frigorifero coperta con pellicola per un massimo di 4–5 giorni; la fonte ammette il congelamento e lo scongelamento in frigorifero. Contiene soia; la variante alla senape contiene senape e quella con latte intero contiene latte.",
       "serves": "Circa 150 g per la base; resa varianti non dichiarata",
       "source": "https://www.giallozafferano.com/recipes/fake-mayonnaise-without-eggs.html",
+      "sourceOriginalId": "GZ-03668",
+      "sourceReviewRevision": "CUR-ROLES04-20261204-GZ-03668-R1",
       "steps": [
-        "BASE: mettere nel bicchiere alto latte di soia, olio, sale e aceto (o limone); frullare a velocità media con mixer a immersione fino ad addensamento, trasferire in ciotola.",
-        "BARBABIETOLA: tagliare la barbabietola precotta, mettere nel bicchiere latte di soia, olio, sale e aceto (o limone), aggiungere la barbabietola e frullare a velocità media fino ad addensamento, servire in ciotola.",
-        "SENAPE: preparare una nuova base con latte di soia, olio, sale e aceto (o limone), frullare fino ad addensamento, trasferire in ciotola e incorporare la senape.",
-        "POMODORO: preparare una nuova base con latte di soia, olio, sale e aceto (o limone), frullare fino ad addensamento, trasferire in ciotola e amalgamare il concentrato.",
-        "ERBA CIPOLLINA: tritare finemente l'erba; frullare latte di soia, olio, sale e aceto (o limone) fino ad addensamento, trasferire in ciotola e incorporare l'erba."
+        "BASE: nel bicchiere alto del mixer a immersione versare 50 ml di latte di soia, 100 ml di olio di girasole, un pizzico di sale e infine un cucchiaio di aceto, oppure succo di limone. Immergere il frullatore e azionarlo a velocità media fino ad addensamento: secondo la fonte bastano pochi secondi. Trasferire in una ciotolina e servire.",
+        "BARBABIETOLA: tagliare a pezzetti i 100 g di barbabietola precotta. In un bicchiere alto mettere una nuova dose di 50 ml di latte di soia, 100 ml di olio, un pizzico di sale e un cucchiaio di aceto o limone; aggiungere la barbabietola. Frullare a immersione a velocità media per pochi secondi fino ad addensamento, quindi trasferire in una ciotolina.",
+        "SENAPE: con le dosi dedicate preparare una nuova base seguendo il primo passaggio, compresa la velocità media del mixer. Trasferire nella ciotolina, aggiungere i 50 g di senape e mescolare le due salse.",
+        "POMODORO: preparare una nuova base con le dosi dedicate e il metodo del primo passaggio. Trasferire in una ciotolina e amalgamare i 40 g di concentrato di pomodoro.",
+        "ERBA CIPOLLINA: tritare finemente gli 8 g di erba cipollina. Preparare separatamente una nuova base con le dosi dedicate, trasferirla in una ciotolina e mescolarvi l’erba tritata."
       ],
-      "temperature": null
+      "temperature": null,
+      "variants": "La fonte propone aceto bianco o balsamico secondo gusto, oppure succo di limone; un cucchiaino di curcuma è facoltativo per il colore. Le quattro versioni con barbabietola, senape, pomodoro ed erba cipollina hanno dosi e procedimenti dedicati nelle rispettive sezioni. Per una versione non vegana, latte intero e olio d’oliva possono sostituire latte di soia e olio di semi mantenendo le quantità indicate. La maionese di avocado è una ricetta distinta."
     },
     {
       "author": null,
