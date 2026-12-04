@@ -12294,6 +12294,7 @@
     },
     {
       "author": null,
+      "baseRecordSha256": "967a7992cde19d5152b9af712e94171c54d4145d53ea818272a526d796c9e09f",
       "categories": [
         "Biscotti e piccola pasticceria"
       ],
@@ -12329,22 +12330,24 @@
       "prep": "20 min",
       "publicationUpdate": {
         "baseAppSha256": "734aeb8ea3baba26295599527fbf689d5a43bc0e16fdbe4e43770408ba7ed1e9",
-        "previousAppSha256": "734aeb8ea3baba26295599527fbf689d5a43bc0e16fdbe4e43770408ba7ed1e9",
-        "reviewedDigest": "561c145d611c3065edfa11fc8c85d48a424b2903e832a4c552db130f260cdb62"
+        "previousAppSha256": "b266e4d8e69fbb9039f3235d77de7d233507a2125ad56028dbdffaf120e07b92",
+        "reviewedDigest": "79d3d9064c1686ebdc10405e00c6f467d8a8be23d2cb144ecab61c6824aaa6a8"
       },
       "publisher": "GialloZafferano",
       "rest": "2 h 30 min di lievitazione",
-      "reviewedRecordSha256": "561c145d611c3065edfa11fc8c85d48a424b2903e832a4c552db130f260cdb62",
+      "reviewedRecordSha256": "79d3d9064c1686ebdc10405e00c6f467d8a8be23d2cb144ecab61c6824aaa6a8",
       "serves": "22 dolcetti",
       "source": "https://www.giallozafferano.com/recipes/carnival-rice-balls.html",
+      "sourceOriginalId": "GZ-00004",
+      "sourceReviewRevision": "CUR-ROLES04-20261204-GZ-00004-R1",
       "steps": [
-        "Sciogli il lievito nel latte intiepidito.",
-        "Impasta farina, burro morbido, uovo, 30 g di zucchero e latte con lievito fino a ottenere un impasto uniforme.",
-        "Copri e lascia lievitare al caldo circa 2 ore, fino a triplicare il volume.",
-        "Mescola i 100 g di zucchero destinati al ripieno con la scorza delle due arance.",
-        "Stendi a rettangolo circa 50 × 35 cm, distribuisci il ripieno e arrotola dal lato corto.",
-        "Taglia rondelle di circa 1 cm, distanziale e lascia lievitare altri 30 minuti.",
-        "Friggi pochi pezzi alla volta a 170 °C fino a doratura, scola su carta adatta ai fritti che non aderisca al caramello e servi."
+        "Intiepidire il latte e sciogliervi il lievito mescolando con un cucchiaio.",
+        "In una ciotola capiente riunire farina, burro morbido, 30 g di zucchero e uovo. Incorporare gradualmente il latte, impastando a mano fino ad assorbire i liquidi e ottenere una massa liscia.",
+        "Coprire con pellicola; far lievitare per 2 ore a circa 26–28 °C fino al triplo del volume (anche nel forno spento con luce accesa).",
+        "Mescolare lo zucchero del ripieno con la scorza grattugiata delle arance; trasferire l'impasto lievitato su una spianatoia appena infarinata.",
+        "Stendere col mattarello in un rettangolo sottile di circa 50 × 35 cm, distribuire uniformemente lo zucchero aromatizzato e arrotolare stretto partendo dal lato corto.",
+        "Affettare il rotolo in rondelle di circa 1 cm. Disporle distanziate su carta da forno, lasciare lievitare ancora 30 minuti.",
+        "Scaldare l'olio a circa 170 °C e friggere pochi pezzi per volta fino a doratura. Recuperare con una schiumarola e far scolare su carta specifica per frittura, non comune carta assorbente perché il caramello può aderire. Servire subito."
       ],
       "temperature": "170 °C"
     },
