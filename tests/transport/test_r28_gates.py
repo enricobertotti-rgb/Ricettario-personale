@@ -13,6 +13,7 @@ from types import SimpleNamespace
 ROOT = Path(__file__).resolve().parents[2]
 WORKFLOW = ROOT / '.github/workflows/sapore-private-writer-public-runner.yml'
 SIGNAL = 'ops(sapore): process private inbox R28'
+REFRESH_SIGNAL = 'ops(sapore): refresh private capacity R28'
 
 
 def expression_after(text, marker):
@@ -77,6 +78,20 @@ class WorkflowGates(unittest.TestCase):
         for enabled in (False, True):
             with self.subTest(enabled=enabled):
                 self.check('push', enabled, 'audit', message='fix: workflow audit')
+
+    def test_capacity_refresh_requires_exact_signal_and_existing_gate(self):
+        for enabled in (False, True):
+            with self.subTest(enabled=enabled):
+                self.check('push', enabled, 'refresh-capacity' if enabled else None,
+                           message=REFRESH_SIGNAL)
+                self.check('workflow_dispatch', enabled, 'refresh-capacity' if enabled else None,
+                           mode='refresh-capacity')
+                observation, execute = observe('refresh-capacity', enabled)
+                self.assertIs(execute, enabled)
+                self.assertIs(observation['writer_admitted'], enabled)
+        self.check('push', True, 'audit', message=REFRESH_SIGNAL + ' extra')
+        self.check('push', True, None, message=REFRESH_SIGNAL, ref='refs/heads/another')
+        self.check('push', True, None, message=REFRESH_SIGNAL, repository='another/repository')
 
     def test_manual_modes_and_schedule(self):
         for enabled in (False, True):
