@@ -6634,10 +6634,10 @@
       "photo": null
     },
     {
-      "id": "SAP-GZ-EN-CHURROS",
-      "name": "Churros con uova e olio di girasole (versione GialloZafferano)",
+      "author": null,
       "category": "Biscotti e piccola pasticceria",
-      "serves": "Circa 20 churros, per 6 persone",
+      "description": "Bastoncini scanalati di impasto cotto in casseruola, fritti e passati nello zucchero.",
+      "id": "SAP-GZ-EN-CHURROS",
       "ingredients": [
         "IMPASTO — 200 g di farina 00",
         "IMPASTO — 300 g di acqua",
@@ -6647,6 +6647,22 @@
         "FRITTURA — 2 l di olio di semi di girasole (quantità di riferimento, secondo la capacità del recipiente)",
         "FINITURA — zucchero semolato quanto basta"
       ],
+      "name": "Churros con uova e olio di girasole (versione GialloZafferano)",
+      "notes": "Questa versione di GialloZafferano prevede uova e olio di semi di girasole nell’impasto. I churros si passano nello zucchero ancora caldi e si consumano appena preparati.",
+      "origin": "Spagna; diffusi anche in America Latina",
+      "originalTimes": "Preparazione: 20 min; Cottura: 20 min totali; 3–5 min circa per churro, in lotti.",
+      "originalTitle": "Churros",
+      "originalYield": "Circa 20 churros, per 6 persone",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "4202ddbfe7d0dfd40924e56eb568634bc56682b04dc7c311b6cf2c28bb784e6c",
+        "previousAppSha256": "4202ddbfe7d0dfd40924e56eb568634bc56682b04dc7c311b6cf2c28bb784e6c",
+        "reviewedDigest": "cd803161410c2d41c6efc01616d1991de99d426d830f5ee673b6914ad25c59c6"
+      },
+      "publisher": "GialloZafferano.com",
+      "reviewedRecordSha256": "cd803161410c2d41c6efc01616d1991de99d426d830f5ee673b6914ad25c59c6",
+      "serves": "Circa 20 churros, per 6 persone",
+      "source": "https://www.giallozafferano.com/recipes/Churros.html",
       "steps": [
         "Versare in una pentola 300 g d'acqua con 40 g d'olio di girasole e sale; scaldare fino a sfiorare il bollore.",
         "Versare in una volta i 200 g di farina e mescolare energicamente a fuoco medio per almeno 3 minuti, finché la massa è omogenea e lascia una patina chiara sul fondo.",
@@ -6656,17 +6672,7 @@
         "Estrudere i churros vicino alla superficie dell'olio e tagliarli a circa 10 cm senza provocare schizzi; friggere in piccoli lotti 3–5 minuti senza girarli continuamente, fino a doratura uniforme.",
         "Scolare su carta, passare nello zucchero ancora caldi e consumare subito. La frittura richiede attenzione alla temperatura e protezione da schizzi e ustioni."
       ],
-      "source": "https://www.giallozafferano.com/recipes/Churros.html",
-      "reviewedRecordSha256": "1b44c8d938b21f68aa98df408a720cd8c69b300dbebaae1ac8b5525907b1017f",
-      "author": null,
-      "originalTitle": "Churros",
-      "originalYield": "Circa 20 churros, per 6 persone",
-      "originalTimes": "Preparazione: 20 min; Cottura: 20 min totali; 3–5 min circa per churro, in lotti.",
-      "temperature": "Olio di frittura circa 170 °C (338 °F); evitare surriscaldamento e schizzi.",
-      "origin": "Spagna; diffusi anche in America Latina",
-      "publisher": "GialloZafferano.com",
-      "notes": "CORREZIONE EDITORIALE CRITICA: la raccolta privata conteneva 145g farina, 250g acqua, olio d'oliva e nessun uovo, con indicazione di churrera obbligatoria; la pagina fonte ora contiene 200g farina, 300g acqua, 40g olio di girasole nell'impasto, 2 uova, 2l olio per friggere, sac à poche con bocchetta stella 15mm, 170°C e 3–5min. È un'incongruenza sostanziale: la revisione segue la pagina verificata, conservando in originale la versione raccolta e senza unire formulazioni.",
-      "photo": null
+      "temperature": "Olio di frittura circa 170 °C (338 °F); evitare surriscaldamento e schizzi."
     },
     {
       "id": "SAP-GZ-EN-FLAXSEED_BRIOCHE_BREAD",
