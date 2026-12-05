@@ -43900,6 +43900,69 @@
         "Affettare diagonalmente, sistemare le fette su carta da forno e biscottare a 180 °C per 10 minuti, voltandole a metà. Raffreddare e riporre in una scatola di latta o in un vaso ermetico."
       ],
       "temperature": "180 °C in entrambe le cotture; acqua e ambiente tiepidi, senza valori numerici; modalità forno non dichiarata"
+    },
+    {
+      "author": "Redazione",
+      "baseRecordSha256": "406db5e28ac5ad752b001cde6a46c624e58295f706acdde5da93704585674bf8",
+      "categories": [
+        "Dolci",
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "20 min",
+      "description": "Dolce natalizio di pasta e ripieno di miele, frutta secca, canditi e spezie.",
+      "id": "SRC-4b6cd8688793a672",
+      "ingredients": [
+        "150 g farina, più quanto serve per lo stampo",
+        "100 g miele d'acacia",
+        "75 g vino bianco secco (50 g pasta, resto farcia)",
+        "50 g burro, più quanto serve per lo stampo",
+        "50 g fette biscottate",
+        "25 g mandorle",
+        "25 g gherigli di noce",
+        "25 g nocciole",
+        "25 g uvetta",
+        "25 g cedro candito",
+        "25 g arancia candita",
+        "15 g pinoli",
+        "10 g zucchero semolato",
+        "5 g cannella",
+        "Noce moscata (un pizzico)",
+        "Sale (un pizzico)",
+        "Pepe (un pizzico)",
+        "Acqua tiepida per ammollare l'uvetta (quantità non dichiarata)"
+      ],
+      "name": "Spongata natalizia — La Cucina Italiana",
+      "notes": "La Cucina Italiana (25 novembre 2024) indica conservazione fino a un mese in alluminio e scatola ermetica, senza specificare la temperatura: è un'indicazione della fonte, non una durata di conservazione verificata indipendentemente. Mele e Cognac sono citati per varianti locali, senza formula completa. Il tempo totale di 1 h riportato nella scheda non comprende coerentemente i riposi e la maturazione descritti nel procedimento.",
+      "origin": "Liguria, Emilia e Toscana (diffusione secondo la fonte)",
+      "originalTimes": {
+        "cook": "20 min",
+        "prep": "non separata",
+        "rest": "pasta almeno 1 h in frigo; farcia almeno 3 h; dolce formato 1 h; maturazione 3 giorni; ammollo e raffreddamento senza durata",
+        "total": "1 h indicata dalla scheda, non comprende coerentemente i riposi descritti"
+      },
+      "originalTitle": "Spongata, un dolce tradizionale natalizio",
+      "originalYield": "8 porzioni",
+      "photo": null,
+      "prep": "non separata",
+      "publisher": "La Cucina Italiana",
+      "rest": "pasta almeno 1 h in frigo; farcia almeno 3 h; dolce formato 1 h; maturazione 3 giorni; ammollo e raffreddamento senza durata",
+      "reviewedRecordSha256": "06c71002bf260ccb8ad7cea6fd3fb0af38fe42e892a15538d35d43d1c3998a5e",
+      "serves": "8 porzioni",
+      "source": "https://www.lacucinaitaliana.it/ricetta/dolci-e-dessert/spongata/",
+      "sourceOriginalId": "SRC-4b6cd8688793a672",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-4b6cd8688793a672-R1",
+      "steps": [
+        "Impastare farina, burro, zucchero, sale e 50 g di vino; avvolgere la massa soda nella pellicola e refrigerare almeno un'ora.",
+        "Ammollare l'uvetta in acqua tiepida; scaldare miele e vino rimanente in casseruola.",
+        "Tritare al mixer mandorle, noci, pinoli, nocciole e fette biscottate; incorporarli al miele insieme a canditi tritati, uvetta strizzata, cannella, noce moscata e pepe.",
+        "Rimettere sul fuoco e mescolare fino a uniformare la farcia; ritirare e attendere almeno 3 ore.",
+        "Tirare la pasta a 3 mm; ricavare due cerchi da 22 e 24 cm.",
+        "Imburrare e infarinare uno stampo basso da 22 cm; disporre il cerchio minore, la farcia a disco (20 cm, alta 2–3 cm), poi il cerchio grande. Congiungere i bordi pizzicandoli e arrotolandoli a cordoncino; incidere regolarmente la superficie con le forbici.",
+        "Dopo un'ora di riposo cuocere 20 minuti a 190 °C; estrarre dallo stampo e raffreddare sulla gratella.",
+        "Avvolgere nell'alluminio, riporre in scatola ermetica e attendere 3 giorni prima del servizio."
+      ],
+      "temperature": "190 °C; modalità forno non dichiarata; acqua tiepida senza valore numerico"
     }
   ]
 }
