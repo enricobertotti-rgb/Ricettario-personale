@@ -43759,6 +43759,49 @@
         "Lasciare raffreddare i biscotti su una gratella prima di servirli."
       ],
       "temperature": "170 °C; modalità forno non dichiarata"
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "8f70bbb80c6a94d73379747921a6c438b61560f7a2bc2b917343042199286396",
+      "categories": [
+        "Dolci",
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15 min (procedimento)",
+      "description": "Biscotti regionali di farina, burro e zucchero, formati a cilindro e tagliati prima della cottura.",
+      "id": "SRC-141d389a274ee7d4",
+      "ingredients": [
+        "330 g farina (tipo non specificato)",
+        "200 g burro",
+        "170 g zucchero"
+      ],
+      "name": "Biscotti di Prosto della Valchiavenna — Sale&Pepe",
+      "notes": "Sale&Pepe riporta 20 min di preparazione, 15 min di cottura nel procedimento e 15 min come tempo totale in testata: indicazioni discordanti conservate come pubblicate. La fonte consiglia di conservare i biscotti in un recipiente di vetro o latta, al riparo da luce e calore, senza specificare la durata. Questa è la formulazione pubblicata da Sale&Pepe, non la ricetta segreta del produttore tradizionale.",
+      "origin": "Lombardia, Valchiavenna, Prosto (attribuzione della fonte)",
+      "originalTimes": {
+        "cook": "15 min (procedimento)",
+        "prep": "20 min (testata)",
+        "rest": "nessun riposo (fonte)",
+        "total": "15 min (testata; incongruente con preparazione e cottura)"
+      },
+      "originalTitle": "Biscotti di Prosto",
+      "originalYield": "Dosi 6 (testata; unità e numero biscotti non specificati)",
+      "photo": null,
+      "prep": "20 min (testata)",
+      "publisher": "Sale&Pepe",
+      "rest": "nessun riposo (fonte)",
+      "reviewedRecordSha256": "9f7c24867a7d22ea4a5bc883afd11b18ad41213a717768d3e60e2184f1a9a372",
+      "serves": "Dosi 6 (testata; unità e numero biscotti non specificati)",
+      "source": "https://www.salepepe.it/ricette/dolci-dessert/biscotti-di-prosto/",
+      "sourceOriginalId": "SRC-141d389a274ee7d4",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-141d389a274ee7d4-R1",
+      "steps": [
+        "Passare la farina al setaccio in una ciotola; aggiungere il burro molto freddo ridotto a cubetti e lo zucchero. Amalgamare rapidamente con i polpastrelli fino a uniformare l'impasto.",
+        "Riunire l'impasto con le mani formando un rotolo di diametro 4–5 cm. Affettare con una lama affilata ricavando dischi spessi 1 cm.",
+        "Disporre i dischi sulla placca rivestita di carta forno, infornare a 180 °C per 15 minuti e lasciar raffreddare prima di servire."
+      ],
+      "temperature": "180 °C; modalità forno non dichiarata"
     }
   ]
 }
