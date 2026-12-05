@@ -44339,6 +44339,66 @@
         "Far raffreddare, togliere dalla teglia, affettare e servire."
       ],
       "temperature": "180 °C, forno già caldo; modalità non dichiarata."
+    },
+    {
+      "author": "Ricette Calabresi (redazione/network)",
+      "baseRecordSha256": "95ea6ec99c3e1ac3221e4561d45ced0bb6457b4a4c87a0686169b3b4d68ae847",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "circa 40 minuti; durata separata per ventilato non dichiarata",
+      "description": "Dolce calabrese di sfoglia sottile in roselline farcite con noci, uvetta e miele di fichi.",
+      "id": "SRC-feeb4c08dafa6247",
+      "ingredients": [
+        "Farina 00 q.b. (circa 500 g, impasto)",
+        "3 uova",
+        "1 bicchiere di olio (200 ml secondo la fonte)",
+        "1 bicchiere di moscato (200 ml secondo la fonte)",
+        "Mezzo bicchiere di vermouth",
+        "Mezzo bicchiere di zucchero",
+        "1 bustina di lievito per dolci",
+        "Cannella in polvere q.b.",
+        "Scorza grattugiata di 1 arancia (impasto)",
+        "1 pizzico di sale",
+        "250 g miele di fichi (ripieno)",
+        "200 g gherigli di noci",
+        "200 g uva sultanina",
+        "Scorza grattugiata di 1 arancia e 1 limone (ripieno)",
+        "1 bicchierino di liquore Strega",
+        "Zuccherini colorati facoltativi per decorare",
+        "Vermouth, olio o miele, facoltativi per spennellare dopo cottura (dose non dichiarata)"
+      ],
+      "name": "Pitta ’mpigliata calabrese con moscato e miele di fichi",
+      "notes": "La fonte distingue le forme regionali a spirale e a roselline, ma il procedimento qui pubblicato usa roselline accostate; non fornisce una seconda formulazione completa. Decorazione con zuccherini facoltativa; momento di applicazione non specificato. Conservazione non dichiarata.",
+      "origin": "Presila cosentina, Calabria; formulazione pubblicata da Ricette Calabresi.",
+      "originalTimes": {
+        "cook": "circa 40 minuti; durata separata per ventilato non dichiarata",
+        "prep": "non dichiarato",
+        "rest": "ripieno dal giorno precedente, impasto 30 minuti; durata ammollo non dichiarata",
+        "total": "non dichiarato"
+      },
+      "originalTitle": "Pitta ‘mpigliata",
+      "originalYield": "Resa e numero di roselline non dichiarati.",
+      "photo": null,
+      "prep": "non dichiarato",
+      "publisher": "Ricette Calabresi",
+      "rest": "ripieno dal giorno precedente, impasto 30 minuti; durata ammollo non dichiarata",
+      "reviewedRecordSha256": "ed86e451b11e6831d162704018dda7beb436f505e1c516e047a5fd713f13556c",
+      "safety_notes": "La fonte prevede il riposo del ripieno coperto dal giorno precedente, senza indicare la temperatura. Per precauzione conservare il ripieno coperto in frigorifero fino all’indomani, secondo le indicazioni generali del Ministero della Salute sulla sicurezza domestica degli alimenti (https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/sicurezza-domestica-degli-alimenti/).",
+      "serves": "Resa e numero di roselline non dichiarati.",
+      "source": "https://ricettecalabresi.it/ricette/pitta-mpigliata/",
+      "sourceOriginalId": "SRC-feeb4c08dafa6247",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-feeb4c08dafa6247-R1",
+      "steps": [
+        "Il giorno prima, ammollare l’uvetta in acqua tiepida e strizzarla; mescolare con noci spezzettate, miele di fichi, scorze e Strega. Tenere coperto fino all’indomani.",
+        "Setacciare farina e lievito; disporli a fontana e incorporare uova, moscato, vermouth, olio, zucchero, sale, cannella e scorza d’arancia. Lavorare fino a ottenere una massa uniforme e liscia; riposare 30 minuti.",
+        "Tirare la pasta molto sottile e ricavare strisce di circa 8 × 20 cm; facoltativo rifilare con rotella dentellata.",
+        "Distribuire il ripieno lungo il centro delle strisce, ripiegarle per racchiuderlo e avvolgerle a rosellina.",
+        "Sistemare le roselline aderenti tra loro in una teglia tonda.",
+        "Cuocere circa 40 minuti a 180 °C statico; alternativa indicata: ventilato a 160 °C. Facoltativamente spennellare a fine cottura con vermouth, olio o miele."
+      ],
+      "temperature": "180 °C statico oppure 160 °C ventilato; preriscaldamento non dichiarato."
     }
   ]
 }
