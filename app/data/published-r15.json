@@ -43963,6 +43963,60 @@
         "Avvolgere nell'alluminio, riporre in scatola ermetica e attendere 3 giorni prima del servizio."
       ],
       "temperature": "190 °C; modalità forno non dichiarata; acqua tiepida senza valore numerico"
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "45a4ea3b9197d4142ad1754539d12e618310bd344bcb8118f18e9cf014cf56fa",
+      "categories": [
+        "Dolci",
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "pochi minuti per cialda; tempi di tostatura e fusione non dichiarati",
+      "description": "Due cialde di frumento e mais cotte al ferro, accoppiate con crema di cioccolato e frutta secca.",
+      "id": "SRC-477412967b18487e",
+      "ingredients": [
+        "2 etti di burro",
+        "2 etti e mezzo di cioccolato fondente (farcitura)",
+        "2 etti e mezzo di farina di frumento",
+        "2 etti e mezzo di farina di mais",
+        "Latte q.b.",
+        "15 g lievito per dolci",
+        "80 g nocciole piemontesi sgusciate oppure mandorle (farcitura)",
+        "1 bicchierino di rum (facoltativo)",
+        "2–3 tuorli d’uovo",
+        "0,5 g vanillina (facoltativa)",
+        "2 etti di zucchero semolato",
+        "Per ungere le piastre: grasso non specificato dalla fonte, quantità non dichiarata"
+      ],
+      "name": "Canestrelli biellesi al cioccolato — Regione Piemonte",
+      "notes": "Regione Piemonte: la descrizione generale del PAT indica rettangoli di circa 9 × 4,5 cm e 15 g, conservazione a temperatura ambiente non superiore a 25 °C. Questi dati riguardano il prodotto descritto nella scheda PAT, non attestano la durata o le condizioni di conservazione della ricetta domestica con latte nella farcitura. Mandorle in alternativa alle nocciole, nella stessa dose; rum e vanillina facoltativi.",
+      "origin": "Provincia di Biella, Piemonte, secondo la scheda PAT.",
+      "originalTimes": {
+        "cook": "pochi minuti per cialda; tempi di tostatura e fusione non dichiarati",
+        "prep": "non separata",
+        "rest": "ammorbidimento del burro a temperatura ambiente, durata non dichiarata",
+        "total": "2 ore (preparazione e cottura, secondo fonte)"
+      },
+      "originalTitle": "Canestrelli",
+      "originalYield": "Numero di porzioni/pezzi non dichiarato nella ricetta; porzioni di impasto grandi come noci.",
+      "photo": null,
+      "prep": "non separata",
+      "publisher": "Regione Piemonte — Eccellenza Piemonte",
+      "rest": "ammorbidimento del burro a temperatura ambiente, durata non dichiarata",
+      "reviewedRecordSha256": "fe1803bd634d2541782796db9c1b2aba0869642ad237eb3c2ab372531b7311bf",
+      "serves": "Numero di porzioni/pezzi non dichiarato nella ricetta; porzioni di impasto grandi come noci.",
+      "source": "https://www.piemonteagri.it/qualita/it/prodotti/paste-e-dolci/285-canestrelli-biellesi",
+      "sourceOriginalId": "SRC-477412967b18487e",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-477412967b18487e-R1",
+      "steps": [
+        "Lasciare ammorbidire il burro a temperatura ambiente; unirlo alle farine, al lievito, allo zucchero e ai tuorli sbattuti. Vanillina e rum sono facoltativi.",
+        "Lavorare fino a ottenere una massa compatta ma morbida; suddividerla in porzioni grandi quanto una noce.",
+        "Scaldare e ungere leggermente le due piastre di ferro; schiacciare una porzione tra le piastre e cuocerla per pochi minuti. Ripetere per le altre cialde.",
+        "Tostare e tritare le nocciole, oppure usare la stessa quantità di mandorle. Fondere il cioccolato con poco latte e incorporare la frutta secca fino a ottenere una crema morbida.",
+        "Farcire metà delle cialde, coprirle con quelle rimanenti e servire tiepide o fredde."
+      ],
+      "temperature": "Piastre di ferro riscaldate, temperatura non dichiarata; forno non applicabile alla cottura delle cialde."
     }
   ]
 }
