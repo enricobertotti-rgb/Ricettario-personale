@@ -44285,6 +44285,60 @@
         "Infornare a 180 °C per circa 15 minuti, fino a leggera doratura e rigonfiamento. Trasferire su gratella e fare raffreddare."
       ],
       "temperature": "180 °C, forno già caldo; statico/ventilato non indicato"
+    },
+    {
+      "author": "M. Cesari Sartori e A. Molinari Pradelli (opera citata)",
+      "baseRecordSha256": "506fc674d52ba18fe856d177b9ed6ec60fa0fd5104050f9139ca17ea840ee9e9",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "circa 40 minuti",
+      "description": "Dolce natalizio bolognese ricco di burro, uova, canditi, marmellata e uvetta.",
+      "id": "SRC-d1882fda39f47885",
+      "ingredients": [
+        "520 g farina 00",
+        "500 g burro",
+        "500 g zucchero",
+        "300 g cedro e arancia canditi a dadini",
+        "120 g marmellata di mele, prugne o albicocche",
+        "11 uova",
+        "100 g uva passa ammollata in acqua tiepida",
+        "Scorza grattugiata di 1 limone",
+        "Ciliegine candite rosse e verdi a piacere",
+        "Sale (una presa nel procedimento)",
+        "Pochissimo burro per la teglia oppure carta alimentare inumidita (dose non specificata)"
+      ],
+      "name": "Panone natalizio bolognese al burro e canditi",
+      "notes": "Ricetta riportata da Bologna Welcome, da La cucina bolognese (M. Cesari Sartori e A. Molinari Pradelli, 2001). Marmellata di mele, prugne o albicocche; per la teglia poco burro oppure carta alimentare inumidita. La fonte non indica lievito, resa, dimensioni della teglia, durata dell’ammollo e del raffreddamento, modalità del forno o durata di conservazione.",
+      "origin": "Bologna, Emilia-Romagna; formulazione riportata da Bologna Welcome.",
+      "originalTimes": {
+        "cook": "circa 40 minuti",
+        "prep": "non dichiarato",
+        "rest": "ammollo uvetta in acqua tiepida e raffreddamento, durate non dichiarate",
+        "total": "non dichiarato"
+      },
+      "originalTitle": "Panone",
+      "originalYield": "Resa, dimensioni della teglia e peso finale non dichiarati.",
+      "photo": null,
+      "prep": "non dichiarato",
+      "publisher": "Bologna Welcome",
+      "rest": "ammollo uvetta in acqua tiepida e raffreddamento, durate non dichiarate",
+      "reviewedRecordSha256": "fe0e6e51099d9e2bd0618f5b02f07942656a3fff64bb666578eec8ee61c823f4",
+      "serves": "Resa, dimensioni della teglia e peso finale non dichiarati.",
+      "source": "https://www.bolognawelcome.com/it/altro/ricette-e-prodotti-tipici/panone",
+      "sourceOriginalId": "SRC-d1882fda39f47885",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-d1882fda39f47885-R1",
+      "steps": [
+        "In una ciotola capiente lavorare insieme zucchero e burro.",
+        "Incorporare i canditi a cubetti, un uovo, una piccola parte della farina e una presa di sale.",
+        "Usare la frusta da pasticceria e mescolare senza interrompere, aggiungendo singolarmente le altre 10 uova; unire poi la farina rimanente e la marmellata.",
+        "Quando il composto è amalgamato, aggiungere l'uvetta già ammollata e la scorza grattugiata del limone.",
+        "Ungere leggermente le pareti della teglia oppure foderarle con carta alimentare bagnata; versarvi l'impasto. Decorare con le ciliegine colorate divise a metà e private del nocciolo.",
+        "Infornare a 180 °C in forno già caldo per circa 40 minuti; estrarre quando la superficie ha assunto un colore bruno.",
+        "Far raffreddare, togliere dalla teglia, affettare e servire."
+      ],
+      "temperature": "180 °C, forno già caldo; modalità non dichiarata."
     }
   ]
 }
