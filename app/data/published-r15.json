@@ -1274,13 +1274,11 @@
       "temperature": "Cottura in casseruola a fuoco moderato 2 ore; cottura al vapore dei bao 15 minuti."
     },
     {
-      "id": "SAP-GZ-EN-BAOZI",
-      "name": "Baozi cinesi al vapore con maiale e cavolo",
+      "author": "Guglielmo Paolucci",
       "category": "Piatti unici e cucine del mondo",
-      "source": "https://www.giallozafferano.com/recipes/Baozi.html",
-      "reviewedRecordSha256": "b08cb629b7677315ee399af24160b3da7daf5e28f8a6b92419c77d881fe16459",
-      "sourceOriginalId": "SAP-GZ-EN-BAOZI",
-      "sourceReviewRevision": "CUR-R22-20261120-BAOZI-R1",
+      "cook": "Cottura: 13 min",
+      "description": "Panini cinesi ripieni e chiusi con pieghe radiali, farciti con carne di maiale, cavolo cinese, zenzero e cipollotto.",
+      "id": "SAP-GZ-EN-BAOZI",
       "ingredients": [
         "Impasto: Farina di frumento raffinata 330 g",
         "Impasto: Acqua a temperatura ambiente 150 g",
@@ -1296,6 +1294,27 @@
         "Ripieno: Sale fino 10 g",
         "Ripieno: Pepe nero 1 pizzico"
       ],
+      "name": "Baozi cinesi al vapore con maiale e cavolo",
+      "notes": "autore Guglielmo Paolucci; 12 baozi, impasto 330g farina/150g acqua/80g zucchero/6g lievito; ripieno 250g suino, 100g napa e condimenti; cottura 12–13 min a vapore, 2 min nel cestello spento; varianti solo come note",
+      "origin": "Baozi, panini farciti al vapore della tradizione cinese; la fonte riferisce l’antichità come leggenda, non come data verificata.",
+      "originalCategory": "Cucine del mondo / Cina",
+      "originalTimes": "Preparazione: 60 min; Cottura: 13 min; Riposi: Prima lievitazione 40 min; seconda lievitazione 40 min; riposo post-cottura 2 min",
+      "originalTitle": "Baozi",
+      "originalYield": "12 pezzi",
+      "photo": null,
+      "prep": "Preparazione: 60 min",
+      "publicationUpdate": {
+        "baseAppSha256": "2fb5285dcc244da76e0e5d3e5b2520080b0d807b1a26a0b1374dd2c9d64384ff",
+        "previousAppSha256": "2fb5285dcc244da76e0e5d3e5b2520080b0d807b1a26a0b1374dd2c9d64384ff",
+        "reviewedDigest": "b08cb629b7677315ee399af24160b3da7daf5e28f8a6b92419c77d881fe16459"
+      },
+      "rest": "Riposi: Prima lievitazione 40 min; seconda lievitazione 40 min; riposo post-cottura 2 min",
+      "reviewedRecordSha256": "b08cb629b7677315ee399af24160b3da7daf5e28f8a6b92419c77d881fe16459",
+      "safety_notes": "Allergeni: glutine, soia e sesamo. Ripieno di maiale crudo: verificare completa cottura prima del consumo, senza inventare temperature non riportate dalla fonte.",
+      "serves": "12 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/Baozi.html",
+      "sourceOriginalId": "SAP-GZ-EN-BAOZI",
+      "sourceReviewRevision": "CUR-R22-20261120-BAOZI-R1",
       "steps": [
         "Sciogliere il lievito nell’acqua a temperatura ambiente, unire farina e zucchero e impastare con gancio a bassa velocità per 5–6 minuti.",
         "Rifinire a mano il panetto fino a renderlo liscio; coprire in ciotola e lasciare riposare 40 minuti a temperatura ambiente.",
@@ -1306,20 +1325,8 @@
         "Sistemare i baozi su quadratini di carta forno, coprirli e lasciarli lievitare altri 40 minuti.",
         "Cuocere a vapore sul cestello coperto per 12–13 minuti; spegnere, attendere 2 minuti senza scoprire e trasferire nel cestello di servizio."
       ],
-      "photo": null,
-      "serves": "12 pezzi",
-      "prep": "Preparazione: 60 min",
-      "cook": "Cottura: 13 min",
-      "rest": "Riposi: Prima lievitazione 40 min; seconda lievitazione 40 min; riposo post-cottura 2 min",
-      "description": "Panini cinesi ripieni e chiusi con pieghe radiali, farciti con carne di maiale, cavolo cinese, zenzero e cipollotto.",
-      "author": "Guglielmo Paolucci",
-      "origin": "Baozi, panini farciti al vapore della tradizione cinese; la fonte riferisce l’antichità come leggenda, non come data verificata.",
-      "originalTitle": "Baozi",
-      "originalCategory": "Cucine del mondo / Cina",
-      "originalYield": "12 pezzi",
-      "originalTimes": "Preparazione: 60 min; Cottura: 13 min; Riposi: Prima lievitazione 40 min; seconda lievitazione 40 min; riposo post-cottura 2 min",
       "temperature": "Cottura a vapore di acqua bollente 12–13 min",
-      "notes": "autore Guglielmo Paolucci; 12 baozi, impasto 330g farina/150g acqua/80g zucchero/6g lievito; ripieno 250g suino, 100g napa e condimenti; cottura 12–13 min a vapore, 2 min nel cestello spento; varianti solo come note\n\nFonte: olio di sesamo sostituibile con olio di oliva; cavolo napa con verza; altre farce o vegetali citati senza dosi e metodo completo restano note.\n\nAllergeni: glutine, soia e sesamo. Ripieno di maiale crudo: verificare completa cottura prima del consumo, senza inventare temperature non riportate dalla fonte."
+      "variants": "Fonte: olio di sesamo sostituibile con olio di oliva; cavolo napa con verza; altre farce o vegetali citati senza dosi e metodo completo restano note."
     },
     {
       "id": "SAP-GZ-EN-SCONES",
@@ -2090,18 +2097,11 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SRC-f873f3ef6ffa5ce6",
-      "name": "Sabudana khichdi del Maharashtra con tapioca, patate e arachidi",
-      "category": "Piatti unici e cucine del mondo",
-      "source": "https://www.vegrecipesofindia.com/sabudana-khichdi-navratri-vrat-recipe",
       "author": "Dassana Amit",
-      "originalYield": "3 porzioni",
-      "originalTimes": "Preparazione operativa 20 minuti, cottura 5 minuti, totale dichiarato 25 minuti; ammollo in aggiunta da 3–5 ore fino a una notte, in base alla tapioca.",
-      "temperature": "Cottura in padella a fuoco basso o medio-basso; non sono specificati gradi.",
-      "serves": "3 porzioni",
-      "prep": "20 min attivi",
+      "category": "Piatti unici e cucine del mondo",
       "cook": "5 min",
-      "rest": "ammollo da 3–5 ore a una notte",
+      "description": "Preparazione vegetariana di perle di tapioca ammollate, patate bollite, arachidi tostate e spezie, tradizionale in giorni di digiuno religioso.",
+      "id": "SRC-f873f3ef6ffa5ce6",
       "ingredients": [
         "1 tazza sabudana, perle di tapioca (150 g)",
         "Acqua quanto serve per ammollo",
@@ -2118,6 +2118,23 @@
         "Sale di roccia alimentare (sendha namak), quanto basta",
         "1–2 cucchiai coriandolo fresco tritato, facoltativo"
       ],
+      "name": "Sabudana khichdi del Maharashtra con tapioca, patate e arachidi",
+      "notes": "Verificata pagina Dassana Amit aggiornata 24/09/2025. Tre porzioni; 20 min prep e 5 min cottura escludono ammollo da 3–5 ore o una notte. Mantenute dosi e alternative originali; foto non licenziate.",
+      "origin": "Maharashtra, India",
+      "originalTimes": "Preparazione operativa 20 minuti, cottura 5 minuti, totale dichiarato 25 minuti; ammollo in aggiunta da 3–5 ore fino a una notte, in base alla tapioca.",
+      "originalYield": "3 porzioni",
+      "photo": null,
+      "prep": "20 min attivi",
+      "publicationUpdate": {
+        "baseAppSha256": "97dfb352e8a96320faaa1b33f8e8ef5dab6f9ec39bd43aac65881a489f9a5801",
+        "previousAppSha256": "97dfb352e8a96320faaa1b33f8e8ef5dab6f9ec39bd43aac65881a489f9a5801",
+        "reviewedDigest": "2ddd594fc7807a32c8adffa59e2a6b06b39c1597573db93868f48f4902f413c8"
+      },
+      "rest": "ammollo da 3–5 ore a una notte",
+      "reviewedRecordSha256": "2ddd594fc7807a32c8adffa59e2a6b06b39c1597573db93868f48f4902f413c8",
+      "safety_notes": "Arachidi come allergene; l'alternativa con ghee contiene latte. Usare esclusivamente sale di roccia di qualità alimentare. Ammollare correttamente le perle di tapioca e cuocerle fino a translucenza.",
+      "serves": "3 porzioni",
+      "source": "https://www.vegrecipesofindia.com/sabudana-khichdi-navratri-vrat-recipe",
       "steps": [
         "Sciacquare bene le perle di sabudana per togliere l'amido superficiale; coprirle d'acqua e ammollarle per 3–5 ore o fino alla notte successiva, finché si schiacciano facilmente tra le dita.",
         "Scolare molto accuratamente le perle ammorbidite; se il centro resta duro, prolungare l'ammollo con poca acqua per altri trenta minuti.",
@@ -2129,9 +2146,8 @@
         "Mescolare spesso per 3–5 minuti a fiamma bassa, fino a rendere le perle traslucide; non cuocere eccessivamente perché si incollano.",
         "Fuori dal fuoco completare, se scelti, con succo di limone, coriandolo e cocco; servire caldo o tiepido."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "2ddd594fc7807a32c8adffa59e2a6b06b39c1597573db93868f48f4902f413c8",
-      "description": "Preparazione vegetariana di perle di tapioca ammollate, patate bollite, arachidi tostate e spezie, tradizionale in giorni di digiuno religioso."
+      "temperature": "Cottura in padella a fuoco basso o medio-basso; non sono specificati gradi.",
+      "variants": "L'autrice attesta patate bollite, al vapore o saltate; curry, peperoncino, zenzero e coriandolo facoltativi. In caso di digiuno rituale si conserva il sale di roccia alimentare, per uso ordinario è possibile sale comune. Queste opzioni non diventano ricette distinte prive di quantità."
     },
     {
       "id": "SRC-e4aee6417f0575dd",
@@ -5107,16 +5123,10 @@
       "notes": "Sfoglia spessa circa 1,5 mm, dischi circa 7,5 cm; farcitura circa 20 g per ciascuno. Conservare in contenitore ermetico in frigorifero fino a 2 giorni oppure congelare i pierogi crudi e lessarli direttamente da congelati."
     },
     {
-      "id": "SAP-GZ-EN-RAMEN",
-      "name": "Ramen giapponese con brodo lungo, maiale e uova marinate",
-      "category": "Zuppe, minestre e vellutate",
-      "source": "https://www.giallozafferano.com/recipes/ramen.html",
       "author": "Luca Catalfamo — Casa Ramen",
-      "originalTitle": "Ramen",
-      "originalYield": "8 porzioni",
-      "originalTimes": "Preparazione: 40 min; Cottura: 5 ore e 40 min; Riposi: Almeno 12 ore: marinatura uova e ammollo alga kombu",
-      "temperature": "Brodo a sobbollire prolungato; maiale in salsa a fuoco basso 2 ore; uova 7 min",
-      "serves": "8 porzioni",
+      "category": "Zuppe, minestre e vellutate",
+      "description": "Ramen completo con noodles, brodo di pollo e maiale arricchito da pesce essiccato, pancetta brasata e uova in marinata aromatica.",
+      "id": "SAP-GZ-EN-RAMEN",
       "ingredients": [
         "Pasta: Noodles per ramen, freschi o secchi: 800 g",
         "Brodo di carne: Acqua: 3 litri",
@@ -5147,6 +5157,22 @@
         "Servizio: Alghe nori: 8 fogli",
         "Servizio: Pepe nero: q.b."
       ],
+      "name": "Ramen giapponese con brodo lungo, maiale e uova marinate",
+      "notes": "Attenersi alla confezione dei noodles: 30 secondi è il tempo specificato dalla fonte per quelli impiegati nella prova. Le dosi di tamari e sake sono elevate ma riportate come pubblicate; non sono state ridotte arbitrariamente.\n\nMantenute le quantità importanti della fonte (tamari 1,5 L, sake 640 g, mirin 480 g); 30 secondi per noodles sono quelli usati nella preparazione originale, seguire confezione se differenti.",
+      "origin": "Il ramen è una tradizione giapponese declinata in numerosi stili regionali. Ricetta proposta da Luca Catalfamo di Casa Ramen, Milano.",
+      "originalTimes": "Preparazione: 40 min; Cottura: 5 ore e 40 min; Riposi: Almeno 12 ore: marinatura uova e ammollo alga kombu",
+      "originalTitle": "Ramen",
+      "originalYield": "8 porzioni",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "59ea4a04439198ddfdb9b841caead9de15606415e0dcbc9f3c744c3f3031cf0f",
+        "previousAppSha256": "59ea4a04439198ddfdb9b841caead9de15606415e0dcbc9f3c744c3f3031cf0f",
+        "reviewedDigest": "2b93f078873588454511269c2599da6c9862b411d6ee0457e92c77e109a59a55"
+      },
+      "reviewedRecordSha256": "2b93f078873588454511269c2599da6c9862b411d6ee0457e92c77e109a59a55",
+      "safety_notes": "Brodo con carcasse di pollo e maiale crudi: rispettare igiene, cottura completa e refrigerazione rapida di eventuali avanzi. La fonte descrive kombu in ammollo a temperatura ambiente 12 ore: valutare procedura alimentare sicura senza presentarla come automaticamente priva di rischi.",
+      "serves": "8 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/ramen.html",
       "steps": [
         "Bollire le 8 uova per 7 minuti, raffreddarle in acqua fredda e sgusciarle. Miscelare per la marinata mirin, salsa di soia, sake, cannella, anice stellato e pepe. Immergere le uova, coprire con carta assorbente inumidita dalla marinata e lasciare in frigorifero almeno 12 ore.",
         "Mettere il kombu in 3 litri d’acqua per 12 ore a temperatura ambiente secondo la fonte, poi rimuoverlo.",
@@ -5159,11 +5185,7 @@
         "Cuocere i noodles in acqua bollente non salata, secondo la fonte circa 30 secondi (adattare alla tipologia effettiva di noodles); scolarli bene e distribuirli nelle ciotole.",
         "Completare ogni porzione con due fette di maiale, un uovo marinato tagliato a metà, cipolla, cipollotto, un foglio di nori e pepe nero. Servire subito."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "2b93f078873588454511269c2599da6c9862b411d6ee0457e92c77e109a59a55",
-      "description": "Ramen completo con noodles, brodo di pollo e maiale arricchito da pesce essiccato, pancetta brasata e uova in marinata aromatica.",
-      "origin": "Il ramen è una tradizione giapponese declinata in numerosi stili regionali. Ricetta proposta da Luca Catalfamo di Casa Ramen, Milano.",
-      "notes": "Attenersi alla confezione dei noodles: 30 secondi è il tempo specificato dalla fonte per quelli impiegati nella prova. Le dosi di tamari e sake sono elevate ma riportate come pubblicate; non sono state ridotte arbitrariamente.\n\nMantenute le quantità importanti della fonte (tamari 1,5 L, sake 640 g, mirin 480 g); 30 secondi per noodles sono quelli usati nella preparazione originale, seguire confezione se differenti."
+      "temperature": "Brodo a sobbollire prolungato; maiale in salsa a fuoco basso 2 ore; uova 7 min"
     },
     {
       "author": "Costantina Vinciguerra",
