@@ -133,9 +133,11 @@ jobs:
             exit 1
           fi
       - name: Report execution outcome without private logs
-        if: steps.admission.outputs.execute == 'true'
+        if: always() && steps.admission.outputs.execute == 'true'
         shell: bash
         env:
           RUNNER_OUTCOME: ${{ steps.execute.outputs.outcome }}
+          RUNNER_FAILURE_STAGE: ${{ steps.execute.outputs.failure_stage }}
         run: |
           echo "R28 runner outcome: $RUNNER_OUTCOME" >> "$GITHUB_STEP_SUMMARY"
+          echo "R28 audit stage: $RUNNER_FAILURE_STAGE" >> "$GITHUB_STEP_SUMMARY"
