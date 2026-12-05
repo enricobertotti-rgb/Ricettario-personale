@@ -6656,11 +6656,12 @@
       "photo": null,
       "publicationUpdate": {
         "baseAppSha256": "4202ddbfe7d0dfd40924e56eb568634bc56682b04dc7c311b6cf2c28bb784e6c",
-        "previousAppSha256": "4202ddbfe7d0dfd40924e56eb568634bc56682b04dc7c311b6cf2c28bb784e6c",
+        "previousAppSha256": "ba4a0cd84988e2841b1b1decb58ae73ef06ed67085f1dc2d6b62370b0254260a",
         "reviewedDigest": "cd803161410c2d41c6efc01616d1991de99d426d830f5ee673b6914ad25c59c6"
       },
       "publisher": "GialloZafferano.com",
       "reviewedRecordSha256": "cd803161410c2d41c6efc01616d1991de99d426d830f5ee673b6914ad25c59c6",
+      "safety_notes": "Frittura con olio caldo: usare recipiente stabile, termometro, sac à poche robusta e mantenere la bocchetta vicino all'olio. Seguire la pagina fonte attuale; non aggiungere acqua all'olio caldo.",
       "serves": "Circa 20 churros, per 6 persone",
       "source": "https://www.giallozafferano.com/recipes/Churros.html",
       "steps": [
