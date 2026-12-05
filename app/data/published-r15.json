@@ -44017,6 +44017,59 @@
         "Farcire metà delle cialde, coprirle con quelle rimanenti e servire tiepide o fredde."
       ],
       "temperature": "Piastre di ferro riscaldate, temperatura non dichiarata; forno non applicabile alla cottura delle cialde."
+    },
+    {
+      "author": "Andrea Tortora",
+      "baseRecordSha256": "4d1969dbc295d8acd96e01822f194428ddc0003da2fcc63061db807da792464c",
+      "categories": [
+        "Dolci",
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "14–16 min",
+      "description": "Torcetti di pasticceria con biga al malto, burro freddo, vaniglia e copertura di due zuccheri.",
+      "id": "SRC-eca944676775db35",
+      "ingredients": [
+        "Biga: 130 g farina Manitoba",
+        "Biga: 4 g lievito di birra",
+        "Biga: 2 g malto",
+        "Biga: 60 g acqua a 27 °C (dal procedimento)",
+        "Impasto: 200 g burro freddo",
+        "Impasto: 165 g farina Manitoba",
+        "Impasto: 5 g sale",
+        "Impasto: 1 baccello di vaniglia",
+        "Copertura: 50 g zucchero bianco",
+        "Copertura: 50 g zucchero di canna"
+      ],
+      "name": "Torcetti al burro di Cova — Andrea Tortora",
+      "notes": "Ricetta di Andrea Tortora per Cova, raccolta da Giada Bellegotti (La Cucina Italiana, 1 novembre 2026). La fonte indica 30 pezzi e porzioni da 20 g: i valori sono riportati come dichiarati, senza ricavare una nuova resa. La durata della biga non è quantificata separatamente; seguire il criterio del triplo del volume. Conservazione non dichiarata.",
+      "origin": "Piemonte e Valle d'Aosta; formulazione della pasticceria Cova di Milano",
+      "originalTimes": {
+        "cook": "14–16 min",
+        "prep": "durata separata non dichiarata",
+        "rest": "biga fino al triplo del volume; 10 min riposo impasto; 2 h lievitazione finale fino a 1,5 volte il volume; raffreddamento senza durata dichiarata",
+        "total": "1 h 15 min più 4 h 30 min di riposo (scheda)"
+      },
+      "originalTitle": "Torcetti al burro, la ricetta di Cova",
+      "originalYield": "30 pezzi secondo scheda; pezzatura 20 g secondo procedimento",
+      "photo": null,
+      "prep": "durata separata non dichiarata",
+      "publisher": "La Cucina Italiana",
+      "rest": "biga fino al triplo del volume; 10 min riposo impasto; 2 h lievitazione finale fino a 1,5 volte il volume; raffreddamento senza durata dichiarata",
+      "reviewedRecordSha256": "0b8f8224d9fec30e5fa7441d39c083a6be7e6a27eb43da85db8f64ddfe41f010",
+      "serves": "30 pezzi secondo scheda; pezzatura 20 g secondo procedimento",
+      "source": "https://www.lacucinaitaliana.it/ricetta/torcetti-al-burro/",
+      "sourceOriginalId": "SRC-eca944676775db35",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-eca944676775db35-R1",
+      "steps": [
+        "Per la biga, sciogliere il lievito nei 60 g di acqua a 27 °C. Unire farina e malto nella planetaria, aggiungere l'acqua con il lievito e lavorare con la foglia fino a ottenere una massa uniforme e liscia. Coprire e far lievitare a temperatura ambiente fino al triplo del volume.",
+        "Per l'impasto, lavorare con il gancio la biga insieme alla seconda quota di farina, al sale, al burro freddo tagliato a cubetti e alla vaniglia. Fermarsi quando l'impasto è liscio e ancora freddo; riposare 10 minuti a temperatura ambiente.",
+        "Dividere in due parti uguali e formare due filoni regolari. Porzionare in pezzi da 20 g, allungarli e stenderli nella forma dei torcetti.",
+        "Mescolare in una ciotola zucchero bianco e zucchero di canna e ricoprire abbondantemente i torcetti.",
+        "Sistemare su teglie con carta forno e lasciare lievitare a temperatura ambiente per 2 ore, fino a raggiungere un volume pari a una volta e mezza quello iniziale.",
+        "Cuocere a 165 °C per 14–16 minuti. Sfornare e raffreddare prima del servizio."
+      ],
+      "temperature": "Acqua biga 27 °C; forno 165 °C; modalità statica/ventilata non dichiarata"
     }
   ]
 }
