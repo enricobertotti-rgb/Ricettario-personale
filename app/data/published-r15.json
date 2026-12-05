@@ -44076,6 +44076,52 @@
         "Cuocere a 165 °C per 14–16 minuti. Sfornare e raffreddare prima del servizio."
       ],
       "temperature": "Acqua biga 27 °C; forno 165 °C; modalità statica/ventilata non dichiarata"
+    },
+    {
+      "author": "Matteo Tognini",
+      "baseRecordSha256": "25c2136c5a4cd272e1976b3b409ae25dfbd1848a3ce3c3085d22fab423c9a7f0",
+      "categories": [
+        "Dolci",
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "circa 15 min",
+      "description": "Biscottini di montata di uova, con una sola cottura nella formulazione della fonte.",
+      "id": "SRC-edc032478d3fd84d",
+      "ingredients": [
+        "130 g farina 00",
+        "125 g zucchero semolato",
+        "2 uova",
+        "1 tuorlo",
+        "1 pizzico di sale"
+      ],
+      "name": "Biscottini di Novara (del Prina) — Matteo Tognini",
+      "notes": "Ricetta di Matteo Tognini (Sale&Pepe, luglio 2024). Conservare in scatola di latta o portabiscotti secondo la fonte; durata non dichiarata. In alternativa alla bocchetta si può usare una tasca senza bocchetta o un cono di carta forno con punta tagliata. La scheda indica 20 minuti di preparazione, circa 15 minuti di cottura e 15 minuti complessivi: i valori sono discordanti e conservati come dichiarati, senza ricavare una nuova durata totale. La formulazione prevede una sola cottura.",
+      "origin": "Italia, Piemonte, Novara (fonte)",
+      "originalTimes": {
+        "cook": "circa 15 min",
+        "prep": "20 min (scheda)",
+        "rest": "raffreddamento, durata non dichiarata",
+        "total": "15 min dichiarati in scheda, incoerenti con preparazione e cottura"
+      },
+      "originalTitle": "Biscottini di Novara (del Prina)",
+      "originalYield": "6 porzioni secondo scheda; numero di biscotti non indicato",
+      "photo": null,
+      "prep": "20 min (scheda)",
+      "publisher": "Sale&Pepe",
+      "rest": "raffreddamento, durata non dichiarata",
+      "reviewedRecordSha256": "afce596660bd80e5be6a6a7f115510e8f6945cebf513c158fb64403477c4e863",
+      "serves": "6 porzioni secondo scheda; numero di biscotti non indicato",
+      "source": "https://www.salepepe.it/ricette/dolci-dessert/pasticceria/biscotti/biscottini-di-novara-del-prina/",
+      "sourceOriginalId": "SRC-edc032478d3fd84d",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-edc032478d3fd84d-R1",
+      "steps": [
+        "In una ciotola alta riunire le uova intere, il tuorlo, lo zucchero e il sale; montare fino a ottenere una massa chiara e aerata.",
+        "Setacciare la farina con un colino fine e aggiungerla gradualmente usando la frusta elettrica, fino a un impasto liscio, morbido e uniforme.",
+        "Con una tasca da pasticciere a bocchetta larga e liscia, formare sulla placca rivestita di carta forno inumidita e strizzata cilindri lunghi circa 8 cm, ben separati.",
+        "Infornare a 180 °C per circa 15 minuti, fino a leggera doratura e rigonfiamento. Trasferire su gratella e fare raffreddare."
+      ],
+      "temperature": "180 °C, forno già caldo; statico/ventilato non indicato"
     }
   ]
 }
