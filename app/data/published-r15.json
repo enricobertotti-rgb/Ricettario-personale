@@ -43850,6 +43850,56 @@
         "Infornare in modalità statica preriscaldata a 200 °C per 10 minuti; proseguire a 160 °C per 20 minuti. Spegnere il forno e lasciarvi raffreddare i biscotti per completare l'asciugatura."
       ],
       "temperature": "Forno statico preriscaldato 200 °C, poi 160 °C; acqua tiepida e ambiente tiepido senza valori numerici"
+    },
+    {
+      "author": "Gian Marco Folcolini",
+      "baseRecordSha256": "6d1579c4be2c5ddf2d330b3aba748aaa9daf799c59579e853331f4570ee2a372",
+      "categories": [
+        "Dolci",
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "30 min + 10 min",
+      "description": "Biscotti genovesi al finocchio con biga, tre lievitazioni e doppia cottura.",
+      "id": "SRC-f8811ba3ac5082fc",
+      "ingredients": [
+        "600 g farina di forza media (W 250–270)",
+        "200 g zucchero semolato",
+        "150 g burro morbido",
+        "15 g semi di finocchio tritati finemente",
+        "25 g lievito di birra fresco",
+        "Sale (un pizzico nel procedimento)",
+        "100 ml acqua tiepida per la biga",
+        "150 ml acqua tiepida per l'impasto"
+      ],
+      "name": "Biscotti del Lagaccio — Gian Marco Folcolini",
+      "notes": "Fonte gennaio 2026, giorno non dichiarato. Introduzione descrive tradizione con lievito madre e lievitazione fino a 28 h, ma la formula di Folcolini indica lievito di birra fresco. I 40 min totali della scheda non includono coerentemente le fasi riportate. Conservazione in latta o vaso ermetico, durata non indicata. Varianti industriali citate senza formula completa.",
+      "origin": "Genova, Liguria, Italia (attribuzione della fonte)",
+      "originalTimes": {
+        "cook": "30 min + 10 min",
+        "prep": "40 min dichiarati dalla scheda",
+        "rest": "circa 5 h fino al raddoppio + 3 h + 2 h; riposo fino al giorno successivo, raffreddamento finale senza durata",
+        "total": "40 min dichiarati dalla scheda, discordanti con le fasi documentate"
+      },
+      "originalTitle": "Biscotti del Lagaccio",
+      "originalYield": "Dosi 8 (unità non specificata nella scheda); tre filoni",
+      "photo": null,
+      "prep": "40 min dichiarati dalla scheda",
+      "publisher": "Sale&Pepe",
+      "rest": "circa 5 h fino al raddoppio + 3 h + 2 h; riposo fino al giorno successivo, raffreddamento finale senza durata",
+      "reviewedRecordSha256": "39a36b9dbcc4d7ff1df65ae931f6ba47d8011ac1e176c467589870a229769fa0",
+      "serves": "Dosi 8 (unità non specificata nella scheda); tre filoni",
+      "source": "https://www.salepepe.it/ricette/dolci-dessert/pasticceria/biscotti/biscotti-del-legaccio/",
+      "sourceOriginalId": "SRC-f8811ba3ac5082fc",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-f8811ba3ac5082fc-R1",
+      "steps": [
+        "Per la biga, impastare 150 g della farina con il lievito sbriciolato e 100 ml d'acqua tiepida; coprire la ciotola con pellicola e tenere al tiepido fino al raddoppio (circa 5 ore).",
+        "Disporre a fontana la farina rimanente mescolata con un pizzico di sale. Incorporare il burro morbido a pezzetti, lo zucchero, il finocchio, la biga e 150 ml d'acqua tiepida; impastare energicamente fino a ottenere una massa uniforme, leggermente più morbida dell'impasto del pane. Coprire in ciotola e lasciare al tiepido per 3 ore.",
+        "Sgonfiare brevemente a mano, dividere in tre filoni e sistemarli su una teglia con carta da forno; coprirli con pellicola per altre 2 ore di lievitazione.",
+        "Togliere la pellicola e cuocere i filoni a 180 °C per 30 minuti. Lasciarli su una gratella fino al giorno seguente.",
+        "Affettare diagonalmente, sistemare le fette su carta da forno e biscottare a 180 °C per 10 minuti, voltandole a metà. Raffreddare e riporre in una scatola di latta o in un vaso ermetico."
+      ],
+      "temperature": "180 °C in entrambe le cotture; acqua e ambiente tiepidi, senza valori numerici; modalità forno non dichiarata"
     }
   ]
 }
