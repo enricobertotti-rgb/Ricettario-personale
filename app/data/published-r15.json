@@ -586,13 +586,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-GZ-EN-BUTTER-CHICKEN",
-      "name": "Butter chicken indiano con salsa makhani e riso",
+      "author": "Sebastian Fitarau",
+      "baseRecordSha256": "db06b51bd5bba1de22e67258b98a6faed6d77cae0b89508da446fe5825e1cfd3",
       "category": "Secondi piatti",
-      "serves": "4 porzioni",
-      "prep": "30 minuti",
       "cook": "40 minuti",
-      "rest": "Marinatura in frigorifero da almeno 30 minuti a 24 ore",
+      "description": "Bocconcini di coscia di pollo marinati in yogurt e spezie e cotti al forno, poi uniti a una salsa speziata di pomodoro, burro e panna acida, serviti con riso basmati.",
+      "id": "SAP-GZ-EN-BUTTER-CHICKEN",
       "ingredients": [
         "MARINATA — 600 g di cosce di pollo, private delle ossa",
         "MARINATA — 150 g di yogurt bianco naturale",
@@ -620,6 +619,27 @@
         "RISO — Sale fino, a piacere",
         "GUARNIZIONE — Prezzemolo, a piacere"
       ],
+      "name": "Butter chicken indiano con salsa makhani e riso",
+      "notes": "Fonte verificata direttamente il 20/11/2026; autorialità Sebastian Fitarau. La pagina usa 'spoonfuls' per limone e burro senza grammi: unità inglese mantenuta. Peperoncini piccanti 3 e peperoncino dolce 4g sono due voci distinte. 25 voci ingrediente incluse ripetizioni del sale nei gruppi, dosi per 4 persone. Niente immagine senza licenza.",
+      "origin": "India; preparazione contemporanea del butter chicken presentata da GialloZafferano, senza origine cittadina o data di invenzione attestata nella scheda.",
+      "originalCategory": "Secondi piatti",
+      "originalTimes": "Preparazione 30 minuti; cottura dichiarata 40 minuti; marinatura in frigorifero da almeno 30 minuti a un massimo di 24 ore; forno del pollo circa 30 minuti, salsa 20 minuti più 10 minuti con il pollo, con fasi parzialmente parallele.",
+      "originalTitle": "Butter chicken",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "30 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "1fa2c5db74d01d47b1f060a18553ebad116f3bbe7cb8f4de93952dedd1581a3b",
+        "previousAppSha256": "1fa2c5db74d01d47b1f060a18553ebad116f3bbe7cb8f4de93952dedd1581a3b",
+        "reviewedDigest": "8e78bd12509013384fd8defed0dfc22f982c60ede59971e14493a344890a4017"
+      },
+      "rest": "Marinatura in frigorifero da almeno 30 minuti a 24 ore",
+      "reviewedRecordSha256": "8e78bd12509013384fd8defed0dfc22f982c60ede59971e14493a344890a4017",
+      "safety_notes": "Pollo crudo: mantenere la marinatura sempre in frigorifero e cuocere il pollo completamente; la pagina prevede un massimo di 24 ore di marinatura. Allergeni: latte e derivati nello yogurt, burro e panna acida. Conservazione indicata dalla fonte: 1–2 giorni in frigorifero in contenitore ermetico; il pollo senza riso è congelabile fino a 3 mesi, con scongelamento lento in frigo. Non attribuire questi tempi al riso cotto.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/butter-chicken.html",
+      "sourceOriginalId": "SAP-GZ-EN-BUTTER-CHICKEN",
       "steps": [
         "Disossare le cosce di pollo e tagliare la carne in piccoli bocconi; pelare aglio e zenzero e frullarli insieme per formare una pasta.",
         "Mescolare il pollo con yogurt, cumino in polvere, peperoncino verde dolce, curcuma, garam masala, peperoncini piccanti, pasta di aglio e zenzero, succo di limone e sale.",
@@ -630,21 +650,8 @@
         "Togliere le spezie intere, incorporare il pollo già cotto e cuocere ancora circa 10 minuti a fuoco basso. Spegnere il fuoco e aggiungere gradualmente la panna acida, mescolando per renderla cremosa.",
         "Servire il pollo con il riso basmati e una guarnizione di prezzemolo fresco."
       ],
-      "source": "https://www.giallozafferano.com/recipes/butter-chicken.html",
-      "description": "Bocconcini di coscia di pollo marinati in yogurt e spezie e cotti al forno, poi uniti a una salsa speziata di pomodoro, burro e panna acida, serviti con riso basmati.",
-      "author": "Sebastian Fitarau",
-      "origin": "India; preparazione contemporanea del butter chicken presentata da GialloZafferano, senza origine cittadina o data di invenzione attestata nella scheda.",
       "temperature": "Pollo al forno a 392 °F (circa 200 °C) per circa 30 minuti; salsa a fuoco basso 20 minuti, poi altri 10 minuti; nessuna temperatura numerica indicata per la salsa.",
-      "notes": "Fonte verificata direttamente il 20/11/2026; autorialità Sebastian Fitarau. La pagina usa 'spoonfuls' per limone e burro senza grammi: unità inglese mantenuta. Peperoncini piccanti 3 e peperoncino dolce 4g sono due voci distinte. 25 voci ingrediente incluse ripetizioni del sale nei gruppi, dosi per 4 persone. Niente immagine senza licenza.",
-      "photo": null,
-      "sourceOriginalId": "SAP-GZ-EN-BUTTER-CHICKEN",
-      "reviewedRecordSha256": "8e78bd12509013384fd8defed0dfc22f982c60ede59971e14493a344890a4017",
-      "baseRecordSha256": "db06b51bd5bba1de22e67258b98a6faed6d77cae0b89508da446fe5825e1cfd3",
-      "originalTitle": "Butter chicken",
-      "originalCategory": "Secondi piatti",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 30 minuti; cottura dichiarata 40 minuti; marinatura in frigorifero da almeno 30 minuti a un massimo di 24 ore; forno del pollo circa 30 minuti, salsa 20 minuti più 10 minuti con il pollo, con fasi parzialmente parallele.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte segnala come facoltativa una piccola aggiunta di zucchero alla salsa durante la cottura, senza dose prestabilita; non è un ingrediente base. Per una salsa più setosa consiglia eventualmente di frullare il sugo prima di aggiungere il pollo. Naan come accompagnamento alternativo citato, senza inserimento negli ingredienti."
     },
     {
       "id": "SRC-1e0304f60cccddcb",
@@ -2258,16 +2265,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-20261115-006-b35a1832",
-      "name": "Focaccia barese di Antonio Fiore",
+      "author": "Antonio Fiore",
+      "baseRecordSha256": "0f8351b8fbccc33e1c203fb92e0d16b8be6731ade614df681f69e59604ebf1a3",
       "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/Focaccia-Barese.html",
-      "originalYield": "Una focaccia in teglia tonda da circa 35 cm; 6 porzioni",
-      "originalTimes": "Preparazione 40 minuti, cottura 20 minuti, lievitazione dichiarata circa 3 ore in intestazione. Procedimento: prima lievitazione circa 1 ora, seconda lievitazione circa 1 ora e mezza. Lo scarto tra la somma indicata nei passaggi e la stima generale non è normalizzato arbitrariamente.",
-      "serves": "Una focaccia in teglia tonda da circa 35 cm; 6 porzioni",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Focaccia di Bari a base di farina tipo 00, lievito fresco e acqua, stesa in teglia e condita con pomodori, pomodorini, olive baresane, olio extravergine e origano.",
+      "id": "SAP-20261115-006-b35a1832",
       "ingredients": [
         "IMPASTO — Farina di frumento tipo 00: 500 g",
         "IMPASTO — Lievito di birra fresco: 25 g",
@@ -2282,6 +2285,28 @@
         "CONDIMENTO — Olio extravergine d'oliva, a piacere",
         "PER TEGLIA E SUPERFICIE — Olio extravergine d'oliva: 50 g"
       ],
+      "name": "Focaccia barese di Antonio Fiore",
+      "notes": "Confronto diretto GialloZafferano 20/11/2026: Antonio Fiore (Panificio Fiore), farina 500g, lievito25g, sale15g, zucchero10g, acqua300ml, pomodori500g, olio per teglia/superficie50g, olive/pomodorini/olio/oregano/sale 'to taste'; teglia14in, resa6, preparazione40m, cottura20m statico250°C. Lievitazioni 1h+1.5h nel testo e circa3h nel riepilogo. Nessuna fotografia importata; varianti mantenute separate.",
+      "origin": "Bari, Puglia, Italia; versione del panificatore Antonio Fiore del Panificio Fiore, presentata dalla fonte.",
+      "originalCategory": "Panificazione",
+      "originalTimes": "Preparazione 40 minuti, cottura 20 minuti, lievitazione dichiarata circa 3 ore in intestazione. Procedimento: prima lievitazione circa 1 ora, seconda lievitazione circa 1 ora e mezza. Lo scarto tra la somma indicata nei passaggi e la stima generale non è normalizzato arbitrariamente.",
+      "originalTitle": "Focaccia Barese",
+      "originalYield": "Una focaccia in teglia tonda da circa 35 cm; 6 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "4ce44aadbf5a93af2e1335a226efd15aa04e5e41993f6a1a5bd24b6bde242d5a",
+        "previousAppSha256": "4ce44aadbf5a93af2e1335a226efd15aa04e5e41993f6a1a5bd24b6bde242d5a",
+        "reviewedDigest": "595012b90335347f64d42197aaf89c5d90999ba1f883ed127f77bbfe3f90d28d"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "595012b90335347f64d42197aaf89c5d90999ba1f883ed127f77bbfe3f90d28d",
+      "safety_notes": "Allergene: glutine della farina di frumento. Manipolare la teglia calda con protezioni. La fonte indica conservazione sotto campana per 1–2 giorni a temperatura ambiente, oppure congelamento quando la focaccia è completamente fredda.",
+      "serves": "Una focaccia in teglia tonda da circa 35 cm; 6 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/Focaccia-Barese.html",
+      "sourceOriginalId": "SAP-20261115-006-b35a1832",
+      "sourceReviewRevision": "CUR-R14-20261120-FOCACCIA-ANTONIOFIORE-R1",
       "steps": [
         "Versare i 500 g di farina 00 in una ciotola. Sciogliere i 25 g di lievito di birra fresco in una parte dei 300 ml totali di acqua della ricetta, secondo il metodo della fonte.",
         "Aggiungere il liquido con il lievito alla farina, incorporare il sale e versare gradualmente il resto dell'acqua prevista; lavorare per amalgamare.",
@@ -2292,20 +2317,9 @@
         "Distribuire i pomodori schiacciati e i pomodorini tagliati a metà. Completare con olive baresane, sale e origano.",
         "Lasciare lievitare in teglia per circa un'ora e mezza; cuocere nel forno statico preriscaldato a 250 °C per 20 minuti. Servire calda o tiepida."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "595012b90335347f64d42197aaf89c5d90999ba1f883ed127f77bbfe3f90d28d",
-      "author": "Antonio Fiore",
       "temperature": "Forno statico preriscaldato a 480 °F (250 °C) per circa 20 minuti.",
-      "description": "Focaccia di Bari a base di farina tipo 00, lievito fresco e acqua, stesa in teglia e condita con pomodori, pomodorini, olive baresane, olio extravergine e origano.",
-      "origin": "Bari, Puglia, Italia; versione del panificatore Antonio Fiore del Panificio Fiore, presentata dalla fonte.",
-      "notes": "Confronto diretto GialloZafferano 20/11/2026: Antonio Fiore (Panificio Fiore), farina 500g, lievito25g, sale15g, zucchero10g, acqua300ml, pomodori500g, olio per teglia/superficie50g, olive/pomodorini/olio/oregano/sale 'to taste'; teglia14in, resa6, preparazione40m, cottura20m statico250°C. Lievitazioni 1h+1.5h nel testo e circa3h nel riepilogo. Nessuna fotografia importata; varianti mantenute separate.\n\nNote sicurezza: Allergene: glutine della farina di frumento. Manipolare la teglia calda con protezioni. La fonte indica conservazione sotto campana per 1–2 giorni a temperatura ambiente, oppure congelamento quando la focaccia è completamente fredda.",
-      "originalTitle": "Focaccia Barese",
-      "originalCategory": "Panificazione",
-      "baseRecordSha256": "0f8351b8fbccc33e1c203fb92e0d16b8be6731ade614df681f69e59604ebf1a3",
-      "sourceOriginalId": "SAP-20261115-006-b35a1832",
-      "sourceReviewRevision": "CUR-R14-20261120-FOCACCIA-ANTONIOFIORE-R1",
       "variantNotes": "La fonte segnala che esistono altre versioni con patate o semola; non appartengono a questa formulazione del panificatore Antonio Fiore e non sono fuse in questa scheda. In assenza di pomodori succosi è consigliato un poco d'acqua, senza quantità; la fonte suggerisce anche pelati con il loro liquido come possibile alternativa.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte segnala che esistono altre versioni con patate o semola; non appartengono a questa formulazione del panificatore Antonio Fiore e non sono fuse in questa scheda. In assenza di pomodori succosi è consigliato un poco d'acqua, senza quantità; la fonte suggerisce anche pelati con il loro liquido come possibile alternativa."
     },
     {
       "id": "SAP-20261115-008-7e2fd466",
@@ -2756,16 +2770,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-GZ-EN-SPANAKOPITA",
-      "name": "Spanakopita greca in teglia con feta e spinaci",
+      "author": "Diletta Secco",
+      "baseRecordSha256": "7c92957f95d2e36746293ce27478c4609d1deff559ae433ab6c1e22a85a449eb",
       "category": "Pizze e lievitati salati",
-      "source": "https://www.giallozafferano.com/recipes/spanakopita.html",
-      "originalYield": "6 porzioni; teglia da circa 25 × 18 cm",
-      "originalTimes": "Preparazione dichiarata 20 minuti; cottura dichiarata 45 minuti, comprendente appassimento degli spinaci e 35 minuti in forno statico; nessun riposo specificato.",
-      "serves": "6 porzioni; teglia da circa 25 × 18 cm",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Torta salata greca composta da sfoglie di pasta fillo spennellate con olio e da una farcia di spinaci ben scolati, feta, uova, cipolla e prezzemolo; tagliata a rombi e rifinita con sesamo.",
+      "id": "SAP-GZ-EN-SPANAKOPITA",
       "ingredients": [
         "BASE — 1 rotolo di pasta fillo (peso non specificato dalla fonte)",
         "BASE — 500 g di spinaci",
@@ -2778,6 +2788,28 @@
         "BASE — Sale fino, quantità a piacere (fonte: 'to taste')",
         "SPENNELLATURA — Olio extravergine d'oliva, quantità a piacere (voce ripetuta nella fonte per gli strati di fillo)"
       ],
+      "name": "Spanakopita greca in teglia con feta e spinaci",
+      "notes": "Confronto diretto della scheda GialloZafferano con la fonte storica per ingredienti, quantità e metodo. Preparazione 20 min, cottura totale dichiarata 45 min, bake statico 35 min 350°F, sei porzioni. La ricetta prevede 4+4+1 fogli stratificati presi da un rotolo e olio 'to taste'; la fonte non ne specifica il peso. L'autrice originale è Diletta Secco (campo mancante nel record acquisito). Nessuna fotografia riprodotta.",
+      "origin": "Grecia; specialità attestata nella fonte. Epiro, Tessaglia e Macedonia greca sono citate come aree della tradizione, non come origine storica provata.",
+      "originalCategory": "Torte salate",
+      "originalTimes": "Preparazione dichiarata 20 minuti; cottura dichiarata 45 minuti, comprendente appassimento degli spinaci e 35 minuti in forno statico; nessun riposo specificato.",
+      "originalTitle": "Spanakopita",
+      "originalYield": "6 porzioni; teglia da circa 25 × 18 cm",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "2aaf6ff42afeeaf858668c5403954a1630102a1c45d84d8ebd5dfe5ba5ae5390",
+        "previousAppSha256": "2aaf6ff42afeeaf858668c5403954a1630102a1c45d84d8ebd5dfe5ba5ae5390",
+        "reviewedDigest": "b038cd89d35af18a12fe7fa11edbbcffbc88703146b39beb92a578a091715e45"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "b038cd89d35af18a12fe7fa11edbbcffbc88703146b39beb92a578a091715e45",
+      "safety_notes": "Allergeni rilevabili: glutine se la pasta fillo è di frumento, latte (feta), uova e sesamo. Il prodotto va conservato in frigorifero in contenitore ermetico per non oltre un giorno secondo la fonte; riscaldare in forno prima di servire. Prestare attenzione alla teglia calda.",
+      "serves": "6 porzioni; teglia da circa 25 × 18 cm",
+      "source": "https://www.giallozafferano.com/recipes/spanakopita.html",
+      "sourceOriginalId": "SAP-GZ-EN-SPANAKOPITA",
+      "sourceReviewRevision": "CUR-R14-20261120-SPANAKOPITA-DSECCO-R1",
       "steps": [
         "Lavare e asciugare gli spinaci. Affettare la cipolla e farla appassire in una padella con un filo di olio; aggiungere gli spinaci, salare secondo il gusto, coprire e lasciarli ammorbidire per alcuni minuti.",
         "Scolare gli spinaci e premerli bene in un colino per eliminare l'acqua residua. Sbriciolare la feta.",
@@ -2787,20 +2819,9 @@
         "Completare con un ultimo foglio di fillo e olio. Incidere la superficie in entrambe le diagonali per formare rombi, quindi distribuire i semi di sesamo.",
         "Cuocere per 35 minuti nel forno statico già caldo a 350 °F (circa 177 °C), fino a doratura. Servire a rombi appena pronta per mantenerne la croccantezza."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "b038cd89d35af18a12fe7fa11edbbcffbc88703146b39beb92a578a091715e45",
-      "author": "Diletta Secco",
       "temperature": "Forno statico preriscaldato a 350 °F (circa 177 °C) per 35 minuti; per gli spinaci cottura in padella di alcuni minuti, senza temperatura numerica.",
-      "description": "Torta salata greca composta da sfoglie di pasta fillo spennellate con olio e da una farcia di spinaci ben scolati, feta, uova, cipolla e prezzemolo; tagliata a rombi e rifinita con sesamo.",
-      "origin": "Grecia; specialità attestata nella fonte. Epiro, Tessaglia e Macedonia greca sono citate come aree della tradizione, non come origine storica provata.",
-      "notes": "Confronto diretto della scheda GialloZafferano con la fonte storica per ingredienti, quantità e metodo. Preparazione 20 min, cottura totale dichiarata 45 min, bake statico 35 min 350°F, sei porzioni. La ricetta prevede 4+4+1 fogli stratificati presi da un rotolo e olio 'to taste'; la fonte non ne specifica il peso. L'autrice originale è Diletta Secco (campo mancante nel record acquisito). Nessuna fotografia riprodotta.\n\nNote sicurezza: Allergeni rilevabili: glutine se la pasta fillo è di frumento, latte (feta), uova e sesamo. Il prodotto va conservato in frigorifero in contenitore ermetico per non oltre un giorno secondo la fonte; riscaldare in forno prima di servire. Prestare attenzione alla teglia calda.",
-      "originalTitle": "Spanakopita",
-      "originalCategory": "Torte salate",
-      "baseRecordSha256": "7c92957f95d2e36746293ce27478c4609d1deff559ae433ab6c1e22a85a449eb",
-      "sourceOriginalId": "SAP-GZ-EN-SPANAKOPITA",
-      "sourceReviewRevision": "CUR-R14-20261120-SPANAKOPITA-DSECCO-R1",
       "variantNotes": "La fonte suggerisce pinoli tostati oppure uvetta come eventuali aggiunte, non presenti nella ricetta base. I triangoli spanakopitakia sono una preparazione distinta citata dalla fonte: non fondere con questa ricetta. L'uso di altre verdure nella presentazione è descrittivo e non fornisce dosi.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte suggerisce pinoli tostati oppure uvetta come eventuali aggiunte, non presenti nella ricetta base. I triangoli spanakopitakia sono una preparazione distinta citata dalla fonte: non fondere con questa ricetta. L'uso di altre verdure nella presentazione è descrittivo e non fornisce dosi."
     },
     {
       "id": "SAP-GZ-EN-YEAST_FREE_FOCACCIA",
@@ -2911,16 +2932,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SRC-390debb532421609",
-      "name": "Pesto alla genovese al mortaio di Roberto Panizza",
+      "author": "Roberto Panizza",
+      "baseRecordSha256": "42d18cefa539f3ab8f82876c51deaee3f489b49e75ac2d5245251d9745f04acf",
       "category": "Salse, sughi e condimenti",
-      "source": "https://www.giallozafferano.com/recipes/Genoese-pesto-Pesto-alla-genovese.html",
-      "originalYield": "Circa 260 g di pesto; 4 porzioni secondo il riepilogo della pagina.",
-      "originalTimes": "Preparazione 30 minuti; nessuna fase di cottura; conservazione indicata dalla fonte fino a 4 giorni in frigorifero in un barattolo coperto con olio, oppure congelamento.",
-      "serves": "Circa 260 g di pesto; 4 porzioni secondo il riepilogo della pagina.",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Pesto genovese preparato a freddo nel mortaio con basilico, pinoli, aglio, Pecorino sardo, Parmigiano Reggiano e olio extravergine.",
+      "id": "SRC-390debb532421609",
       "ingredients": [
         "70 g di basilico (foglie)",
         "70 g di olio extravergine di oliva",
@@ -2930,6 +2947,28 @@
         "2 spicchi d'aglio",
         "3 g di sale grosso"
       ],
+      "name": "Pesto alla genovese al mortaio di Roberto Panizza",
+      "notes": "Verifica diretta della pagina GialloZafferano (20/11/2026): basilico 70 g, olio 70 g, Parmigiano DOP 50 g, Pecorino sardo 30 g, pinoli 30 g, aglio 2 spicchi, sale grosso 3 g. Resa 260 g e 4 porzioni; preparazione 30 min. Procedimento esatto mortaio: aglio, pinoli, basilico e sale, pecorino, parmigiano e olio. Nessuna acqua di cottura della pasta inserita tra ingredienti o passaggi della ricetta base. Foto non riprodotta.",
+      "origin": "Liguria, Genova; preparazione del pesto genovese al mortaio di Roberto Panizza.",
+      "originalCategory": "Salse e condimenti",
+      "originalTimes": "Preparazione 30 minuti; nessuna fase di cottura; conservazione indicata dalla fonte fino a 4 giorni in frigorifero in un barattolo coperto con olio, oppure congelamento.",
+      "originalTitle": "Genoese pesto (Pesto alla genovese)",
+      "originalYield": "Circa 260 g di pesto; 4 porzioni secondo il riepilogo della pagina.",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "9246294832c31f6e91c491b7993a3d5c15069f3fa934b96270c3f94f31cb33ba",
+        "previousAppSha256": "9246294832c31f6e91c491b7993a3d5c15069f3fa934b96270c3f94f31cb33ba",
+        "reviewedDigest": "2c64f73db7ca96504c02b4d6cf9b2eeed9ecfd4a3d32f71fcacb70e5851350ea"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "2c64f73db7ca96504c02b4d6cf9b2eeed9ecfd4a3d32f71fcacb70e5851350ea",
+      "safety_notes": "Allergeni: latte e derivati (formaggi), pinoli; verificare le eventuali allergie alla frutta a guscio. Lavare e asciugare il basilico. Secondo la pagina, conservare in frigorifero in un barattolo coperto da uno strato di olio per non oltre quattro giorni, oppure congelare in contenitori piccoli. Evitare lunghe soste a temperatura ambiente.",
+      "serves": "Circa 260 g di pesto; 4 porzioni secondo il riepilogo della pagina.",
+      "source": "https://www.giallozafferano.com/recipes/Genoese-pesto-Pesto-alla-genovese.html",
+      "sourceOriginalId": "SRC-390debb532421609",
+      "sourceReviewRevision": "CUR-R14-20261120-PESTO-PANIZZA-R1",
       "steps": [
         "Staccare le foglie di basilico dai gambi; sciacquarle brevemente sotto acqua corrente fredda e asciugarle con delicatezza, prestando attenzione all'acqua trattenuta nella parte concava.",
         "Tagliare a metà gli spicchi d'aglio, eliminare il germoglio interno e lavorarli con un pestello di legno in un mortaio di marmo fino a ottenere una crema.",
@@ -2938,32 +2977,17 @@
         "Quando il basilico è diventato cremoso e uniforme, incorporare il Pecorino sardo a pezzi e poi il Parmigiano Reggiano, continuando a pestare.",
         "Versare 70 g di olio extravergine di oliva e amalgamare con movimenti circolari del pestello per un altro paio di minuti. Il pesto è pronto da utilizzare."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "2c64f73db7ca96504c02b4d6cf9b2eeed9ecfd4a3d32f71fcacb70e5851350ea",
-      "author": "Roberto Panizza",
       "temperature": "Preparazione a freddo nel mortaio; nessuna temperatura di cottura né temperatura numerica specificata.",
-      "description": "Pesto genovese preparato a freddo nel mortaio con basilico, pinoli, aglio, Pecorino sardo, Parmigiano Reggiano e olio extravergine.",
-      "origin": "Liguria, Genova; preparazione del pesto genovese al mortaio di Roberto Panizza.",
-      "notes": "Verifica diretta della pagina GialloZafferano (20/11/2026): basilico 70 g, olio 70 g, Parmigiano DOP 50 g, Pecorino sardo 30 g, pinoli 30 g, aglio 2 spicchi, sale grosso 3 g. Resa 260 g e 4 porzioni; preparazione 30 min. Procedimento esatto mortaio: aglio, pinoli, basilico e sale, pecorino, parmigiano e olio. Nessuna acqua di cottura della pasta inserita tra ingredienti o passaggi della ricetta base. Foto non riprodotta.\n\nNote sicurezza: Allergeni: latte e derivati (formaggi), pinoli; verificare le eventuali allergie alla frutta a guscio. Lavare e asciugare il basilico. Secondo la pagina, conservare in frigorifero in un barattolo coperto da uno strato di olio per non oltre quattro giorni, oppure congelare in contenitori piccoli. Evitare lunghe soste a temperatura ambiente.",
-      "originalTitle": "Genoese pesto (Pesto alla genovese)",
-      "originalCategory": "Salse e condimenti",
-      "baseRecordSha256": "42d18cefa539f3ab8f82876c51deaee3f489b49e75ac2d5245251d9745f04acf",
-      "sourceOriginalId": "SRC-390debb532421609",
-      "sourceReviewRevision": "CUR-R14-20261120-PESTO-PANIZZA-R1",
       "variantNotes": "La presentazione della fonte menziona l'eventuale sostituzione dei pinoli con noci, senza dosi o istruzioni specifiche; non fa parte della ricetta base di Roberto Panizza. La fonte consiglia basilico genovese DOP e pecorino Fiore Sardo; nessuna modifica automatica alla versione originale.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La presentazione della fonte menziona l'eventuale sostituzione dei pinoli con noci, senza dosi o istruzioni specifiche; non fa parte della ricetta base di Roberto Panizza. La fonte consiglia basilico genovese DOP e pecorino Fiore Sardo; nessuna modifica automatica alla versione originale."
     },
     {
-      "id": "SRC-3e0bfd61d5efa160",
-      "name": "Empanadas con Gorgonzola e porri di Matias Perdomo",
+      "author": "Matias Perdomo",
+      "baseRecordSha256": "6ff0a5f3ca3cc2387606731ec8a092cb8ecb8b79d91a2f6b33515fccf061653f",
       "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/empanadas-with-gorgonzola-and-leeks.html",
-      "originalYield": "18 empanadas",
-      "originalTimes": "Preparazione 60 minuti; cottura dichiarata 60 minuti; riposo impasto in frigorifero 30 minuti; porri saltati 6–7 minuti; frittura 4–5 minuti per 1–2 empanadas alla volta.",
-      "serves": "18 empanadas",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Diciotto empanadas a mezzaluna di pasta allo strutto e aceto, farcite con porri saltati, Gorgonzola dolce e piccante e formaggio tipo Branzi, poi fritte.",
+      "id": "SRC-3e0bfd61d5efa160",
       "ingredients": [
         "IMPASTO — 210 g di farina 00",
         "IMPASTO — 70 g di acqua tiepida",
@@ -2978,6 +3002,28 @@
         "RIPIENO — sale fino a piacere (fonte: to taste)",
         "FRITTURA — olio di semi di girasole a piacere (fonte: to taste)"
       ],
+      "name": "Empanadas con Gorgonzola e porri di Matias Perdomo",
+      "notes": "Confronto diretto della fonte originale 20/11/2026: impasto farina 210 g, acqua 70 g, strutto 50 g, aceto 3 g, sale un pizzico; ripieno porri 200 g, gorgonzola piccante 100 g e dolce 85 g, Branzi 65 g, EVO 15 g, sale to taste; olio girasole to taste. La fonte separa riposo frigorifero 30 min, saltatura 6–7 min, fritto 4–5 min a 320°F; 18 dischi 12 cm. Foto non riprodotta.",
+      "origin": "Interpretazione delle empanadas sudamericane ideata da Matias Perdomo con porri e formaggi italiani; distinta dalle varianti con carne e dalle empanadas di tonno.",
+      "originalCategory": "Antipasti e sfizi salati",
+      "originalTimes": "Preparazione 60 minuti; cottura dichiarata 60 minuti; riposo impasto in frigorifero 30 minuti; porri saltati 6–7 minuti; frittura 4–5 minuti per 1–2 empanadas alla volta.",
+      "originalTitle": "Empanadas with Gorgonzola and Leeks",
+      "originalYield": "18 empanadas",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "ac0f0b8eb5924604fbbc5c06a47c9e4abe8551fd808425a1d471c7644b596f27",
+        "previousAppSha256": "ac0f0b8eb5924604fbbc5c06a47c9e4abe8551fd808425a1d471c7644b596f27",
+        "reviewedDigest": "0d55a7accfc0ff6398c51d872ca1231c2aafca3a043af9fda329f83fa14c259a"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "0d55a7accfc0ff6398c51d872ca1231c2aafca3a043af9fda329f83fa14c259a",
+      "safety_notes": "Allergeni: glutine (farina) e latte (Gorgonzola/Branzi); impasto base con strutto animale, quindi non vegetariano. Attenzione a ustioni durante la frittura a 160 °C. La fonte indica conservazione in frigorifero per un giorno, con successivo riscaldamento in forno; dischi di pasta coperti un giorno in frigorifero; possibilità di congelare le empanadas crude usando ingredienti freschi, con riscaldamento completo del ripieno dopo la cottura.",
+      "serves": "18 empanadas",
+      "source": "https://www.giallozafferano.com/recipes/empanadas-with-gorgonzola-and-leeks.html",
+      "sourceOriginalId": "SRC-3e0bfd61d5efa160",
+      "sourceReviewRevision": "CUR-R14-20261120-EMPANADAS-GORGONZOLA-R1",
       "steps": [
         "Disporre a fontana i 210 g di farina, aggiungere i 50 g di strutto, un pizzico di sale e i 3 g di aceto. Versare 70 g di acqua tiepida e impastare fino a ottenere una pasta liscia e omogenea.",
         "Formare una palla e far riposare l'impasto in frigorifero per 30 minuti.",
@@ -2987,20 +3033,9 @@
         "Disporre un cucchiaio di ripieno al centro di ogni disco, piegare a mezzaluna e premere bene i bordi. Formare il tipico cordoncino ripiegato oppure sigillare con i rebbi di una forchetta.",
         "Scaldare abbondante olio di semi di girasole a 320 °F (circa 160 °C). Friggere 1–2 empanadas alla volta per 4–5 minuti fino a doratura, quindi scolarle su carta assorbente e servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "0d55a7accfc0ff6398c51d872ca1231c2aafca3a043af9fda329f83fa14c259a",
-      "author": "Matias Perdomo",
       "temperature": "Olio di frittura a 320 °F (circa 160 °C); fonte propone come alternativa forno a 375 °F (circa 190 °C) per circa 15 minuti con aggiustamenti secondo il forno.",
-      "description": "Diciotto empanadas a mezzaluna di pasta allo strutto e aceto, farcite con porri saltati, Gorgonzola dolce e piccante e formaggio tipo Branzi, poi fritte.",
-      "origin": "Interpretazione delle empanadas sudamericane ideata da Matias Perdomo con porri e formaggi italiani; distinta dalle varianti con carne e dalle empanadas di tonno.",
-      "notes": "Confronto diretto della fonte originale 20/11/2026: impasto farina 210 g, acqua 70 g, strutto 50 g, aceto 3 g, sale un pizzico; ripieno porri 200 g, gorgonzola piccante 100 g e dolce 85 g, Branzi 65 g, EVO 15 g, sale to taste; olio girasole to taste. La fonte separa riposo frigorifero 30 min, saltatura 6–7 min, fritto 4–5 min a 320°F; 18 dischi 12 cm. Foto non riprodotta.\n\nNote sicurezza: Allergeni: glutine (farina) e latte (Gorgonzola/Branzi); impasto base con strutto animale, quindi non vegetariano. Attenzione a ustioni durante la frittura a 160 °C. La fonte indica conservazione in frigorifero per un giorno, con successivo riscaldamento in forno; dischi di pasta coperti un giorno in frigorifero; possibilità di congelare le empanadas crude usando ingredienti freschi, con riscaldamento completo del ripieno dopo la cottura.",
-      "originalTitle": "Empanadas with Gorgonzola and Leeks",
-      "originalCategory": "Antipasti e sfizi salati",
-      "baseRecordSha256": "6ff0a5f3ca3cc2387606731ec8a092cb8ecb8b79d91a2f6b33515fccf061653f",
-      "sourceOriginalId": "SRC-3e0bfd61d5efa160",
-      "sourceReviewRevision": "CUR-R14-20261120-EMPANADAS-GORGONZOLA-R1",
       "variantNotes": "Nella sezione consigli la fonte propone una variante vegetariana sostituendo i 50 g di strutto con pari quantità di burro, margarina, olio di oliva o olio vegetale; il ripieno resta invariato. La fonte menziona anche la cottura alternativa in forno a 375 °F per circa 15 minuti, da regolare secondo il forno. Nessuna delle varianti è stata fusa nella preparazione base fritta.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Nella sezione consigli la fonte propone una variante vegetariana sostituendo i 50 g di strutto con pari quantità di burro, margarina, olio di oliva o olio vegetale; il ripieno resta invariato. La fonte menziona anche la cottura alternativa in forno a 375 °F per circa 15 minuti, da regolare secondo il forno. Nessuna delle varianti è stata fusa nella preparazione base fritta."
     },
     {
       "author": "Dassana Amit",
@@ -3110,16 +3145,12 @@
       "variants": "La fonte ammette manzo o maiale affettati molto sottili e, come variante vegetariana/vegana, funghi shiitake, king oyster o portobello al posto della carne (con dashi vegano). Le taccole possono essere sostituite con fagiolini o piselli; le patate Yukon Gold con varietà più farinose, tenendo conto del rischio di sfaldamento. Per il brodo usare dashi awase, bustina o polvere, oppure dashi vegano; le alternative restano fedeli alla fonte senza fondere ricette diverse. L'autrice indica di consumarlo anche il giorno dopo, con adeguata conservazione."
     },
     {
-      "id": "SRC-5ed4749cbc3f31db",
-      "name": "Falafel di ceci con hummus veloce e salsa allo yogurt",
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
+      "baseRecordSha256": "030d2a7149cc1dd9ef67f96e3d0814f95ff17c7a88d3de3094418626783d671c",
       "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/falafel-with-quick-hummus-and-yogurt-sauce.html",
-      "originalYield": "4 porzioni, circa 15 falafel",
-      "originalTimes": "Preparazione 30 minuti, cottura 10 minuti dichiarati dalla fonte, più ammollo preliminare dei ceci secchi per 24 ore e riposo del composto in frigorifero per circa 30 minuti. Frittura dei falafel per circa 1 minuto ciascuno, in piccoli gruppi.",
-      "serves": "4 porzioni, circa 15 falafel",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Polpettine fritte di ceci secchi ammollati con cipolla, aglio, cumino e prezzemolo, accompagnate da hummus rapido con ceci precotti, tahina e yogurt e da una salsa fresca di yogurt e menta.",
+      "id": "SRC-5ed4749cbc3f31db",
       "ingredients": [
         "FALAFEL — 500 g (2½ tazze) di ceci SECCHI, ammollati in acqua fredda per 24 ore",
         "FALAFEL — 1 cipolla bianca piccola",
@@ -3144,6 +3175,28 @@
         "SALSA ALLO YOGURT — pepe nero secondo il gusto, senza quantità numerica indicata",
         "PER FRIGGERE — 1 litro (4¼ tazze) di olio di semi"
       ],
+      "name": "Falafel di ceci con hummus veloce e salsa allo yogurt",
+      "notes": "La fonte originale distingue 7 voci per falafel, 8 per hummus rapido, 6 per salsa yogurt e una voce olio da frittura (22 voci complessive); medesimi ingredienti ripetuti in gruppi con dosi separate, nessuna fusione. Resa 15 pezzi/4 porzioni, prep30m/cook10m più 24h ammollo e 30m riposo. Olio frittura 1l e 330–356°F; gli ingredienti 'to taste' restano senza grammi inventati. Nessuna fotografia riutilizzata.",
+      "origin": "Proposta GialloZafferano ispirata alla cucina mediorientale; paese specifico non attestato dalla fonte",
+      "originalCategory": "Antipasti",
+      "originalTimes": "Preparazione 30 minuti, cottura 10 minuti dichiarati dalla fonte, più ammollo preliminare dei ceci secchi per 24 ore e riposo del composto in frigorifero per circa 30 minuti. Frittura dei falafel per circa 1 minuto ciascuno, in piccoli gruppi.",
+      "originalTitle": "Falafel with Quick Hummus and Yogurt Sauce",
+      "originalYield": "4 porzioni, circa 15 falafel",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "92d85e25719275cd0207cecf4bb4091582c72e34be875a9bd92dbb8ee1ec543f",
+        "previousAppSha256": "92d85e25719275cd0207cecf4bb4091582c72e34be875a9bd92dbb8ee1ec543f",
+        "reviewedDigest": "40cb4aba5375f58377f3b32aa89d6098791802056788108880b0cc71fe1c6fb3"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "40cb4aba5375f58377f3b32aa89d6098791802056788108880b0cc71fe1c6fb3",
+      "safety_notes": "Allergeni: sesamo (tahina), latte e derivati (yogurt greco), possibile presenza di allergeni in prodotti confezionati. Per falafel usare ceci secchi ammollati 24 ore e conservare i ceci in condizioni igieniche appropriate durante l'ammollo; non confondere con i ceci precotti dell'hummus. Frittura in olio a circa 166–180°C: non lasciare incustodita la casseruola e evitare acqua/olio caldo. Dopo preparazione, conservare al freddo: secondo la fonte i falafel 2–3 giorni, l'hummus 2–3 giorni, la salsa allo yogurt solo 1–2 giorni, in contenitori chiusi, salvo condizioni igieniche avverse.",
+      "serves": "4 porzioni, circa 15 falafel",
+      "source": "https://www.giallozafferano.com/recipes/falafel-with-quick-hummus-and-yogurt-sauce.html",
+      "sourceOriginalId": "SRC-5ed4749cbc3f31db",
+      "sourceReviewRevision": "CUR-R14-20261120-FALAFEL-HUMMUS-GZ-R1",
       "steps": [
         "Cominciare dall'hummus rapido: porre nel frullatore 300 g di ceci già cotti, il ciuffo di prezzemolo previsto per questa salsa, 200 g di yogurt greco e 100 g di tahina.",
         "Condire l'hummus con un pizzico di sale, pepe nero secondo il gusto, un pizzico di paprika affumicata e 10 gocce di Tabasco. Frullare fino a ricavare una crema densa e omogenea e metterla da parte in una ciotola.",
@@ -3157,20 +3210,9 @@
         "Immergere delicatamente pochi falafel per volta e friggerli per circa un minuto girandoli spesso, finché sono uniformemente dorati. Scolarli su carta assorbente.",
         "Servire i falafel caldi accompagnati dall'hummus rapido e dalla salsa allo yogurt e menta; non confondere le dosi delle due salse, che sono preparazioni distinte."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "40cb4aba5375f58377f3b32aa89d6098791802056788108880b0cc71fe1c6fb3",
-      "author": "Redazione GialloZafferano (autore individuale non indicato)",
       "temperature": "Olio da frittura tra 330 °F e 356 °F (circa 166–180 °C), con verifica mediante termometro da cucina. Nessuna temperatura indicata per salse e frigorifero.",
-      "description": "Polpettine fritte di ceci secchi ammollati con cipolla, aglio, cumino e prezzemolo, accompagnate da hummus rapido con ceci precotti, tahina e yogurt e da una salsa fresca di yogurt e menta.",
-      "origin": "Proposta GialloZafferano ispirata alla cucina mediorientale; paese specifico non attestato dalla fonte",
-      "notes": "La fonte originale distingue 7 voci per falafel, 8 per hummus rapido, 6 per salsa yogurt e una voce olio da frittura (22 voci complessive); medesimi ingredienti ripetuti in gruppi con dosi separate, nessuna fusione. Resa 15 pezzi/4 porzioni, prep30m/cook10m più 24h ammollo e 30m riposo. Olio frittura 1l e 330–356°F; gli ingredienti 'to taste' restano senza grammi inventati. Nessuna fotografia riutilizzata.\n\nNote sicurezza: Allergeni: sesamo (tahina), latte e derivati (yogurt greco), possibile presenza di allergeni in prodotti confezionati. Per falafel usare ceci secchi ammollati 24 ore e conservare i ceci in condizioni igieniche appropriate durante l'ammollo; non confondere con i ceci precotti dell'hummus. Frittura in olio a circa 166–180°C: non lasciare incustodita la casseruola e evitare acqua/olio caldo. Dopo preparazione, conservare al freddo: secondo la fonte i falafel 2–3 giorni, l'hummus 2–3 giorni, la salsa allo yogurt solo 1–2 giorni, in contenitori chiusi, salvo condizioni igieniche avverse.",
-      "originalTitle": "Falafel with Quick Hummus and Yogurt Sauce",
-      "originalCategory": "Antipasti",
-      "baseRecordSha256": "030d2a7149cc1dd9ef67f96e3d0814f95ff17c7a88d3de3094418626783d671c",
-      "sourceOriginalId": "SRC-5ed4749cbc3f31db",
-      "sourceReviewRevision": "CUR-R14-20261120-FALAFEL-HUMMUS-GZ-R1",
       "variantNotes": "Il sito rimanda a falafel cotti al forno e pita, ma sono ricette separate, non sostituzioni automatiche della tecnica fritta documentata. L'introduzione cita possibile peperoncino in altre versioni; non è nella lista ingredienti di questa variante. Servire con pita o verdure fresche è suggerimento di accompagnamento, non parte delle tre preparazioni base.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Il sito rimanda a falafel cotti al forno e pita, ma sono ricette separate, non sostituzioni automatiche della tecnica fritta documentata. L'introduzione cita possibile peperoncino in altre versioni; non è nella lista ingredienti di questa variante. Servire con pita o verdure fresche è suggerimento di accompagnamento, non parte delle tre preparazioni base."
     },
     {
       "author": "Namiko Hirasawa Chen",
@@ -3346,16 +3388,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SRC-9ac153006bbf105d",
-      "name": "Gnocchi di patate con speck, noci e Taleggio",
+      "author": "Redazione GialloZafferano (pagina senza firma individuale)",
+      "baseRecordSha256": "4cc0fd0af4e911d8cdeb922c66d6a04e57eb0342b2e71b20f1d91b1f325582fc",
       "category": "Primi piatti, pasta e gnocchi",
-      "source": "https://www.giallozafferano.com/recipes/Gnocchi-with-speck-and-walnuts.html",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 20 minuti; cottura dichiarata 50 minuti, di cui 30–40 minuti per lessare le patate, prima di formare gli gnocchi; cottura finale degli gnocchi fino all'affioramento, senza durata numerica fissa.",
-      "serves": "4 porzioni",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Gnocchi freschi di patate e farina conditi con salsa di Taleggio e panna, cubetti croccanti di speck al rosmarino e gherigli di noci tostati.",
+      "id": "SRC-9ac153006bbf105d",
       "ingredients": [
         "PER GLI GNOCCHI — 1 kg di patate",
         "PER GLI GNOCCHI — 300 g di farina tipo 00",
@@ -3371,6 +3409,28 @@
         "PER LA SALSA — Sale fino, a piacere",
         "PER LA SALSA — Pepe nero, a piacere"
       ],
+      "name": "Gnocchi di patate con speck, noci e Taleggio",
+      "notes": "Confronto diretto GialloZafferano 20/11/2026: 13 voci ingredienti nei gruppi gnocchi/salsa, 4 porzioni, prep20m, cook50m, patate30–40m. Dose panna 150g esatta; indicazione ¼ cup nello stesso campo contraddittoria e non usata per conversione; nessuna quantità inventata per sale/semola/rosmarino/pepe. Metodo verificato da 24 immagini/parte testuale: patate e gnocchi, salsa Taleggio, speck, noci, bollitura e mantecatura. Nessuna foto incorporata.",
+      "origin": "Italia; preparazione italiana contemporanea con Taleggio, speck e noci, non rivendicata come specialità di una specifica regione nella pagina.",
+      "originalCategory": "Primi piatti",
+      "originalTimes": "Preparazione 20 minuti; cottura dichiarata 50 minuti, di cui 30–40 minuti per lessare le patate, prima di formare gli gnocchi; cottura finale degli gnocchi fino all'affioramento, senza durata numerica fissa.",
+      "originalTitle": "Gnocchi with speck and walnuts",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "afc7e0a8bcd0132aa61417f72865b6a0b9abd0a925ae5a9a43620899e45d72cd",
+        "previousAppSha256": "afc7e0a8bcd0132aa61417f72865b6a0b9abd0a925ae5a9a43620899e45d72cd",
+        "reviewedDigest": "a324e4a9c5bfabc9643c44fc0d3b759b11540ae1e7bf4538a092fab6d4a644d0"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "a324e4a9c5bfabc9643c44fc0d3b759b11540ae1e7bf4538a092fab6d4a644d0",
+      "safety_notes": "Allergeni: glutine in farina e semola, uova, latte e derivati (Taleggio e panna), frutta a guscio (noci). Lo speck è carne suina lavorata. La fonte indica conservazione degli gnocchi conditi in frigorifero per circa due giorni; per gnocchi crudi suggerisce congelamento iniziale su vassoio e cottura da congelati, oppure massimo un paio d'ore sul telo.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/Gnocchi-with-speck-and-walnuts.html",
+      "sourceOriginalId": "SRC-9ac153006bbf105d",
+      "sourceReviewRevision": "CUR-R14-20261120-GNOCCHI-SPECK-TALEGGIO-R1",
       "steps": [
         "Lessare 1 kg di patate intere in acqua bollente per circa 30–40 minuti, a seconda della dimensione, finché tenere. Pelarle mentre sono ancora calde.",
         "Disporre sul piano di lavoro i 300 g di farina e schiacciarvi sopra le patate ancora calde. Aggiungere un uovo e un pizzico di sale; impastare quanto basta per ottenere una massa soffice e compatta.",
@@ -3381,20 +3441,9 @@
         "Lessare gli gnocchi in acqua bollente salata. Man mano che affiorano, trasferirli nella padella con la salsa di Taleggio; allungare se necessario con poca acqua di cottura e amalgamare a fiamma bassa.",
         "Completare con speck e noci, regolare il sale soltanto se necessario, aggiungere pepe nero e servire immediatamente ben caldi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "a324e4a9c5bfabc9643c44fc0d3b759b11540ae1e7bf4538a092fab6d4a644d0",
-      "author": "Redazione GialloZafferano (pagina senza firma individuale)",
       "temperature": "Acqua in ebollizione per patate e gnocchi; salsa di Taleggio a fuoco basso. La fonte non prescrive temperature numeriche.",
-      "description": "Gnocchi freschi di patate e farina conditi con salsa di Taleggio e panna, cubetti croccanti di speck al rosmarino e gherigli di noci tostati.",
-      "origin": "Italia; preparazione italiana contemporanea con Taleggio, speck e noci, non rivendicata come specialità di una specifica regione nella pagina.",
-      "notes": "Confronto diretto GialloZafferano 20/11/2026: 13 voci ingredienti nei gruppi gnocchi/salsa, 4 porzioni, prep20m, cook50m, patate30–40m. Dose panna 150g esatta; indicazione ¼ cup nello stesso campo contraddittoria e non usata per conversione; nessuna quantità inventata per sale/semola/rosmarino/pepe. Metodo verificato da 24 immagini/parte testuale: patate e gnocchi, salsa Taleggio, speck, noci, bollitura e mantecatura. Nessuna foto incorporata.\n\nNote sicurezza: Allergeni: glutine in farina e semola, uova, latte e derivati (Taleggio e panna), frutta a guscio (noci). Lo speck è carne suina lavorata. La fonte indica conservazione degli gnocchi conditi in frigorifero per circa due giorni; per gnocchi crudi suggerisce congelamento iniziale su vassoio e cottura da congelati, oppure massimo un paio d'ore sul telo.",
-      "originalTitle": "Gnocchi with speck and walnuts",
-      "originalCategory": "Primi piatti",
-      "baseRecordSha256": "4cc0fd0af4e911d8cdeb922c66d6a04e57eb0342b2e71b20f1d91b1f325582fc",
-      "sourceOriginalId": "SRC-9ac153006bbf105d",
-      "sourceReviewRevision": "CUR-R14-20261120-GNOCCHI-SPECK-TALEGGIO-R1",
       "variantNotes": "La fonte propone come alternative al Taleggio altri formaggi morbidi, per esempio Brie o erborinati, senza definire dosi di sostituzione. Aggiunta facoltativa di castagne precotte tritate; non sono nella ricetta base. Il suggerimento di gratinare avanzi con pangrattato e erbe è un metodo di recupero distinto, non un ingrediente del piatto originario.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte propone come alternative al Taleggio altri formaggi morbidi, per esempio Brie o erborinati, senza definire dosi di sostituzione. Aggiunta facoltativa di castagne precotte tritate; non sono nella ricetta base. Il suggerimento di gratinare avanzi con pangrattato e erbe è un metodo di recupero distinto, non un ingrediente del piatto originario."
     },
     {
       "id": "SRC-b3781f6d3e28ab9a",
@@ -5640,16 +5689,10 @@
       "variants": "La fonte suggerisce la possibilità di arricchire la crema al latte con gocce di cioccolato, senza dosi e senza includerle negli ingredienti base. L'introduzione menziona colata di cioccolato fuso o panna montata come guarnizioni facoltative, non ingredienti dell'impasto originario. Non aggiungere queste voci automaticamente."
     },
     {
-      "id": "SRC-55ba6537bbc84dd6",
-      "name": "Sfogliatelle facili di pasta sfoglia con crema al limone",
-      "category": "Torte e dolci da forno",
-      "source": "https://www.giallozafferano.com/recipes/Easy-Sfogliatelle.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "originalTitle": "Easy Sfogliatelle",
-      "originalYield": "6 sfogliatelle",
-      "originalTimes": "Preparazione dichiarata 50 minuti; cottura dichiarata 20 minuti, mentre il procedimento indica forno per circa 15 minuti o fino a doratura. Raffreddamento della crema e dei dolcetti senza durata numerica prescritta.",
-      "temperature": "Forno statico preriscaldato a 390 °F (circa 199 °C) per circa 15 minuti nel procedimento; crema cotta a fuoco medio fino ad addensamento.",
-      "serves": "6 sfogliatelle",
+      "category": "Torte e dolci da forno",
+      "description": "Sei dolcetti triangolari ricavati da sfoglia rettangolare pronta, incisa per un motivo decorativo e riempita con crema pasticcera aromatizzata alla scorza di limone.",
+      "id": "SRC-55ba6537bbc84dd6",
       "ingredients": [
         "PASTA — 230 g di pasta sfoglia già pronta (un rotolo rettangolare)",
         "PASTA — 30 g di burro fuso",
@@ -5660,6 +5703,22 @@
         "CREMA — 20 g di farina tipo 00",
         "CREMA — Scorza di ½ limone"
       ],
+      "name": "Sfogliatelle facili di pasta sfoglia con crema al limone",
+      "notes": "Confronto diretto pagina GialloZafferano 20/11/2026: ingredienti base 230g sfoglia, 30g burro, zucchero a velo a piacere; crema 180g latte, 2 tuorli, 75g zucchero, 20g farina00, scorza ½ limone. Sei dolcetti, prep50m, cook20m nel riepilogo ma bake~15m nel testo a390°F statico. Disegno e chiusura triangolare verificati; differenza rispetto alla sfogliatella riccia conservata; nessuna fotografia riprodotta.",
+      "origin": "Italia, ispirazione napoletana; ricetta semplificata con pasta sfoglia industriale e crema pasticcera, distinta dalla sfogliatella riccia e dalla sfogliatella frolla tradizionali.",
+      "originalTimes": "Preparazione dichiarata 50 minuti; cottura dichiarata 20 minuti, mentre il procedimento indica forno per circa 15 minuti o fino a doratura. Raffreddamento della crema e dei dolcetti senza durata numerica prescritta.",
+      "originalTitle": "Easy Sfogliatelle",
+      "originalYield": "6 sfogliatelle",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "507a00ceb7e0f8a9adeee55450510706ad4cb4a01250c8825d0340d72c42629c",
+        "previousAppSha256": "507a00ceb7e0f8a9adeee55450510706ad4cb4a01250c8825d0340d72c42629c",
+        "reviewedDigest": "f69d142634b1673bdaf11c22d2a00d1376a6d970914a92430f68232004e616ec"
+      },
+      "reviewedRecordSha256": "f69d142634b1673bdaf11c22d2a00d1376a6d970914a92430f68232004e616ec",
+      "safety_notes": "Allergeni: glutine in sfoglia/farina (verificare gli ingredienti della pasta sfoglia commerciale), latte e derivati, uova. La crema pasticcera con latte e tuorli richiede raffreddamento e conservazione refrigerata. La fonte raccomanda conservare i dolcetti in frigorifero per non più di un giorno oppure congelarli dopo cottura. Attenzione alla teglia calda.",
+      "serves": "6 sfogliatelle",
+      "source": "https://www.giallozafferano.com/recipes/Easy-Sfogliatelle.html",
       "steps": [
         "Per la crema scaldare il latte in un pentolino con la scorza di mezzo limone, senza versarlo ancora nelle uova.",
         "In un secondo pentolino mescolare i due tuorli con 75 g di zucchero; aggiungere 20 g di farina 00 setacciata e amalgamare con una spatola cercando di non incorporare aria.",
@@ -5671,11 +5730,8 @@
         "Adagiare le sfogliatelle con la chiusura rivolta verso il basso su una teglia foderata con carta forno. Spennellare con il burro rimasto e spolverizzare di zucchero a velo a piacere.",
         "Cuocere in forno statico preriscaldato a 390 °F (circa 199 °C) per circa 15 minuti, finché dorate. Far raffreddare e completare a piacere con altro zucchero a velo."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "f69d142634b1673bdaf11c22d2a00d1376a6d970914a92430f68232004e616ec",
-      "description": "Sei dolcetti triangolari ricavati da sfoglia rettangolare pronta, incisa per un motivo decorativo e riempita con crema pasticcera aromatizzata alla scorza di limone.",
-      "origin": "Italia, ispirazione napoletana; ricetta semplificata con pasta sfoglia industriale e crema pasticcera, distinta dalla sfogliatella riccia e dalla sfogliatella frolla tradizionali.",
-      "notes": "Confronto diretto pagina GialloZafferano 20/11/2026: ingredienti base 230g sfoglia, 30g burro, zucchero a velo a piacere; crema 180g latte, 2 tuorli, 75g zucchero, 20g farina00, scorza ½ limone. Sei dolcetti, prep50m, cook20m nel riepilogo ma bake~15m nel testo a390°F statico. Disegno e chiusura triangolare verificati; differenza rispetto alla sfogliatella riccia conservata; nessuna fotografia riprodotta."
+      "temperature": "Forno statico preriscaldato a 390 °F (circa 199 °C) per circa 15 minuti nel procedimento; crema cotta a fuoco medio fino ad addensamento.",
+      "variants": "La fonte suggerisce in sostituzione della crema pasticcera al limone creme al cioccolato, al caffè o confetture di frutta; ricette alternative senza dosi, non aggiunte alla versione base. La ricetta non è equivalente alla sfogliatella riccia tradizionale."
     },
     {
       "id": "SRC-7130fe8e101636ad",
@@ -5906,16 +5962,10 @@
       "notes": "Fonte: ricetta di Hetty Lui McKinnon presentata da King Arthur Baking, estratta dal Big Book of Bread. Gli oli destinati a spennellatura e cottura sono suddivisi secondo la preparazione originale; nessuna immagine caricata perché non vi è attestazione del diritto di riutilizzo."
     },
     {
-      "id": "SRC-c532b644031846bb",
-      "name": "Corn dog americani con pastella di mais",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/corn-dog.html",
       "author": "Redazione GialloZafferano (firma individuale non indicata)",
-      "originalTitle": "Corn dog",
-      "originalYield": "12 corn dog, ricavati da 6 würstel grandi; servono 12 stecchini di legno (attrezzatura, non ingrediente)",
-      "originalTimes": "Preparazione 20 minuti; cottura totale dichiarata 40 minuti. Friggere ogni corn dog circa 3–4 minuti per pezzo; numero di turni secondo dimensione della pentola.",
-      "temperature": "Olio per frittura a 340 °F (circa 171 °C), da misurare con termometro da cucina.",
-      "serves": "12 corn dog, ricavati da 6 würstel grandi; servono 12 stecchini di legno (attrezzatura, non ingrediente)",
+      "category": "Antipasti e aperitivi",
+      "description": "Mezzi würstel infilzati su spiedini di legno, infarinati, avvolti in una pastella densa di farina di mais e frumento e fritti fino a doratura.",
+      "id": "SRC-c532b644031846bb",
       "ingredients": [
         "BASE — 6 würstel grandi, da tagliare ciascuno a metà",
         "PER INFARINARE — 50 g di farina tipo 00",
@@ -5929,6 +5979,22 @@
         "PASTELLA — 1 pizzico di sale fino",
         "PER FRIGGERE — 1,5 litri di olio vegetale (olio di frittura, non componente dell'impasto)"
       ],
+      "name": "Corn dog americani con pastella di mais",
+      "notes": "Pagina originale GialloZafferano verificata il 20/11/2026: 11 ingredienti con quantità fonte, 12 pezzi, 6 würstel, 50g farina per dusting; pastella mais150g, 00 65g, uovo1, latte200g, bicarbonato5g, zucchero15g, paprika e sale un pizzico; olio vegetale1.5L. Frittura340°F3–4m. Preparazione20m, cottura complessiva40m. Nessuna fotografia incorporata.",
+      "origin": "Stati Uniti; street food su stecco diffuso nelle fiere secondo GialloZafferano. La fonte riporta riferimenti storici all'inizio del Novecento non verificati indipendentemente.",
+      "originalTimes": "Preparazione 20 minuti; cottura totale dichiarata 40 minuti. Friggere ogni corn dog circa 3–4 minuti per pezzo; numero di turni secondo dimensione della pentola.",
+      "originalTitle": "Corn dog",
+      "originalYield": "12 corn dog, ricavati da 6 würstel grandi; servono 12 stecchini di legno (attrezzatura, non ingrediente)",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "18a96477f864bf5fa456d89fe86aedc2a0842842c4029a49c8fc9f32a1a8bf53",
+        "previousAppSha256": "18a96477f864bf5fa456d89fe86aedc2a0842842c4029a49c8fc9f32a1a8bf53",
+        "reviewedDigest": "12daea3a7b88b7173b52051a38e5b428aa7ccc0f1ee8aa126be47abaccfc6d82"
+      },
+      "reviewedRecordSha256": "12daea3a7b88b7173b52051a38e5b428aa7ccc0f1ee8aa126be47abaccfc6d82",
+      "safety_notes": "Frittura in olio caldo: evitare schizzi e non lasciare la pentola incustodita; controllare con termometro 171 °C, verificare che il würstel sia ben caldo all'interno e gli stecchini idonei all'alimentazione. Allergeni: glutine della farina tipo 00, latte, uova. La fonte suggerisce consumo appena fritto; pastella avanzata refrigerata per massimo 12 ore. Gli spiedini non sono ingredienti da ingerire.",
+      "serves": "12 corn dog, ricavati da 6 würstel grandi; servono 12 stecchini di legno (attrezzatura, non ingrediente)",
+      "source": "https://www.giallozafferano.com/recipes/corn-dog.html",
       "steps": [
         "Per la pastella, mescolare in una ciotola la farina di mais con i 65 g di farina tipo 00, il sale e lo zucchero.",
         "Unire il bicarbonato e un pizzico di paprika; iniziare ad amalgamare con una frusta a mano versando il latte a temperatura ambiente poco per volta.",
@@ -5938,11 +6004,8 @@
         "Scaldare l'olio vegetale in una pentola adatta alla frittura fino a 340 °F (circa 171 °C). Friggere i corn dog uno alla volta per circa 3–4 minuti fino a doratura, mantenendo la temperatura controllata.",
         "Scolare su carta assorbente e servire immediatamente ancora caldi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "12daea3a7b88b7173b52051a38e5b428aa7ccc0f1ee8aa126be47abaccfc6d82",
-      "description": "Mezzi würstel infilzati su spiedini di legno, infarinati, avvolti in una pastella densa di farina di mais e frumento e fritti fino a doratura.",
-      "origin": "Stati Uniti; street food su stecco diffuso nelle fiere secondo GialloZafferano. La fonte riporta riferimenti storici all'inizio del Novecento non verificati indipendentemente.",
-      "notes": "Pagina originale GialloZafferano verificata il 20/11/2026: 11 ingredienti con quantità fonte, 12 pezzi, 6 würstel, 50g farina per dusting; pastella mais150g, 00 65g, uovo1, latte200g, bicarbonato5g, zucchero15g, paprika e sale un pizzico; olio vegetale1.5L. Frittura340°F3–4m. Preparazione20m, cottura complessiva40m. Nessuna fotografia incorporata."
+      "temperature": "Olio per frittura a 340 °F (circa 171 °C), da misurare con termometro da cucina.",
+      "variants": "La fonte suggerisce ketchup o senape come salse di accompagnamento, non elencate fra gli ingredienti della ricetta. Würstel differenti sono menzionati nel testo introduttivo come sperimentazione possibile, senza una formula alternativa quantificata."
     },
     {
       "author": "Namiko Hirasawa Chen",
@@ -6027,16 +6090,10 @@
       "notes": "Confronto puntuale della ricetta GialloZafferano 20/11/2026: otto ingredienti, 250 g farina, 60 g semola, 170 g acqua, 80 g lievito madre, 1 g malto, 6 g sale, 10 g EVO, farina riso to taste. Quattro giri di pieghe 15–20 minuti, 3 ore fermentazione e 2–3 ore appretto, forno statico 437°F 20 minuti con 10 cubetti di ghiaccio + ventilato 10 minuti. Il ghiaccio è specificato solo nel procedimento della fonte, non inserito come ingrediente dosato. Nessuna fotografia riutilizzata."
     },
     {
-      "id": "SRC-ce1debbfd13ea151",
-      "name": "Mini plumcake marmorizzati al matcha",
-      "category": "Torte e dolci da forno",
-      "source": "https://www.giallozafferano.com/recipes/matcha-tea-pound-cake.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "originalTitle": "Matcha Tea Pound Cake",
-      "originalYield": "4 mini plumcake; stampini da circa 9,5 × 6,4 × 4 cm",
-      "originalTimes": "Preparazione 20 minuti; cottura 30 minuti; raffreddamento negli stampi previsto ma non quantificato.",
-      "temperature": "Forno statico preriscaldato a 356 °F (circa 180 °C) per circa 30 minuti.",
-      "serves": "4 mini plumcake; stampini da circa 9,5 × 6,4 × 4 cm",
+      "category": "Torte e dolci da forno",
+      "description": "Quattro mini cake al burro con impasto chiaro e impasto al tè matcha, distribuiti a ciuffi negli stampi per produrre una variegatura verde a cottura ultimata.",
+      "id": "SRC-ce1debbfd13ea151",
       "ingredients": [
         "IMPASTO — 120 g di burro morbido a temperatura ambiente",
         "IMPASTO — 120 g di zucchero",
@@ -6047,6 +6104,22 @@
         "PER GLI STAMPI — 10 g di burro",
         "PER GLI STAMPI — 20 g di farina tipo 00"
       ],
+      "name": "Mini plumcake marmorizzati al matcha",
+      "notes": "Confronto della scheda originale GialloZafferano eseguito il 20/11/2026: 6 voci impasto e 2 per stampi, 4 cake, preparazione20m, cottura30m a356°F statico. La fonte indica divisione impasto 10,58oz/5,29oz; valori metrici riportati soltanto come conversione approssimata. L'autore nominativo non compare sulla pagina, quindi la firma è la redazione. Nessuna foto riprodotta.",
+      "origin": "Dolce da forno contemporaneo con tè verde matcha giapponese; la fonte non prova che questa versione mini-plumcake sia una preparazione tradizionale giapponese.",
+      "originalTimes": "Preparazione 20 minuti; cottura 30 minuti; raffreddamento negli stampi previsto ma non quantificato.",
+      "originalTitle": "Matcha Tea Pound Cake",
+      "originalYield": "4 mini plumcake; stampini da circa 9,5 × 6,4 × 4 cm",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "101e2c1df873a7ce1abd374de74dd443f295557cfc608dec4d60bb6d9a5f690c",
+        "previousAppSha256": "101e2c1df873a7ce1abd374de74dd443f295557cfc608dec4d60bb6d9a5f690c",
+        "reviewedDigest": "ae1fc82798ce6d77f3840791e162fc197dbd4866f7a90fadc98a6e245f39e0e8"
+      },
+      "reviewedRecordSha256": "ae1fc82798ce6d77f3840791e162fc197dbd4866f7a90fadc98a6e245f39e0e8",
+      "safety_notes": "Allergeni: latte e derivati (burro), uova, glutine del frumento. Forno e stampi bollenti. Conservazione secondo fonte: fino a due giorni fuori frigorifero sotto campana; congelamento possibile da cotti, se gli ingredienti erano freschi e non decongelati.",
+      "serves": "4 mini plumcake; stampini da circa 9,5 × 6,4 × 4 cm",
+      "source": "https://www.giallozafferano.com/recipes/matcha-tea-pound-cake.html",
       "steps": [
         "Lavorare il burro morbido con lo zucchero in una ciotola con fruste elettriche a velocità medio-bassa fino a ottenere una crema. Per il piccolo volume dell'impasto, la fonte sconsiglia la planetaria.",
         "Unire le uova una alla volta continuando a montare: attendere che l'uovo precedente sia completamente assorbito, fino a ottenere un composto chiaro e soffice.",
@@ -6056,11 +6129,8 @@
         "Distribuire negli stampi ciuffi alternati dell'impasto verde e chiaro, completando con ciuffi verdi. Non è necessario livellare: i ciuffi si uniranno durante la cottura e creeranno l'effetto marmorizzato.",
         "Cuocere in forno statico preriscaldato a 180 °C per circa 30 minuti. Verificare la cottura con uno stecchino inserito al centro, sfornare e lasciar raffreddare i cake negli stampi; estrarli delicatamente una volta freddi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "ae1fc82798ce6d77f3840791e162fc197dbd4866f7a90fadc98a6e245f39e0e8",
-      "description": "Quattro mini cake al burro con impasto chiaro e impasto al tè matcha, distribuiti a ciuffi negli stampi per produrre una variegatura verde a cottura ultimata.",
-      "origin": "Dolce da forno contemporaneo con tè verde matcha giapponese; la fonte non prova che questa versione mini-plumcake sia una preparazione tradizionale giapponese.",
-      "notes": "Confronto della scheda originale GialloZafferano eseguito il 20/11/2026: 6 voci impasto e 2 per stampi, 4 cake, preparazione20m, cottura30m a356°F statico. La fonte indica divisione impasto 10,58oz/5,29oz; valori metrici riportati soltanto come conversione approssimata. L'autore nominativo non compare sulla pagina, quindi la firma è la redazione. Nessuna foto riprodotta."
+      "temperature": "Forno statico preriscaldato a 356 °F (circa 180 °C) per circa 30 minuti.",
+      "variants": "Per un plumcake uniformemente verde la fonte propone di aumentare il matcha di 0,35 oz (circa 10 g) e preparare un solo impasto: variazione documentata, NON incorporata nelle dosi della base. Aggiunte facoltative senza dose: semi di una bacca di vaniglia oppure scorza di limone o lime; nessuna di queste compare tra gli ingredienti base."
     },
     {
       "id": "SRC-d0b37f1b0fd0d6b1",
