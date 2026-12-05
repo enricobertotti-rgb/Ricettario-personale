@@ -43802,6 +43802,54 @@
         "Disporre i dischi sulla placca rivestita di carta forno, infornare a 180 °C per 15 minuti e lasciar raffreddare prima di servire."
       ],
       "temperature": "180 °C; modalità forno non dichiarata"
+    },
+    {
+      "author": "Giorgia Di Sabatino",
+      "baseRecordSha256": "6bcb4549b6a0ee6bbda5a9771e11f7a4bc461a63ecacaecb416f5bd672b8c8b3",
+      "categories": [
+        "Dolci",
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "10 min a 200 °C + 20 min a 160 °C",
+      "description": "Biscotti siciliani lievitati all'anice, a spirale, asciugati mediante due temperature di cottura e raffreddamento in forno.",
+      "id": "SRC-1b4be37cadccce39",
+      "ingredients": [
+        "500 g farina 00",
+        "150 g zucchero semolato",
+        "100 g strutto",
+        "30 g lievito di birra",
+        "20 g semi di anice",
+        "1 pizzico di sale",
+        "Acqua q.b."
+      ],
+      "name": "Biscotti secchi di San Martino — Giorgia Di Sabatino",
+      "notes": "Fonte del 10 novembre 2026. La forma del lievito non è specificata; acqua q.b. dichiarata, conservazione e pezzatura non indicate. La fonte cita consumo con Moscato e due varianti farcite/decorate senza formula completa: non sono parte della ricetta secca.",
+      "origin": "Sicilia, Italia (attribuzione della fonte)",
+      "originalTimes": {
+        "cook": "10 min a 200 °C + 20 min a 160 °C",
+        "prep": "non dichiarata",
+        "rest": "almeno 2 h di lievitazione; raffreddamento nel forno spento, durata non dichiarata",
+        "total": "non dichiarato"
+      },
+      "originalTitle": "Prepariamo i biscotti di San Martino per l'11 novembre, come da tradizione siciliana",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "non dichiarata",
+      "publisher": "La Cucina Italiana",
+      "rest": "almeno 2 h di lievitazione; raffreddamento nel forno spento, durata non dichiarata",
+      "reviewedRecordSha256": "c8a1648f938002048777b7434d38364a4aa0168311470360c0465ff18874a0bc",
+      "serves": "Non dichiarata",
+      "source": "https://www.lacucinaitaliana.it/tutorial/i-consigli/biscotti-san-martino-sicilia-ricetta/",
+      "sourceOriginalId": "SRC-1b4be37cadccce39",
+      "sourceReviewRevision": "CUR-ROLES04-20261205-SRC-1b4be37cadccce39-R1",
+      "steps": [
+        "Sciogliere il lievito in acqua tiepida; lavorarlo con la farina, quindi incorporare zucchero, strutto, sale e anice. Aggiungere acqua quanto occorre per rendere morbido l'impasto.",
+        "Ricavare cordoncini di dimensioni uniformi e avvolgerli a chiocciola. Distribuirli distanziati su una teglia foderata di carta forno.",
+        "Far lievitare per almeno 2 ore al tiepido, senza correnti d'aria, fino a un lieve aumento di volume; mantenere una struttura compatta.",
+        "Infornare in modalità statica preriscaldata a 200 °C per 10 minuti; proseguire a 160 °C per 20 minuti. Spegnere il forno e lasciarvi raffreddare i biscotti per completare l'asciugatura."
+      ],
+      "temperature": "Forno statico preriscaldato 200 °C, poi 160 °C; acqua tiepida e ambiente tiepido senza valori numerici"
     }
   ]
 }
