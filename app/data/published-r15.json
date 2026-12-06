@@ -44643,6 +44643,68 @@
         "Cuocere a 180 °C in forno ventilato per 20–25 minuti."
       ],
       "temperature": "Lievitazione 28 °C; forno ventilato 180 °C."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "ae0bf86c5ccf5ec2800d2e338075be42675372f0c35ef63172b6f37b5f7c61c2",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "10 minuti a 180 °C, altri 20 minuti a 160 °C",
+      "description": "Dolce natalizio trentino con pasta lievitata di frumento e segale, frutta secca, canditi e spezie.",
+      "id": "SRC-4747b376d7328e12",
+      "ingredients": [
+        "Frutta: 350 g fichi secchi",
+        "300 g uvetta",
+        "100 g noci e nocciole tritate grossolanamente (totale)",
+        "100 g pinoli",
+        "100 g mandorle",
+        "25 g rum",
+        "50 g miele",
+        "30 g vino bianco",
+        "50 g arancia e cedro candito (totale)",
+        "1 pizzico cannella",
+        "1 pizzico noce moscata",
+        "3 chiodi di garofano",
+        "2 anici stellati",
+        "Pasta: 400 g acqua",
+        "40 g lievito di birra",
+        "50 g olio di semi",
+        "20 g sale",
+        "300 g farina 00 W 270",
+        "200 g farina di segale",
+        "Decorazione: ciliegie candite e mandorle pelate a piacere"
+      ],
+      "name": "Zelten trentino lievitato con farina di segale — Italia Zuccheri",
+      "notes": "La fonte non specifica tipo fresco/secco del lievito di birra, ripartizione delle dosi combinate, temperatura di macerazione e della seconda lievitazione, durata della prima lievitazione (criterio: raddoppio), modalità del forno e conservazione. Il riepilogo di 100 minuti non comprende esplicitamente le 24 ore di macerazione. Le immagini mostrano anche noci nella decorazione e una superficie lucida; il testo prescrive ciliegie candite e mandorle pelate e non indica glassatura: nessun ingrediente o gesto aggiunto. Nessuna variante completa dichiarata. Il tipo di lievito non è specificato: mantenere la dose della fonte senza interpretarla come equivalente per lievito secco e fresco; non è proposta alcuna conversione.",
+      "origin": "Trentino, Italia; formulazione pubblicata da Italia Zuccheri.",
+      "originalTimes": {
+        "cook": "10 minuti a 180 °C, altri 20 minuti a 160 °C",
+        "prep": "100 minuti nel riepilogo, non suddivisi",
+        "rest": "Macerazione circa 24 ore; prima lievitazione fino al raddoppio a 28–30 °C; seconda circa 20 minuti; raffreddamento senza durata",
+        "total": "Non dichiarato come tempo complessivo inclusivo di tutti i riposi."
+      },
+      "originalTitle": "Zelten Trentino",
+      "originalYield": "2 Zelten, tortiere diametro 24–26 cm",
+      "photo": null,
+      "prep": "100 minuti nel riepilogo, non suddivisi",
+      "publisher": "Italia Zuccheri (Co.Pro.B.)",
+      "rest": "Macerazione circa 24 ore; prima lievitazione fino al raddoppio a 28–30 °C; seconda circa 20 minuti; raffreddamento senza durata",
+      "reviewedRecordSha256": "8bd1d2623d994e893207e778f44b86370afef359b57a11619d776c5082f5d0a0",
+      "serves": "2 Zelten, tortiere diametro 24–26 cm",
+      "source": "https://www.italiazuccheri.it/ricette/zelten-trentino/",
+      "sourceOriginalId": "SRC-4747b376d7328e12",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-4747b376d7328e12-R1",
+      "steps": [
+        "Tagliare la frutta secca e gli aromi; metterli a macerare con vino e rum, coperti con pellicola, per circa 24 ore.",
+        "Il giorno seguente riunire le due farine in una ciotola; sciogliere il lievito in parte dell'acqua tiepida e iniziare a impastare con le farine.",
+        "Incorporare sale e olio, aggiungere gradualmente l'acqua restante fino a ottenere una massa uniforme. Far crescere a 28–30 °C fino al raddoppio.",
+        "Mescolare il miele con la frutta macerata e incorporarla alla pasta. Amalgamare, ripartire in due tortiere e lasciare lievitare di nuovo per circa 20 minuti.",
+        "Guarnire con mandorle pelate e ciliegie candite; infornare in forno già caldo a 180 °C per 10 minuti, poi abbassare a 160 °C e proseguire per 20 minuti.",
+        "Sformare e far raffreddare prima del consumo."
+      ],
+      "temperature": "Prima lievitazione 28–30 °C; forno caldo 180 °C, poi 160 °C; modalità non dichiarata."
     }
   ]
 }
