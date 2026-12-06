@@ -44923,6 +44923,59 @@
         "Cuocere a 180 °C per circa 45 minuti, fino a doratura, secondo il procedimento della fonte."
       ],
       "temperature": "180 °C; modalità del forno e preriscaldamento non dichiarati."
+    },
+    {
+      "author": "Silvia Visconti",
+      "baseRecordSha256": "008f9d39d6d948296135063d168626b18296d36998a0a22bbd9f608d99228f14",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "45 minuti in testata; circa 45 minuti nel procedimento.",
+      "description": "Versione della torta lombarda con frolla di riso al vino bianco e farcia di mandorle, cioccolato e arancia.",
+      "id": "SRC-ca53bf20a55260ee",
+      "ingredients": [
+        "Frolla: 360 g farina di riso senza glutine*",
+        "Frolla: 80 g zucchero",
+        "Frolla: 80 g burro freddo",
+        "Frolla: 120 ml vino bianco secco",
+        "Farcia: 300 g mandorle tritate",
+        "Farcia: 100 g cioccolato fondente tritato*",
+        "Farcia: 50 g zucchero di canna",
+        "Farcia: 2 uova a temperatura ambiente",
+        "Farcia: 20 ml succo d'arancia",
+        "Farcia: scorza di 1 arancia"
+      ],
+      "name": "Torta di San Biagio con frolla di riso, mandorle e cioccolato — Silvia Visconti",
+      "notes": "La fonte prevede decorazioni libere al posto delle classiche strisce. La durata complessiva non è dichiarata: la somma di preparazione e cottura è circa 1 ora e 45 minuti; non è precisato se i 30 minuti di riposo della frolla siano già inclusi nell'ora di preparazione. La farcia si prepara durante il riposo: non sommare due volte le fasi sovrapposte. Raffreddamento e conservazione non dichiarati.",
+      "origin": "Lombardia, secondo la classificazione della fonte.",
+      "originalTimes": {
+        "cook": "45 minuti in testata; circa 45 minuti nel procedimento.",
+        "prep": "Circa 1 ora dichiarata; lavoro attivo non quantificato separatamente.",
+        "rest": "30 minuti in frigorifero; preparare la farcia durante il riposo.",
+        "total": "Circa 1 ora e 45 minuti come somma dei tempi di preparazione e cottura dichiarati. La fonte non precisa se il riposo sia incluso nell'ora di preparazione; se escluso aggiungere soltanto la parte non sovrapposta, fino a 30 minuti. Raffreddamento non quantificato."
+      },
+      "originalTitle": "Torta di San Biagio",
+      "originalYield": "4 persone; stampo di diametro 26–28 cm.",
+      "photo": null,
+      "prep": "Circa 1 ora dichiarata; lavoro attivo non quantificato separatamente.",
+      "publisher": "AIC Lombardia APS",
+      "rest": "30 minuti in frigorifero; preparare la farcia durante il riposo.",
+      "reviewedRecordSha256": "3b52543248b748fa6693e89ebd5dd2a848d5d3f1d89117b46ff5de0daef09b16",
+      "safety_notes": "Secondo AIC Lombardia, per gli ingredienti contrassegnati con asterisco (farina di riso e cioccolato fondente) verificare l'idoneità senza glutine mediante la dicitura senza glutine, la Spiga Barrata o il Prontuario AIC. Evitare contaminazioni da glutine durante la preparazione.",
+      "serves": "4 persone; stampo di diametro 26–28 cm.",
+      "source": "https://lombardia.celiachia.it/ricetta/torta-di-san-biagio/",
+      "sourceOriginalId": "SRC-ca53bf20a55260ee",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-ca53bf20a55260ee-R1",
+      "steps": [
+        "Lavorare farina, zucchero e burro freddo in una ciotola; unire il vino gradualmente e impastare fino a ottenere un panetto omogeneo e compatto.",
+        "Refrigerare l'impasto per 30 minuti.",
+        "Durante il riposo mescolare mandorle, cioccolato, zucchero di canna, scorza e succo d'arancia e uova per ottenere la farcia.",
+        "Stendere la frolla sulla carta da forno, tenendone una parte per decorare. Trasferire nello stampo da 26–28 cm, ritagliare la carta e rifinire i bordi.",
+        "Forare la base con una forchetta, distribuire la farcia e decorare con l'impasto tenuto da parte.",
+        "Cuocere a 160 °C per circa 45 minuti."
+      ],
+      "temperature": "160 °C; modalità del forno e preriscaldamento non dichiarati."
     }
   ]
 }
