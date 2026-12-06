@@ -44399,6 +44399,69 @@
         "Cuocere circa 40 minuti a 180 °C statico; alternativa indicata: ventilato a 160 °C. Facoltativamente spennellare a fine cottura con vermouth, olio o miele."
       ],
       "temperature": "180 °C statico oppure 160 °C ventilato; preriscaldamento non dichiarato."
+    },
+    {
+      "author": "Angelo Musolino",
+      "baseRecordSha256": "0bf7bcd0671298129d39dfcc58e6dfdc104ccd56be42fc9dddc59fe6f220e774",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "ripieno circa 40 minuti; forno circa 18 minuti",
+      "description": "Mezzelune di frolla con ripieno di frutta secca, mosto cotto, caffè e spezie.",
+      "id": "SRC-8b0ec38bdbfb8a1a",
+      "ingredients": [
+        "Ripieno — 450 g zucchero",
+        "Ripieno — 850 g fichi secchi",
+        "Ripieno — 250 g mandorle tostate",
+        "Ripieno — 250 g nocciole",
+        "Ripieno — 250 g noci",
+        "Ripieno — 200 g uva passa",
+        "Ripieno — 250 g caffè espresso",
+        "Ripieno — 150 g complessivi di bucce di arancia, mandarino e limone",
+        "Ripieno — 150 g miele",
+        "Ripieno — 500 g mosto cotto",
+        "Ripieno — 3 g cannella",
+        "Ripieno — 2 g chiodi di garofano in polvere",
+        "Frolla — 750 g farina 00",
+        "Frolla — 250 g zucchero semolato",
+        "Frolla — 375 g burro",
+        "Frolla — 150 g tuorli",
+        "Frolla — vaniglia (dose non dichiarata)",
+        "Frolla — scorze di limone (dose non dichiarata)",
+        "Decorazione — uovo per spennellare (dose non dichiarata)",
+        "Decorazione — confetti colorati (dose non dichiarata)"
+      ],
+      "name": "Petrali reggini di Angelo Musolino con mosto cotto",
+      "notes": "La lista ingredienti indica mosto cotto, il procedimento lo chiama vino cotto. La fonte cita gli agrumi sia nel trito sia come scorze grattugiate: non specifica come frazionare la dose complessiva di 150 g. Non sono indicati diametro dei dischi, quantità di farcia per pezzo, durata della macerazione, riposo in frigorifero, preriscaldamento o conservazione. Nessuna variante completa dichiarata.",
+      "origin": "Reggio Calabria e area grecanica, Calabria; formulazione del maestro pasticciere Angelo Musolino.",
+      "originalTimes": {
+        "cook": "ripieno circa 40 minuti; forno circa 18 minuti",
+        "prep": "non dichiarato",
+        "rest": "macerazione e riposo della frolla in frigorifero: durata non dichiarata; raffreddamento farcia senza durata",
+        "total": "non dichiarato"
+      },
+      "originalTitle": "PETRALI",
+      "originalYield": "Non dichiarata dalla fonte",
+      "photo": null,
+      "prep": "non dichiarato",
+      "publisher": "RaiNews TGR Calabria",
+      "rest": "macerazione e riposo della frolla in frigorifero: durata non dichiarata; raffreddamento farcia senza durata",
+      "reviewedRecordSha256": "532983562ecc60a07874934076b95d6e9ff84c1e1a879b1ba1761993c1a000c3",
+      "safety_notes": "La fonte non precisa la durata o la temperatura della macerazione. Se il ripieno viene lasciato macerare per un periodo prolungato, tenerlo coperto in frigorifero; raffreddare la farcia dopo la cottura senza lasciarla a temperatura ambiente per tempi prolungati. Indicazione prudenziale distinta dalla ricetta originale (Ministero della Salute, sicurezza domestica degli alimenti: https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/sicurezza-domestica-degli-alimenti/).",
+      "serves": "Non dichiarata dalla fonte",
+      "source": "https://www.rainews.it/dl/doc/1702971674034_PETRALI_di_Angelo_Musolino.pdf",
+      "sourceOriginalId": "SRC-8b0ec38bdbfb8a1a",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-8b0ec38bdbfb8a1a-R1",
+      "steps": [
+        "Frullare fichi secchi, mandorle, noci, nocciole e agrumi. Lasciare macerare con il mosto cotto, zucchero, spezie, miele, caffè, uva passa e scorze grattugiate degli agrumi.",
+        "Cuocere la farcia a fuoco basso, rimestando senza interruzione per circa 40 minuti fino a ottenere una massa uniforme. Fare raffreddare.",
+        "Per la frolla lavorare burro e zucchero; unire tuorli, scorza di limone grattugiata e vaniglia, poi incorporare la farina. Ottenere un impasto asciutto e uniforme, da far riposare in frigorifero.",
+        "Stendere la frolla a circa 3 mm di spessore. Ricavare dei dischi con un coppapasta e distribuire la farcia al centro con un sac à poche oppure un cucchiaio; richiudere a mezzaluna.",
+        "Pennellare con uovo e aggiungere i confetti colorati.",
+        "Infornare per circa 18 minuti a 175 °C in modalità ventilata oppure a 190 °C in modalità statica."
+      ],
+      "temperature": "Fuoco basso per il ripieno; forno ventilato 175 °C oppure statico 190 °C."
     }
   ]
 }
