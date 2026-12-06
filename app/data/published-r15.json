@@ -44869,6 +44869,55 @@
         "Oliare uno stampo rotondo a ciambella, trasferirvi il composto e livellarlo. Farlo raffreddare fino a solidificazione, sformare e servire."
       ],
       "temperature": "Temperature di frittura e del miele non dichiarate; prova della goccia in acqua fredda."
+    },
+    {
+      "author": "Maurizio Santin",
+      "baseRecordSha256": "105ed732d860e57f281ea0aa1c58f39eb69a0a36e3c1c264f038527b8e5bf6bc",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "20 minuti in testata; circa 45 minuti nel procedimento.",
+      "description": "Torta trentina friabile di briciole, con mandorle, burro e grappa.",
+      "id": "SRC-fc9c310b9986d066",
+      "ingredients": [
+        "250 g farina",
+        "200 g burro",
+        "150 g zucchero",
+        "180 g mandorle pelate",
+        "1 tuorlo",
+        "Scorza di mezzo limone non trattato",
+        "1 cucchiaio di grappa",
+        "Sale: un pizzico nel procedimento"
+      ],
+      "name": "Torta de fregoloti trentina alle mandorle e grappa — Maurizio Santin",
+      "notes": "Gambero Rosso indica 20 minuti di cottura nella testata, ma circa 45 minuti nel procedimento, che precisa di arrivare alla doratura a 180 °C. Si conservano entrambi i tempi dichiarati; per l'esecuzione si segue l'indicazione dettagliata del procedimento e si osserva la doratura. La fonte suggerisce di spezzare la torta irregolarmente con la punta di un coltello per il servizio. Tipo di farina, temperatura del burro, modalità del forno, preriscaldamento, raffreddamento e conservazione non dichiarati.",
+      "origin": "Trentino, secondo la fonte.",
+      "originalTimes": {
+        "cook": "20 minuti in testata; circa 45 minuti nel procedimento.",
+        "prep": "20 minuti (testata).",
+        "rest": "Non dichiarato.",
+        "total": "Non dichiarato; tempi della fonte discordanti."
+      },
+      "originalTitle": "Torta de fregoloti",
+      "originalYield": "4 persone; stampo da 24 cm.",
+      "photo": null,
+      "prep": "20 minuti (testata).",
+      "publisher": "Gambero Rosso",
+      "rest": "Non dichiarato.",
+      "reviewedRecordSha256": "153e8dcf905f732217b000021c37fe973af02d1bec41b5d081fea188a09ff101",
+      "serves": "4 persone; stampo da 24 cm.",
+      "source": "https://www.gamberorosso.it/ricette/dolci/torta-de-fregoloti/",
+      "sourceOriginalId": "SRC-fc9c310b9986d066",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-fc9c310b9986d066-R1",
+      "steps": [
+        "Tritare nel mixer le mandorle insieme a metà dello zucchero, lasciando una granella grossolana.",
+        "Passare la farina al setaccio e mescolarvi lo zucchero residuo, la granella zuccherata, il sale, la scorza e il burro tagliato a pezzi. Incorporare tuorlo e grappa.",
+        "Lavorare a mano lasciando l'impasto sgranato in briciole grandi, senza ottenere una massa compatta.",
+        "Rivestire il fondo di uno stampo da 24 cm con carta da forno; distribuirvi le briciole senza schiacciarle, riempiendo gli interstizi e mantenendo la superficie irregolare.",
+        "Cuocere a 180 °C per circa 45 minuti, fino a doratura, secondo il procedimento della fonte."
+      ],
+      "temperature": "180 °C; modalità del forno e preriscaldamento non dichiarati."
     }
   ]
 }
