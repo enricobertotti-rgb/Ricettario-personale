@@ -44819,6 +44819,56 @@
         "Fondere a bagnomaria il cioccolato fondente. Spatolarlo prima sul fondo e farlo asciugare; ricoprire poi le calotte e attendere che la copertura si solidifichi."
       ],
       "temperature": "Forno statico preriscaldato a 170 °C; temperatura del riposo e del cioccolato non dichiarate."
+    },
+    {
+      "author": "Redazione",
+      "baseRecordSha256": "bb187d03357fcf4a830799b9779c0647005f134fe2dfd44b29df5fb21a7bcdb4",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Non dichiarata separatamente",
+      "description": "Dolce fritto a corona con palline di pasta, mandorle, canditi e miele.",
+      "id": "SRC-b0343c5e5fcefb1c",
+      "ingredients": [
+        "500 g miele liquido",
+        "100 g mandorle",
+        "50 g frutta candita",
+        "Farina bianca q.b. per l’impasto e per la spianatoia",
+        "Un po’ di scorza di limone grattugiata",
+        "2 cucchiaiate di liquore aromatico",
+        "3 uova",
+        "2 cucchiaiate di olio d’oliva per l’impasto; altro olio per friggere e ungere lo stampo, senza quantità dichiarata"
+      ],
+      "name": "Cicerchiata al miele, mandorle e canditi — La Cucina Italiana",
+      "notes": "La fonte indica la farina necessaria per ottenere una pasta abbastanza morbida, senza peso; la scorza è indicata come poca e il liquore aromatico non è specificato. Non sono dichiarate le temperature di frittura e del miele, né i tempi parziali o la conservazione. Il punto del miele è descritto mediante la prova della goccia in acqua fredda. La fonte classifica la ricetta sotto il tag Umbria.",
+      "origin": "La fonte classifica la ricetta sotto il tag Umbria.",
+      "originalTimes": {
+        "cook": "Non dichiarata separatamente",
+        "prep": "Non dichiarata separatamente",
+        "rest": "Raffreddare fino a solidificazione; durata non dichiarata.",
+        "total": "1 ora dichiarata dalla fonte"
+      },
+      "originalTitle": "Cicerchiata",
+      "originalYield": "12 porzioni",
+      "photo": null,
+      "prep": "Non dichiarata separatamente",
+      "publisher": "La Cucina Italiana",
+      "rest": "Raffreddare fino a solidificazione; durata non dichiarata.",
+      "reviewedRecordSha256": "5bd751d1d1016037ab0da65a5510f07248ba24e146c0adb5287790facc84ecb1",
+      "serves": "12 porzioni",
+      "source": "https://www.lacucinaitaliana.it/ricetta/dolci-e-dessert/cicerchiata-2/",
+      "sourceOriginalId": "SRC-b0343c5e5fcefb1c",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-b0343c5e5fcefb1c-R1",
+      "steps": [
+        "Sbattere le uova in una ciotola; aggiungere due cucchiaiate di olio d’oliva, due di liquore aromatico e poca scorza di limone grattugiata. Mescolare.",
+        "Incorporare gradualmente la farina necessaria per una pasta abbastanza morbida. Su una spianatoia leggermente infarinata formare cordoncini grossi quanto un mignolo.",
+        "Tagliare i cordoncini in pezzetti molto piccoli e arrotondarli tra le mani. Friggere le palline in abbondante olio, sgocciolarle su carta assorbente e tenerle da parte.",
+        "Scottare e pelare le mandorle, quindi ridurle in filetti.",
+        "Scaldare il miele finché una goccia fatta cadere in acqua fredda si rapprende. Togliere dal fuoco e unire le palline, i filetti di mandorla e i canditi sminuzzati.",
+        "Oliare uno stampo rotondo a ciambella, trasferirvi il composto e livellarlo. Farlo raffreddare fino a solidificazione, sformare e servire."
+      ],
+      "temperature": "Temperature di frittura e del miele non dichiarate; prova della goccia in acqua fredda."
     }
   ]
 }
