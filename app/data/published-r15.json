@@ -44705,6 +44705,64 @@
         "Sformare e far raffreddare prima del consumo."
       ],
       "temperature": "Prima lievitazione 28–30 °C; forno caldo 180 °C, poi 160 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Joëlle Néderlants (credito ricetta; firma Redazione)",
+      "baseRecordSha256": "bf1645bbcfba1facfb37f808926566d36b422921c559dd42f93bbe39911dbcf2",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Riso al dente (durata non specificata); forno circa 1 ora.",
+      "description": "Dolce delle feste del Montefeltro e della Romagna, in questa versione con riso, pane raffermo, cacao, frutta secca, mela e liquore.",
+      "id": "SRC-0b5774b1a8e65b86",
+      "ingredients": [
+        "420 g latte",
+        "200 g riso Originario",
+        "150 g pane raffermo",
+        "150 g zucchero di canna",
+        "120 g uvetta",
+        "100 g fichi secchi",
+        "60 g gherigli di noce",
+        "60 g nocciole",
+        "50 g cacao",
+        "50 g Grand Marnier",
+        "30 g farina di castagne",
+        "2 uova",
+        "1 mela Renetta",
+        "1 arancia (scorza nel procedimento)",
+        "Sale (dose non dichiarata)"
+      ],
+      "name": "Bostrengo di riso, pane e farina di castagne — Joëlle Néderlants",
+      "notes": "La finitura facoltativa non ha dosi dichiarate. Non sono indicati quantità d'acqua, durata ammollo/riso/raffreddamento, modalità forno, misura degli stampi oltre allo spessore dell'impasto, temperatura al cuore, raffreddamento finale o conservazione. Il testo dello step 2 contiene un inciso ambiguo sul pane; lo step 3 esplicita l'unione degli ingredienti. L'introduzione cita altre versioni regionali anche salate senza ricette complete: non si aggiungono ingredienti estranei alla formula. La fonte non precisa che l'acqua del riso debba essere abbondante; non si aggiungono quantità o indicazioni assenti.",
+      "origin": "Montefeltro e Romagna secondo la fonte; formulazione di Joëlle Néderlants.",
+      "originalTimes": {
+        "cook": "Riso al dente (durata non specificata); forno circa 1 ora.",
+        "prep": "Non dichiarato separatamente.",
+        "rest": "Ammollo dell'uvetta in acqua tiepida e raffreddamento del riso: durate non dichiarate.",
+        "total": "1 ora e 30 minuti nel riepilogo."
+      },
+      "originalTitle": "Bostrengo",
+      "originalYield": "16–18 porzioni",
+      "photo": null,
+      "prep": "Non dichiarato separatamente.",
+      "publisher": "La Cucina Italiana",
+      "rest": "Ammollo dell'uvetta in acqua tiepida e raffreddamento del riso: durate non dichiarate.",
+      "reviewedRecordSha256": "b1bdc29343ce30ad80a963f8c707a70c95329d0555d89a942e93e5bde82350df",
+      "safety_notes": "Per il riso cotto, Food Standards Scotland raccomanda un raffreddamento rapido, idealmente entro un'ora, facilitato dalla suddivisione in porzioni piccole; se non utilizzato subito, conservarlo in frigorifero e utilizzarlo entro 24 ore (https://www.foodstandards.gov.scot/consumer-advice/food-safety/food-safety-in-the-kitchen/food-storage). Questa indicazione riguarda il riso cotto prima dell'impasto, non una durata di conservazione convalidata del dolce finito. Per il dolce, la ricetta non dichiara una durata di conservazione: non lasciarlo a lungo a temperatura ambiente e refrigerarlo se non consumato subito.",
+      "serves": "16–18 porzioni",
+      "source": "https://www.lacucinaitaliana.it/ricetta/dolci-e-dessert/bostrengo/",
+      "sourceOriginalId": "SRC-0b5774b1a8e65b86",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-0b5774b1a8e65b86-R1",
+      "steps": [
+        "Cuocere il riso al dente in acqua salata in ebollizione; scolarlo e lasciarlo raffreddare.",
+        "Ridurre il pane raffermo in briciole con il frullatore. Mettere l'uvetta in acqua tiepida per ammorbidirla; tritare noci, nocciole e fichi.",
+        "In una ciotola grande riunire riso, pane e latte. Unire la frutta secca tritata, l'uvetta scolata e strizzata, le uova precedentemente sbattute, zucchero, cacao, farina di castagne, buccia d'arancia grattugiata e liquore.",
+        "Togliere buccia e torsolo alla mela; grattugiarla direttamente nell'impasto.",
+        "Mescolare per uniformare la massa. Rivestire il fondo di una placca o di stampi a parete alta con carta da forno, distribuire il composto formando uno strato di 4–5 cm. Cuocere a 170 °C per circa un'ora.",
+        "Portare in tavola il dolce intero oppure diviso in piccoli quadrati. A piacere rifinire con frutta secca tritata, panna montata o zucchero a velo."
+      ],
+      "temperature": "Acqua in ebollizione per riso; acqua tiepida per uvetta; forno 170 °C, modalità non dichiarata."
     }
   ]
 }
