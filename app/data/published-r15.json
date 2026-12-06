@@ -44516,6 +44516,78 @@
         "Togliere i panetti dal forno e farli raffreddare. La fonte raccomanda di attendere almeno 24 ore prima di servirli."
       ],
       "temperature": "Forno 170 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Stefania Di Leo (attribuzione nella scheda indicizzata; non visibile nel testo della pagina aperta)",
+      "baseRecordSha256": "44dd5f47721cda95d2457c8f2424abaab495eaab34ff78d5f30b4e2b8becc8ca",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "60 minuti nel riepilogo; circa 20 minuti sul fuoco e circa 40 minuti in forno",
+      "description": "Dolce natalizio basso a base di fichi secchi, pane, frutta secca, cacao e canditi.",
+      "id": "SRC-60eff268b4a28c94",
+      "ingredients": [
+        "400 g fichi secchi",
+        "150 g gherigli di noce tritati",
+        "75 g mandorle tritate",
+        "75 g uvetta",
+        "75 g mollica di pane sbriciolata",
+        "60 g farina 00",
+        "50 g zucchero semolato",
+        "40 g cioccolato in scaglie",
+        "30 g cacao amaro in polvere",
+        "40 ml succo d'arancia",
+        "30 g cedro candito",
+        "30 g arancia candita",
+        "2 cucchiai olio extravergine d'oliva",
+        "1 arancia",
+        "1 limone",
+        "1 cucchiaino caffè in polvere",
+        "1/2 bicchierino caffè espresso",
+        "1/2 bicchiere vino cotto",
+        "1/2 bicchierino rum",
+        "1/2 bicchierino liquore all'anice",
+        "1/2 bicchierino maraschino",
+        "Finitura: gherigli di noce q.b.",
+        "Finitura: ciliegie candite q.b.",
+        "Olio di semi q.b. per lo stampo e la lavorazione"
+      ],
+      "name": "Frustingo marchigiano con fichi, vino cotto e tre liquori — Cookist",
+      "notes": "L'acqua di ammollo/cottura è indicata nel procedimento senza quantità. La ripartizione delle scorze e la temperatura del primo riposo non sono precisate. La fonte indica conservazione sotto campana di vetro a temperatura ambiente fino a 5 giorni; indicazione originale non verificata indipendentemente. Suggerisce brandy o liquore al caffè in alternativa ai liquori e anche una versione senza alcol senza dosi sostitutive; possibili spezie o decorazioni diverse. Nessuna formulazione alternativa completa.",
+      "origin": "Marche, Italia; formulazione della fonte Cookist.",
+      "originalTimes": {
+        "cook": "60 minuti nel riepilogo; circa 20 minuti sul fuoco e circa 40 minuti in forno",
+        "prep": "45 minuti nel riepilogo",
+        "rest": "circa 3 ore iniziali; 30 minuti di raffreddamento; una notte in frigorifero (12 ore nel riepilogo); raffreddamento finale senza durata dichiarata",
+        "total": "non dichiarato"
+      },
+      "originalTitle": "Frustingo marchigiano",
+      "originalYield": "6–8 persone; stampo a cerniera 22 cm",
+      "photo": null,
+      "prep": "45 minuti nel riepilogo",
+      "publisher": "Cookist",
+      "rest": "circa 3 ore iniziali; 30 minuti di raffreddamento; una notte in frigorifero (12 ore nel riepilogo); raffreddamento finale senza durata dichiarata",
+      "reviewedRecordSha256": "4e888f752146d2b7aa4f107e266d025c5247b89e5c1383aed6fc37a64bf17002",
+      "safety_notes": "La fonte indica fino a cinque giorni sotto campana a temperatura ambiente, ma non sono disponibili prove di stabilità di questa preparazione casalinga. In via prudenziale, dopo il raffreddamento conservare coperto in frigorifero e consumare in breve tempo; non considerare verificata la durata di cinque giorni. Il Ministero della Salute raccomanda di refrigerare gli alimenti cotti deperibili (https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/sicurezza-domestica-degli-alimenti/).",
+      "serves": "6–8 persone; stampo a cerniera 22 cm",
+      "source": "https://www.cookist.it/frustingo-ricetta/",
+      "sourceOriginalId": "SRC-60eff268b4a28c94",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-60eff268b4a28c94-R1",
+      "steps": [
+        "Tagliare i fichi. Metterli in una casseruola dal fondo spesso con acqua a copertura, vino cotto e scorze degli agrumi; mescolare e attendere circa 3 ore.",
+        "Portare a leggero bollore per circa 20 minuti. A fuoco spento incorporare l'uvetta; mescolare e lasciare intiepidire 30 minuti.",
+        "Togliere le scorze. Trasferire fichi e uvetta in una ciotola usando una schiumarola.",
+        "Far assorbire il liquido di cottura alla mollica di pane raffermo e unirla alla frutta.",
+        "Incorporare zucchero, noci, mandorle, canditi, espresso e caffè macinato; aggiungere altra scorza d'arancia grattugiata.",
+        "Unire cioccolato, mescolare e versare i tre liquori. Incorporare cacao e olio extravergine.",
+        "Aggiungere succo d'arancia filtrato, mescolare, poi incorporare la farina setacciata.",
+        "Coprire con pellicola e refrigerare per una notte.",
+        "Il giorno seguente oliare uno stampo apribile da 22 cm rivestito di carta forno. Distribuire l'impasto e spianarlo con il retro di un cucchiaio unto di olio di semi.",
+        "Decorare con noci e ciliegie candite; infornare in forno caldo a 170 °C per circa 40 minuti.",
+        "Lasciare raffreddare, estrarre dallo stampo e servire su un piatto."
+      ],
+      "temperature": "Forno caldo a 170 °C; modalità non dichiarata."
     }
   ]
 }
