@@ -44891,25 +44891,30 @@
         "Sale: un pizzico nel procedimento"
       ],
       "name": "Torta de fregoloti trentina alle mandorle e grappa — Maurizio Santin",
-      "notes": "Gambero Rosso indica 20 minuti di cottura nella testata, ma circa 45 minuti nel procedimento, che precisa di arrivare alla doratura a 180 °C. Si conservano entrambi i tempi dichiarati; per l'esecuzione si segue l'indicazione dettagliata del procedimento e si osserva la doratura. La fonte suggerisce di spezzare la torta irregolarmente con la punta di un coltello per il servizio. Tipo di farina, temperatura del burro, modalità del forno, preriscaldamento, raffreddamento e conservazione non dichiarati.",
+      "notes": "Gambero Rosso indica 20 minuti di cottura nella testata, ma circa 45 minuti nel procedimento, che precisa di arrivare alla doratura a 180 °C. Si conservano entrambi i tempi dichiarati; per l'esecuzione si segue l'indicazione dettagliata del procedimento e si osserva la doratura. La fonte suggerisce di spezzare la torta irregolarmente con la punta di un coltello per il servizio. Tipo di farina, temperatura del burro, modalità del forno, preriscaldamento, raffreddamento e conservazione non dichiarati. Il tempo noto calcolato è di circa 1 ora e 5 minuti (20 minuti di preparazione e circa 45 minuti di cottura); la durata complessiva fino al servizio non è determinabile perché la fonte non quantifica l'eventuale raffreddamento.",
       "origin": "Trentino, secondo la fonte.",
       "originalTimes": {
         "cook": "20 minuti in testata; circa 45 minuti nel procedimento.",
         "prep": "20 minuti (testata).",
         "rest": "Non dichiarato.",
-        "total": "Non dichiarato; tempi della fonte discordanti."
+        "total": "Circa 1 ora e 5 minuti di durata nota (20 minuti di preparazione + circa 45 minuti di cottura); eventuale raffreddamento non quantificato. Totale complessivo non dichiarato dalla fonte."
       },
       "originalTitle": "Torta de fregoloti",
       "originalYield": "4 persone; stampo da 24 cm.",
       "photo": null,
       "prep": "20 minuti (testata).",
+      "publicationUpdate": {
+        "baseAppSha256": "8dba092b6ad1bd733bca386bacdc36380b204536c038d43cea08046374354999",
+        "previousAppSha256": "8dba092b6ad1bd733bca386bacdc36380b204536c038d43cea08046374354999",
+        "reviewedDigest": "a65413c0d8f10371f57d3badee6d3edab7ece697bf0d02b796826b77254dfa08"
+      },
       "publisher": "Gambero Rosso",
       "rest": "Non dichiarato.",
-      "reviewedRecordSha256": "153e8dcf905f732217b000021c37fe973af02d1bec41b5d081fea188a09ff101",
+      "reviewedRecordSha256": "a65413c0d8f10371f57d3badee6d3edab7ece697bf0d02b796826b77254dfa08",
       "serves": "4 persone; stampo da 24 cm.",
       "source": "https://www.gamberorosso.it/ricette/dolci/torta-de-fregoloti/",
       "sourceOriginalId": "SRC-fc9c310b9986d066",
-      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-fc9c310b9986d066-R1",
+      "sourceReviewRevision": "CUR-TEMPI06-20261206-SRC-fc9c310b9986d066-R2",
       "steps": [
         "Tritare nel mixer le mandorle insieme a metà dello zucchero, lasciando una granella grossolana.",
         "Passare la farina al setaccio e mescolarvi lo zucchero residuo, la granella zuccherata, il sale, la scorza e il burro tagliato a pezzi. Incorporare tuorlo e grappa.",
