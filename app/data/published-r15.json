@@ -44588,6 +44588,61 @@
         "Lasciare raffreddare, estrarre dallo stampo e servire su un piatto."
       ],
       "temperature": "Forno caldo a 170 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Giancarlo Perbellini",
+      "baseRecordSha256": "72ecfddd16cb48014c98531ff0491ccc5da3b10f0981f6ec467b474d302750ff",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "20–25 minuti",
+      "description": "Dolce natalizio lievitato a forma di stella, con burro, vaniglia e copertura di pinoli.",
+      "id": "SRC-274a6ee0dc338572",
+      "ingredients": [
+        "500 g farina forte",
+        "350 g burro",
+        "200 g uova",
+        "80 g zucchero",
+        "75 g latte",
+        "35 g tuorli",
+        "20 g lievito di birra fresco",
+        "10 g sale",
+        "1 baccello di vaniglia",
+        "Finitura: 30 g pinoli",
+        "Finitura: 30 g zucchero di canna",
+        "Finitura: arancia (scorza; quantità non dichiarata)",
+        "Finitura: cannella (quantità non dichiarata)"
+      ],
+      "name": "Nadalin veronese al burro e pinoli — Giancarlo Perbellini",
+      "notes": "La fonte consiglia di riportare il dolce a temperatura ambiente o in un locale tiepido prima del servizio, per ammorbidire il burro. Farina per il banco e pochissima acqua per la finitura citate solo nel procedimento; nessuna quantità aggiunta arbitrariamente. Conservazione, raffreddamento, temperatura finale dell'impasto, temperatura del primo riposo, tipo di attrezzatura e preriscaldamento non dichiarati. La foto mostra una spolveratura chiara, non indicata tra gli ingredienti o nel metodo: non integrata nella formula. Nessuna variante completa dichiarata.",
+      "origin": "Verona, Veneto, Italia; formulazione di Giancarlo Perbellini pubblicata da La Cucina Italiana.",
+      "originalTimes": {
+        "cook": "20–25 minuti",
+        "prep": "Impastamento circa 35–40 minuti",
+        "rest": "30 minuti coperto; circa 2 ore a 28 °C; prima del servizio riposo a temperatura ambiente o in locale tiepido senza durata indicata",
+        "total": "1 ora più 2 ore e 30 minuti di lievitazione (riepilogo della fonte)"
+      },
+      "originalTitle": "Nadalin, il dolce natalizio di Verona",
+      "originalYield": "2 dolci",
+      "photo": null,
+      "prep": "Impastamento circa 35–40 minuti",
+      "publisher": "La Cucina Italiana",
+      "rest": "30 minuti coperto; circa 2 ore a 28 °C; prima del servizio riposo a temperatura ambiente o in locale tiepido senza durata indicata",
+      "reviewedRecordSha256": "26ddf2befe013236900701e242259c27697961d25622388800b842a2a23962bd",
+      "serves": "2 dolci",
+      "source": "https://www.lacucinaitaliana.it/ricetta/nadalin-il-dolce-natalizio-di-verona/",
+      "sourceOriginalId": "SRC-274a6ee0dc338572",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-274a6ee0dc338572-R1",
+      "steps": [
+        "Avviare l'impasto con farina, lievito e latte; introdurre gradualmente le uova, poi i tuorli.",
+        "Quando la rete glutinica è elastica, incorporare poco alla volta il burro tagliato a pezzi e lo zucchero; aggiungere vaniglia e, per ultimo, sale. L'impastamento complessivo richiede circa 35–40 minuti.",
+        "Sul banco infarinato formare una palla e trasferirla in una ciotola; chiudere con pellicola e attendere 30 minuti.",
+        "Ricavare due panetti uguali e farli lievitare per circa 2 ore a 28 °C.",
+        "Incidere o tagliare i panetti per sagomarli a stella. Distribuire i pinoli e lo zucchero di canna mescolato con pochissima acqua, cannella e scorza d'arancia.",
+        "Cuocere a 180 °C in forno ventilato per 20–25 minuti."
+      ],
+      "temperature": "Lievitazione 28 °C; forno ventilato 180 °C."
     }
   ]
 }
