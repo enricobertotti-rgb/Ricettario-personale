@@ -44763,6 +44763,62 @@
         "Portare in tavola il dolce intero oppure diviso in piccoli quadrati. A piacere rifinire con frutta secca tritata, panna montata o zucchero a velo."
       ],
       "temperature": "Acqua in ebollizione per riso; acqua tiepida per uvetta; forno 170 °C, modalità non dichiarata."
+    },
+    {
+      "author": "Claudia Compagni",
+      "baseRecordSha256": "0b70e95688b4a4db19b3df03aa80ba840c9160f0e1369d17754931cc61ff2429",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Circa 40 minuti nel procedimento",
+      "description": "Dolce natalizio ferrarese a calotta con cacao, mandorle, cedro candito, Marsala e copertura di cioccolato fondente.",
+      "id": "SRC-b392a9d751855b23",
+      "ingredients": [
+        "700 g farina + farina per la lavorazione",
+        "500 g zucchero",
+        "200 g cacao amaro",
+        "100 g cacao dolce",
+        "200 g mandorle tostate",
+        "200 g cedro candito",
+        "300 ml Marsala",
+        "1 tazzina caffè espresso forte",
+        "2 cucchiaini cannella in polvere",
+        "1/2 cucchiaio chiodi di garofano",
+        "800 g cioccolato fondente per copertura",
+        "1 pizzico sale",
+        "1 dl acqua + eventuale altra acqua q.b. (nel procedimento)"
+      ],
+      "name": "Pampapato ferrarese al Marsala e caffè — Claudia Compagni",
+      "notes": "Sale&Pepe indica dosi per 2 dolci nel riepilogo, ma 2 o 3 porzioni d'impasto nel procedimento. Il totale dichiarato di 40 minuti non comprende coerentemente preparazione, cottura e riposo. La fonte ammette vino al posto del Marsala; non precisa tipo di farina, peso o diametro delle calotte, temperatura del riposo o durata di conservazione dopo la copertura. Il riquadro tradizionale menziona anche un'esposizione all'aria di 2–3 settimane, distinta dal riposo minimo di 2 giorni. Non è indicato lievito.",
+      "origin": "Ferrara, Emilia-Romagna; formulazione di Claudia Compagni secondo Sale&Pepe.",
+      "originalTimes": {
+        "cook": "Circa 40 minuti nel procedimento",
+        "prep": "30 minuti nel riepilogo",
+        "rest": "Raffreddamento senza durata indicata; almeno 2 giorni di riposo con telo umido secondo la fonte; asciugatura della copertura senza durata indicata.",
+        "total": "40 minuti nel riepilogo, non coerenti con preparazione, cottura e riposo riportati separatamente."
+      },
+      "originalTitle": "Pampapato ferrarese",
+      "originalYield": "Dosi per 2 nel riepilogo; impasto diviso in 2 o 3 parti nel procedimento.",
+      "photo": null,
+      "prep": "30 minuti nel riepilogo",
+      "publisher": "Sale&Pepe",
+      "rest": "Raffreddamento senza durata indicata; almeno 2 giorni di riposo con telo umido secondo la fonte; asciugatura della copertura senza durata indicata.",
+      "reviewedRecordSha256": "7d7fcb248b2af307a4f16761717d61daa9acb875d40fe6be3a8cba3346379ad3",
+      "safety_notes": "La maturazione umida è una tecnica tradizionale: il disciplinare del Pampapato/Pampepato di Ferrara IGP (Gazzetta Ufficiale 30 dicembre 2015, art. 4.2.4, https://www.gazzettaufficiale.it/eli/gu/2015/12/30/302/sg/pdf#page=44) prevede una fase di maturazione in locali appositi con umidità controllata. Questo non convalida il riposo domestico con telo bagnato né l'esposizione all'aria per settimane della ricetta Sale&Pepe. Evitare maturazioni prolungate in ambienti non controllati; utilizzare una procedura igienica validata per la propria preparazione. Non è documentata una durata di conservazione sicura per questa formulazione.",
+      "serves": "Dosi per 2 nel riepilogo; impasto diviso in 2 o 3 parti nel procedimento.",
+      "source": "https://www.salepepe.it/ricette/dolci-dessert/pampapato-ferrarese/",
+      "sourceOriginalId": "SRC-b392a9d751855b23",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-b392a9d751855b23-R1",
+      "steps": [
+        "Tagliare il cedro a dadini e pestare finemente i chiodi di garofano.",
+        "In una ciotola capiente riunire farina, zucchero, entrambi i cacao, mandorle tostate, cannella, chiodi di garofano, sale e cedro. Aprire un incavo e incorporarvi 1 dl d’acqua, caffè e Marsala (oppure vino), usando una spatola rigida.",
+        "Impastare a mano fino a ottenere una massa soda, morbida e leggermente adesiva; se rimane sgranata, aggiungere acqua a cucchiaiate secondo necessità.",
+        "Sulla spianatoia infarinata dividere in 2 o 3 porzioni. Con mani umide arrotondarle e appiattirle a calotta. Disporre sulla placca con carta forno; cuocere in forno statico già caldo a 170 °C per circa 40 minuti, fino a stecchino asciutto. Fare raffreddare.",
+        "Secondo la fonte, coprire i dolci con un telo di cotone inumidito e ben strizzato; lasciar riposare almeno 2 giorni, rinnovando l'umidità del telo e girando i dolci. Per le precauzioni relative a questa maturazione, vedere la nota di sicurezza.",
+        "Fondere a bagnomaria il cioccolato fondente. Spatolarlo prima sul fondo e farlo asciugare; ricoprire poi le calotte e attendere che la copertura si solidifichi."
+      ],
+      "temperature": "Forno statico preriscaldato a 170 °C; temperatura del riposo e del cioccolato non dichiarate."
     }
   ]
 }
