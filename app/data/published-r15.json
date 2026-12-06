@@ -44462,6 +44462,60 @@
         "Infornare per circa 18 minuti a 175 °C in modalità ventilata oppure a 190 °C in modalità statica."
       ],
       "temperature": "Fuoco basso per il ripieno; forno ventilato 175 °C oppure statico 190 °C."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "07841811ee15c66ac5821f6b898263f843c498dd78f9b9ea46ff246b850e65c3",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "30 minuti nel riepilogo; circa 20 minuti nel procedimento",
+      "description": "Dolce natalizio di frutta secca, cioccolato, miele e spezie formato in due panetti.",
+      "id": "SRC-c18c013851f0b928",
+      "ingredients": [
+        "75 g noci",
+        "75 g mandorle",
+        "75 g nocciole",
+        "75 g uvetta",
+        "150 g miele",
+        "75 g cioccolato fondente",
+        "1 cucchiaino cannella",
+        "60 g canditi",
+        "Pepe nero q.b.",
+        "175 g farina 00",
+        "Noce moscata q.b."
+      ],
+      "name": "Panpepato di Terni al miele e cioccolato — Umbria Tourism",
+      "notes": "La scheda indica 30 minuti di cottura nel riepilogo, ma circa 20 minuti a 170 °C nel procedimento: entrambe le indicazioni sono conservate. La durata dell’ammollo, la temperatura del miele, il peso dei panetti, il preriscaldamento e la modalità del forno non sono indicati. Conservazione non dichiarata. La denominazione IGP del prodotto non certifica questa preparazione casalinga.",
+      "origin": "Terni, Umbria; formulazione riportata dal portale regionale.",
+      "originalTimes": {
+        "cook": "30 minuti nel riepilogo; circa 20 minuti nel procedimento",
+        "prep": "20 minuti nel riepilogo",
+        "rest": "ammollo senza durata dichiarata; raffreddamento senza durata; almeno 24 ore prima del servizio consigliate",
+        "total": "non dichiarato"
+      },
+      "originalTitle": "Panpepato di Terni",
+      "originalYield": "4 persone; 2 panetti uguali",
+      "photo": null,
+      "prep": "20 minuti nel riepilogo",
+      "publisher": "Umbria Tourism — portale ufficiale della Regione Umbria",
+      "rest": "ammollo senza durata dichiarata; raffreddamento senza durata; almeno 24 ore prima del servizio consigliate",
+      "reviewedRecordSha256": "1781c8b95b75abab3772f1904449f788a4ddb22586cc56bf7abe38a3207a7532",
+      "serves": "4 persone; 2 panetti uguali",
+      "source": "https://www.umbriatourism.it/it/w/panpepato-di-terni",
+      "sourceOriginalId": "SRC-c18c013851f0b928",
+      "sourceReviewRevision": "CUR-ROLES04-20261206-SRC-c18c013851f0b928-R1",
+      "steps": [
+        "Lasciare l’uvetta in ammollo.",
+        "Ridurre il cioccolato in scaglie con la grattugia; tritare grossolanamente noci, mandorle e nocciole.",
+        "Riunire la frutta secca in un recipiente medio-grande. Aggiungere cioccolato e canditi, amalgamando con un mestolo.",
+        "Scolare l’uvetta e incorporarla insieme a cannella, noce moscata e pepe.",
+        "Riscaldare il miele e aggiungerlo al composto, continuando a mescolare.",
+        "Incorporare la farina passata al setaccio; lavorare fino a ottenere una massa uniforme. Dividerla in due panetti della stessa dimensione e cuocere in forno a 170 °C per circa 20 minuti.",
+        "Togliere i panetti dal forno e farli raffreddare. La fonte raccomanda di attendere almeno 24 ore prima di servirli."
+      ],
+      "temperature": "Forno 170 °C; modalità non dichiarata."
     }
   ]
 }
