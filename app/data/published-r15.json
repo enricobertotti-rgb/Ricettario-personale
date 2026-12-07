@@ -2336,16 +2336,12 @@
       "variants": "La fonte segnala che esistono altre versioni con patate o semola; non appartengono a questa formulazione del panificatore Antonio Fiore e non sono fuse in questa scheda. In assenza di pomodori succosi è consigliato un poco d'acqua, senza quantità; la fonte suggerisce anche pelati con il loro liquido come possibile alternativa."
     },
     {
-      "id": "SAP-20261115-008-7e2fd466",
-      "name": "Castagnaccio toscano con pinoli e uvetta",
+      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
+      "baseRecordSha256": "6ee4632d5264a2f21164a0e960f1e9f07fe6d860ea89680e08b6509550106588",
       "category": "Torte e dolci da forno",
-      "source": "https://www.giallozafferano.com/recipes/Tuscan-chestnut-cake-Castagnaccio.html",
-      "originalYield": "8 porzioni; stampo Ø 32 cm",
-      "originalTimes": "Preparazione: 10 min; Cottura: 35 min; Riposi: Uvetta in acqua 10 min; Totale dichiarato: 45 min, oltre ammollo",
-      "serves": "8 porzioni; stampo Ø 32 cm",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Dolce rustico e basso senza zucchero aggiunto, a base di farina di castagne, frutta secca e rosmarino.",
+      "id": "SAP-20261115-008-7e2fd466",
       "ingredients": [
         "Impasto: Farina di castagne 500 g",
         "Impasto: Acqua 650 g",
@@ -2356,6 +2352,28 @@
         "Impasto: Olio extravergine d’oliva 40 g",
         "Impasto: Sale fino 5 g"
       ],
+      "name": "Castagnaccio toscano con pinoli e uvetta",
+      "notes": "Ricetta tradizionale senza zucchero nella pastella; la dolcezza deriva dalla farina di castagne e dall’uvetta. Preparazione tradizionale toscana senza zucchero aggiunto, con pinoli, uvetta e noci; non unire con torte di castagne di ricetta differente.",
+      "origin": "Specialità tradizionale dell’Italia centrale, specie toscana, diffusa anche in Veneto, Piemonte e Lombardia. La documentazione storica riportata dalla fonte richiama attestazioni del XVI secolo, senza attribuzione certa dell’invenzione.",
+      "originalCategory": "Dolci regionali",
+      "originalTimes": "Preparazione: 10 min; Cottura: 35 min; Riposi: Uvetta in acqua 10 min; Totale dichiarato: 45 min, oltre ammollo",
+      "originalTitle": "Tuscan chestnut cake (Castagnaccio)",
+      "originalYield": "8 porzioni; stampo Ø 32 cm",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "0feb41ce65d12ec06285724bec13e87d49a06e87d44f502f9c4337eafadbab78",
+        "previousAppSha256": "0feb41ce65d12ec06285724bec13e87d49a06e87d44f502f9c4337eafadbab78",
+        "reviewedDigest": "50640b9704dba0085a1357e7a43edfe253464ca953eb0012fd683ef1ef059367"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "50640b9704dba0085a1357e7a43edfe253464ca953eb0012fd683ef1ef059367",
+      "safety_notes": "Contiene frutta a guscio (noci e pinoli). Ricetta priva di zucchero aggiunto nella lista ingredienti. Conservare coperto a temperatura ambiente per alcuni giorni, secondo quanto riportato dalla fonte.",
+      "serves": "8 porzioni; stampo Ø 32 cm",
+      "source": "https://www.giallozafferano.com/recipes/Tuscan-chestnut-cake-Castagnaccio.html",
+      "sourceOriginalId": "SAP-20261115-008-7e2fd466",
+      "sourceReviewRevision": "CUR-R14-20261120-CASTAGNACCIO-R1",
       "steps": [
         "Sciacquare l’uvetta e tenerla in ammollo in acqua fredda per 10 minuti; nel frattempo spezzettare le noci e separare gli aghi di rosmarino.",
         "Setacciare la farina di castagne e aggiungere poco per volta 650 g d’acqua, mescolando con frusta fino a pastella liscia.",
@@ -2365,20 +2383,9 @@
         "Completare con rosmarino e olio, quindi cuocere a 195 °C statico per circa 35 minuti, fino a crepe superficiali e frutta secca dorata.",
         "Lasciare raffreddare prima di tagliare e servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "50640b9704dba0085a1357e7a43edfe253464ca953eb0012fd683ef1ef059367",
-      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
       "temperature": "Forno statico 195 °C",
-      "description": "Dolce rustico e basso senza zucchero aggiunto, a base di farina di castagne, frutta secca e rosmarino.",
-      "origin": "Specialità tradizionale dell’Italia centrale, specie toscana, diffusa anche in Veneto, Piemonte e Lombardia. La documentazione storica riportata dalla fonte richiama attestazioni del XVI secolo, senza attribuzione certa dell’invenzione.",
-      "notes": "Ricetta tradizionale senza zucchero nella pastella; la dolcezza deriva dalla farina di castagne e dall’uvetta. Preparazione tradizionale toscana senza zucchero aggiunto, con pinoli, uvetta e noci; non unire con torte di castagne di ricetta differente.\n\nNote sicurezza: Contiene frutta a guscio (noci e pinoli). Ricetta priva di zucchero aggiunto nella lista ingredienti. Conservare coperto a temperatura ambiente per alcuni giorni, secondo quanto riportato dalla fonte.",
-      "originalTitle": "Tuscan chestnut cake (Castagnaccio)",
-      "originalCategory": "Dolci regionali",
-      "baseRecordSha256": "6ee4632d5264a2f21164a0e960f1e9f07fe6d860ea89680e08b6509550106588",
-      "sourceOriginalId": "SAP-20261115-008-7e2fd466",
-      "sourceReviewRevision": "CUR-R14-20261120-CASTAGNACCIO-R1",
       "variantNotes": "La fonte indica che il castagnaccio si può gustare anche tiepido oppure freddo; non segnala una variante alternativa con dosi quantificate.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte indica che il castagnaccio si può gustare anche tiepido oppure freddo; non segnala una variante alternativa con dosi quantificate."
     },
     {
       "id": "SAP-20261115-12H-04-FRIEDMILK",
@@ -2425,16 +2432,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-20261115-13H-10-MINESTRONE",
-      "name": "Minestrone alla milanese con riso e cotenne",
+      "author": "Redazione GialloZafferano (autore individuale non specificato)",
+      "baseRecordSha256": "e19cead9316fc14583bed8ade5e83fd44c71ffdcd12fa8f15dc1ca15607dbe2b",
       "category": "Zuppe, minestre e vellutate",
-      "source": "https://www.giallozafferano.com/recipes/minestrone-alla-milanese.html",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 30 min; cottura 60 min (facoltativi altri 5–10 min se le verdure non sono tenere); ammollo dei fagioli almeno 12 ore.",
-      "serves": "4 porzioni",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Minestrone lombardo con riso Arborio, ortaggi, fagioli borlotti, lardo e cotenne di maiale, profumato con salvia, rosmarino e prezzemolo.",
+      "id": "SAP-20261115-13H-10-MINESTRONE",
       "ingredients": [
         "100 g riso Arborio",
         "150 g verza",
@@ -2459,6 +2462,28 @@
         "3 cucchiai d'olio extravergine d'oliva (fonte: 3 spoonfuls)",
         "Acqua q.b. (fonte: to taste, sufficiente a coprire le verdure)"
       ],
+      "name": "Minestrone alla milanese con riso e cotenne",
+      "notes": "Nella fonte originale sono presenti 150 g di sedano; voce assente dalla lista ingredienti del record sorgente storico, ora reinserita perché direttamente attestata nell'elenco originale. Fonte in inglese: '3 spoonfuls' d'olio, qui rese come cucchiai senza alterare il numero. Il totale non comprende le 12 ore di ammollo.",
+      "origin": "Milano, Lombardia, Italia (attribuzione esplicita nella fonte)",
+      "originalCategory": "Primi",
+      "originalTimes": "Preparazione 30 min; cottura 60 min (facoltativi altri 5–10 min se le verdure non sono tenere); ammollo dei fagioli almeno 12 ore.",
+      "originalTitle": "Minestrone alla milanese",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "d911b72c32ef2831354f3abc4212c8453484a9a5055af3e6fbb116a9df364df5",
+        "previousAppSha256": "d911b72c32ef2831354f3abc4212c8453484a9a5055af3e6fbb116a9df364df5",
+        "reviewedDigest": "547f8c811e3c87585187aa7061b0ca536df39bfbbec1c82d627637c0e64c349c"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "547f8c811e3c87585187aa7061b0ca536df39bfbbec1c82d627637c0e64c349c",
+      "safety_notes": "Allergene latte nel Grana Padano; la ricetta contiene lardo e cotenna di maiale. Ammollo dei legumi e completa cottura sono parte del procedimento documentato.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/minestrone-alla-milanese.html",
+      "sourceOriginalId": "SAP-20261115-13H-10-MINESTRONE",
+      "sourceReviewRevision": "CUR-R14-20261120-MINESTRONE-MILANESE-R1",
       "steps": [
         "Lasciare i fagioli borlotti in ammollo in acqua per almeno 12 ore e scolarli. Tritare insieme salvia e rosmarino; tritare a parte il prezzemolo.",
         "Tagliare il lardo a striscioline e la cotenna a dadini piccoli. Lavare e tagliare a dadini zucchine, sedano, carote, pomodori e patate; tagliare anche parte della cipolla. Sbucciare le cipolline borettane e lasciarle intere.",
@@ -2469,20 +2494,9 @@
         "Aggiungere passata, verza e riso. Coprire e cuocere altri 20 minuti; se necessario prolungare per 5–10 minuti fino a cottura delle verdure e del riso.",
         "Spegnere il fuoco, insaporire con pepe e completare nel piatto con Grana Padano grattugiato."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "547f8c811e3c87585187aa7061b0ca536df39bfbbec1c82d627637c0e64c349c",
-      "author": "Redazione GialloZafferano (autore individuale non specificato)",
       "temperature": "Cottura in casseruola a fuoco basso, con coperchio; nessuna temperatura numerica indicata.",
-      "description": "Minestrone lombardo con riso Arborio, ortaggi, fagioli borlotti, lardo e cotenne di maiale, profumato con salvia, rosmarino e prezzemolo.",
-      "origin": "Milano, Lombardia, Italia (attribuzione esplicita nella fonte)",
-      "notes": "Nella fonte originale sono presenti 150 g di sedano; voce assente dalla lista ingredienti del record sorgente storico, ora reinserita perché direttamente attestata nell'elenco originale. Fonte in inglese: '3 spoonfuls' d'olio, qui rese come cucchiai senza alterare il numero. Il totale non comprende le 12 ore di ammollo.\n\nNote sicurezza: Allergene latte nel Grana Padano; la ricetta contiene lardo e cotenna di maiale. Ammollo dei legumi e completa cottura sono parte del procedimento documentato.",
-      "originalTitle": "Minestrone alla milanese",
-      "originalCategory": "Primi",
-      "baseRecordSha256": "e19cead9316fc14583bed8ade5e83fd44c71ffdcd12fa8f15dc1ca15607dbe2b",
-      "sourceOriginalId": "SAP-20261115-13H-10-MINESTRONE",
-      "sourceReviewRevision": "CUR-R14-20261120-MINESTRONE-MILANESE-R1",
       "variantNotes": "La fonte segnala possibili differenze stagionali di verdure e consistenza del brodo tra le versioni lombarde, senza quantità alternative; non sono varianti codificate con dosi.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte segnala possibili differenze stagionali di verdure e consistenza del brodo tra le versioni lombarde, senza quantità alternative; non sono varianti codificate con dosi."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
@@ -2896,16 +2910,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SRC-15115f67c07861b2",
-      "name": "Cacciucco alla livornese di pesce e molluschi",
+      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
+      "baseRecordSha256": "35e1e49b1456c93cf132cb1fe6b39fec47dc5ba7dc822286122abbb1e56ccc8c",
       "category": "Secondi di pesce",
-      "source": "https://www.giallozafferano.com/recipes/cacciucco-alla-livornese.html",
-      "originalYield": "4 porzioni.",
-      "originalTimes": "Preparazione 60 min; cottura dichiarata 2 h; fumetto 40–50 min; cozze circa 5 min; base polpo 10 min, calamari e seppie altri 5 min, stufatura 1 h 10 min, finitura con pesci 10 min e cozze altri 10 min.",
-      "serves": "4 porzioni.",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Zuppa di mare livornese con brodo ricavato dagli scarti del pesce, polpo, seppie, calamari, scampi, scorfano e rana pescatrice, servita sul pane tostato.",
+      "id": "SRC-15115f67c07861b2",
       "ingredients": [
         "850 g scorfano",
         "750 g rana pescatrice",
@@ -2935,6 +2945,28 @@
         "Per servire: 200 g pane",
         "Per servire: 1 spicchio aglio"
       ],
+      "name": "Cacciucco alla livornese di pesce e molluschi",
+      "notes": "Preparazione di pesce e crostacei: rispettare pulizia, integrità e cottura; scartare cozze che non si aprono. Le porzioni e quantità sono quelle della fonte. La fonte elenca anche una costa di sedano per la preparazione principale, oltre a una distinta per il fumetto; mantenere le due voci come documentate senza inventarne un impiego aggiuntivo. Origine livornese attestata; leggenda storica non scambiata per fatto.",
+      "origin": "Livorno, Toscana, Italia (attribuzione esplicitamente presente nella fonte).",
+      "originalCategory": "Secondi",
+      "originalTimes": "Preparazione 60 min; cottura dichiarata 2 h; fumetto 40–50 min; cozze circa 5 min; base polpo 10 min, calamari e seppie altri 5 min, stufatura 1 h 10 min, finitura con pesci 10 min e cozze altri 10 min.",
+      "originalTitle": "Cacciucco alla Livornese",
+      "originalYield": "4 porzioni.",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "70066e930efe14e201a24ca4cbe5e1caea1251fcf34850ed7f31f50a8e6e5b29",
+        "previousAppSha256": "70066e930efe14e201a24ca4cbe5e1caea1251fcf34850ed7f31f50a8e6e5b29",
+        "reviewedDigest": "f9e44f891dcdfbfb69de04950fd8fdc1297cb93ff598f6739293c87b2e87d31e"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "f9e44f891dcdfbfb69de04950fd8fdc1297cb93ff598f6739293c87b2e87d31e",
+      "safety_notes": "Allergeni: pesce, molluschi, crostacei, glutine (pane). Lavare e pulire accuratamente il pescato; eliminare cozze che non si aprono durante la cottura, rimuovere lische. Fonte: consumare immediatamente, congelamento sconsigliato. Gestire separatamente e in sicurezza frutti di mare crudi e pronti.",
+      "serves": "4 porzioni.",
+      "source": "https://www.giallozafferano.com/recipes/cacciucco-alla-livornese.html",
+      "sourceOriginalId": "SRC-15115f67c07861b2",
+      "sourceReviewRevision": "CUR-R14-20261120-CACCIUCCO-R1",
       "steps": [
         "Pulire accuratamente pesce, molluschi e crostacei, conservando lische e carapaci adatti al fumetto. Spazzolare le cozze, eliminare il bisso, cuocerle in pentola coperta a fuoco vivace per circa 5 minuti finché si aprono; scartare quelle rimaste chiuse, sgusciandone la maggior parte e tenendone alcune intere.",
         "Ridurre polpo a pezzi, seppie e calamari a strisce; sfilettare scorfano e rana pescatrice eliminando le lische, conservandone gli scarti. Pulire gli scampi conservando teste e gusci.",
@@ -2944,20 +2976,9 @@
         "Unire con delicatezza filetti di rana pescatrice, scorfano e scampi; aggiungere altre due tazze di brodo e cuocere coperto 10 minuti. Incorporare le cozze e ultimare per altri 10 minuti.",
         "Tostare per circa 5 minuti le fette di pane sotto il grill e strofinarle con aglio. Completare il cacciucco con prezzemolo tritato e servirlo subito, molto caldo, con il pane."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "f9e44f891dcdfbfb69de04950fd8fdc1297cb93ff598f6739293c87b2e87d31e",
-      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
       "temperature": "Fuoco alto per aprire le cozze; moderato per il fumetto; fuoco basso nella stufatura. Nessuna temperatura numerica fornita.",
-      "description": "Zuppa di mare livornese con brodo ricavato dagli scarti del pesce, polpo, seppie, calamari, scampi, scorfano e rana pescatrice, servita sul pane tostato.",
-      "origin": "Livorno, Toscana, Italia (attribuzione esplicitamente presente nella fonte).",
-      "notes": "Preparazione di pesce e crostacei: rispettare pulizia, integrità e cottura; scartare cozze che non si aprono. Le porzioni e quantità sono quelle della fonte. La fonte elenca anche una costa di sedano per la preparazione principale, oltre a una distinta per il fumetto; mantenere le due voci come documentate senza inventarne un impiego aggiuntivo. Origine livornese attestata; leggenda storica non scambiata per fatto.\n\nNote sicurezza: Allergeni: pesce, molluschi, crostacei, glutine (pane). Lavare e pulire accuratamente il pescato; eliminare cozze che non si aprono durante la cottura, rimuovere lische. Fonte: consumare immediatamente, congelamento sconsigliato. Gestire separatamente e in sicurezza frutti di mare crudi e pronti.",
-      "originalTitle": "Cacciucco alla Livornese",
-      "originalCategory": "Secondi",
-      "baseRecordSha256": "35e1e49b1456c93cf132cb1fe6b39fec47dc5ba7dc822286122abbb1e56ccc8c",
-      "sourceOriginalId": "SRC-15115f67c07861b2",
-      "sourceReviewRevision": "CUR-R14-20261120-CACCIUCCO-R1",
       "variantNotes": "La fonte suggerisce l'uso di una pentola di terracotta come attrezzatura tradizionale; non costituisce una variante con ingredienti diversi. Il racconto sull'origine livornese è presentato esplicitamente come leggenda.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte suggerisce l'uso di una pentola di terracotta come attrezzatura tradizionale; non costituisce una variante con ingredienti diversi. Il racconto sull'origine livornese è presentato esplicitamente come leggenda."
     },
     {
       "author": "Roberto Panizza",
@@ -3587,16 +3608,12 @@
       "variants": "La fonte menziona la pasta brisée come possibile alternativa alla pasta sfoglia, senza fornire nella scheda dosi diverse per questa variante."
     },
     {
-      "id": "SRC-ecb081b2c2ceb6b0",
-      "name": "Risotto ai calamari con pomodoro e mantecatura al Parmigiano",
+      "author": "Lulù Gargari",
+      "baseRecordSha256": "80d3bdd5094e08597493054ab7cf6ced39d732857a563d7547b1850a733043fc",
       "category": "Risotti, riso e cereali",
-      "source": "https://www.giallozafferano.com/recipes/squid-risotto.html",
-      "originalYield": "4 porzioni.",
-      "originalTimes": "Preparazione 15 min; cottura 20 min.",
-      "serves": "4 porzioni.",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Risotto Carnaroli con calamari, scalogno, vino bianco e concentrato di pomodoro, mantecato con burro e Parmigiano.",
+      "id": "SRC-ecb081b2c2ceb6b0",
       "ingredients": [
         "320 g riso Carnaroli",
         "250 g calamari già puliti e interi",
@@ -3609,6 +3626,28 @@
         "Per mantecare: 50 g Parmigiano Reggiano DOP",
         "Per mantecare: 50 g burro"
       ],
+      "name": "Risotto ai calamari con pomodoro e mantecatura al Parmigiano",
+      "notes": "Il burro previsto per il soffritto è indicato q.b. nella fonte e rimane distinto dai 50 g destinati alla mantecatura. Il sale compare nel procedimento ma non nel prospetto ingredienti: dose non specificata.",
+      "origin": "Risotto di calamari nella versione di Lulù Gargari per GialloZafferano; non attribuire una provenienza regionale esclusiva.",
+      "originalCategory": "Primi piatti",
+      "originalTimes": "Preparazione 15 min; cottura 20 min.",
+      "originalTitle": "Squid Risotto",
+      "originalYield": "4 porzioni.",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "7c033a9bed4142a03d1fdad3ccb2bd680653a1535fa441ec47cf0d06d88bdeff",
+        "previousAppSha256": "7c033a9bed4142a03d1fdad3ccb2bd680653a1535fa441ec47cf0d06d88bdeff",
+        "reviewedDigest": "ab50c2353ae065eae712091669de18a2ebd8587029afede6f5c2f69f04ffd7ec"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "ab50c2353ae065eae712091669de18a2ebd8587029afede6f5c2f69f04ffd7ec",
+      "safety_notes": "Allergeni deducibili: molluschi (calamari), latte (burro e Parmigiano). Fonte: conservare in frigorifero per un massimo di due giorni; congelamento sconsigliato. Cuocere completamente i calamari.",
+      "serves": "4 porzioni.",
+      "source": "https://www.giallozafferano.com/recipes/squid-risotto.html",
+      "sourceOriginalId": "SRC-ecb081b2c2ceb6b0",
+      "sourceReviewRevision": "CUR-R14-20261120-SQUID-RISOTTO-R1",
       "steps": [
         "Preparare il brodo e mantenerlo caldo. Pulire, se necessario, i calamari eliminando cartilagine e parti non commestibili; tagliare il mantello ad anelli e i tentacoli a pezzi.",
         "Tritare lo scalogno e il prezzemolo. Ammorbidire lo scalogno in una casseruola con una noce di burro per un paio di minuti.",
@@ -3616,20 +3655,9 @@
         "Aggiungere i calamari, poi proseguire la cottura del riso bagnando con brodo caldo poco alla volta e aspettando che il liquido sia assorbito prima di aggiungerne altro.",
         "Unire il concentrato di pomodoro verso la parte finale della cottura. Quando il riso è pronto, spegnere il fuoco e mantecare con i 50 g di burro e il Parmigiano grattugiato; completare con prezzemolo tritato e servire subito."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "ab50c2353ae065eae712091669de18a2ebd8587029afede6f5c2f69f04ffd7ec",
-      "author": "Lulù Gargari",
       "temperature": "Cottura in casseruola senza indicazione numerica di temperatura.",
-      "description": "Risotto Carnaroli con calamari, scalogno, vino bianco e concentrato di pomodoro, mantecato con burro e Parmigiano.",
-      "origin": "Risotto di calamari nella versione di Lulù Gargari per GialloZafferano; non attribuire una provenienza regionale esclusiva.",
-      "notes": "Il burro previsto per il soffritto è indicato q.b. nella fonte e rimane distinto dai 50 g destinati alla mantecatura. Il sale compare nel procedimento ma non nel prospetto ingredienti: dose non specificata.\n\nNote sicurezza: Allergeni deducibili: molluschi (calamari), latte (burro e Parmigiano). Fonte: conservare in frigorifero per un massimo di due giorni; congelamento sconsigliato. Cuocere completamente i calamari.",
-      "originalTitle": "Squid Risotto",
-      "originalCategory": "Primi piatti",
-      "baseRecordSha256": "80d3bdd5094e08597493054ab7cf6ced39d732857a563d7547b1850a733043fc",
-      "sourceOriginalId": "SRC-ecb081b2c2ceb6b0",
-      "sourceReviewRevision": "CUR-R14-20261120-SQUID-RISOTTO-R1",
       "variantNotes": "La fonte indica che al posto del concentrato di pomodoro si possono impiegare pomodorini tagliati a metà oppure una salsa leggera di pomodoro, senza fornire equivalenze di dose. Facoltativa scorza di limone grattugiata a fine cottura, non inserita nella lista ingredienti della versione base.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte indica che al posto del concentrato di pomodoro si possono impiegare pomodorini tagliati a metà oppure una salsa leggera di pomodoro, senza fornire equivalenze di dose. Facoltativa scorza di limone grattugiata a fine cottura, non inserita nella lista ingredienti della versione base."
     },
     {
       "id": "SRC-11036d952ae17de9",
@@ -4335,16 +4363,10 @@
       "notes": "Confrontati tutti i sette ingredienti e i passaggi della pagina originale. Incoerenza di conversione sulla fonte: per l'acqua della biga compare '2 tbsp (90 ml)', valori non equivalenti; conservati i 90 ml metrici senza attribuire un'equivalenza corretta. 'Tutta la biga' non aggiunta agli ingredienti come ingrediente ulteriore, essendo composta dai primi tre. Nessuna fotografia utilizzata."
     },
     {
-      "id": "SAP-20261115-12H-02-MILKBREAD",
-      "name": "Panini soffici al latte",
-      "category": "Colazione e lievitati dolci",
-      "source": "https://www.giallozafferano.com/recipes/milk-bread.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "originalTitle": "Milk bread",
-      "originalYield": "30 panini",
-      "originalTimes": "Preparazione: 35 min; Cottura: 30 min; Riposi: Prima lievitazione circa 2 ore; seconda circa 30 min",
-      "temperature": "Forno statico a 175 °C (350 °F)",
-      "serves": "30 panini",
+      "category": "Colazione e lievitati dolci",
+      "description": "Piccoli panini lievitati al latte e burro, adatti a farciture dolci o salate.",
+      "id": "SAP-20261115-12H-02-MILKBREAD",
       "ingredients": [
         "Impasto: Farina Manitoba 150 g",
         "Impasto: Farina tipo 00 350 g",
@@ -4356,6 +4378,22 @@
         "Finitura: Tuorlo 1",
         "Finitura: Latte intero 20 g"
       ],
+      "name": "Panini soffici al latte",
+      "notes": "La fonte contiene una discrepanza redazionale: nel procedimento cita panna per spennellare, nell’elenco ingredienti indica latte. È riportato il latte, secondo la lista delle dosi. La fonte reca una discordanza tra 'cream' nel procedimento della spennellatura e 'milk' nella lista ingredienti; si conserva latte 20g da ingredienti, senza aggiungere panna.",
+      "origin": "La fonte presenta la ricetta come panini casalinghi al latte; non documenta un luogo d’origine specifico.",
+      "originalTimes": "Preparazione: 35 min; Cottura: 30 min; Riposi: Prima lievitazione circa 2 ore; seconda circa 30 min",
+      "originalTitle": "Milk bread",
+      "originalYield": "30 panini",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "d5dd0ee5835224779154ceea4bc80419c988f6c876623c8f7c2c7dcf475c07ab",
+        "previousAppSha256": "d5dd0ee5835224779154ceea4bc80419c988f6c876623c8f7c2c7dcf475c07ab",
+        "reviewedDigest": "f17fe863652762588ed2664cf48e08a3af8fa358a79316e0a584d431d7f1563e"
+      },
+      "reviewedRecordSha256": "f17fe863652762588ed2664cf48e08a3af8fa358a79316e0a584d431d7f1563e",
+      "safety_notes": "Contiene glutine, latte e uovo (finitura). La fonte consiglia conservazione in sacchetto per alimenti per circa 2 giorni; congelabili da cotti e raffreddati.",
+      "serves": "30 panini",
+      "source": "https://www.giallozafferano.com/recipes/milk-bread.html",
       "steps": [
         "Mescolare le due farine con lievito sbriciolato e zucchero nella planetaria.",
         "Versare gradualmente il latte finché la farina lo assorbe; incorporare poco alla volta il burro fuso.",
@@ -4365,23 +4403,14 @@
         "Attendere altri 30 minuti; spennellare con tuorlo mescolato al latte.",
         "Cuocere a 175 °C per circa 30 minuti; lasciar raffreddare prima di farcire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "f17fe863652762588ed2664cf48e08a3af8fa358a79316e0a584d431d7f1563e",
-      "description": "Piccoli panini lievitati al latte e burro, adatti a farciture dolci o salate.",
-      "origin": "La fonte presenta la ricetta come panini casalinghi al latte; non documenta un luogo d’origine specifico.",
-      "notes": "La fonte contiene una discrepanza redazionale: nel procedimento cita panna per spennellare, nell’elenco ingredienti indica latte. È riportato il latte, secondo la lista delle dosi. La fonte reca una discordanza tra 'cream' nel procedimento della spennellatura e 'milk' nella lista ingredienti; si conserva latte 20g da ingredienti, senza aggiungere panna."
+      "temperature": "Forno statico a 175 °C (350 °F)",
+      "variants": "La fonte suggerisce di usare i panini anche con farciture dolci o salate, senza introdurre ingredienti aggiuntivi nell'impasto; nessuna variante con dosi attestate."
     },
     {
-      "id": "SAP-20261115-12H-06-FOURCHEESE",
-      "name": "Crocchette di riso ai quattro formaggi",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/four-cheese-rice-croquettes.html",
       "author": "Redazione GialloZafferano (autore individuale non specificato nella fonte)",
-      "originalTitle": "Four Cheese Rice Croquettes",
-      "originalYield": "12 crocchette",
-      "originalTimes": "Preparazione 30 min; cottura 25 min; in più raffreddamento completo del riso e del ripieno (durata totale non specificata) e preparazione del brodo vegetale.",
-      "temperature": "Frittura in olio a 340 °F (circa 171 °C); 3–4 min per lotto. Crema al formaggio cotta a fuoco basso 5–6 min.",
-      "serves": "12 crocchette",
+      "category": "Antipasti e aperitivi",
+      "description": "Dodici crocchette di risotto mantecato con gorgonzola, Emmentaler e provolone, farcite con crema di panna, Grana Padano e zafferano, poi impanate e fritte.",
+      "id": "SAP-20261115-12H-06-FOURCHEESE",
       "ingredients": [
         "Per il risotto: 320 g riso Roma",
         "Per il risotto: 150 g gorgonzola",
@@ -4398,6 +4427,22 @@
         "Per la panatura/frittura: 2 uova",
         "Per la panatura/frittura: pangrattato q.b."
       ],
+      "name": "Crocchette di riso ai quattro formaggi",
+      "notes": "La fonte suggerisce di consumare subito; è possibile preparare i componenti il giorno prima o congelare le crocchette già impanate per friggerle prima del servizio. Il procedimento cita un pizzico di pepe nelle uova ma l'elenco ufficiale degli ingredienti non indica pepe né dose: non aggiunto alla lista. Brodo, olio EVO, sale e pangrattato sono indicati q.b. in origine.",
+      "origin": "Variante di crocchette di riso ai formaggi; la fonte non attesta un'origine regionale specifica",
+      "originalTimes": "Preparazione 30 min; cottura 25 min; in più raffreddamento completo del riso e del ripieno (durata totale non specificata) e preparazione del brodo vegetale.",
+      "originalTitle": "Four Cheese Rice Croquettes",
+      "originalYield": "12 crocchette",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "fd2f16d58054ed0fac7864391a030497a4f2e5ad5a6624c79d82cedf1ef67509",
+        "previousAppSha256": "fd2f16d58054ed0fac7864391a030497a4f2e5ad5a6624c79d82cedf1ef67509",
+        "reviewedDigest": "8d1cedd8c7c3f9078eed9ecdbb9c511825f87232244c886cc3d29d7e17777a87"
+      },
+      "reviewedRecordSha256": "8d1cedd8c7c3f9078eed9ecdbb9c511825f87232244c886cc3d29d7e17777a87",
+      "safety_notes": "Allergeni: latte (formaggi, panna), uova e glutine (pangrattato). Attenzione a frittura in olio caldo e raffreddamento del riso. Per il riso cotto, raffreddare prontamente e mantenere refrigerato fino all'uso.",
+      "serves": "12 crocchette",
+      "source": "https://www.giallozafferano.com/recipes/four-cheese-rice-croquettes.html",
       "steps": [
         "Preparare il brodo vegetale e tenerlo caldo. Tritare lo scalogno e lasciarlo stufare in poco olio, a fuoco basso, per circa 4–5 minuti.",
         "Versare il riso e tostarlo per qualche minuto; portarlo a cottura come un risotto, aggiungendo brodo caldo a mestoli, dopo ogni assorbimento.",
@@ -4409,23 +4454,14 @@
         "Sbattere le uova, passarvi una crocchetta per volta e ricoprirla completamente di pangrattato.",
         "Portare l'olio di girasole a 340 °F, friggere poche crocchette per volta per 3–4 minuti fino a doratura; scolarle su carta da cucina e servire calde."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "8d1cedd8c7c3f9078eed9ecdbb9c511825f87232244c886cc3d29d7e17777a87",
-      "description": "Dodici crocchette di risotto mantecato con gorgonzola, Emmentaler e provolone, farcite con crema di panna, Grana Padano e zafferano, poi impanate e fritte.",
-      "origin": "Variante di crocchette di riso ai formaggi; la fonte non attesta un'origine regionale specifica",
-      "notes": "La fonte suggerisce di consumare subito; è possibile preparare i componenti il giorno prima o congelare le crocchette già impanate per friggerle prima del servizio. Il procedimento cita un pizzico di pepe nelle uova ma l'elenco ufficiale degli ingredienti non indica pepe né dose: non aggiunto alla lista. Brodo, olio EVO, sale e pangrattato sono indicati q.b. in origine."
+      "temperature": "Frittura in olio a 340 °F (circa 171 °C); 3–4 min per lotto. Crema al formaggio cotta a fuoco basso 5–6 min.",
+      "variants": "La fonte suggerisce erbe aromatiche per il risotto (timo o rosmarino) e la possibile sostituzione con altri formaggi filanti, senza quantità alternative. Varianti non incorporate negli ingredienti base."
     },
     {
-      "id": "SAP-20261115-12H-07-WELLINGTON",
-      "name": "Filetto di manzo alla Wellington",
-      "category": "Secondi di carne",
-      "source": "https://www.giallozafferano.com/recipes/Beef-Wellington.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "originalTitle": "Beef Wellington",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione: 40 min; Cottura: 45 min dichiarati; forno 20 + 10 min; Riposi: 2 ore e 30 min complessivi: 2 ore di refrigerazione e 30 min dopo la cottura; più raffreddamenti non quantificati",
-      "temperature": "Forno ventilato 180 °C per 20 min, poi 190 °C per 10 min; fonte: temperatura al cuore 52–55 °C",
-      "serves": "4 porzioni",
+      "category": "Secondi di carne",
+      "description": "Filetto rosolato, senape, duxelles di champignon e prosciutto avvolti in sfoglia.",
+      "id": "SAP-20261115-12H-07-WELLINGTON",
       "ingredients": [
         "Carne e involucro: Filetto di manzo 500 g",
         "Carne e involucro: Sale fino q.b.",
@@ -4441,6 +4477,22 @@
         "Funghi: Prezzemolo q.b.",
         "Spennellatura: Tuorli 2"
       ],
+      "name": "Filetto di manzo alla Wellington",
+      "notes": "La pagina dichiara 45 minuti di cottura nella scheda riepilogativa ma descrive 30 minuti di forno: entrambi i valori sono riportati per trasparenza. Confronto 20/11/2026: 500g filetto, 90g prosciutto, 300g champignon, 1 rotolo di sfoglia e 2 tuorli; 2h frigo prima del confezionamento, 30min riposo finale; l'origina del nome non è accertata. Foto esclusa.",
+      "origin": "Preparazione associata alla cucina britannica; la pagina non documenta in modo verificabile la specifica origine del nome.",
+      "originalTimes": "Preparazione: 40 min; Cottura: 45 min dichiarati; forno 20 + 10 min; Riposi: 2 ore e 30 min complessivi: 2 ore di refrigerazione e 30 min dopo la cottura; più raffreddamenti non quantificati",
+      "originalTitle": "Beef Wellington",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "24d19e2aa3dbcd116d23053b51d15ac2e2a19b97bf840d841614951b4cc42018",
+        "previousAppSha256": "24d19e2aa3dbcd116d23053b51d15ac2e2a19b97bf840d841614951b4cc42018",
+        "reviewedDigest": "00481e5acf112f80372d85d78c3aad12e7be33394d55a41a3fda2fc13374624d"
+      },
+      "reviewedRecordSha256": "00481e5acf112f80372d85d78c3aad12e7be33394d55a41a3fda2fc13374624d",
+      "safety_notes": "Allergeni: glutine (pasta sfoglia), uova (tuorli), possibile latte in pasta sfoglia commerciale e senape. La fonte indica 52–55 °C al cuore per cottura rosata: questa temperatura è inferiore a raccomandazioni prudenziali per alcuni consumatori vulnerabili; valutare cottura più alta secondo le esigenze di sicurezza alimentare. Conservare in frigorifero fino a 2 giorni; scongelamento non raccomandato. Rimuovere completamente la pellicola prima di infornare.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/Beef-Wellington.html",
       "steps": [
         "Pulire il filetto dalle parti fibrose visibili, salare e pepare; avvolgere strettamente nella pellicola dando forma regolare e refrigerare 2 ore.",
         "Pulire e tritare finemente gli champignon; saltarli con olio fino a eliminare completamente l’acqua. Condire con sale, pepe e prezzemolo tritato; raffreddare.",
@@ -4451,11 +4503,8 @@
         "Cuocere a 180 °C ventilato per 20 minuti, quindi a 190 °C per circa 10 minuti. Controllare la cottura con sonda secondo il valore al cuore riportato dalla fonte.",
         "Lasciare riposare il Wellington circa 30 minuti prima di affettare e servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "00481e5acf112f80372d85d78c3aad12e7be33394d55a41a3fda2fc13374624d",
-      "description": "Filetto rosolato, senape, duxelles di champignon e prosciutto avvolti in sfoglia.",
-      "origin": "Preparazione associata alla cucina britannica; la pagina non documenta in modo verificabile la specifica origine del nome.",
-      "notes": "La pagina dichiara 45 minuti di cottura nella scheda riepilogativa ma descrive 30 minuti di forno: entrambi i valori sono riportati per trasparenza. Confronto 20/11/2026: 500g filetto, 90g prosciutto, 300g champignon, 1 rotolo di sfoglia e 2 tuorli; 2h frigo prima del confezionamento, 30min riposo finale; l'origina del nome non è accertata. Foto esclusa."
+      "temperature": "Forno ventilato 180 °C per 20 min, poi 190 °C per 10 min; fonte: temperatura al cuore 52–55 °C",
+      "variants": "La fonte propone come alternative funghi trasformati in crema con frullatore a immersione; carciofi al posto dei funghi; pasta brisée al posto della sfoglia. Nessuna equivalenza di quantità riportata per queste varianti."
     },
     {
       "id": "SAP-20261115-12H-08-CHOUX",
@@ -5459,16 +5508,10 @@
       "notes": "I scones farciti vanno consumati subito. Gli scones cotti non farciti si conservano in frigorifero 2–3 giorni o possono essere congelati. La pagina menziona pepe nel procedimento senza riportarlo nell'elenco ingredienti: non viene aggiunto come ingrediente autonomo né dosato."
     },
     {
-      "id": "SAP-GZ-EN-SPANAKOPITAKIA-RICETTA-GRECA",
-      "name": "Spanakopitakia greche triangolari agli spinaci",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/spanakopitakia-ricetta-greca.html",
       "author": "Redazione GialloZafferano (autore individuale non identificato)",
-      "originalTitle": "Spanakopitakia (Greek recipe)",
-      "originalYield": "8 pezzi",
-      "originalTimes": "Preparazione 30 min; cottura dichiarata 30 min (10 min spinaci in padella, circa 20 min forno); nessun riposo quantificato.",
-      "temperature": "Spinaci in padella a fuoco medio per 10 min; forno preriscaldato 355 °F (circa 180 °C) per circa 20 min.",
-      "serves": "8 pezzi",
+      "category": "Antipasti e aperitivi",
+      "description": "Otto fagottini triangolari di pasta fillo, farciti con spinaci, feta, cipollotto, uova e aneto, dorati in forno.",
+      "id": "SAP-GZ-EN-SPANAKOPITAKIA-RICETTA-GRECA",
       "ingredients": [
         "Per ripieno e involucro: 250 g pasta fillo",
         "Per ripieno e involucro: 500 g spinaci",
@@ -5481,6 +5524,22 @@
         "Per spennellare: 1 uovo",
         "Per spennellare: burro q.b."
       ],
+      "name": "Spanakopitakia greche triangolari agli spinaci",
+      "notes": "La fonte consiglia il consumo immediato per mantenere la croccantezza; altrimenti frigorifero in contenitore ermetico fino a un giorno, poi riscaldamento in forno. Congelamento sconsigliato. 355°F è convertito in circa 180°C; la fonte non specifica alcun tempo di riposo.",
+      "origin": "Grecia; versione monoporzione della spanakopita secondo la fonte originale",
+      "originalTimes": "Preparazione 30 min; cottura dichiarata 30 min (10 min spinaci in padella, circa 20 min forno); nessun riposo quantificato.",
+      "originalTitle": "Spanakopitakia (Greek recipe)",
+      "originalYield": "8 pezzi",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "27b826968688a482b3224421e7dcb02584b26a61097581e9d33f72f030f05a3b",
+        "previousAppSha256": "27b826968688a482b3224421e7dcb02584b26a61097581e9d33f72f030f05a3b",
+        "reviewedDigest": "53c3f655b3d80ec707233f3b8145df35430e14b271602af07e61719bb15aaa18"
+      },
+      "reviewedRecordSha256": "53c3f655b3d80ec707233f3b8145df35430e14b271602af07e61719bb15aaa18",
+      "safety_notes": "Allergeni: glutine (pasta fillo), latte (feta e burro), uova. Strizzare bene gli spinaci per non inumidire la pasta; servire dopo cottura completa.",
+      "serves": "8 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/spanakopitakia-ricetta-greca.html",
       "steps": [
         "Pulire i cipollotti e tagliarli a rondelle; tritare l'aneto e lavare accuratamente gli spinaci.",
         "Scaldare l'olio in padella, aggiungere cipollotti e spinaci, coprire e cuocere a fuoco medio per circa 10 minuti.",
@@ -5491,11 +5550,8 @@
         "Ripiegare la fillo in diagonale per formare triangoli successivi fino alla fine della striscia; chiudere delicatamente e posizionare i fagottini su carta forno con la giuntura rivolta in basso.",
         "Spennellare con il secondo uovo sbattuto e cuocere in forno caldo per circa 20 minuti finché i triangoli sono dorati."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "53c3f655b3d80ec707233f3b8145df35430e14b271602af07e61719bb15aaa18",
-      "description": "Otto fagottini triangolari di pasta fillo, farciti con spinaci, feta, cipollotto, uova e aneto, dorati in forno.",
-      "origin": "Grecia; versione monoporzione della spanakopita secondo la fonte originale",
-      "notes": "La fonte consiglia il consumo immediato per mantenere la croccantezza; altrimenti frigorifero in contenitore ermetico fino a un giorno, poi riscaldamento in forno. Congelamento sconsigliato. 355°F è convertito in circa 180°C; la fonte non specifica alcun tempo di riposo."
+      "temperature": "Spinaci in padella a fuoco medio per 10 min; forno preriscaldato 355 °F (circa 180 °C) per circa 20 min.",
+      "variants": "La fonte suggerisce facoltativamente pinoli tostati oppure uvetta nella farcia, senza quantità indicate; non sono inclusi negli ingredienti base. Suggerisce tzatziki come accompagnamento, senza farlo parte della ricetta."
     },
     {
       "id": "SAP-GZ-EN-SYRNIKI",
@@ -5541,16 +5597,10 @@
       "notes": "Conservato il quark della formulazione specifica (275 g); altri formaggi nominati nella presentazione non sostituiscono automaticamente la ricetta. Riposo in congelatore 1 ora."
     },
     {
-      "id": "SAP-GZ-EN-TORTILLA-DE-PATATAS",
-      "name": "Tortilla de patatas spagnola con cipolla",
-      "category": "Uova e secondi vegetariani",
-      "source": "https://www.giallozafferano.com/recipes/Spanish-Omelette-Tortilla-de-Patatas.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina consultata)",
-      "originalTitle": "Spanish Omelette (Tortilla de Patatas)",
-      "originalYield": "4 porzioni, padella antiaderente di circa 24 cm",
-      "originalTimes": "Preparazione 20 min; cottura 40 min. Patate e cipolle devono intiepidirsi prima di unirle alle uova, tempo non specificato.",
-      "temperature": "Padella a fuoco medio per le patate 5 min; fuoco basso, coperto, per cipolle 10 min e tortilla 16+4 min. Nessuna temperatura numerica indicata.",
-      "serves": "4 porzioni, padella antiaderente di circa 24 cm",
+      "category": "Uova e secondi vegetariani",
+      "description": "Frittata alta di uova, patate e cipolla, con interno morbido; versione con cipolla presentata dalla fonte.",
+      "id": "SAP-GZ-EN-TORTILLA-DE-PATATAS",
       "ingredients": [
         "7 uova medie",
         "500 g patate a pasta gialla",
@@ -5559,6 +5609,22 @@
         "Sale fino q.b. (fonte: to taste)",
         "Pepe nero q.b. (fonte: to taste)"
       ],
+      "name": "Tortilla de patatas spagnola con cipolla",
+      "notes": "La fonte raccomanda la conservazione in recipiente ermetico in frigorifero per un giorno; indicato il riposo per raffreddamento non quantificato. Nessuna temperatura numerica fornita.",
+      "origin": "Spagna; la fonte descrive la tortilla come tipica della gastronomia spagnola",
+      "originalTimes": "Preparazione 20 min; cottura 40 min. Patate e cipolle devono intiepidirsi prima di unirle alle uova, tempo non specificato.",
+      "originalTitle": "Spanish Omelette (Tortilla de Patatas)",
+      "originalYield": "4 porzioni, padella antiaderente di circa 24 cm",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "32e3e7e4b5c8d46ffdd76ed99a6447867422ddb3d8cdc056fb342631ecfc0eb4",
+        "previousAppSha256": "32e3e7e4b5c8d46ffdd76ed99a6447867422ddb3d8cdc056fb342631ecfc0eb4",
+        "reviewedDigest": "1adfbb1afcf9a37bf378b864c58bd19e707d571f7c21674989a53a9fcb1a8806"
+      },
+      "reviewedRecordSha256": "1adfbb1afcf9a37bf378b864c58bd19e707d571f7c21674989a53a9fcb1a8806",
+      "safety_notes": "La ricetta include uova; la fonte descrive il cuore ancora leggermente fluido prima del capovolgimento. Gestire il grado di cottura in base alla sicurezza alimentare dei commensali.",
+      "serves": "4 porzioni, padella antiaderente di circa 24 cm",
+      "source": "https://www.giallozafferano.com/recipes/Spanish-Omelette-Tortilla-de-Patatas.html",
       "steps": [
         "Pelare le patate e tagliarle prima a bastoncini poi a cubetti di circa 1,3 cm; pelare e affettare sottilmente la cipolla.",
         "Scaldare l'olio in una padella antiaderente da circa 24 cm; unire le patate e cuocere a fuoco medio per 5 minuti.",
@@ -5568,11 +5634,8 @@
         "Coprire e cuocere a fuoco basso per 16 minuti. Quando i bordi si staccano, capovolgere con un piatto, modellare i bordi con una spatola e proseguire coperto per altri 4 minuti.",
         "Trasferire sul piatto e servire calda oppure a temperatura ambiente."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "1adfbb1afcf9a37bf378b864c58bd19e707d571f7c21674989a53a9fcb1a8806",
-      "description": "Frittata alta di uova, patate e cipolla, con interno morbido; versione con cipolla presentata dalla fonte.",
-      "origin": "Spagna; la fonte descrive la tortilla come tipica della gastronomia spagnola",
-      "notes": "La fonte raccomanda la conservazione in recipiente ermetico in frigorifero per un giorno; indicato il riposo per raffreddamento non quantificato. Nessuna temperatura numerica fornita."
+      "temperature": "Padella a fuoco medio per le patate 5 min; fuoco basso, coperto, per cipolle 10 min e tortilla 16+4 min. Nessuna temperatura numerica indicata.",
+      "variants": "La fonte cita varianti facoltative con jamón, chorizo o peperoni verdi; non sono ingredienti della versione base e non hanno dosi indicate."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
@@ -6203,16 +6266,10 @@
       "variants": "Per un plumcake uniformemente verde la fonte propone di aumentare il matcha di 0,35 oz (circa 10 g) e preparare un solo impasto: variazione documentata, NON incorporata nelle dosi della base. Aggiunte facoltative senza dose: semi di una bacca di vaniglia oppure scorza di limone o lime; nessuna di queste compare tra gli ingredienti base."
     },
     {
-      "id": "SRC-d0b37f1b0fd0d6b1",
-      "name": "Focaccia integrale a lunga maturazione con lievito madre",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/whole-wheat-focaccia-with-sourdough.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Whole wheat focaccia with sourdough",
-      "originalYield": "6 porzioni; teglia circa 14 × 11 pollici (dimensione fonte).",
-      "originalTimes": "Preparazione 30 min; cottura 30 min; riposo tra serie di pieghe 15 min per due intervalli; lievitazione 6 h; maturazione in frigorifero 18 h; lievitazione finale 2 h (circa 26 h 30 min di riposi dichiarati).",
-      "temperature": "Cottura in forno statico 410 °F (circa 210 °C) per circa 30 min; maturazione di 18 h in frigorifero, temperatura non specificata.",
-      "serves": "6 porzioni; teglia circa 14 × 11 pollici (dimensione fonte).",
+      "category": "Pane, focacce e panini",
+      "description": "Focaccia integrale con lievito madre e maturazione in frigorifero, con emulsione di acqua e olio e superficie al rosmarino.",
+      "id": "SRC-d0b37f1b0fd0d6b1",
       "ingredients": [
         "Impasto: 400 g farina integrale",
         "100 g farina Manitoba",
@@ -6225,6 +6282,22 @@
         "Finitura: rosmarino q.b.",
         "Finitura: sale grosso q.b."
       ],
+      "name": "Focaccia integrale a lunga maturazione con lievito madre",
+      "notes": "Metodo e tempi raccolti dalla ricetta GialloZafferano; farina integrale e lunga maturazione la distinguono dalla focaccia ad alta idratazione già presente.",
+      "origin": "Focaccia con lievito madre; la pagina GialloZafferano la collega alla tradizione ligure ma non attribuisce al procedimento una singola origine certificata.",
+      "originalTimes": "Preparazione 30 min; cottura 30 min; riposo tra serie di pieghe 15 min per due intervalli; lievitazione 6 h; maturazione in frigorifero 18 h; lievitazione finale 2 h (circa 26 h 30 min di riposi dichiarati).",
+      "originalTitle": "Whole wheat focaccia with sourdough",
+      "originalYield": "6 porzioni; teglia circa 14 × 11 pollici (dimensione fonte).",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "ba3be87e65727249795b2ae2b69f42ff118df4f8992ada9ff81e02cb61c33628",
+        "previousAppSha256": "ba3be87e65727249795b2ae2b69f42ff118df4f8992ada9ff81e02cb61c33628",
+        "reviewedDigest": "3406ad8f0e6dedbd0ec11d0c19d4f49f94eebbb01ba17c47866008cec0db93f9"
+      },
+      "reviewedRecordSha256": "3406ad8f0e6dedbd0ec11d0c19d4f49f94eebbb01ba17c47866008cec0db93f9",
+      "safety_notes": "Allergene deducibile: glutine (farina integrale, Manitoba). La fonte indica conservazione 2 giorni a temperatura ambiente; congelabile una volta cotta e raffreddata completamente. Per la lievitazione usare madre già rinfrescata entro le 24 ore precedenti.",
+      "serves": "6 porzioni; teglia circa 14 × 11 pollici (dimensione fonte).",
+      "source": "https://www.giallozafferano.com/recipes/whole-wheat-focaccia-with-sourdough.html",
       "steps": [
         "Nella planetaria con gancio miscelare le due farine con lievito madre rinfrescato e acqua. Ottenuto un impasto omogeneo, aggiungere sale e olio; impastare ancora circa 10 minuti fino ad assorbimento.",
         "Arrotondare e mettere in una ciotola; eseguire quattro pieghe portando successivamente ciascun bordo al centro. Riposare 15 minuti e ripetere la serie; attendere altri 15 minuti ed effettuare una terza serie.",
@@ -6233,11 +6306,8 @@
         "Emulsionare 65 g di acqua con 65 g di olio. Premere i polpastrelli sulla focaccia formando fossette; distribuire l’emulsione, rosmarino e sale grosso.",
         "Cuocere in forno statico preriscaldato a circa 210 °C per circa 30 minuti. Servire tiepida oppure lasciare raffreddare su griglia."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "3406ad8f0e6dedbd0ec11d0c19d4f49f94eebbb01ba17c47866008cec0db93f9",
-      "description": "Focaccia integrale con lievito madre e maturazione in frigorifero, con emulsione di acqua e olio e superficie al rosmarino.",
-      "origin": "Focaccia con lievito madre; la pagina GialloZafferano la collega alla tradizione ligure ma non attribuisce al procedimento una singola origine certificata.",
-      "notes": "Metodo e tempi raccolti dalla ricetta GialloZafferano; farina integrale e lunga maturazione la distinguono dalla focaccia ad alta idratazione già presente."
+      "temperature": "Cottura in forno statico 410 °F (circa 210 °C) per circa 30 min; maturazione di 18 h in frigorifero, temperatura non specificata.",
+      "variants": "Facoltativa aggiunta di semi misti sulla superficie per una nota croccante, suggerita dalla fonte, senza quantità specificate; non inseriti nella ricetta base. Non fondere con altri tipi di focaccia integrale o senza lievito."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
