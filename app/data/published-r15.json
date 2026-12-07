@@ -6962,19 +6962,11 @@
       "variants": "Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica."
     },
     {
-      "id": "SAP-GZ-EN-WOOL_ROLL_BREAD",
-      "name": "Wool roll bread salato alla provola",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/wool-roll-bread.html",
       "author": "Silvia Sciattella",
-      "originalTitle": "Wool roll bread",
-      "originalYield": "6 porzioni; stampo rotondo di circa 23 cm",
-      "originalTimes": "Preparazione: 30 min; Cottura: 40 min; Riposi: Prima lievitazione circa 2 h; riposo palline 30 min; lievitazione finale circa 1 h",
-      "temperature": "175–180 °C statico per 35–40 min",
-      "serves": "6 porzioni; stampo rotondo di circa 23 cm",
-      "prep": "30 min",
+      "category": "Pane, focacce e panini",
       "cook": "35–40 min",
-      "rest": "Lievitazioni 2 ore + 1 ora, riposo palline 30 min",
+      "description": "Pane soffice arrotolato in cinque porzioni incise a frange, con provola fusa all’interno.",
+      "id": "SAP-GZ-EN-WOOL_ROLL_BREAD",
       "ingredients": [
         "Impasto: Farina Manitoba — 250 g",
         "Impasto: Farina tipo 00 — 250 g",
@@ -6987,6 +6979,24 @@
         "Ripieno e finitura: Provolone — 130 g",
         "Ripieno e finitura: Latte intero per spennellare — quanto basta"
       ],
+      "name": "Wool roll bread salato alla provola",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Ricetta contemporanea di Silvia Sciattella, origine storica locale non documentata.",
+      "originalTimes": "Preparazione: 30 min; Cottura: 40 min; Riposi: Prima lievitazione circa 2 h; riposo palline 30 min; lievitazione finale circa 1 h",
+      "originalTitle": "Wool roll bread",
+      "originalYield": "6 porzioni; stampo rotondo di circa 23 cm",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "2766c11cdf43eed6bb6b0893d27eaa6232bf49791ddb05a3cdcdbdea61370b89",
+        "previousAppSha256": "2766c11cdf43eed6bb6b0893d27eaa6232bf49791ddb05a3cdcdbdea61370b89",
+        "reviewedDigest": "d01136fbb0f64d6078d91c1fe68762a55c81e50b4d43b7d15ced266fa951cc33"
+      },
+      "rest": "Lievitazioni 2 ore + 1 ora, riposo palline 30 min",
+      "reviewedRecordSha256": "d01136fbb0f64d6078d91c1fe68762a55c81e50b4d43b7d15ced266fa951cc33",
+      "safety_notes": "Glutine, uova, latte e derivati; fare cuocere completamente il centro farcito",
+      "serves": "6 porzioni; stampo rotondo di circa 23 cm",
+      "source": "https://www.giallozafferano.com/recipes/wool-roll-bread.html",
       "steps": [
         "Mescolare le farine con lievito e zucchero; incorporare il latte e l’uovo.",
         "Unire burro morbido e sale, quindi impastare a mano fino a elasticità e superficie regolare.",
@@ -6997,26 +7007,15 @@
         "Disporre i cinque rotolini lungo il bordo di uno stampo tondo da 23 cm; coprire e far lievitare circa un’ora.",
         "Spennellare di latte e cuocere in forno statico a circa 175–180 °C per 35–40 minuti, finché ben dorato."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "d01136fbb0f64d6078d91c1fe68762a55c81e50b4d43b7d15ced266fa951cc33",
-      "description": "Pane soffice arrotolato in cinque porzioni incise a frange, con provola fusa all’interno.",
-      "origin": "Ricetta contemporanea di Silvia Sciattella, origine storica locale non documentata.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica. | Glutine, uova, latte e derivati; fare cuocere completamente il centro farcito"
+      "temperature": "175–180 °C statico per 35–40 min",
+      "variants": "Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica."
     },
     {
-      "id": "SRC-HIST-62110a157e7a7754",
-      "name": "Pulla finlandesi veloci di pasta sfoglia",
-      "category": "Colazione e lievitati dolci",
-      "source": "https://www.giallozafferano.com/recipes/quick-finnish-pulla.html",
       "author": "Redazione GialloZafferano (autore individuale non identificato nella fonte)",
-      "originalTitle": "Quick Finnish Pulla",
-      "originalYield": "12 pezzi",
-      "originalTimes": "Preparazione 20 min; cottura indicata 25 min nell'intestazione, circa 20 min nel procedimento",
-      "temperature": "Forno preriscaldato a 180 °C (356 °F)",
-      "serves": "12 pezzi",
-      "prep": "20 min",
+      "category": "Colazione e lievitati dolci",
       "cook": "Intestazione 25 min; procedimento circa 20 min",
-      "rest": "Nessuna lievitazione; ricetta con sfoglia già pronta",
+      "description": "Dolcetti rapidi di pasta sfoglia integrale a forma di piccoli cornetti, aromatizzati con cannella e cardamomo e rifiniti con uovo e zucchero.",
+      "id": "SRC-HIST-62110a157e7a7754",
       "ingredients": [
         "1 rotolo da 230 g pasta sfoglia integrale rettangolare",
         "2 uova",
@@ -7025,6 +7024,24 @@
         "zucchero semolato quanto basta",
         "farina 00 quanto basta per stendere"
       ],
+      "name": "Pulla finlandesi veloci di pasta sfoglia",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Versione rapida di pasticceria ispirata alle pulla finlandesi; utilizza sfoglia pronta, non brioche lievitata.",
+      "originalTimes": "Preparazione 20 min; cottura indicata 25 min nell'intestazione, circa 20 min nel procedimento",
+      "originalTitle": "Quick Finnish Pulla",
+      "originalYield": "12 pezzi",
+      "photo": null,
+      "prep": "20 min",
+      "publicationUpdate": {
+        "baseAppSha256": "749acb8cd74d5b122c379e07d1de77be68b55bc103ad6d3948a04d643d5f547c",
+        "previousAppSha256": "749acb8cd74d5b122c379e07d1de77be68b55bc103ad6d3948a04d643d5f547c",
+        "reviewedDigest": "ab65429af0a03c9b132fe9ddaea85ef07b2885535b418887d1be961a5a59e820"
+      },
+      "rest": "Nessuna lievitazione; ricetta con sfoglia già pronta",
+      "reviewedRecordSha256": "ab65429af0a03c9b132fe9ddaea85ef07b2885535b418887d1be961a5a59e820",
+      "safety_notes": "Glutine e uova; verificare gli allergeni della sfoglia confezionata",
+      "serves": "12 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/quick-finnish-pulla.html",
       "steps": [
         "Preriscaldare il forno a 180 °C e predisporre una teglia rivestita di carta da forno.",
         "Srotolare la sfoglia integrale su un piano leggermente infarinato e assottigliarla uniformemente con il matterello.",
@@ -7036,26 +7053,15 @@
         "Cuocere in forno preriscaldato per circa 20 minuti, finché risultano dorati; il riepilogo editoriale indica 25 minuti, quindi controllare la colorazione.",
         "Lasciar intiepidire o raffreddare prima di servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "ab65429af0a03c9b132fe9ddaea85ef07b2885535b418887d1be961a5a59e820",
-      "description": "Dolcetti rapidi di pasta sfoglia integrale a forma di piccoli cornetti, aromatizzati con cannella e cardamomo e rifiniti con uovo e zucchero.",
-      "origin": "Versione rapida di pasticceria ispirata alle pulla finlandesi; utilizza sfoglia pronta, non brioche lievitata.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione. | Glutine e uova; verificare gli allergeni della sfoglia confezionata"
+      "temperature": "Forno preriscaldato a 180 °C (356 °F)",
+      "variants": "Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione."
     },
     {
-      "id": "SRC-HIST-67b95b14d0cb6236",
-      "name": "Tartufi al caffè e cardamomo",
-      "category": "Biscotti e piccola pasticceria",
-      "source": "https://www.giallozafferano.com/recipes/coffee-and-cardamom-truffles.html",
       "author": "Redazione GialloZafferano (autore individuale non identificato nella fonte)",
-      "originalTitle": "Coffee and Cardamom Truffles",
-      "originalYield": "25 tartufi",
-      "originalTimes": "Preparazione 30 min; cottura/riscaldamento 10 min; rassodamento in frigorifero 3 ore",
-      "temperature": "Nessuna temperatura numerica indicata per la ganache",
-      "serves": "25 tartufi",
-      "prep": "30 min",
+      "category": "Biscotti e piccola pasticceria",
       "cook": "10 min",
-      "rest": "Rassodamento in frigorifero circa 3 ore",
+      "description": "Piccoli tartufi di ganache a base di cioccolato fondente e al latte, panna, caffè e cardamomo, ricoperti di cacao e caffè macinato; consistenza morbida e gusto aromatico.",
+      "id": "SRC-HIST-67b95b14d0cb6236",
       "ingredients": [
         "150 g — cioccolato fondente",
         "100 g — cioccolato al latte",
@@ -7066,6 +7072,24 @@
         "20 g — burro",
         "4 cucchiai — cacao amaro"
       ],
+      "name": "Tartufi al caffè e cardamomo",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Dolce di pasticceria al cioccolato; specifica nazione di origine della variante non documentata.",
+      "originalTimes": "Preparazione 30 min; cottura/riscaldamento 10 min; rassodamento in frigorifero 3 ore",
+      "originalTitle": "Coffee and Cardamom Truffles",
+      "originalYield": "25 tartufi",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "15fcc3db964a09a8942d4b7340443df4f2cdcc24c63ce3c5f07d68c66b2dbdd2",
+        "previousAppSha256": "15fcc3db964a09a8942d4b7340443df4f2cdcc24c63ce3c5f07d68c66b2dbdd2",
+        "reviewedDigest": "2553735a55bfebc9cba391cda8dbcb41a980c8720f5f87f840558831d0f5893d"
+      },
+      "rest": "Rassodamento in frigorifero circa 3 ore",
+      "reviewedRecordSha256": "2553735a55bfebc9cba391cda8dbcb41a980c8720f5f87f840558831d0f5893d",
+      "safety_notes": "Latte e derivati; conservare al fresco e non surriscaldare il cioccolato",
+      "serves": "25 tartufi",
+      "source": "https://www.giallozafferano.com/recipes/coffee-and-cardamom-truffles.html",
       "steps": [
         "Preparare con la moka il caffè, senza pressare la polvere nel filtro, e prelevarne 50 ml.",
         "Tritare finemente i due cioccolati e raccoglierli in una ciotola resistente al calore.",
@@ -7076,26 +7100,15 @@
         "Con mani appena inumidite prelevare piccole porzioni di ganache e formare circa 25 palline, lavorandole rapidamente.",
         "Rotolare i tartufi nella miscela di cacao e caffè, poi sistemarli su un vassoio rivestito di carta forno e conservare al fresco."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "2553735a55bfebc9cba391cda8dbcb41a980c8720f5f87f840558831d0f5893d",
-      "description": "Piccoli tartufi di ganache a base di cioccolato fondente e al latte, panna, caffè e cardamomo, ricoperti di cacao e caffè macinato; consistenza morbida e gusto aromatico.",
-      "origin": "Dolce di pasticceria al cioccolato; specifica nazione di origine della variante non documentata.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione. | Latte e derivati; conservare al fresco e non surriscaldare il cioccolato"
+      "temperature": "Nessuna temperatura numerica indicata per la ganache",
+      "variants": "Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione."
     },
     {
-      "id": "SRC-HIST-736e1de05b1b6c13",
-      "name": "Injera — pane fermentato etiope ed eritreo",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/injera-bread.html",
       "author": "Redazione GialloZafferano (autore individuale non identificato nella fonte)",
-      "originalTitle": "Injera bread",
-      "originalYield": "10 injera",
-      "originalTimes": "Preparazione 30 min; cottura 10 min dichiarati; fermentazione 2 giorni e ulteriore riposo 1 ora",
-      "temperature": "Padella antiaderente ben calda; nessun numero °C per la cottura",
-      "serves": "10 injera",
-      "prep": "30 min",
+      "category": "Pane, focacce e panini",
       "cook": "10 min complessivi dichiarati",
-      "rest": "Fermentazione 2 giorni + riposo 1 ora",
+      "description": "Pane piatto fermentato, morbido e poroso, dal sapore lievemente acidulo, usato anche per raccogliere stufati e salse. La variante della fonte impiega mais, farina 00 e integrale anziché teff.",
+      "id": "SRC-HIST-736e1de05b1b6c13",
       "ingredients": [
         "farina di mais — 125 g",
         "farina 00 — 125 g",
@@ -7105,6 +7118,24 @@
         "lievito di birra secco — 3 g",
         "bicarbonato — 2 g"
       ],
+      "name": "Injera — pane fermentato etiope ed eritreo",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Tradizione etiopica ed eritrea; la variante qui documentata è senza teff.",
+      "originalTimes": "Preparazione 30 min; cottura 10 min dichiarati; fermentazione 2 giorni e ulteriore riposo 1 ora",
+      "originalTitle": "Injera bread",
+      "originalYield": "10 injera",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "f85ad74beed7b9c7a99c24145ac5a3b90047bdcadf68b0b1b2f70df21ca4e6a3",
+        "previousAppSha256": "f85ad74beed7b9c7a99c24145ac5a3b90047bdcadf68b0b1b2f70df21ca4e6a3",
+        "reviewedDigest": "3a5541f8b836726ea53032dd5f622aa5fb4f4a309ca4d79a83a668e34cfa824b"
+      },
+      "rest": "Fermentazione 2 giorni + riposo 1 ora",
+      "reviewedRecordSha256": "3a5541f8b836726ea53032dd5f622aa5fb4f4a309ca4d79a83a668e34cfa824b",
+      "safety_notes": "Glutine da farina 00 e integrale; fermentazione di 2 giorni come da fonte, scartare l'impasto se alterato",
+      "serves": "10 injera",
+      "source": "https://www.giallozafferano.com/recipes/injera-bread.html",
       "steps": [
         "Mescolare la farina di mais, la farina 00 e la farina integrale in una ciotola.",
         "Sciogliere il lievito nei 250 ml di acqua tiepida e unirlo alle farine mescolando con una frusta.",
@@ -7115,26 +7146,15 @@
         "Quando compaiono bollicine, coprire con il coperchio e cuocere circa due minuti fino a cambiamento del colore.",
         "Tenere i pani cotti ben coperti perché non si asciughino."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "3a5541f8b836726ea53032dd5f622aa5fb4f4a309ca4d79a83a668e34cfa824b",
-      "description": "Pane piatto fermentato, morbido e poroso, dal sapore lievemente acidulo, usato anche per raccogliere stufati e salse. La variante della fonte impiega mais, farina 00 e integrale anziché teff.",
-      "origin": "Tradizione etiopica ed eritrea; la variante qui documentata è senza teff.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione. | Glutine da farina 00 e integrale; fermentazione di 2 giorni come da fonte, scartare l'impasto se alterato"
+      "temperature": "Padella antiaderente ben calda; nessun numero °C per la cottura",
+      "variants": "Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione."
     },
     {
-      "id": "SRC-HIST-f60ec16cf5c717b2",
-      "name": "Sandwich giapponese alle uova",
-      "category": "Piatti unici e cucine del mondo",
-      "source": "https://www.giallozafferano.com/recipes/tamago-sandwich.html",
       "author": "Redazione GialloZafferano (autore individuale non identificato nella fonte)",
-      "originalTitle": "Tamago Sandwich / Tamago Sando",
-      "originalYield": "4 sandwich",
-      "originalTimes": "Preparazione 15 min; cottura 20 min; raffreddamento e riposo in frigorifero 30 min",
-      "temperature": "Bollore dell'acqua per 10 min per ciascuno dei due gruppi di uova; frigorifero, temperatura non specificata",
-      "serves": "4 sandwich",
-      "prep": "15 min",
+      "category": "Piatti unici e cucine del mondo",
       "cook": "20 min",
-      "rest": "Riposo in frigorifero circa 30 min",
+      "description": "Tramezzino giapponese di pane soffice, con farcitura cremosa di uova sode e maionese in stile giapponese. Il pane viene imburrato e i sandwich riposano in frigorifero prima del taglio.",
+      "id": "SRC-HIST-f60ec16cf5c717b2",
       "ingredients": [
         "MAIONESE GIAPPONESE — 4 uova (per utilizzare i tuorli sodi)",
         "MAIONESE GIAPPONESE — 90 g olio di semi di girasole",
@@ -7149,6 +7169,24 @@
         "SANDWICH — pepe nero a piacere",
         "SANDWICH — 80 g burro morbido"
       ],
+      "name": "Sandwich giapponese alle uova",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Versione giapponese tamago sando; non datare l'origine della specifica variante.",
+      "originalTimes": "Preparazione 15 min; cottura 20 min; raffreddamento e riposo in frigorifero 30 min",
+      "originalTitle": "Tamago Sandwich / Tamago Sando",
+      "originalYield": "4 sandwich",
+      "photo": null,
+      "prep": "15 min",
+      "publicationUpdate": {
+        "baseAppSha256": "2223c87bdbdee71070484e214a3347d5c083ce064e5d9eb62df0aa633837665f",
+        "previousAppSha256": "2223c87bdbdee71070484e214a3347d5c083ce064e5d9eb62df0aa633837665f",
+        "reviewedDigest": "a33c9e207fe518f520c1c43360880604583f52e9aab6c0aae2ead03a4fd51b92"
+      },
+      "rest": "Riposo in frigorifero circa 30 min",
+      "reviewedRecordSha256": "a33c9e207fe518f520c1c43360880604583f52e9aab6c0aae2ead03a4fd51b92",
+      "safety_notes": "Uova, glutine, senape e latte; refrigerare immediatamente maionese e sandwich",
+      "serves": "4 sandwich",
+      "source": "https://www.giallozafferano.com/recipes/tamago-sandwich.html",
       "steps": [
         "Immergere le quattro uova destinate alla salsa in acqua fredda, portare a bollore e cuocere 10 minuti. Raffreddare, sgusciare e separare i tuorli; conservare gli albumi per un altro uso.",
         "Frullare i tuorli con senape, aceto, zucchero, sale e olio fino a ottenere una salsa omogenea e consistente; refrigerare.",
@@ -7157,11 +7195,8 @@
         "Distribuire il burro ammorbidito sulle otto fette di pane, farcirne quattro con il composto e chiudere con le restanti.",
         "Avvolgere ciascun sandwich e far rassodare in frigorifero per 30 minuti; togliere l'involucro e tagliare a metà. Conservazione dichiarata: in frigorifero 2–3 giorni per sandwich e maionese; osservare scrupolosamente la catena del freddo."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "a33c9e207fe518f520c1c43360880604583f52e9aab6c0aae2ead03a4fd51b92",
-      "description": "Tramezzino giapponese di pane soffice, con farcitura cremosa di uova sode e maionese in stile giapponese. Il pane viene imburrato e i sandwich riposano in frigorifero prima del taglio.",
-      "origin": "Versione giapponese tamago sando; non datare l'origine della specifica variante.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione. | Uova, glutine, senape e latte; refrigerare immediatamente maionese e sandwich"
+      "temperature": "Bollore dell'acqua per 10 min per ciascuno dei due gruppi di uova; frigorifero, temperatura non specificata",
+      "variants": "Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione."
     },
     {
       "id": "SAP-20261115-003-OPERA",
@@ -7908,13 +7943,10 @@
       "author": "Giovanni Castaldi"
     },
     {
-      "id": "SAP-GZ-EN-BUTTERLESS_CROISSANTS",
-      "name": "Cornetti vegani sfogliati senza burro",
       "category": "Colazione e lievitati dolci",
-      "serves": "11 cornetti",
-      "prep": "1 ora e 30 min",
       "cook": "25 min",
-      "rest": "2 ore a temperatura ambiente, 12 ore frigo, altre 2 ore ambiente; tre riposi da 30 min frigo; lievitazione finale 2 ore",
+      "description": "Cornetti senza latte né uova, con olio di riso nell’impasto, sfogliatura alla margarina vegetale e sciroppo di zucchero.",
+      "id": "SAP-GZ-EN-BUTTERLESS_CROISSANTS",
       "ingredients": [
         "Impasto: Farina Manitoba — 100 g",
         "Impasto: Farina integrale — 50 g",
@@ -7929,6 +7961,25 @@
         "Sciroppo: Acqua — 100 g",
         "Sciroppo: Zucchero — 100 g"
       ],
+      "name": "Cornetti vegani sfogliati senza burro",
+      "notes": "Confrontate 12 voci/12 passaggi: mix farine 100g Manitoba/50g integrale/300g 00, 40g olio di riso, 250g margarina di sfogliatura, sciroppo 100g zucchero+100g acqua, senza uova e latte. 11 cornetti, 12h freddo, 190°C statico 25min; distinta da impasti al burro.",
+      "origin": "Adattamento moderno del cornetto sfogliato per un’alimentazione senza prodotti di origine animale; fonte priva di storia di invenzione.",
+      "originalTimes": "Preparazione: 1 ora e 30 min; Cottura: 25 min; Riposi: 2 ore a temperatura ambiente + 12 ore in frigo + 2 ore fuori frigo; tre riposi di 30 min in frigo; lievitazione finale 2 ore a 25 °C",
+      "originalTitle": "Butterless Croissants",
+      "originalYield": "11 cornetti",
+      "photo": null,
+      "prep": "1 ora e 30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "7b82e171ffdd619cbdd908437ef5dcbec6b9c2c3f913d7d0772a446ce18202ef",
+        "previousAppSha256": "7b82e171ffdd619cbdd908437ef5dcbec6b9c2c3f913d7d0772a446ce18202ef",
+        "reviewedDigest": "3f858c9db5ccc123b1a780809c32b1d99d53bc276c00770aedf099aecd079222"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "2 ore a temperatura ambiente, 12 ore frigo, altre 2 ore ambiente; tre riposi da 30 min frigo; lievitazione finale 2 ore",
+      "reviewedRecordSha256": "3f858c9db5ccc123b1a780809c32b1d99d53bc276c00770aedf099aecd079222",
+      "safety_notes": "Allergeni da ingredienti: glutine; verificare inoltre latte/uova se presenti. Prestare attenzione a forni, liquidi e caramello caldi.",
+      "serves": "11 cornetti",
+      "source": "https://www.giallozafferano.com/recipes/butterless-croissants.html",
       "steps": [
         "Sciogliere il lievito nei 250 g di acqua a temperatura ambiente.",
         "Nella planetaria mescolare tre farine e 60 g di zucchero; incorporare acqua e lievito, fino a una massa elastica.",
@@ -7943,17 +7994,7 @@
         "Far sobbollire 100 g di zucchero con 100 g d’acqua per un paio di minuti e lasciar raffreddare lo sciroppo.",
         "Spennellare delicatamente i cornetti lievitati con lo sciroppo e cuocere a 190 °C statico per circa 25 minuti."
       ],
-      "source": "https://www.giallozafferano.com/recipes/butterless-croissants.html",
-      "description": "Cornetti senza latte né uova, con olio di riso nell’impasto, sfogliatura alla margarina vegetale e sciroppo di zucchero.",
-      "reviewedRecordSha256": "3f858c9db5ccc123b1a780809c32b1d99d53bc276c00770aedf099aecd079222",
-      "originalTitle": "Butterless Croissants",
-      "originalYield": "11 cornetti",
-      "originalTimes": "Preparazione: 1 ora e 30 min; Cottura: 25 min; Riposi: 2 ore a temperatura ambiente + 12 ore in frigo + 2 ore fuori frigo; tre riposi di 30 min in frigo; lievitazione finale 2 ore a 25 °C",
-      "temperature": "190 °C, forno statico, circa 25 min",
-      "origin": "Adattamento moderno del cornetto sfogliato per un’alimentazione senza prodotti di origine animale; fonte priva di storia di invenzione.",
-      "publisher": "GialloZafferano",
-      "notes": "Confrontate 12 voci/12 passaggi: mix farine 100g Manitoba/50g integrale/300g 00, 40g olio di riso, 250g margarina di sfogliatura, sciroppo 100g zucchero+100g acqua, senza uova e latte. 11 cornetti, 12h freddo, 190°C statico 25min; distinta da impasti al burro.",
-      "photo": null
+      "temperature": "190 °C, forno statico, circa 25 min"
     },
     {
       "id": "SAP-GZ-EN-CHRISTMAS-CROQUEMBOUCHE",
@@ -8005,13 +8046,10 @@
       "photo": null
     },
     {
-      "id": "SAP-GZ-EN-CLAIR",
-      "name": "Éclair francesi con crema al caramello",
       "category": "Biscotti e piccola pasticceria",
-      "serves": "30 éclair",
-      "prep": "60 min",
       "cook": "30 min",
-      "rest": "Raffreddamento completo dei gusci, crema e caramello; durata non quantificata",
+      "description": "Bignè allungati di pasta choux ripieni di crema alla vaniglia e caramello, rifiniti con glassa zuccherina.",
+      "id": "SAP-GZ-EN-CLAIR",
       "ingredients": [
         "Pasta choux: Acqua: 200 g",
         "Pasta choux: Farina 00: 130 g",
@@ -8030,6 +8068,25 @@
         "Glassa: Acqua: 30 g",
         "Glassa: Caramello preparato: 30 g (quantità destinata alla glassa)"
       ],
+      "name": "Éclair francesi con crema al caramello",
+      "notes": "La fonte indica 30 g di caramello per la glassa e usa anche una seconda quota per la decorazione: entrambe provengono dal caramello preparato.\n\nConfrontate 16 ingredienti/11 passaggi: choux 200g acqua+130g farina+100g burro+4 uova; crema latte250g, 3tuorli; caramello 150g zucchero+75g acqua. Della salsa pronta 30g vanno nella glassa e 30g nella decorazione, resto nella crema; dosi derivano dalla medesima preparazione, non aggiunte; forno statico185°C 30min.",
+      "origin": "Preparazione classica della pasticceria francese; la fonte spiega il nome “éclair” senza documentare una precisa data di invenzione.",
+      "originalTimes": "Preparazione: 60 min; Cottura: 30 min; Riposi: Raffreddamento gusci, crema e caramello prima del montaggio",
+      "originalTitle": "Éclair",
+      "originalYield": "30 éclair",
+      "photo": null,
+      "prep": "60 min",
+      "publicationUpdate": {
+        "baseAppSha256": "8e04672b684ec5d643e3da5277b5da3f3ab37c44136501acb54f50a1e016bc33",
+        "previousAppSha256": "8e04672b684ec5d643e3da5277b5da3f3ab37c44136501acb54f50a1e016bc33",
+        "reviewedDigest": "4405798a0f0da72f290d5887d0cd11543f5c2a10894c36cbfdace54d7938a0eb"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Raffreddamento completo dei gusci, crema e caramello; durata non quantificata",
+      "reviewedRecordSha256": "4405798a0f0da72f290d5887d0cd11543f5c2a10894c36cbfdace54d7938a0eb",
+      "safety_notes": "Allergeni da ingredienti: glutine; verificare inoltre latte/uova se presenti. Prestare attenzione a forni, liquidi e caramello caldi.",
+      "serves": "30 éclair",
+      "source": "https://www.giallozafferano.com/recipes/clair.html",
       "steps": [
         "Per la choux portare a ebollizione acqua, burro, zucchero e sale; versare la farina in una sola volta e mescolare energicamente.",
         "Asciugare l’impasto sul fuoco finché si forma un velo sul fondo della pentola; trasferirlo nella planetaria e farlo intiepidire.",
@@ -8043,26 +8100,14 @@
         "Scaldare dolcemente lo zucchero a velo con i 30 g d’acqua, unire 30 g di caramello e mescolare; immergervi la superficie degli éclair.",
         "Far rapprendere la glassa e tracciare righe decorative con la seconda porzione di caramello riservata."
       ],
-      "source": "https://www.giallozafferano.com/recipes/clair.html",
-      "description": "Bignè allungati di pasta choux ripieni di crema alla vaniglia e caramello, rifiniti con glassa zuccherina.",
-      "reviewedRecordSha256": "4405798a0f0da72f290d5887d0cd11543f5c2a10894c36cbfdace54d7938a0eb",
-      "originalTitle": "Éclair",
-      "originalYield": "30 éclair",
-      "originalTimes": "Preparazione: 60 min; Cottura: 30 min; Riposi: Raffreddamento gusci, crema e caramello prima del montaggio",
-      "temperature": "Forno statico 185 °C, circa 30 min",
-      "origin": "Preparazione classica della pasticceria francese; la fonte spiega il nome “éclair” senza documentare una precisa data di invenzione.",
-      "publisher": "GialloZafferano",
-      "notes": "La fonte indica 30 g di caramello per la glassa e usa anche una seconda quota per la decorazione: entrambe provengono dal caramello preparato.\n\nConfrontate 16 ingredienti/11 passaggi: choux 200g acqua+130g farina+100g burro+4 uova; crema latte250g, 3tuorli; caramello 150g zucchero+75g acqua. Della salsa pronta 30g vanno nella glassa e 30g nella decorazione, resto nella crema; dosi derivano dalla medesima preparazione, non aggiunte; forno statico185°C 30min.",
-      "photo": null
+      "temperature": "Forno statico 185 °C, circa 30 min"
     },
     {
-      "id": "SAP-GZ-EN-CROISSANT",
-      "name": "Croissant francesi sfogliati al burro",
+      "author": "Paolo Griffa",
       "category": "Colazione e lievitati dolci",
-      "serves": "22–24 pezzi",
-      "prep": "50 min",
       "cook": "25 min",
-      "rest": "Lievitazione 2 ore; riposi freddo 15 + 30 + 30 min e 2 ore; lievitazione finale 1 ora e 30 min",
+      "description": "Croissant francesi con impasto lievitato e sfogliatura ottenuta inglobando un panetto di burro.",
+      "id": "SAP-GZ-EN-CROISSANT",
       "ingredients": [
         "Impasto: Farina tipo 00 — 400 g",
         "Impasto: Farina Manitoba — 100 g",
@@ -8075,6 +8120,25 @@
         "Finitura: Tuorli — 2",
         "Finitura: Latte intero — quanto basta per spennellare"
       ],
+      "name": "Croissant francesi sfogliati al burro",
+      "notes": "Paolo Griffa dichiarato autore. Confrontate 10 voci/11 passaggi: 400g 00, 100g Manitoba, 250g acqua, 50g panna, 10g lievito, 60g zucchero, 12g sale, 300g burro sfoglia, 2 tuorli/latte; riposi e 200°C ventilato 25min. Variante distinta dai cornetti italiani/vegani e da quelli integrali al miele.",
+      "origin": "Appartengono alla tradizione di viennoiserie francese. La ricetta non documenta date o attribuzioni di invenzione.",
+      "originalTimes": "Preparazione: 50 min di lavorazione; Cottura: 25 min; Riposi: 2 ore di prima lievitazione; 15 + 30 + 30 min e 2 ore di freddo durante le pieghe; 1 ora e 30 min finali",
+      "originalTitle": "Croissant",
+      "originalYield": "22–24 pezzi",
+      "photo": null,
+      "prep": "50 min",
+      "publicationUpdate": {
+        "baseAppSha256": "c6fa017235e17249dcc2c0aa0dc280f6ab4cfb23199ac2186016909954432ce9",
+        "previousAppSha256": "c6fa017235e17249dcc2c0aa0dc280f6ab4cfb23199ac2186016909954432ce9",
+        "reviewedDigest": "a60065f3fc7789ca2bfb4aac8387c853e803d0099dbd4ec4d5bf5c79238bd0a2"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Lievitazione 2 ore; riposi freddo 15 + 30 + 30 min e 2 ore; lievitazione finale 1 ora e 30 min",
+      "reviewedRecordSha256": "a60065f3fc7789ca2bfb4aac8387c853e803d0099dbd4ec4d5bf5c79238bd0a2",
+      "safety_notes": "Allergeni da ingredienti: glutine; verificare inoltre latte/uova se presenti. Prestare attenzione a forni, liquidi e caramello caldi.",
+      "serves": "22–24 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/croissant.html",
       "steps": [
         "Impastare le due farine, il lievito sbriciolato e l’acqua con gancio a velocità bassa, poi media, per circa 5 minuti.",
         "Aggiungere panna, zucchero e sale; continuare per circa 8 minuti fino a massa soffice, liscia ed elastica.",
@@ -8088,18 +8152,7 @@
         "Curvare le estremità a mezzaluna e sistemare distanziati sulle teglie rivestite. Far lievitare 1 ora e 30 minuti.",
         "Mescolare i tuorli con poco latte e spennellare con attenzione. Infornare a 200 °C ventilato per circa 25 minuti, fino a buona colorazione."
       ],
-      "source": "https://www.giallozafferano.com/recipes/croissant.html",
-      "description": "Croissant francesi con impasto lievitato e sfogliatura ottenuta inglobando un panetto di burro.",
-      "reviewedRecordSha256": "a60065f3fc7789ca2bfb4aac8387c853e803d0099dbd4ec4d5bf5c79238bd0a2",
-      "originalTitle": "Croissant",
-      "originalYield": "22–24 pezzi",
-      "originalTimes": "Preparazione: 50 min di lavorazione; Cottura: 25 min; Riposi: 2 ore di prima lievitazione; 15 + 30 + 30 min e 2 ore di freddo durante le pieghe; 1 ora e 30 min finali",
-      "temperature": "200 °C, forno ventilato, circa 25 min",
-      "origin": "Appartengono alla tradizione di viennoiserie francese. La ricetta non documenta date o attribuzioni di invenzione.",
-      "publisher": "GialloZafferano",
-      "notes": "Paolo Griffa dichiarato autore. Confrontate 10 voci/11 passaggi: 400g 00, 100g Manitoba, 250g acqua, 50g panna, 10g lievito, 60g zucchero, 12g sale, 300g burro sfoglia, 2 tuorli/latte; riposi e 200°C ventilato 25min. Variante distinta dai cornetti italiani/vegani e da quelli integrali al miele.",
-      "photo": null,
-      "author": "Paolo Griffa"
+      "temperature": "200 °C, forno ventilato, circa 25 min"
     },
     {
       "id": "SAP-GZ-EN-GATTI_DI_SANTA_LUCIA_LUSSEKATTER",
@@ -8144,13 +8197,10 @@
       "photo": null
     },
     {
-      "id": "SAP-GZ-EN-ITALIAN_STYLE_CROISSANTS",
-      "name": "Cornetti italiani sfogliati alla vaniglia",
       "category": "Colazione e lievitati dolci",
-      "serves": "12 cornetti",
-      "prep": "2 ore di lavorazione",
       "cook": "25 min",
-      "rest": "Maturazione preimpasto 8–10 ore; prima lievitazione 1 ora; frigorifero 12 ore; pieghe 30 + 30 + 60 min; finale 2 ore",
+      "description": "Cornetti da colazione con uova e vaniglia nell’impasto, più morbidi dentro dei croissant francesi, ma stratificati.",
+      "id": "SAP-GZ-EN-ITALIAN_STYLE_CROISSANTS",
       "ingredients": [
         "Preimpasto: Farina Manitoba — 80 g",
         "Preimpasto: Lievito di birra fresco — 3 g",
@@ -8168,6 +8218,25 @@
         "Spennellatura: Tuorlo — 1",
         "Spennellatura: Panna fresca liquida — 30 g"
       ],
+      "name": "Cornetti italiani sfogliati alla vaniglia",
+      "notes": "Confrontate 15 voci/12 passaggi: preimpasto 80g Manitoba+3g lievito+50g acqua per 8–10h, impasto 250g 00+140g Manitoba+110g uova+80g burro+4g lievito; 180g burro in sfogliatura, tre pieghe, 12h freddo, 200°C statico 25min. Distinta dalla ricetta francese e vegetale.",
+      "origin": "Variante italiana del cornetto sfogliato, differenziata dalla ricetta francese soprattutto dall’impiego di uova e vaniglia.",
+      "originalTimes": "Preparazione: 2 ore operative; Cottura: 25 min; Riposi: Maturazione del preimpasto 8–10 ore; lievitazione 1 ora; frigo 12 ore; tre riposi delle pieghe 30 + 30 + 60 min; finale 2 ore (fonte: circa 26 ore di maturazione)",
+      "originalTitle": "Italian-style Croissants",
+      "originalYield": "12 cornetti",
+      "photo": null,
+      "prep": "2 ore di lavorazione",
+      "publicationUpdate": {
+        "baseAppSha256": "17e2650d0e86c8570a6b824534acedd7193dbe6651e1ba8c6c204d3740cc0286",
+        "previousAppSha256": "17e2650d0e86c8570a6b824534acedd7193dbe6651e1ba8c6c204d3740cc0286",
+        "reviewedDigest": "7bb7b745ca362e3636a908339df705921a1db0968105eea3514e95832caa8664"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Maturazione preimpasto 8–10 ore; prima lievitazione 1 ora; frigorifero 12 ore; pieghe 30 + 30 + 60 min; finale 2 ore",
+      "reviewedRecordSha256": "7bb7b745ca362e3636a908339df705921a1db0968105eea3514e95832caa8664",
+      "safety_notes": "Allergeni da ingredienti: glutine; verificare inoltre latte/uova se presenti. Prestare attenzione a forni, liquidi e caramello caldi.",
+      "serves": "12 cornetti",
+      "source": "https://www.giallozafferano.com/recipes/italian-style-croissants.html",
       "steps": [
         "Preparare il preimpasto con 80 g di Manitoba, 3 g di lievito e 50 g di acqua; coprire e far maturare 8–10 ore a temperatura ambiente.",
         "Nell’impastatrice riunire le farine dell’impasto, zucchero, vaniglia, 95 g di acqua, 4 g di lievito e il preimpasto; avviare il gancio.",
@@ -8182,26 +8251,13 @@
         "Allungare leggermente i triangoli e arrotolarli dalla base senza stringerli. Disporre distanziati sulle teglie.",
         "Far lievitare per 2 ore a temperatura ambiente, spennellare con tuorlo e panna mescolati e cuocere a 200 °C statico per circa 25 minuti."
       ],
-      "source": "https://www.giallozafferano.com/recipes/italian-style-croissants.html",
-      "description": "Cornetti da colazione con uova e vaniglia nell’impasto, più morbidi dentro dei croissant francesi, ma stratificati.",
-      "reviewedRecordSha256": "7bb7b745ca362e3636a908339df705921a1db0968105eea3514e95832caa8664",
-      "originalTitle": "Italian-style Croissants",
-      "originalYield": "12 cornetti",
-      "originalTimes": "Preparazione: 2 ore operative; Cottura: 25 min; Riposi: Maturazione del preimpasto 8–10 ore; lievitazione 1 ora; frigo 12 ore; tre riposi delle pieghe 30 + 30 + 60 min; finale 2 ore (fonte: circa 26 ore di maturazione)",
-      "temperature": "200 °C, forno statico, circa 25 min",
-      "origin": "Variante italiana del cornetto sfogliato, differenziata dalla ricetta francese soprattutto dall’impiego di uova e vaniglia.",
-      "publisher": "GialloZafferano",
-      "notes": "Confrontate 15 voci/12 passaggi: preimpasto 80g Manitoba+3g lievito+50g acqua per 8–10h, impasto 250g 00+140g Manitoba+110g uova+80g burro+4g lievito; 180g burro in sfogliatura, tre pieghe, 12h freddo, 200°C statico 25min. Distinta dalla ricetta francese e vegetale.",
-      "photo": null
+      "temperature": "200 °C, forno statico, circa 25 min"
     },
     {
-      "id": "SAP-GZ-EN-LEMON_AND_BLUEBERRY_BABKA",
-      "name": "Babka al limone e mirtilli con sciroppo",
       "category": "Colazione e lievitati dolci",
-      "serves": "8 porzioni; stampo circa 25 × 11 cm",
-      "prep": "40 min",
       "cook": "1 ora e 10 min dichiarati (compresa lavorazione composta); forno 40 min",
-      "rest": "Lievitazione 2–3 ore; impasto 5 min; 20 min frigorifero dopo farcitura",
+      "description": "Pane dolce a treccia, con composta di mirtilli e finitura allo sciroppo di limone.",
+      "id": "SAP-GZ-EN-LEMON_AND_BLUEBERRY_BABKA",
       "ingredients": [
         "Impasto: Farina tipo 0: 500 g",
         "Impasto: Latte: 250 g",
@@ -8219,6 +8275,25 @@
         "Sciroppo: Zucchero: 30 g",
         "Sciroppo: Succo di limone: 1 cucchiaio"
       ],
+      "name": "Babka al limone e mirtilli con sciroppo",
+      "notes": "Confrontate 15 ingredienti/9 passaggi: impasto farina0 500g, latte250g, tuorli2, burro80g; composta mirtilli300g e sciroppo al limone. La pagina dichiara cottura 1h10, ma forno 20min a 200°C +20min a 175–180°C e composta 20min: discrepanza conservata, senza forzare il totale. Variante diversa da babka al cioccolato.",
+      "origin": "La fonte presenta la babka come dolce tipico della tradizione polacca; questa è una variazione con frutta e agrumi.",
+      "originalTimes": "Preparazione: 40 min; Cottura: 1 h 10 min dichiarati; cottura in forno 40 min + composta 20 min; Riposi: Lievitazione 2–3 ore; 5 min riposo impasto; 20 min in frigorifero dopo la farcitura",
+      "originalTitle": "Lemon and Blueberry Babka",
+      "originalYield": "8 porzioni; stampo circa 25 × 11 cm",
+      "photo": null,
+      "prep": "40 min",
+      "publicationUpdate": {
+        "baseAppSha256": "2896f2e36717f7c8683f2d0fbb40a505ee363aec2a05dc2fd266cef9bce6efd4",
+        "previousAppSha256": "2896f2e36717f7c8683f2d0fbb40a505ee363aec2a05dc2fd266cef9bce6efd4",
+        "reviewedDigest": "301eba0ed7cbfed806f3d4ec15398cf870856ea2641a9120cf6888a7c36dcbca"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Lievitazione 2–3 ore; impasto 5 min; 20 min frigorifero dopo farcitura",
+      "reviewedRecordSha256": "301eba0ed7cbfed806f3d4ec15398cf870856ea2641a9120cf6888a7c36dcbca",
+      "safety_notes": "Allergeni da ingredienti: glutine; verificare inoltre latte/uova se presenti. Prestare attenzione a forni, liquidi e caramello caldi.",
+      "serves": "8 porzioni; stampo circa 25 × 11 cm",
+      "source": "https://www.giallozafferano.com/recipes/lemon-and-blueberry-babka.html",
       "steps": [
         "In planetaria unire farina, zucchero, lievito e latte; aggiungere scorza di limone ed estratto di vaniglia e impastare per circa 4 minuti.",
         "Incorporare i tuorli e il sale, quindi introdurre poco alla volta il burro morbido; lavorare circa 12 minuti per una massa elastica.",
@@ -8230,17 +8305,7 @@
         "Per lo sciroppo sciogliere sul fuoco zucchero, acqua e succo di limone.",
         "Sformare la babka, spennellarla ancora calda con lo sciroppo e fare raffreddare su una griglia."
       ],
-      "source": "https://www.giallozafferano.com/recipes/lemon-and-blueberry-babka.html",
-      "description": "Pane dolce a treccia, con composta di mirtilli e finitura allo sciroppo di limone.",
-      "reviewedRecordSha256": "301eba0ed7cbfed806f3d4ec15398cf870856ea2641a9120cf6888a7c36dcbca",
-      "originalTitle": "Lemon and Blueberry Babka",
-      "originalYield": "8 porzioni; stampo circa 25 × 11 cm",
-      "originalTimes": "Preparazione: 40 min; Cottura: 1 h 10 min dichiarati; cottura in forno 40 min + composta 20 min; Riposi: Lievitazione 2–3 ore; 5 min riposo impasto; 20 min in frigorifero dopo la farcitura",
-      "temperature": "Forno statico 200 °C per 20 min, poi 175–180 °C per 20 min",
-      "origin": "La fonte presenta la babka come dolce tipico della tradizione polacca; questa è una variazione con frutta e agrumi.",
-      "publisher": "GialloZafferano",
-      "notes": "Confrontate 15 ingredienti/9 passaggi: impasto farina0 500g, latte250g, tuorli2, burro80g; composta mirtilli300g e sciroppo al limone. La pagina dichiara cottura 1h10, ma forno 20min a 200°C +20min a 175–180°C e composta 20min: discrepanza conservata, senza forzare il totale. Variante diversa da babka al cioccolato.",
-      "photo": null
+      "temperature": "Forno statico 200 °C per 20 min, poi 175–180 °C per 20 min"
     },
     {
       "id": "SRC-HIST-e3578610fde578db",
