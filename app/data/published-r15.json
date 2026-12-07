@@ -1558,13 +1558,11 @@
       "variants": "La fonte permette uvetta, frutta secca, gocce di cioccolato o erbe per versioni salate, ma senza formulazioni complete: solo note."
     },
     {
-      "id": "SAP-GZ-EN-TRES-LECHES-CAKE",
-      "name": "Torta tres leches latinoamericana",
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
       "category": "Torte e dolci da forno",
-      "source": "https://www.giallozafferano.com/recipes/tres-leches-cake.html",
-      "reviewedRecordSha256": "4e47a67afcc42e57cad915517935f4359ee191f69b304e34204ce512ad822532",
-      "sourceOriginalId": "SAP-GZ-EN-TRES-LECHES-CAKE",
-      "sourceReviewRevision": "CUR-R22-20261120-TRES-LECHES-R1",
+      "cook": "Cottura: 40 min",
+      "description": "Pan di Spagna soffice e inzuppato con tre tipi di latte, servito con ciuffi di panna montata.",
+      "id": "SAP-GZ-EN-TRES-LECHES-CAKE",
       "ingredients": [
         "Pan di Spagna: Uova 5",
         "Pan di Spagna: Farina 00 200 g",
@@ -1578,6 +1576,27 @@
         "Decorazione: Panna fresca liquida 300 ml",
         "Decorazione: Zucchero a velo 70 g"
       ],
+      "name": "Torta tres leches latinoamericana",
+      "notes": "300 ml panna nella bagna e altri 300 ml nella decorazione; forno statico circa 175 °C 40 min, ventilato circa 160 °C 30 min; burro/farina per stampo solo nei passaggi, senza dosi",
+      "origin": "Dolce diffuso in vari paesi dell’America Latina; la pagina descrive le varianti regionali, senza attribuire un’origine esclusiva e documentata.",
+      "originalCategory": "Pasticceria / America Latina",
+      "originalTimes": "Preparazione: 20 min; Cottura: 40 min; Riposi: Almeno 1 ora in frigorifero dopo la bagna; raffreddamento completo della torta prima di bagnare",
+      "originalTitle": "Tres leches cake",
+      "originalYield": "8 porzioni; tortiera Ø 25 cm",
+      "photo": null,
+      "prep": "Preparazione: 20 min",
+      "publicationUpdate": {
+        "baseAppSha256": "ebf8a72a76b09b78427bb254fc85658ca75bbad96afa133dbf651f320ea305fa",
+        "previousAppSha256": "ebf8a72a76b09b78427bb254fc85658ca75bbad96afa133dbf651f320ea305fa",
+        "reviewedDigest": "4e47a67afcc42e57cad915517935f4359ee191f69b304e34204ce512ad822532"
+      },
+      "rest": "Riposi: Almeno 1 ora in frigorifero dopo la bagna; raffreddamento completo della torta prima di bagnare",
+      "reviewedRecordSha256": "4e47a67afcc42e57cad915517935f4359ee191f69b304e34204ce512ad822532",
+      "safety_notes": "Allergeni: glutine, uova, latte. Conservare in frigorifero; la fonte sconsiglia il congelamento.",
+      "serves": "8 porzioni; tortiera Ø 25 cm",
+      "source": "https://www.giallozafferano.com/recipes/tres-leches-cake.html",
+      "sourceOriginalId": "SAP-GZ-EN-TRES-LECHES-CAKE",
+      "sourceReviewRevision": "CUR-R22-20261120-TRES-LECHES-R1",
       "steps": [
         "Separare tuorli e albumi. Montare i tuorli con lo zucchero e i semi di vaniglia fino a un composto chiaro.",
         "Setacciare insieme farina e lievito; incorporarli poco alla volta alla massa di tuorli.",
@@ -1587,20 +1606,8 @@
         "Tagliare il dolce ormai freddo in porzioni nella teglia e distribuire la bagna così che ogni pezzo possa assorbirla. Coprire e raffreddare in frigorifero per almeno un’ora.",
         "Montare la panna con zucchero a velo; trasferire in sac à poche e decorare le porzioni fredde prima di servirle."
       ],
-      "photo": null,
-      "serves": "8 porzioni; tortiera Ø 25 cm",
-      "prep": "Preparazione: 20 min",
-      "cook": "Cottura: 40 min",
-      "rest": "Riposi: Almeno 1 ora in frigorifero dopo la bagna; raffreddamento completo della torta prima di bagnare",
-      "description": "Pan di Spagna soffice e inzuppato con tre tipi di latte, servito con ciuffi di panna montata.",
-      "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "origin": "Dolce diffuso in vari paesi dell’America Latina; la pagina descrive le varianti regionali, senza attribuire un’origine esclusiva e documentata.",
-      "originalTitle": "Tres leches cake",
-      "originalCategory": "Pasticceria / America Latina",
-      "originalYield": "8 porzioni; tortiera Ø 25 cm",
-      "originalTimes": "Preparazione: 20 min; Cottura: 40 min; Riposi: Almeno 1 ora in frigorifero dopo la bagna; raffreddamento completo della torta prima di bagnare",
       "temperature": "Statico 175 °C per 40 min; ventilato 160 °C per circa 30 min",
-      "notes": "300 ml panna nella bagna e altri 300 ml nella decorazione; forno statico circa 175 °C 40 min, ventilato circa 160 °C 30 min; burro/farina per stampo solo nei passaggi, senza dosi\n\nLa fonte accenna a farcitura con crema Chantilly oppure pesche sciroppate e guarnizione con lamponi: nessuna dose o procedimento completo per varianti autonome.\n\nAllergeni: glutine, uova, latte. Conservare in frigorifero; la fonte sconsiglia il congelamento."
+      "variants": "La fonte accenna a farcitura con crema Chantilly oppure pesche sciroppate e guarnizione con lamponi: nessuna dose o procedimento completo per varianti autonome."
     },
     {
       "author": "Redazione de Il Cucchiaio d'Argento",
@@ -4479,22 +4486,32 @@
       "notes": "Patate viola 400 g nell'impasto e altri 400 g per la copertura: non sommare o cancellare. Scamorza facoltativa solo come suggerimento; l'impasto verificato è privo di latticini.\n\nFotografia esclusa: licenza di incorporazione non documentata."
     },
     {
-      "id": "GZ-EN-FRANGIPANE-CREAM",
-      "name": "Crema frangipane",
-      "category": "Creme, impasti e preparazioni di base",
-      "source": "https://www.giallozafferano.com/recipes/frangipane-cream.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Frangipane cream",
-      "originalYield": "Resa non indicata dalla fonte",
-      "originalTimes": "Preparazione 15 min; Cottura 10 min",
-      "temperature": "Cottura in casseruola fino ad addensamento; temperatura numerica non indicata",
-      "serves": "Resa non indicata dalla fonte",
+      "category": "Creme, impasti e preparazioni di base",
+      "description": "Titolo originale: Frangipane cream Crema ricca alle mandorle, burro e uova, utilizzabile come farcitura per crostate e tartellette; può essere cotta separatamente o direttamente nella base di frolla.",
+      "id": "GZ-EN-FRANGIPANE-CREAM",
       "ingredients": [
         "Farina di mandorle: 150 g",
         "Uova: 2",
         "Burro: 120 g",
         "Zucchero: 120 g"
       ],
+      "name": "Crema frangipane",
+      "notes": "La fonte distingue uso della crema come farcitura cruda da cuocere in forno e cottura in pentolino fino ad addensamento; non considerarla pronta al consumo senza adeguata cottura.",
+      "origin": "",
+      "originalTimes": "Preparazione 15 min; Cottura 10 min",
+      "originalTitle": "Frangipane cream",
+      "originalYield": "Resa non indicata dalla fonte",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "0c660f76d3150269cbdfa891a77c2988e32c1c44ac3fafc55a960c8314742137",
+        "previousAppSha256": "0c660f76d3150269cbdfa891a77c2988e32c1c44ac3fafc55a960c8314742137",
+        "reviewedDigest": "9f850be56a0f7bdac47935a9dfd72fd8612ec148fd2cc9117d1f67948d9ac67d"
+      },
+      "reviewedRecordSha256": "9f850be56a0f7bdac47935a9dfd72fd8612ec148fd2cc9117d1f67948d9ac67d",
+      "safety_notes": "Contiene uova crude prima della cottura: destinare a preparazioni cotte e adottare precauzioni di sicurezza alimentare.",
+      "serves": "Resa non indicata dalla fonte",
+      "source": "https://www.giallozafferano.com/recipes/frangipane-cream.html",
       "steps": [
         "Lasciare ammorbidire il burro a temperatura ambiente. Lavorarlo con lo zucchero usando le fruste elettriche, fino a ottenere una massa cremosa.",
         "Aggiungere le uova una alla volta, continuando a montare per amalgamare bene ogni aggiunta.",
@@ -4502,11 +4519,7 @@
         "Per servire la crema cotta separatamente, trasferirla sul fuoco e cuocerla mescolando finché si addensa; spegnere quando inizia il bollore.",
         "Per usarla come ripieno di crostate o tartellette, distribuirla ancora cruda sulla frolla non cotta e cuocere il dolce in forno secondo la ricetta della base."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "9f850be56a0f7bdac47935a9dfd72fd8612ec148fd2cc9117d1f67948d9ac67d",
-      "description": "Titolo originale: Frangipane cream Crema ricca alle mandorle, burro e uova, utilizzabile come farcitura per crostate e tartellette; può essere cotta separatamente o direttamente nella base di frolla.",
-      "origin": null,
-      "notes": "La fonte distingue uso della crema come farcitura cruda da cuocere in forno e cottura in pentolino fino ad addensamento; non considerarla pronta al consumo senza adeguata cottura."
+      "temperature": "Cottura in casseruola fino ad addensamento; temperatura numerica non indicata"
     },
     {
       "author": "Rosy Chin",
@@ -5119,16 +5132,10 @@
       "variants": "La chef utilizza farina di mais nero; la fonte permette farina di mais ordinaria non troppo fine. Per una variante senza farina di frumento la fonte suggerisce di sostituire anche i 160 g di farina 00 con farina di mais: verificarne separatamente idoneità e ingredienti certificati per esigenze senza glutine. Frutta fresca e sciroppo d'acero sono accompagnamenti opzionali, senza dosi, non ingredienti base."
     },
     {
-      "id": "SAP-GZ-EN-CUBAN_SANDWICH",
-      "name": "Sandwich cubano con maiale marinato",
-      "category": "Secondi di carne",
-      "source": "https://www.giallozafferano.com/recipes/cuban-sandwich.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Cuban sandwich",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione: 25 min; Cottura: 50 min complessivi indicati dalla fonte; Riposi: Marinatura 2–12 ore; raffreddamento dell’arrosto prima di affettarlo",
-      "temperature": "Arrosto: 180 °C statico per 40–45 min; piastra per la finitura",
-      "serves": "4 porzioni",
+      "category": "Secondi di carne",
+      "description": "Panino pressato con maiale agli agrumi, prosciutto cotto, Edam, cetriolini e senape.",
+      "id": "SAP-GZ-EN-CUBAN_SANDWICH",
       "ingredients": [
         "Marinata e arrosto: Lonza di maiale — 500 g",
         "Marinata e arrosto: Limone — 1",
@@ -5146,6 +5153,22 @@
         "Panini: Prosciutto cotto a fette — 200 g",
         "Panini: Formaggio Edam a fette — 200 g"
       ],
+      "name": "Sandwich cubano con maiale marinato",
+      "notes": "Marinatura del maiale fra 2 e 12 ore in frigorifero; conservate le dosi fonte e il tempo di forno (40–45 min a 180 °C statico).",
+      "origin": "Sandwich tradizionale cubano, storicamente diffuso anche nelle comunità cubane degli Stati Uniti. La fonte lo collega alla cucina di lavoratori di Cuba.",
+      "originalTimes": "Preparazione: 25 min; Cottura: 50 min complessivi indicati dalla fonte; Riposi: Marinatura 2–12 ore; raffreddamento dell’arrosto prima di affettarlo",
+      "originalTitle": "Cuban sandwich",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "84d0d638a1ccb1abf6c6826dd979e42a81eb914545e962bc240b439015cbd215",
+        "previousAppSha256": "84d0d638a1ccb1abf6c6826dd979e42a81eb914545e962bc240b439015cbd215",
+        "reviewedDigest": "eeeae1709c4001847511745e67ffcca98d5963cbd0a8f954f6a4444cc1dfee14"
+      },
+      "reviewedRecordSha256": "eeeae1709c4001847511745e67ffcca98d5963cbd0a8f954f6a4444cc1dfee14",
+      "safety_notes": "Carne suina da cuocere completamente e tenere in condizioni igieniche adeguate; verificare la cottura al cuore, senza attribuire alla fonte temperature non indicate.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/cuban-sandwich.html",
       "steps": [
         "Spremere limone e arancia. Tritare finemente il coriandolo e schiacciare gli spicchi d’aglio.",
         "Mescolare i due succhi con olio, coriandolo, aglio, cumino, sale grosso e pepe.",
@@ -5157,11 +5180,7 @@
         "Farcire nell’ordine con maiale, prosciutto cotto, Edam e fette di cetriolino.",
         "Chiudere e tostare il sandwich sulla piastra per circa 2 minuti per lato, pressando per dorare il pane e sciogliere il formaggio; dividere in due i panini e servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "eeeae1709c4001847511745e67ffcca98d5963cbd0a8f954f6a4444cc1dfee14",
-      "description": "Panino pressato con maiale agli agrumi, prosciutto cotto, Edam, cetriolini e senape.",
-      "origin": "Sandwich tradizionale cubano, storicamente diffuso anche nelle comunità cubane degli Stati Uniti. La fonte lo collega alla cucina di lavoratori di Cuba.",
-      "notes": "Marinatura del maiale fra 2 e 12 ore in frigorifero; conservate le dosi fonte e il tempo di forno (40–45 min a 180 °C statico)."
+      "temperature": "Arrosto: 180 °C statico per 40–45 min; piastra per la finitura"
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
@@ -5398,16 +5417,10 @@
       "variants": "La fonte propone, come variante facoltativa, uvetta ammollata nei 15 g di rum già indicati; non fornisce alcuna quantità di uvetta, che pertanto non compare negli ingredienti base. La presentazione menziona altri usi della confettura e variazioni locali non quantificate."
     },
     {
-      "id": "SAP-GZ-EN-KEY-LIME-PIE",
-      "name": "Key lime pie con crema al lime",
-      "category": "Torte e dolci da forno",
-      "source": "https://www.giallozafferano.com/recipes/key-lime-pie.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Key lime pie",
-      "originalYield": "12 porzioni, stampo circa 23 cm",
-      "originalTimes": "Preparazione: 30 min; Cottura: 25 min; Riposi: Raffreddamento completo + 4 h in frigorifero, meglio tutta la notte",
-      "temperature": "Forno statico 175 °C: 10 min base + 15 min ripieno",
-      "serves": "12 porzioni, stampo circa 23 cm",
+      "category": "Torte e dolci da forno",
+      "description": "Crostata americana con base di biscotti, crema al latte condensato e lime, decorazione di panna montata.",
+      "id": "SAP-GZ-EN-KEY-LIME-PIE",
       "ingredients": [
         "Base: Biscotti Digestive: 250 g",
         "Base: Burro: 80 g",
@@ -5419,6 +5432,22 @@
         "Decorazione: Panna fresca liquida: 250 ml",
         "Decorazione: Zucchero: 2 cucchiaiate"
       ],
+      "name": "Key lime pie con crema al lime",
+      "notes": "Fonte: base biscotti 250 g e burro 80 g, crema con latte condensato 400 ml, 4 tuorli e succo lime 120 ml; cottura 10+15 min a 175 °C; frigorifero minimo 4 ore, meglio notte.",
+      "origin": "Torta legata alla tradizione statunitense della Florida; la fonte riporta un riferimento storico successivo al 1856, senza una data certa di invenzione.",
+      "originalTimes": "Preparazione: 30 min; Cottura: 25 min; Riposi: Raffreddamento completo + 4 h in frigorifero, meglio tutta la notte",
+      "originalTitle": "Key lime pie",
+      "originalYield": "12 porzioni, stampo circa 23 cm",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "36f13e487d38bd963d792b8ca287c62ad248cfa8a778ac3ce5147b04600e551c",
+        "previousAppSha256": "36f13e487d38bd963d792b8ca287c62ad248cfa8a778ac3ce5147b04600e551c",
+        "reviewedDigest": "0791e148abd9a5c959568cf5a4ea0cae02213ee29e3fef75653fb7fdad7ae688"
+      },
+      "reviewedRecordSha256": "0791e148abd9a5c959568cf5a4ea0cae02213ee29e3fef75653fb7fdad7ae688",
+      "safety_notes": "Conservare refrigerata perché contiene crema con uova e panna.",
+      "serves": "12 porzioni, stampo circa 23 cm",
+      "source": "https://www.giallozafferano.com/recipes/key-lime-pie.html",
       "steps": [
         "Frullare i biscotti, mescolarli con zucchero e burro fuso. Rivestire fondo e pareti di uno stampo di circa 23 cm, compattando.",
         "Cuocere la base in forno statico a 175 °C per 10 minuti; lasciare raffreddare completamente.",
@@ -5428,11 +5457,7 @@
         "Lasciare raffreddare e riporre in frigorifero per almeno 4 ore, preferibilmente per una notte.",
         "Montare panna e zucchero; decorare la torta prima di servirla."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "0791e148abd9a5c959568cf5a4ea0cae02213ee29e3fef75653fb7fdad7ae688",
-      "description": "Crostata americana con base di biscotti, crema al latte condensato e lime, decorazione di panna montata.",
-      "origin": "Torta legata alla tradizione statunitense della Florida; la fonte riporta un riferimento storico successivo al 1856, senza una data certa di invenzione.",
-      "notes": "Fonte: base biscotti 250 g e burro 80 g, crema con latte condensato 400 ml, 4 tuorli e succo lime 120 ml; cottura 10+15 min a 175 °C; frigorifero minimo 4 ore, meglio notte."
+      "temperature": "Forno statico 175 °C: 10 min base + 15 min ripieno"
     },
     {
       "id": "SAP-GZ-EN-MADELEINE",
@@ -5472,16 +5497,10 @@
       "notes": null
     },
     {
-      "id": "SAP-GZ-EN-MOCHI",
-      "name": "Mochi giapponesi alle fragole e cocco",
-      "category": "Dessert al cucchiaio e freddi",
-      "source": "https://www.giallozafferano.com/recipes/mochi.html",
       "author": "Rosy Chin",
-      "originalTitle": "Mochi",
-      "originalYield": "Numero di pezzi non specificato dalla fonte",
-      "originalTimes": "Preparazione: 30 min; Cottura: 5 min; Riposi: nessuno indicato",
-      "temperature": "acqua bollente, poi breve bollitura fino a galleggiamento",
-      "serves": "Numero di pezzi non specificato dalla fonte",
+      "category": "Dessert al cucchiaio e freddi",
+      "description": "Dolcetti di riso glutinoso con fragole intere e rivestimento al cocco; ricetta della chef Rosy Chin.",
+      "id": "SAP-GZ-EN-MOCHI",
       "ingredients": [
         "Impasto: Farina di riso glutinoso — 290 g",
         "Impasto: Zucchero — 50 g",
@@ -5490,6 +5509,22 @@
         "Ripieno e finitura: Cocco grattugiato — q.b.",
         "Ripieno e finitura: Zucchero — q.b. per decorare"
       ],
+      "name": "Mochi giapponesi alle fragole e cocco",
+      "notes": "La fonte non specifica una resa numerica. Quantità di fragole e cocco rimangono q.b., così come indicate, senza inventare dosi.",
+      "origin": "I mochi appartengono alla tradizione giapponese e sono legati anche alle celebrazioni del Capodanno; la preparazione pubblicata è una variante con fragole e cocco.",
+      "originalTimes": "Preparazione: 30 min; Cottura: 5 min; Riposi: nessuno indicato",
+      "originalTitle": "Mochi",
+      "originalYield": "Numero di pezzi non specificato dalla fonte",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "d9781d8615ebae1221400246fb429cd0daafe82efe4fd237cc41661282e443e7",
+        "previousAppSha256": "d9781d8615ebae1221400246fb429cd0daafe82efe4fd237cc41661282e443e7",
+        "reviewedDigest": "ea2f2df87fb932ba29c5e3b27b471492bef8f367342be4275db3144a6edfe7a5"
+      },
+      "reviewedRecordSha256": "ea2f2df87fb932ba29c5e3b27b471492bef8f367342be4275db3144a6edfe7a5",
+      "safety_notes": "La consistenza elastica dei mochi richiede porzioni piccole e masticazione accurata, specie per bambini o persone con difficoltà di deglutizione.",
+      "serves": "Numero di pezzi non specificato dalla fonte",
+      "source": "https://www.giallozafferano.com/recipes/mochi.html",
       "steps": [
         "Portare l’acqua a ebollizione e versarla sullo zucchero per scioglierlo; aggiungere la farina di riso glutinoso e amalgamare con la frusta.",
         "Trasferire la massa sul piano di lavoro e impastare fino a ottenere una palla omogenea.",
@@ -5498,11 +5533,7 @@
         "Portare a bollore abbondante acqua e immergere i dolcetti, cuocendoli per pochi minuti fino a quando salgono a galla.",
         "Scolare con delicatezza e passarli nel cocco grattugiato. A piacere terminare con poco zucchero; servire freschi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "ea2f2df87fb932ba29c5e3b27b471492bef8f367342be4275db3144a6edfe7a5",
-      "description": "Dolcetti di riso glutinoso con fragole intere e rivestimento al cocco; ricetta della chef Rosy Chin.",
-      "origin": "I mochi appartengono alla tradizione giapponese e sono legati anche alle celebrazioni del Capodanno; la preparazione pubblicata è una variante con fragole e cocco.",
-      "notes": "La fonte non specifica una resa numerica. Quantità di fragole e cocco rimangono q.b., così come indicate, senza inventare dosi."
+      "temperature": "acqua bollente, poi breve bollitura fino a galleggiamento"
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
@@ -5901,16 +5932,10 @@
       "variants": "La fonte suggerisce facoltativamente pinoli tostati oppure uvetta nella farcia, senza quantità indicate; non sono inclusi negli ingredienti base. Suggerisce tzatziki come accompagnamento, senza farlo parte della ricetta."
     },
     {
-      "id": "SAP-GZ-EN-SYRNIKI",
-      "name": "Syrniki con cuore al cioccolato e salsa ai frutti di bosco",
-      "category": "Dessert al cucchiaio e freddi",
-      "source": "https://www.giallozafferano.com/recipes/syrniki.html",
       "author": "Andriana Kulchytska",
-      "originalTitle": "Syrniki",
-      "originalYield": "4 syrniki",
-      "originalTimes": "Preparazione: 30 min; Cottura: 25 min (inclusa salsa); Riposi: 1 h in congelatore per rassodare",
-      "temperature": "Padella a fuoco medio; 3 min circa per lato, con coperchio",
-      "serves": "4 syrniki",
+      "category": "Dessert al cucchiaio e freddi",
+      "description": "Frittelle di formaggio fresco farcite di cioccolato, servite con coulis di frutti di bosco.",
+      "id": "SAP-GZ-EN-SYRNIKI",
       "ingredients": [
         "Frittelle: Quark: 275 g",
         "Frittelle: Zucchero: 50 g",
@@ -5928,6 +5953,22 @@
         "Cottura e servizio: Olio di semi di arachide: q.b.",
         "Cottura e servizio: Zucchero a velo: q.b."
       ],
+      "name": "Syrniki con cuore al cioccolato e salsa ai frutti di bosco",
+      "notes": "Conservato il quark della formulazione specifica (275 g); altri formaggi nominati nella presentazione non sostituiscono automaticamente la ricetta. Riposo in congelatore 1 ora.",
+      "origin": "Preparazione dolce dell’Europa orientale diffusa in Ucraina, Russia e Lituania; la fonte presenta una variante con cioccolato.",
+      "originalTimes": "Preparazione: 30 min; Cottura: 25 min (inclusa salsa); Riposi: 1 h in congelatore per rassodare",
+      "originalTitle": "Syrniki",
+      "originalYield": "4 syrniki",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "fee9465e862cb9ca4e4cc8c38fa91c028206c804a397840b80ea779fc585c6dc",
+        "previousAppSha256": "fee9465e862cb9ca4e4cc8c38fa91c028206c804a397840b80ea779fc585c6dc",
+        "reviewedDigest": "70b4e4ad2f0666f219dfd867b736c9a37d1d25f9bbe062091bc914784d9d6343"
+      },
+      "reviewedRecordSha256": "70b4e4ad2f0666f219dfd867b736c9a37d1d25f9bbe062091bc914784d9d6343",
+      "safety_notes": "Verificare la cottura dell'impasto con uovo e conservare la salsa e il formaggio in modo idoneo.",
+      "serves": "4 syrniki",
+      "source": "https://www.giallozafferano.com/recipes/syrniki.html",
       "steps": [
         "Lavorare il quark con spatola, tuorlo e zucchero; aggiungere sale e incorporare poco per volta la farina.",
         "Dividere il composto in quattro, schiacciare ciascuna porzione sul palmo e racchiudervi un pezzetto di cioccolato.",
@@ -5937,11 +5978,7 @@
         "Ungere appena una padella antiaderente calda e cuocere i syrniki coperti circa 3 minuti per lato.",
         "Servire con salsa ai frutti di bosco e zucchero a velo."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "70b4e4ad2f0666f219dfd867b736c9a37d1d25f9bbe062091bc914784d9d6343",
-      "description": "Frittelle di formaggio fresco farcite di cioccolato, servite con coulis di frutti di bosco.",
-      "origin": "Preparazione dolce dell’Europa orientale diffusa in Ucraina, Russia e Lituania; la fonte presenta una variante con cioccolato.",
-      "notes": "Conservato il quark della formulazione specifica (275 g); altri formaggi nominati nella presentazione non sostituiscono automaticamente la ricetta. Riposo in congelatore 1 ora."
+      "temperature": "Padella a fuoco medio; 3 min circa per lato, con coperchio"
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina consultata)",
@@ -6722,19 +6759,11 @@
       "variants": "La pagina consiglia facoltativamente olive nere, NON presenti nella ricetta base. In alternativa al timo e al rosmarino si possono usare foglie di basilico: non aggiungere automaticamente anche il basilico agli ingredienti base. La feta al forno è richiamata come ricetta distinta, non è una variante da fondere con questa."
     },
     {
-      "id": "SAP-GZ-EN-JERUSALEM_BAGEL",
-      "name": "Ka’ak al-Quds, bagel di Gerusalemme",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/jerusalem-bagel.html",
       "author": "Redazione GialloZafferano (autore individuale non identificato nella fonte)",
-      "originalTitle": "Jerusalem bagel",
-      "originalYield": "5 pani grandi",
-      "originalTimes": "Preparazione: 30 min; Cottura: 15 min; Riposi: Prima lievitazione circa 2 h; seconda circa 1 h",
-      "temperature": "200 °C statico, 15 min; alternativa 180 °C ventilato, 12 min",
-      "serves": "5 pani grandi",
-      "prep": "30 min",
+      "category": "Pane, focacce e panini",
       "cook": "15 min",
-      "rest": "Lievitazioni circa 2 ore + 1 ora",
+      "description": "Pane ovale allungato, leggermente dolce e ricoperto di sesamo, diverso dal bagel americano bollito.",
+      "id": "SAP-GZ-EN-JERUSALEM_BAGEL",
       "ingredients": [
         "Impasto: Farina Manitoba — 600 g",
         "Impasto: Lievito di birra fresco — 12 g",
@@ -6748,6 +6777,24 @@
         "Finitura: Semi di sesamo — 25 g",
         "Finitura: Semi di sesamo nero — 25 g"
       ],
+      "name": "Ka’ak al-Quds, bagel di Gerusalemme",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Ka’ak al-Quds con origine culinaria nell'area di Gerusalemme, senza attribuzione storica più precisa.",
+      "originalTimes": "Preparazione: 30 min; Cottura: 15 min; Riposi: Prima lievitazione circa 2 h; seconda circa 1 h",
+      "originalTitle": "Jerusalem bagel",
+      "originalYield": "5 pani grandi",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "d3e25dd7d440aae4da4e66c3918ff9b9326bfab0737ca76d6413f0bad29ca0d6",
+        "previousAppSha256": "d3e25dd7d440aae4da4e66c3918ff9b9326bfab0737ca76d6413f0bad29ca0d6",
+        "reviewedDigest": "54953cb5339e2b0694333fd7b7a61e611d9b285e38a99675abf5533b936539ea"
+      },
+      "rest": "Lievitazioni circa 2 ore + 1 ora",
+      "reviewedRecordSha256": "54953cb5339e2b0694333fd7b7a61e611d9b285e38a99675abf5533b936539ea",
+      "safety_notes": "Latte in polvere, uovo e sesamo; impasto ben cotto",
+      "serves": "5 pani grandi",
+      "source": "https://www.giallozafferano.com/recipes/jerusalem-bagel.html",
       "steps": [
         "Miscelare farina, zucchero e latte in polvere; sciogliere il lievito con poca acqua tiepida e aggiungerlo.",
         "Sciogliere il sale nell’acqua rimasta e unirla gradualmente, impastando; incorporare infine l’olio.",
@@ -6756,26 +6803,15 @@
         "Disporre i pani su teglia con carta forno, spennellare di uovo sbattuto e ricoprire con sesamo chiaro e nero mescolato allo zucchero.",
         "Far crescere un’altra ora e infornare a 200 °C statico per 15 minuti. Lasciar intiepidire prima del servizio."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "54953cb5339e2b0694333fd7b7a61e611d9b285e38a99675abf5533b936539ea",
-      "description": "Pane ovale allungato, leggermente dolce e ricoperto di sesamo, diverso dal bagel americano bollito.",
-      "origin": "Ka’ak al-Quds con origine culinaria nell'area di Gerusalemme, senza attribuzione storica più precisa.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica. | Latte in polvere, uovo e sesamo; impasto ben cotto"
+      "temperature": "200 °C statico, 15 min; alternativa 180 °C ventilato, 12 min",
+      "variants": "Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica."
     },
     {
-      "id": "SAP-GZ-EN-LINZER-TORTE",
-      "name": "Linzer Torte austriaca con confettura di lamponi",
-      "category": "Torte e dolci da forno",
-      "source": "https://www.giallozafferano.com/recipes/linzer-torte.html",
       "author": "Redazione GialloZafferano (autore individuale non identificato nella fonte)",
-      "originalTitle": "Linzer Torte",
-      "originalYield": "8 porzioni, stampo 24 cm",
-      "originalTimes": "Preparazione: 30 min; Cottura: 55 min; Riposi: Nessun riposo obbligatorio; possibile 2 h in frigorifero se si vuole stendere",
-      "temperature": "Forno statico 180 °C per 50–55 min",
-      "serves": "8 porzioni, stampo 24 cm",
-      "prep": "30 min",
+      "category": "Torte e dolci da forno",
       "cook": "50–55 min",
-      "rest": "Nessun riposo obbligatorio; alternativa 2 ore in frigo per la frolla stesa",
+      "description": "Crostata speziata alle nocciole con confettura di lamponi e decorazione a griglia.",
+      "id": "SAP-GZ-EN-LINZER-TORTE",
       "ingredients": [
         "FROLLA — 300 g farina tipo 00",
         "FROLLA — 250 g farina di nocciole",
@@ -6794,6 +6830,24 @@
         "RIPIENO E DECORAZIONE — mandorle a lamelle quanto basta",
         "RIPIENO E DECORAZIONE — zucchero a velo quanto basta"
       ],
+      "name": "Linzer Torte austriaca con confettura di lamponi",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Dolce tradizionale associato a Linz in Austria; data certa della variante non documentata.",
+      "originalTimes": "Preparazione: 30 min; Cottura: 55 min; Riposi: Nessun riposo obbligatorio; possibile 2 h in frigorifero se si vuole stendere",
+      "originalTitle": "Linzer Torte",
+      "originalYield": "8 porzioni, stampo 24 cm",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "7730191cf66dc4ee161205ca198336c43cdd32fac03bbfbdb7034a9df4637a28",
+        "previousAppSha256": "7730191cf66dc4ee161205ca198336c43cdd32fac03bbfbdb7034a9df4637a28",
+        "reviewedDigest": "aa4da8c23c34b0c0db01894e5d54e2c85ef5350898a194c7254de835457cec85"
+      },
+      "rest": "Nessun riposo obbligatorio; alternativa 2 ore in frigo per la frolla stesa",
+      "reviewedRecordSha256": "aa4da8c23c34b0c0db01894e5d54e2c85ef5350898a194c7254de835457cec85",
+      "safety_notes": "Glutine, nocciole, mandorle, uova, latte; contiene brandy",
+      "serves": "8 porzioni, stampo 24 cm",
+      "source": "https://www.giallozafferano.com/recipes/linzer-torte.html",
       "steps": [
         "Montare per un paio di minuti burro morbido, zucchero e sale; incorporare le uova a temperatura ambiente.",
         "Unire cannella, chiodi di garofano, scorza di limone, semi di vaniglia, cacao e lievito.",
@@ -6803,26 +6857,15 @@
         "Con il resto dell’impasto, usando una bocchetta da 1 cm, realizzare la griglia a rombi; terminare con un cordone sul bordo e le mandorle a lamelle.",
         "Cuocere a 180 °C statici per 50–55 minuti; fare intiepidire, sformare e, da fredda, spolverare con zucchero a velo."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "aa4da8c23c34b0c0db01894e5d54e2c85ef5350898a194c7254de835457cec85",
-      "description": "Crostata speziata alle nocciole con confettura di lamponi e decorazione a griglia.",
-      "origin": "Dolce tradizionale associato a Linz in Austria; data certa della variante non documentata.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica. | Glutine, nocciole, mandorle, uova, latte; contiene brandy"
+      "temperature": "Forno statico 180 °C per 50–55 min",
+      "variants": "Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica."
     },
     {
-      "id": "SAP-GZ-EN-PAIN_AU_CHOCOLAT",
-      "name": "Pain au chocolat francesi sfogliati",
-      "category": "Colazione e lievitati dolci",
-      "source": "https://www.giallozafferano.com/recipes/pain-au-chocolat.html",
       "author": "Clandestino non esiste (Laura Onofrio e Matteo Andreotti)",
-      "originalTitle": "Pain au chocolat",
-      "originalYield": "8 pezzi",
-      "originalTimes": "Preparazione 1 h 20 min; forno 18 min; maturazione una notte; riposi 30+30+90–120 min; lievitazione finale 3 ore",
-      "temperature": "180 °C forno ventilato: 6 min + 12 min con sportello leggermente aperto",
-      "serves": "8 pezzi",
-      "prep": "1 h 20 min",
+      "category": "Colazione e lievitati dolci",
       "cook": "18 min",
-      "rest": "Maturazione una notte, pause 30+30+90–120 min, lievitazione 3 ore",
+      "description": "Viennoiserie francese di pasta lievitata sfogliata al burro, avvolta attorno a due bastoncini di cioccolato.",
+      "id": "SAP-GZ-EN-PAIN_AU_CHOCOLAT",
       "ingredients": [
         "Impasto: Farina tipo 0 W280 — 575 g",
         "Impasto: Latte intero freddo — 160 g",
@@ -6838,6 +6881,24 @@
         "Doratura: Panna fresca liquida — quanto basta",
         "Doratura: Sale fino — 1 pizzico"
       ],
+      "name": "Pain au chocolat francesi sfogliati",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Viennoiserie francese; versione documentata da Clandestino non esiste con Laura Onofrio e Matteo Andreotti.",
+      "originalTimes": "Preparazione 1 h 20 min; forno 18 min; maturazione una notte; riposi 30+30+90–120 min; lievitazione finale 3 ore",
+      "originalTitle": "Pain au chocolat",
+      "originalYield": "8 pezzi",
+      "photo": null,
+      "prep": "1 h 20 min",
+      "publicationUpdate": {
+        "baseAppSha256": "fc91ef3f7300da9bf7ee40a01b324410dc27a8a5069efbb4bb60f19bdd6a6cf2",
+        "previousAppSha256": "fc91ef3f7300da9bf7ee40a01b324410dc27a8a5069efbb4bb60f19bdd6a6cf2",
+        "reviewedDigest": "0ddcc0ab8fc6fb2af511e2c30f2d1a01bc7649fd267c2ad33839e0eae25c5a55"
+      },
+      "rest": "Maturazione una notte, pause 30+30+90–120 min, lievitazione 3 ore",
+      "reviewedRecordSha256": "0ddcc0ab8fc6fb2af511e2c30f2d1a01bc7649fd267c2ad33839e0eae25c5a55",
+      "safety_notes": "Glutine, latte, uova; rispettare le soste refrigerate della sfogliatura",
+      "serves": "8 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/pain-au-chocolat.html",
       "steps": [
         "Sciogliere il lievito in latte e acqua freddi; in planetaria incorporare la farina, lo zucchero e il sale. Impastare circa 5 minuti senza sviluppare eccessiva tenacità.",
         "Formare un panetto e farlo maturare coperto in frigorifero per una notte.",
@@ -6848,26 +6909,15 @@
         "Disporre su teglia distanziati, mantenere la superficie umida e far lievitare circa 3 ore.",
         "Spennellare due volte con uovo, tuorlo, poca panna e sale. Cuocere a 180 °C ventilato per 6 minuti; proseguire 12 minuti con lo sportello appena socchiuso come indicato dalla fonte."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "0ddcc0ab8fc6fb2af511e2c30f2d1a01bc7649fd267c2ad33839e0eae25c5a55",
-      "description": "Viennoiserie francese di pasta lievitata sfogliata al burro, avvolta attorno a due bastoncini di cioccolato.",
-      "origin": "Viennoiserie francese; versione documentata da Clandestino non esiste con Laura Onofrio e Matteo Andreotti.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica. | Glutine, latte, uova; rispettare le soste refrigerate della sfogliatura"
+      "temperature": "180 °C forno ventilato: 6 min + 12 min con sportello leggermente aperto",
+      "variants": "Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica."
     },
     {
-      "id": "SAP-GZ-EN-SAVORY_BRIOCHE_BREAD_WITH_ARUGULA_AND_POTATOES",
-      "name": "Pan brioche salato con rucola e patate",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/savory-brioche-bread-with-arugula-and-potatoes.html",
       "author": "Redazione GialloZafferano (autore individuale non identificato nella fonte)",
-      "originalTitle": "Savory brioche bread with arugula and potatoes",
-      "originalYield": "4 porzioni; stampo circa 23 × 8 cm",
-      "originalTimes": "Preparazione: 60 min; Cottura: 40 min; Riposi: Riposo iniziale 15 min; lievitazione 4 h + 2 h; maturazione in frigo 9 h e acclimatazione 1 h (totale circa 16 h)",
-      "temperature": "180 °C forno statico per 40 min",
-      "serves": "4 porzioni; stampo circa 23 × 8 cm",
-      "prep": "60 min",
+      "category": "Pane, focacce e panini",
       "cook": "40 min",
-      "rest": "15 min + 4 h + 2 h + 9 h frigorifero + 1 h prima del forno",
+      "description": "Filone saporito con patate schiacciate, lievito madre ed emulsione di rucola e olio.",
+      "id": "SAP-GZ-EN-SAVORY_BRIOCHE_BREAD_WITH_ARUGULA_AND_POTATOES",
       "ingredients": [
         "Impasto: Farina tipo 1 — 300 g",
         "Impasto: Acqua a temperatura ambiente — 30 g",
@@ -6881,6 +6931,24 @@
         "Finitura: Olio extravergine d’oliva — quanto basta",
         "Finitura: Semi di papavero — quanto basta"
       ],
+      "name": "Pan brioche salato con rucola e patate",
+      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate.",
+      "origin": "Preparazione moderna di pane salato con lievito madre; origine locale specifica non documentata.",
+      "originalTimes": "Preparazione: 60 min; Cottura: 40 min; Riposi: Riposo iniziale 15 min; lievitazione 4 h + 2 h; maturazione in frigo 9 h e acclimatazione 1 h (totale circa 16 h)",
+      "originalTitle": "Savory brioche bread with arugula and potatoes",
+      "originalYield": "4 porzioni; stampo circa 23 × 8 cm",
+      "photo": null,
+      "prep": "60 min",
+      "publicationUpdate": {
+        "baseAppSha256": "16d52053cb318366c86e86eaa548de1965b4bfab6eb19a3406788edc4ae17603",
+        "previousAppSha256": "16d52053cb318366c86e86eaa548de1965b4bfab6eb19a3406788edc4ae17603",
+        "reviewedDigest": "338e23019d7fced71f8cffe77becd26cba4ca9539c827ffedcdb5125e68e66b3"
+      },
+      "rest": "15 min + 4 h + 2 h + 9 h frigorifero + 1 h prima del forno",
+      "reviewedRecordSha256": "338e23019d7fced71f8cffe77becd26cba4ca9539c827ffedcdb5125e68e66b3",
+      "safety_notes": "Glutine e uova; proteggere e refrigerare l'impasto durante maturazione prevista",
+      "serves": "4 porzioni; stampo circa 23 × 8 cm",
+      "source": "https://www.giallozafferano.com/recipes/savory-brioche-bread-with-arugula-and-potatoes.html",
       "steps": [
         "Lessare le patate circa 30 minuti, sbucciarle e schiacciarle. Frullare a parte la rucola lavata con 35 g d’olio.",
         "Mescolare farina e zucchero con patata schiacciata, lievito madre e acqua; inserire l’uovo fino a una massa elastica.",
@@ -6890,11 +6958,8 @@
         "Mettere nello stampo unto e far lievitare 2 ore; passare poi in frigo per 9 ore.",
         "Acclimatare un’ora, oliare la superficie, cospargere di papavero e incidere; cuocere a 180 °C statico per 40 minuti."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "338e23019d7fced71f8cffe77becd26cba4ca9539c827ffedcdb5125e68e66b3",
-      "description": "Filone saporito con patate schiacciate, lievito madre ed emulsione di rucola e olio.",
-      "origin": "Preparazione moderna di pane salato con lievito madre; origine locale specifica non documentata.",
-      "notes": "Confrontata il 20/11/2026 con la pagina originale. Conservati dosi/tecnica/resa/tempi e riposi indicati; eventuali differenze tra intestazione e metodo descritte in times. Catalogo pubblico completo 478+54+136 allo SHA a425ee62f05226a6f712fb8c31e2b588b2364529 controllato per ID, titolo, URL e contenuto. Nessuna formula identica trovata; fotografie non riutilizzate. | Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica. | Glutine e uova; proteggere e refrigerare l'impasto durante maturazione prevista"
+      "temperature": "180 °C forno statico per 40 min",
+      "variants": "Solo le varianti esplicitamente documentate nella pagina fonte; nessuna sostituzione automatica."
     },
     {
       "id": "SAP-GZ-EN-WOOL_ROLL_BREAD",
