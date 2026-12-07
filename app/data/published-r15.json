@@ -45036,6 +45036,62 @@
         "Coprire con carta da forno, cuocere a 170 °C per 30 minuti; togliere la carta a metà cottura per ottenere la doratura. Terminare con zucchero a velo."
       ],
       "temperature": "Forno 170 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Joëlle Néderlants",
+      "baseRecordSha256": "18e71de599af0ae350ebfcf0df7b746d2765c99ea7b2e11c76b780f5771fe8ef",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Circa 40 minuti.",
+      "description": "Rotelle di pasta sottile a base di semola e farina, farcite con noci, uvetta, miele e spezie.",
+      "id": "SRC-198104ee929bc3c0",
+      "ingredients": [
+        "180 g noci",
+        "100 g miele",
+        "100 g farina 00, più altra per stendere",
+        "100 g semola rimacinata di grano duro",
+        "75 g uvetta",
+        "50 g vino bianco dolce",
+        "30 g olio extravergine di oliva",
+        "1 uovo",
+        "Sale: un pizzico",
+        "Lievito in polvere per dolci: 1/4 di bustina",
+        "Scorza d’arancia (quantità non dichiarata; ripieno e servizio)",
+        "Cannella in polvere: 1 cucchiaino",
+        "Chiodi di garofano: un pizzico",
+        "Albume (quantità non dichiarata, per spennellare)",
+        "Acqua: 8 g nell’impasto, altra acqua tiepida per ammollare l’uvetta e poca acqua per sigillare"
+      ],
+      "name": "Pitta ’mpigliata calabrese di semola, noci e miele — Joëlle Néderlants",
+      "notes": "La fonte non separa il tempo attivo dalla durata base di 90 minuti: totale di riferimento 150 minuti, senza doppio conteggio della cottura. Durata ammollo, eventuale raffreddamento, quantità di albume e scorza, modalità forno e conservazione non dichiarate. La fonte distingue la pitta ’nchiusa con mandorle tostate, ma non ne fornisce una formula autonoma.",
+      "origin": "San Giovanni in Fiore, Calabria, secondo la fonte.",
+      "originalTimes": {
+        "cook": "Circa 40 minuti.",
+        "prep": "Tempo di lavoro attivo non quantificato separatamente; la fonte riporta 1 h 30 min oltre al riposo.",
+        "rest": "1 ora in frigorifero; ammollo dell’uvetta non quantificato.",
+        "total": "2 ore e 30 minuti secondo il tempo di scheda (1 h 30 min + 1 h di riposo); la cottura di circa 40 min è una fase del procedimento, non aggiunta nuovamente. Eventuali attese ulteriori non quantificate."
+      },
+      "originalTitle": "Pitta ’mpigliata, il dolce calabrese",
+      "originalYield": "8 persone; 8 rotelle.",
+      "photo": null,
+      "prep": "Tempo di lavoro attivo non quantificato separatamente; la fonte riporta 1 h 30 min oltre al riposo.",
+      "publisher": "La Cucina Italiana",
+      "rest": "1 ora in frigorifero; ammollo dell’uvetta non quantificato.",
+      "reviewedRecordSha256": "38f06c7dfb3fa2384acdd5c49c56bfc9990186b43b7785cfb4f3cf38d3bf61c0",
+      "serves": "8 persone; 8 rotelle.",
+      "source": "https://www.lacucinaitaliana.it/ricetta/pitta-mpigliata-calabria/",
+      "sourceOriginalId": "SRC-198104ee929bc3c0",
+      "sourceReviewRevision": "CUR-ROLES04-20261207-SRC-198104ee929bc3c0-R1",
+      "steps": [
+        "Riunire semola, farina e un quarto della bustina di lievito. A parte amalgamare uovo, olio, vino, sale e 8 g d’acqua. Impastare i due composti, formare una palla, proteggerla con pellicola e refrigerare per un’ora.",
+        "Reidratare l’uvetta in acqua tiepida. Spezzettare grossolanamente le noci e condirle con cannella e chiodi di garofano; aggiungere l’uvetta ben strizzata, il miele e la scorza d’arancia grattugiata.",
+        "Sul piano infarinato tirare la pasta in forma quadrata, a 2 mm. Stendere la farcia lasciando 2 cm liberi lungo tutti i lati. Inumidire il bordo superiore e avvolgere la sfoglia; sigillare con le dita e rifilare l’eccedenza laterale.",
+        "Ricavare 8 rotelle alte circa 3,5 cm. Pennellarne la pasta esterna con albume; sistemarle accostate su una teglia coperta di carta da forno. Infornare a 180 °C per circa 40 minuti.",
+        "Completare al servizio con filetti di scorza d’arancia."
+      ],
+      "temperature": "180 °C; modalità forno e preriscaldamento non dichiarati."
     }
   ]
 }
