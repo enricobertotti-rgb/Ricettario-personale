@@ -114,6 +114,18 @@ jobs:
         if: steps.admission.outputs.execute == 'true'
         with:
           python-version: '3.12'
+      - name: Checkout exact public snapshot for explicit restore audit
+        if: steps.admission.outputs.execute == 'true' && github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: restore-public
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        if: steps.admission.outputs.execute == 'true' && github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28'
+        with:
+          node-version: '22'
       - name: Execute consolidated runner under the R28 lock
         id: execute
         if: steps.admission.outputs.execute == 'true'
@@ -126,13 +138,19 @@ jobs:
           SAPORE_PIPELINE_TOKEN: ${{ secrets.SAPORE_PRIVATE_WRITER_TOKEN }}
           SAPORE_TRIGGER_QA_RUN_ID: ${{ inputs.qa_run_id }}
           SAPORE_TRIGGER_PUBLIC_COMMIT: ${{ inputs.public_commit }}
+          SAPORE_RESTORE_REQUEST: ${{ github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28' }}
         run: |
           set -euo pipefail
           umask 077
           LOG="$RUNNER_TEMP/sapore-private-runner.log"
           BUDGET=600
           if [[ "$SAPORE_MODE" == repair-legacy ]]; then BUDGET=3600; fi
-          if ! python -m tools.sapore_runner --mode "$SAPORE_MODE" --max-wait-seconds "$BUDGET" >>"$LOG" 2>&1; then
+          RESTORE_ARGS=()
+          if [[ "$SAPORE_RESTORE_REQUEST" == true ]]; then
+            [[ "$SAPORE_MODE" == audit ]] || exit 1
+            RESTORE_ARGS+=(--restore-public "$GITHUB_WORKSPACE/restore-public")
+          fi
+          if ! python -m tools.sapore_runner --mode "$SAPORE_MODE" --max-wait-seconds "$BUDGET" "${RESTORE_ARGS[@]}" >>"$LOG" 2>&1; then
             echo '::error::Runner blocked safely; inspect private checkpoint and receipts'
             exit 1
           fi
