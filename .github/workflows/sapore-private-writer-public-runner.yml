@@ -106,7 +106,8 @@ jobs:
           ref: main
           token: ${{ secrets.SAPORE_PRIVATE_WRITER_TOKEN }}
           path: private
-          fetch-depth: 0
+          # Writer persistence has depth-one Git regression coverage.
+          fetch-depth: 1
           persist-credentials: true
       - uses: actions/setup-python@v5
         if: steps.admission.outputs.execute == 'true'
