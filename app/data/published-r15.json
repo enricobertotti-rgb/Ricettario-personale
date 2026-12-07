@@ -45146,6 +45146,54 @@
         "Disporre i dolcetti su una teglia foderata di carta da forno e cuocerli a 180 °C per 20–25 minuti."
       ],
       "temperature": "180 °C; modalità forno e preriscaldamento non dichiarati."
+    },
+    {
+      "author": "Non dichiarato",
+      "baseRecordSha256": "5c7191e60d6f4c63988371e729da2143535ce468a52a5755c27ffbf53a47bf3c",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Non quantificata; fino a doratura.",
+      "description": "Biscotti tradizionali bolognesi di pasta dolce ripieni, ripiegati e cotti al forno.",
+      "id": "SRC-02ba45806d2d7e0c",
+      "ingredients": [
+        "200 g farina",
+        "100 g burro",
+        "100 g zucchero",
+        "1 uovo",
+        "Confettura di prugne nere oppure mostarda bolognese: un cucchiaino per disco",
+        "Sale: un pizzico",
+        "Zucchero a velo per la finitura: dose non dichiarata"
+      ],
+      "name": "Raviole bolognesi di San Giuseppe alla mostarda o confettura di prugne",
+      "notes": "La fonte descrive l’uso tradizionale di mostarda e confettura di prugne nere, mentre l’elenco indica l’alternativa fra i due ripieni. Conservata l’alternativa della formula. Zucchero a velo indicato nel procedimento, senza quantità. Tipo di farina, tempi di raffreddamento e conservazione non dichiarati.",
+      "origin": "Bologna, Emilia-Romagna, secondo la fonte.",
+      "originalTimes": {
+        "cook": "Non quantificata; fino a doratura.",
+        "prep": "Non quantificata.",
+        "rest": "Non prescritto.",
+        "total": "Non calcolabile dai tempi dichiarati."
+      },
+      "originalTitle": "Raviole Bolognesi (o Di San Giuseppe)",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Non quantificata.",
+      "publisher": "Bologna Welcome",
+      "rest": "Non prescritto.",
+      "reviewedRecordSha256": "bbbfb69444ae80cf2b834b63e96b276f9d1f798a055cc20d5be5b8a9ef34873a",
+      "serves": "Non dichiarata.",
+      "source": "https://www.bolognawelcome.com/it/altro/ricette-e-prodotti-tipici/raviole-bolognesi-o-di-san-giuseppe",
+      "sourceOriginalId": "SRC-02ba45806d2d7e0c",
+      "sourceReviewRevision": "CUR-ROLES04-20261207-SRC-02ba45806d2d7e0c-R1",
+      "steps": [
+        "Amalgamare la farina con il burro, lo zucchero, l’uovo e il sale fino a formare l’impasto.",
+        "Stendere la pasta a 4 mm e ricavarne dischi di 10 cm di diametro.",
+        "Farcire ciascun disco con un cucchiaino di ripieno e richiuderlo a mezzaluna come un tortello.",
+        "Infornare a forno caldo a 180 °C fino a ottenere una doratura pronunciata.",
+        "Completare con zucchero a velo."
+      ],
+      "temperature": "180 °C, forno già caldo; modalità non dichiarata."
     }
   ]
 }
