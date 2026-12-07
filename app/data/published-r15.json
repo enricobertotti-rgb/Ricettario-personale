@@ -383,13 +383,11 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SRC-3ae528532d304f18",
-      "name": "Aloo gobi indiano cremoso con cavolfiore, patate e anacardi",
+      "author": "Dassana Amit",
       "category": "Cucine del mondo",
-      "serves": "4 porzioni",
-      "prep": "30 min",
       "cook": "30 min",
-      "rest": "Ammollo anacardi 20–30 min; pretrattamento cavolfiore facoltativo 15–20 min",
+      "description": "Cavolfiore e patate cotti in un masala speziato a base di cipolla, pomodoro, anacardi e aromi interi, terminato con garam masala, fieno greco secco e panna.",
+      "id": "SRC-3ae528532d304f18",
       "ingredients": [
         "PASTA DI ANACARDI — 15 anacardi interi",
         "PASTA DI ANACARDI — ½ tazza acqua calda per l'ammollo",
@@ -416,6 +414,26 @@
         "SPEZIE INTERE — 1 cardamomo nero (facoltativo)",
         "SPEZIE INTERE — 1 sottile filo di macis (facoltativo)"
       ],
+      "name": "Aloo gobi indiano cremoso con cavolfiore, patate e anacardi",
+      "notes": "Fonte Dassana Amit, aggiornata 1 aprile 2025. La fonte indica anche una preparazione asciutta distinta, ma non ne pubblica più le dosi nella stessa pagina: non fonderla con questa versione. Conservare gli avanzi in contenitore chiuso in frigorifero per circa 1 giorno. Quantità espresse in tazze e pollici preservate secondo la fonte.",
+      "origin": "India settentrionale, cucina Punjabi; versione cremosa in stile ristorante in salsa di cipolla, pomodoro e anacardi.",
+      "originalTimes": "Preparazione 30 min; cottura 30 min; totale 1 ora. Anacardi in ammollo per 20–30 minuti; eventuale ammollo del cavolfiore in acqua appena bollita 15–20 minuti.",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "944b945c12385d9e1ec7f0da89c13471f5f2913f0bdb5649c331f8ad13bd3b38",
+        "previousAppSha256": "944b945c12385d9e1ec7f0da89c13471f5f2913f0bdb5649c331f8ad13bd3b38",
+        "reviewedDigest": "aebfc583f6ca89c2f33216eecd44fb1b713899b00db729db018bdd183976ee0c"
+      },
+      "rest": "Ammollo anacardi 20–30 min; pretrattamento cavolfiore facoltativo 15–20 min",
+      "reviewedRecordSha256": "aebfc583f6ca89c2f33216eecd44fb1b713899b00db729db018bdd183976ee0c",
+      "safety_notes": "Contiene anacardi e latticini nella versione base. Attenzione alle allergie alla frutta a guscio e al latte; lavare le verdure e verificare presenza di insetti nel cavolfiore. Conservare in frigorifero per circa un giorno secondo la fonte.",
+      "serves": "4 porzioni",
+      "source": "https://www.vegrecipesofindia.com/aloo-gobi-recipe-punjabialoo-gobi",
+      "sourceOriginalId": "SRC-3ae528532d304f18",
+      "sourceReviewRevision": "CUR-R18-20261120-ALOO-GOBI-CREAMY-DASSANA-R1",
       "steps": [
         "Lasciare in ammollo i 15 anacardi in mezza tazza di acqua calda per 20–30 minuti; scolarli e frullarli con 2 cucchiai d'acqua in una pasta liscia. Lavare e preparare le verdure.",
         "Se necessario, immergere le cimette di cavolfiore in acqua salata appena bollita per 15–20 minuti, quindi scolare. La fonte indica questo passaggio come facoltativo.",
@@ -427,28 +445,15 @@
         "Completare con fieno greco essiccato sbriciolato, garam masala e panna; mescolare e scaldare ancora per meno di un minuto senza coperchio.",
         "Servire caldo. La fonte suggerisce riso basmati, roti o naan come accompagnamenti facoltativi, NON compresi tra gli ingredienti della ricetta base."
       ],
-      "source": "https://www.vegrecipesofindia.com/aloo-gobi-recipe-punjabialoo-gobi",
-      "author": "Dassana Amit",
-      "description": "Cavolfiore e patate cotti in un masala speziato a base di cipolla, pomodoro, anacardi e aromi interi, terminato con garam masala, fieno greco secco e panna.",
-      "origin": "India settentrionale, cucina Punjabi; versione cremosa in stile ristorante in salsa di cipolla, pomodoro e anacardi.",
       "temperature": "Fiamma media per soffritto e masala, quindi bassa per la cottura coperta; nessuna temperatura numerica indicata.",
-      "notes": "Fonte Dassana Amit, aggiornata 1 aprile 2025. La fonte indica anche una preparazione asciutta distinta, ma non ne pubblica più le dosi nella stessa pagina: non fonderla con questa versione. Conservare gli avanzi in contenitore chiuso in frigorifero per circa 1 giorno. Quantità espresse in tazze e pollici preservate secondo la fonte.\n\nRicetta in salsa cremosa, distinta dall'aloo gobi asciutto, la cui formula completa non è consultabile nella pagina attuale e non viene ricostruita. Alternative esplicite della fonte: senza burro e panna per una versione vegana; 3 cucchiai di panna leggera invece di 2 cucchiai di panna densa; garam masala sostituibile con tandoori masala; olio sostituibile con ghee; peperoncino Kashmiri con deghi mirch, oppure ¼ cucchiaino di peperoncino rosso/cayenna, oppure ½ cucchiaino di paprika. Carote, piselli, fagiolini, mais, paneer o tofu sono aggiunte possibili menzionate dalla fonte senza dosi e non appartengono alla base.",
-      "photo": null,
-      "sourceOriginalId": "SRC-3ae528532d304f18",
-      "sourceReviewRevision": "CUR-R18-20261120-ALOO-GOBI-CREAMY-DASSANA-R1",
-      "reviewedRecordSha256": "aebfc583f6ca89c2f33216eecd44fb1b713899b00db729db018bdd183976ee0c",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 30 min; cottura 30 min; totale 1 ora. Anacardi in ammollo per 20–30 minuti; eventuale ammollo del cavolfiore in acqua appena bollita 15–20 minuti.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Ricetta in salsa cremosa, distinta dall'aloo gobi asciutto, la cui formula completa non è consultabile nella pagina attuale e non viene ricostruita. Alternative esplicite della fonte: senza burro e panna per una versione vegana; 3 cucchiai di panna leggera invece di 2 cucchiai di panna densa; garam masala sostituibile con tandoori masala; olio sostituibile con ghee; peperoncino Kashmiri con deghi mirch, oppure ¼ cucchiaino di peperoncino rosso/cayenna, oppure ½ cucchiaino di paprika. Carote, piselli, fagiolini, mais, paneer o tofu sono aggiunte possibili menzionate dalla fonte senza dosi e non appartengono alla base."
     },
     {
-      "id": "SRC-43e78e85d0b2f57e",
-      "name": "Cornetti integrali sfogliati al miele",
+      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
       "category": "Colazione e lievitati dolci",
-      "serves": "10 cornetti",
-      "prep": "1 h 15 min",
       "cook": "25 min",
-      "rest": "Lievitazioni totali circa 2 h 30 min; riposi in frigorifero almeno 2 h 15 min",
+      "description": "Cornetti con farina integrale e Manitoba, pasta lievitata sfogliata con tre pieghe al burro e finitura di sciroppo di miele d'acacia, ripieni di miele di tiglio.",
+      "id": "SRC-43e78e85d0b2f57e",
       "ingredients": [
         "IMPASTO — 150 g farina integrale",
         "IMPASTO — 350 g farina Manitoba tipo 1",
@@ -467,6 +472,26 @@
         "FARCITURA — 120 g miele di tiglio",
         "GUARNIZIONE — polline d'api in granuli a piacere (fonte: to taste)"
       ],
+      "name": "Cornetti integrali sfogliati al miele",
+      "notes": "Conservazione: un giorno a temperatura ambiente; è possibile congelare i cornetti già cotti oppure crudi formati prima dell'ultima lievitazione, seguendo le indicazioni di scongelamento della fonte. Non prolungare eccessivamente i riposi fra le pieghe: il burro troppo freddo può spezzarsi. La pagina non specifica un autore individuale.",
+      "origin": "Preparazione di cornetti integrali sfogliati al miele, presentata da GialloZafferano nell'ambito della colazione italiana; nessuna attribuzione regionale specifica verificata.",
+      "originalTimes": "Preparazione: 1 h 15 min; cottura: 25 min; lievitazioni: circa 2 h 30 min totali (prima 90 min, finale 60 min); riposi in frigorifero: almeno 2 h 15 min totali (10–15 min + 30 + 30 + 60 min). Raffreddamento successivo alla cottura senza durata specificata.",
+      "originalYield": "10 cornetti",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "1 h 15 min",
+      "publicationUpdate": {
+        "baseAppSha256": "cdb17624d6aa7791fc844c00f4fa833ac8ac334160711a531c274d15597e228c",
+        "previousAppSha256": "cdb17624d6aa7791fc844c00f4fa833ac8ac334160711a531c274d15597e228c",
+        "reviewedDigest": "bcd19c44cbe34aec7619db9a8f806b0e3bbf0d84b669cf5e5456a6c3353cb583"
+      },
+      "rest": "Lievitazioni totali circa 2 h 30 min; riposi in frigorifero almeno 2 h 15 min",
+      "reviewedRecordSha256": "bcd19c44cbe34aec7619db9a8f806b0e3bbf0d84b669cf5e5456a6c3353cb583",
+      "safety_notes": "La ricetta contiene frumento/glutine, uova, latticini e miele; verificare allergie/intolleranze e la corretta conservazione. Manipolare teglie e sciroppo caldi con cautela. La fonte raccomanda un giorno di conservazione a temperatura ambiente; congelamento come indicato.",
+      "serves": "10 cornetti",
+      "source": "https://www.giallozafferano.com/recipes/whole-wheat-honey-croissants.html",
+      "sourceOriginalId": "SRC-43e78e85d0b2f57e",
+      "sourceReviewRevision": "CUR-R18-20261120-WHOLE-WHEAT-HONEY-CROISSANTS-R1",
       "steps": [
         "Mettere fuori dal frigorifero i 40 g di burro per l'impasto almeno un'ora prima. Riunire in una ciotola farina Manitoba tipo 1, farina integrale, zucchero di canna e lievito fresco.",
         "Versare l'acqua a temperatura ambiente e impastare fino al completo assorbimento; aggiungere l'uovo.",
@@ -483,28 +508,15 @@
         "Portare a ebollizione 100 g di acqua e 100 g di miele d'acacia in un pentolino, spegnere il fuoco e lasciare intiepidire.",
         "Spennellare i cornetti con lo sciroppo, farcirli con miele di tiglio usando una siringa per dolci e guarnire con polline d'api, se desiderato."
       ],
-      "source": "https://www.giallozafferano.com/recipes/whole-wheat-honey-croissants.html",
-      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "description": "Cornetti con farina integrale e Manitoba, pasta lievitata sfogliata con tre pieghe al burro e finitura di sciroppo di miele d'acacia, ripieni di miele di tiglio.",
-      "origin": "Preparazione di cornetti integrali sfogliati al miele, presentata da GialloZafferano nell'ambito della colazione italiana; nessuna attribuzione regionale specifica verificata.",
       "temperature": "Forno ventilato preriscaldato a 180 °C (356 °F), circa 25 minuti. Acqua a temperatura ambiente; lievitazioni a temperatura ambiente; riposi di sfogliatura in frigorifero.",
-      "notes": "Conservazione: un giorno a temperatura ambiente; è possibile congelare i cornetti già cotti oppure crudi formati prima dell'ultima lievitazione, seguendo le indicazioni di scongelamento della fonte. Non prolungare eccessivamente i riposi fra le pieghe: il burro troppo freddo può spezzarsi. La pagina non specifica un autore individuale.\n\nConsigli della fonte, NON ingredienti aggiuntivi della base: il miele di tiglio può essere sostituito con miele di timo, tarassaco, castagno, acacia o millefiori, senza dosi diverse esplicitate. Lo zucchero di canna può essere sostituito da zucchero semolato, con possibile differenza di colore/aroma. La fonte descrive anche la lievitazione notturna in frigorifero per 8–12 ore dopo un inizio di crescita, come procedimento alternativo che richiede acclimatazione il giorno dopo; non è parte dei tempi della base.",
-      "photo": null,
-      "sourceOriginalId": "SRC-43e78e85d0b2f57e",
-      "sourceReviewRevision": "CUR-R18-20261120-WHOLE-WHEAT-HONEY-CROISSANTS-R1",
-      "reviewedRecordSha256": "bcd19c44cbe34aec7619db9a8f806b0e3bbf0d84b669cf5e5456a6c3353cb583",
-      "originalYield": "10 cornetti",
-      "originalTimes": "Preparazione: 1 h 15 min; cottura: 25 min; lievitazioni: circa 2 h 30 min totali (prima 90 min, finale 60 min); riposi in frigorifero: almeno 2 h 15 min totali (10–15 min + 30 + 30 + 60 min). Raffreddamento successivo alla cottura senza durata specificata.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Consigli della fonte, NON ingredienti aggiuntivi della base: il miele di tiglio può essere sostituito con miele di timo, tarassaco, castagno, acacia o millefiori, senza dosi diverse esplicitate. Lo zucchero di canna può essere sostituito da zucchero semolato, con possibile differenza di colore/aroma. La fonte descrive anche la lievitazione notturna in frigorifero per 8–12 ore dopo un inizio di crescita, come procedimento alternativo che richiede acclimatazione il giorno dopo; non è parte dei tempi della base."
     },
     {
-      "id": "SAP-20261115-009-31f61d6d",
-      "name": "Tabbouleh estivo con anguria ed erbe",
+      "author": "Redazione GialloZafferano (autore individuale non indicato dalla pagina)",
       "category": "Verdure e contorni",
-      "serves": "4 porzioni",
-      "prep": "30 min",
       "cook": "10 min",
-      "rest": "Raffreddamento del bulgur dopo cottura; durata non specificata",
+      "description": "Insalata estiva a base di bulgur raffreddato, anguria, pomodori, cipollotti, pinoli e salsa frullata di prezzemolo, menta e olio extravergine.",
+      "id": "SAP-20261115-009-31f61d6d",
       "ingredients": [
         "320 g bulgur",
         "200 g anguria pulita",
@@ -517,6 +529,26 @@
         "Sale fino a piacere (fonte: to taste)",
         "Pepe nero a piacere (fonte: to taste)"
       ],
+      "name": "Tabbouleh estivo con anguria ed erbe",
+      "notes": "La fonte riporta una ricetta vegana e senza lattosio nella versione base. Il bulgur è frumento e quindi contiene glutine. La fonte dichiara conservazione in frigorifero per non più di 1–2 giorni. Il tempo di raffreddamento del bulgur non è quantificato. Nessun autore individuale esplicitato nella pagina consultata.",
+      "origin": "Ispirazione al tabbouleh della cucina levantina; l'anguria è una reinterpretazione estiva della fonte, non una ricetta tradizionale attestata",
+      "originalTimes": "Preparazione: 30 min; cottura: 10 min. Raffreddare il bulgur dopo la cottura, senza durata indicata; la fonte dichiara 40 min complessivi per preparazione e cottura.",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "8071a7438fd6f98c9131074df02d3dc7d489573ad3064096194ce2828b37ef1c",
+        "previousAppSha256": "8071a7438fd6f98c9131074df02d3dc7d489573ad3064096194ce2828b37ef1c",
+        "reviewedDigest": "2f6afb8c4377d4dcc09daa6552d8f37758ea96e44ed2c21885041a40e198d370"
+      },
+      "rest": "Raffreddamento del bulgur dopo cottura; durata non specificata",
+      "reviewedRecordSha256": "2f6afb8c4377d4dcc09daa6552d8f37758ea96e44ed2c21885041a40e198d370",
+      "safety_notes": "Conservare in frigorifero per 1–2 giorni al massimo, come indica la fonte. La ricetta contiene bulgur (frumento/glutine) e pinoli; verificare allergie e sensibilità individuali. Non lasciare il bulgur cotto a temperatura ambiente per tempi prolungati.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/summer-watermelon-tabbouleh.html",
+      "sourceOriginalId": "SAP-20261115-009-31f61d6d",
+      "sourceReviewRevision": "CUR-R18-20261120-SUMMER-WATERMELON-TABBOULEH-R1",
       "steps": [
         "Cuocere il bulgur in una pentola d'acqua bollente salata per il tempo indicato sulla confezione; scolarlo e farlo raffreddare.",
         "Pulire i cipollotti eliminando la base ma conservando una parte del gambo verde; affettarli sottilmente.",
@@ -526,19 +558,8 @@
         "Quando il bulgur è freddo, condirlo con la salsa alle erbe; aggiungere i pomodori, i cipollotti e i cubetti d'anguria.",
         "Mescolare delicatamente e completare con pepe nero e pinoli. Servire fresco."
       ],
-      "source": "https://www.giallozafferano.com/recipes/summer-watermelon-tabbouleh.html",
-      "description": "Insalata estiva a base di bulgur raffreddato, anguria, pomodori, cipollotti, pinoli e salsa frullata di prezzemolo, menta e olio extravergine.",
-      "author": "Redazione GialloZafferano (autore individuale non indicato dalla pagina)",
-      "origin": "Ispirazione al tabbouleh della cucina levantina; l'anguria è una reinterpretazione estiva della fonte, non una ricetta tradizionale attestata",
       "temperature": "Bollitura del bulgur in acqua salata per il tempo indicato sulla confezione; nessuna temperatura numerica indicata.",
-      "notes": "La fonte riporta una ricetta vegana e senza lattosio nella versione base. Il bulgur è frumento e quindi contiene glutine. La fonte dichiara conservazione in frigorifero per non più di 1–2 giorni. Il tempo di raffreddamento del bulgur non è quantificato. Nessun autore individuale esplicitato nella pagina consultata.\n\nConsigli facoltativi della fonte, NON ingredienti della versione base: insieme ai pinoli o al loro posto si possono usare mandorle, arachidi oppure anacardi; il cipollotto può essere sostituito con cipolla bianca; si possono aggiungere perline di mozzarella. La fonte non fornisce dosi alternative: non inventarle. La mozzarella cambia la versione base dichiarata vegana.",
-      "photo": null,
-      "sourceOriginalId": "SAP-20261115-009-31f61d6d",
-      "sourceReviewRevision": "CUR-R18-20261120-SUMMER-WATERMELON-TABBOULEH-R1",
-      "reviewedRecordSha256": "2f6afb8c4377d4dcc09daa6552d8f37758ea96e44ed2c21885041a40e198d370",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione: 30 min; cottura: 10 min. Raffreddare il bulgur dopo la cottura, senza durata indicata; la fonte dichiara 40 min complessivi per preparazione e cottura.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Consigli facoltativi della fonte, NON ingredienti della versione base: insieme ai pinoli o al loro posto si possono usare mandorle, arachidi oppure anacardi; il cipollotto può essere sostituito con cipolla bianca; si possono aggiungere perline di mozzarella. La fonte non fornisce dosi alternative: non inventarle. La mozzarella cambia la versione base dichiarata vegana."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
@@ -709,13 +730,12 @@
       "variants": "Versione specifica risottata, più asciutta, senza pancetta, distinta dalla minestra tradizionale veneta. Preservare l'identità di questa revisione."
     },
     {
-      "id": "SRC-cee57022ae788f69",
-      "name": "Sachertorte al cioccolato e confettura di albicocche (Ernst Knam)",
+      "author": "Ernst Knam",
+      "baseRecordSha256": "420ac8423dfc448f0c71e9b5429c9b7d25bdbae8c37f42986c2b34222e6419ab",
       "category": "Torte e dolci da forno",
-      "serves": "8 porzioni",
-      "prep": "60 minuti",
       "cook": "50 minuti dichiarati; procedimento: 35–40 minuti in forno statico",
-      "rest": "Raffreddamento completo, poi 20 minuti in frigorifero",
+      "description": "Torta viennese di cioccolato con ripieno e velo esterno di albicocche, glassata con ganache lucida.",
+      "id": "SRC-cee57022ae788f69",
       "ingredients": [
         "Impasto: 75 g cioccolato fondente 60%",
         "60 g tuorli (circa 3)",
@@ -730,6 +750,27 @@
         "Ganache: 185 g cioccolato fondente 60%",
         "125 g panna fresca liquida (preferibilmente 30–35% grassi)"
       ],
+      "name": "Sachertorte al cioccolato e confettura di albicocche (Ernst Knam)",
+      "notes": "Fonte originale Sachertorte di Ernst Knam per GialloZafferano. La sintesi della pagina dichiara cottura 50 min, mentre il procedimento indica 35–40 min in forno statico a 170 °C: conservare entrambe le indicazioni, senza correggerne una arbitrariamente. Il cioccolato 60% è la proporzione consigliata. Conservare la torta in frigorifero per non oltre 2–3 giorni come indicato dalla fonte. Non riprodurre immagini senza licenza.",
+      "origin": "Versione di Ernst Knam della Sachertorte, dolce associato alla Vienna del XIX secolo; la fonte riporta la storia di Franz Sacher come tradizione.",
+      "originalCategory": "Torte e dolci da forno",
+      "originalTimes": "Preparazione 60 min; cottura dichiarata 50 min (in metodo 35–40 min); raffreddamento completo e 20 min in frigorifero per la glassa.",
+      "originalTitle": "Sachertorte",
+      "originalYield": "8 porzioni; stampo rotondo da 7 pollici (circa 18 cm).",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "60 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "642bae5ff56e9b99f4dc2791f51f0b117a76ba4ae1e1063a05a8b327f490281f",
+        "previousAppSha256": "642bae5ff56e9b99f4dc2791f51f0b117a76ba4ae1e1063a05a8b327f490281f",
+        "reviewedDigest": "5658f282b4dc29813be19f0b7b77515664c6ef85bf5ee6e0514d8dbf8142a696"
+      },
+      "rest": "Raffreddamento completo, poi 20 minuti in frigorifero",
+      "reviewedRecordSha256": "5658f282b4dc29813be19f0b7b77515664c6ef85bf5ee6e0514d8dbf8142a696",
+      "safety_notes": "Contiene uova, latte e frumento/glutine nella versione base. Maneggiare con cautela cioccolato e ganache caldi; raffreddare completamente prima di tagliare il pan di torta. La fonte consiglia la conservazione in frigorifero per 2–3 giorni.",
+      "serves": "8 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/Sachertorte.html",
+      "sourceOriginalId": "SRC-cee57022ae788f69",
       "steps": [
         "Fondere delicatamente 75 g di cioccolato a bagnomaria. Montare burro morbido, zucchero a velo, sale e semi di vaniglia fino a crema; incorporare i tuorli in due riprese e lavorare circa 8–10 minuti.",
         "Unire il cioccolato fuso a 45–55 °C alla massa di burro. Montare gli albumi iniziando senza zucchero e aggiungendo gradualmente i 90 g di semolato; fermarsi prima che risultino eccessivamente rigidi.",
@@ -738,30 +779,16 @@
         "Tagliare il dolce in due dischi, distribuire circa metà confettura all’interno; richiudere e velare superficie e lati con la rimanente confettura. Mettere su griglia.",
         "Portare la panna quasi a bollore, togliere dal fuoco e sciogliervi il cioccolato destinato alla ganache. Versare la glassa a circa 40 °C sul dolce e levigarla; riporre in frigorifero circa 20 minuti prima di servire."
       ],
-      "source": "https://www.giallozafferano.com/recipes/Sachertorte.html",
-      "description": "Torta viennese di cioccolato con ripieno e velo esterno di albicocche, glassata con ganache lucida.",
-      "author": "Ernst Knam",
-      "origin": "Versione di Ernst Knam della Sachertorte, dolce associato alla Vienna del XIX secolo; la fonte riporta la storia di Franz Sacher come tradizione.",
       "temperature": "Cioccolato fuso 113–131 °F (45–55 °C); forno statico 338 °F (170 °C) 35–40 min; ganache ~104 °F (40 °C); frigorifero 39 °F (circa 4 °C).",
-      "notes": "Fonte originale Sachertorte di Ernst Knam per GialloZafferano. La sintesi della pagina dichiara cottura 50 min, mentre il procedimento indica 35–40 min in forno statico a 170 °C: conservare entrambe le indicazioni, senza correggerne una arbitrariamente. Il cioccolato 60% è la proporzione consigliata. Conservare la torta in frigorifero per non oltre 2–3 giorni come indicato dalla fonte. Non riprodurre immagini senza licenza.\n\nLa fonte consiglia, per la versione senza glutine, di sostituire i 65 g di farina 00 con pari peso di miscela senza glutine. Sono consigliate varianti di quantità della confettura di albicocche per un effetto più umido o asciutto, senza dosi separate attestate.\n\nContiene uova, latte e frumento/glutine nella versione base. Maneggiare con cautela cioccolato e ganache caldi; raffreddare completamente prima di tagliare il pan di torta. La fonte consiglia la conservazione in frigorifero per 2–3 giorni.",
-      "photo": null,
-      "sourceOriginalId": "SRC-cee57022ae788f69",
-      "reviewedRecordSha256": "5658f282b4dc29813be19f0b7b77515664c6ef85bf5ee6e0514d8dbf8142a696",
-      "baseRecordSha256": "420ac8423dfc448f0c71e9b5429c9b7d25bdbae8c37f42986c2b34222e6419ab",
-      "originalTitle": "Sachertorte",
-      "originalCategory": "Torte e dolci da forno",
-      "originalYield": "8 porzioni; stampo rotondo da 7 pollici (circa 18 cm).",
-      "originalTimes": "Preparazione 60 min; cottura dichiarata 50 min (in metodo 35–40 min); raffreddamento completo e 20 min in frigorifero per la glassa.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte consiglia, per la versione senza glutine, di sostituire i 65 g di farina 00 con pari peso di miscela senza glutine. Sono consigliate varianti di quantità della confettura di albicocche per un effetto più umido o asciutto, senza dosi separate attestate."
     },
     {
-      "id": "SRC-984aae48ae099484",
-      "name": "Nan-e barbari persiano con glassa roomal e semi",
+      "author": "Hot Bread Kitchen",
+      "baseRecordSha256": "0ff2a0d823a3c9dec342b0bbb8ee9b63c3b1dac2df261dcad0828243664e4f06",
       "category": "Pane, focacce e panini",
-      "serves": "2 pani",
-      "prep": "20 minuti di lavorazione attiva",
       "cook": "15–18 minuti per ciascun pane",
-      "rest": "Prima lievitazione circa 1 ora; riposo dopo formatura 30 minuti",
+      "description": "Pane piatto persiano allungato, con solchi longitudinali, superficie spennellata di roomal (glassa di farina, acqua e olio) e semi di sesamo e nigella.",
+      "id": "SRC-984aae48ae099484",
       "ingredients": [
         "Impasto: 1⅔–1¾ tazze acqua tiepida (379–397 g), secondo l'umidità ambientale",
         "Impasto: 2¼ cucchiaini lievito secco attivo oppure lievito istantaneo",
@@ -775,6 +802,27 @@
         "Copertura: 1 cucchiaino semi di sesamo",
         "Copertura: 1 cucchiaino semi di nigella (o sostituzione facoltativa con semi di papavero)"
       ],
+      "name": "Nan-e barbari persiano con glassa roomal e semi",
+      "notes": "La ricetta canonica di King Arthur Baking, aggiornata il 6 dicembre 2022, indica 504 g di farina (4 tazze + 3 cucchiai). Il post storico del 2016 riporta 510 g: non sostituire la formula corrente con quella del post. Roomal: glassa a base di farina, zucchero, olio e acqua, da scaldare brevemente e spennellare prima della cottura. La ricetta originale suggerisce olive, cetrioli e feta come accompagnamenti non compresi nell'impasto.",
+      "origin": "Iran (Persia), pane nan-e barbari; adattamento domestico della preparazione di Hot Bread Kitchen a cura di King Arthur Baking.",
+      "originalCategory": "Pane, focacce e panini",
+      "originalTimes": "Lavorazione manuale 20 min; cottura 15–18 min per pane; durata totale indicata 2 h 5 min. Lievitazione iniziale circa 1 ora e riposo successivo 30 min.",
+      "originalTitle": "Hot Bread Kitchen's Nan-e Barbari (Persian Flatbread)",
+      "originalYield": "2 pani",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "20 minuti di lavorazione attiva",
+      "publicationUpdate": {
+        "baseAppSha256": "194ad72de8196e33ff2d9e43feece4ddc3935d93023be840016f386032bff0b8",
+        "previousAppSha256": "194ad72de8196e33ff2d9e43feece4ddc3935d93023be840016f386032bff0b8",
+        "reviewedDigest": "8328bb9e382c654fea3690f5b867db2a5fb59239acbbf864486b3ec11d2e30eb"
+      },
+      "rest": "Prima lievitazione circa 1 ora; riposo dopo formatura 30 minuti",
+      "reviewedRecordSha256": "8328bb9e382c654fea3690f5b867db2a5fb59239acbbf864486b3ec11d2e30eb",
+      "safety_notes": "Contiene frumento e sesamo; valutare allergie e intolleranze. Manipolare teglie o pietra refrattaria e glassa calda con adeguata protezione.",
+      "serves": "2 pani",
+      "source": "https://www.kingarthurbaking.com/recipes/hot-bread-kitchens-nan-e-barbari-persian-flatbread-recipe",
+      "sourceOriginalId": "SRC-984aae48ae099484",
       "steps": [
         "Mescolare acqua, lievito, farina e sale; lavorare l'impasto finché diventa morbido ed omogeneo, circa 5–8 minuti a mano.",
         "Trasferire in una ciotola leggermente unta e coperta; lasciare crescere per circa un'ora, fino a quasi raddoppiare.",
@@ -785,21 +833,8 @@
         "Distribuire metà glassa sul primo pane e cospargere con metà dei semi; infornare per 15–18 minuti, fino a doratura.",
         "Ripetere con il secondo pane e far raffreddare su una gratella. Consumare tiepido oppure a temperatura ambiente."
       ],
-      "source": "https://www.kingarthurbaking.com/recipes/hot-bread-kitchens-nan-e-barbari-persian-flatbread-recipe",
-      "description": "Pane piatto persiano allungato, con solchi longitudinali, superficie spennellata di roomal (glassa di farina, acqua e olio) e semi di sesamo e nigella.",
-      "author": "Hot Bread Kitchen",
-      "origin": "Iran (Persia), pane nan-e barbari; adattamento domestico della preparazione di Hot Bread Kitchen a cura di King Arthur Baking.",
       "temperature": "Forno 450 °F (dato originale, senza conversione); glassa scaldata a leggerissimo bollore per meno di un minuto.",
-      "notes": "La ricetta canonica di King Arthur Baking, aggiornata il 6 dicembre 2022, indica 504 g di farina (4 tazze + 3 cucchiai). Il post storico del 2016 riporta 510 g: non sostituire la formula corrente con quella del post. Roomal: glassa a base di farina, zucchero, olio e acqua, da scaldare brevemente e spennellare prima della cottura. La ricetta originale suggerisce olive, cetrioli e feta come accompagnamenti non compresi nell'impasto.\n\nLa fonte ammette lievito secco attivo oppure istantaneo, semola facoltativa per lo spolvero e semi di papavero o altri semi in alternativa ai semi di nigella; usare la quantità minore di acqua in condizioni umide e quella maggiore in clima secco. Non considerare questi adattamenti una nuova ricetta con dosi non documentate.\n\nContiene frumento e sesamo; valutare allergie e intolleranze. Manipolare teglie o pietra refrattaria e glassa calda con adeguata protezione.",
-      "photo": null,
-      "sourceOriginalId": "SRC-984aae48ae099484",
-      "reviewedRecordSha256": "8328bb9e382c654fea3690f5b867db2a5fb59239acbbf864486b3ec11d2e30eb",
-      "baseRecordSha256": "0ff2a0d823a3c9dec342b0bbb8ee9b63c3b1dac2df261dcad0828243664e4f06",
-      "originalTitle": "Hot Bread Kitchen's Nan-e Barbari (Persian Flatbread)",
-      "originalCategory": "Pane, focacce e panini",
-      "originalYield": "2 pani",
-      "originalTimes": "Lavorazione manuale 20 min; cottura 15–18 min per pane; durata totale indicata 2 h 5 min. Lievitazione iniziale circa 1 ora e riposo successivo 30 min.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte ammette lievito secco attivo oppure istantaneo, semola facoltativa per lo spolvero e semi di papavero o altri semi in alternativa ai semi di nigella; usare la quantità minore di acqua in condizioni umide e quella maggiore in clima secco. Non considerare questi adattamenti una nuova ricetta con dosi non documentate."
     },
     {
       "id": "SAP-20261115-12H-05-MILKBISCUITS",
@@ -891,13 +926,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-20261115-001-CANELES",
-      "name": "Canelés bordelais al rum e vaniglia",
+      "author": "Ricettando con Dany",
+      "baseRecordSha256": "c3cb2202448e4eb160fc0b7ea00dd43b68b5fc181da5fe81cdfa7a64e97db3a9",
       "category": "Biscotti e piccola pasticceria",
-      "serves": "12 canelés",
-      "prep": "10 minuti (più infusione vaniglia 30 minuti)",
       "cook": "70 minuti (250 °C per 10 minuti, poi 200 °C per 60 minuti)",
-      "rest": "Almeno 12 ore in frigorifero, eventualmente 24–36 ore",
+      "description": "Pasticcini bordolesi aromatizzati con rum e vaniglia, con crosta scura e croccante e interno tenero.",
+      "id": "SAP-20261115-001-CANELES",
       "ingredients": [
         "Impasto: Latte intero 500 ml",
         "Impasto: Zucchero 200 g",
@@ -908,6 +942,27 @@
         "Impasto: Bacca di vaniglia 1",
         "Stampi: Burro q.b. per ungere"
       ],
+      "name": "Canelés bordelais al rum e vaniglia",
+      "notes": "Fonte Ricettando con Dany, pubblicata 25 maggio 2023. La dose di burro per ungere gli stampi non è riportata: conservarla come q.b., senza inventare quantità. Gli stampi vanno riempiti fino a circa 1 cm sotto il bordo. La fonte raccomanda conservazione in scatola chiusa a temperatura ambiente per 3–4 giorni e rinvenimento a 200 °C per 2–3 minuti per ridare croccantezza.",
+      "origin": "Bordeaux, Francia; canelés tradizionali.",
+      "originalCategory": "Biscotti e piccola pasticceria",
+      "originalTimes": "Preparazione: 10 min (oltre all’infusione); Cottura: 70 min; Riposi: 30 min infusione vaniglia; almeno 12 h in frigorifero (possibile fino a 24–36 h)",
+      "originalTitle": "Canelés bordelais",
+      "originalYield": "12 canelés",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "10 minuti (più infusione vaniglia 30 minuti)",
+      "publicationUpdate": {
+        "baseAppSha256": "01acae902aa330610a75fd624ccc3078272c65a41c55bf5e5243bdd565058401",
+        "previousAppSha256": "01acae902aa330610a75fd624ccc3078272c65a41c55bf5e5243bdd565058401",
+        "reviewedDigest": "4cc27d3b29fd2ff8ff18157a8ef70de215fababc1195771bc95c15c01c6eafd0"
+      },
+      "rest": "Almeno 12 ore in frigorifero, eventualmente 24–36 ore",
+      "reviewedRecordSha256": "4cc27d3b29fd2ff8ff18157a8ef70de215fababc1195771bc95c15c01c6eafd0",
+      "safety_notes": "La versione originale contiene latte, uova, farina di frumento e rum. Maneggiare con cautela gli stampi e sformare con protezione dal calore dopo cottura a 250 °C.",
+      "serves": "12 canelés",
+      "source": "https://blog.giallozafferano.it/ricettandocondany/ricetta-caneles-bordelais/",
+      "sourceOriginalId": "SAP-20261115-001-CANELES",
       "steps": [
         "Aprire la bacca, recuperare i semi e lasciarli nel latte caldo per circa 30 minuti; filtrare.",
         "Unire in una terrina zucchero e farina, poi incorporare uova e rum mescolando con frusta.",
@@ -917,21 +972,8 @@
         "Infornare a 250 °C statico per 10 minuti; abbassare a 200 °C e proseguire 60 minuti.",
         "Sformare i canelés ancora caldi, proteggendosi dal calore; farli assestare su griglia."
       ],
-      "source": "https://blog.giallozafferano.it/ricettandocondany/ricetta-caneles-bordelais/",
-      "description": "Pasticcini bordolesi aromatizzati con rum e vaniglia, con crosta scura e croccante e interno tenero.",
-      "author": "Ricettando con Dany",
-      "origin": "Bordeaux, Francia; canelés tradizionali.",
       "temperature": "Forno statico: 250 °C per 10 min, poi 200 °C per 60 min",
-      "notes": "Fonte Ricettando con Dany, pubblicata 25 maggio 2023. La dose di burro per ungere gli stampi non è riportata: conservarla come q.b., senza inventare quantità. Gli stampi vanno riempiti fino a circa 1 cm sotto il bordo. La fonte raccomanda conservazione in scatola chiusa a temperatura ambiente per 3–4 giorni e rinvenimento a 200 °C per 2–3 minuti per ridare croccantezza.\n\nLa stessa autrice consente un riposo della pastella di 24–36 ore in frigorifero invece delle 12 ore minime. Non è documentata un'altra formulazione di ingredienti.\n\nLa versione originale contiene latte, uova, farina di frumento e rum. Maneggiare con cautela gli stampi e sformare con protezione dal calore dopo cottura a 250 °C.",
-      "photo": null,
-      "sourceOriginalId": "SAP-20261115-001-CANELES",
-      "reviewedRecordSha256": "4cc27d3b29fd2ff8ff18157a8ef70de215fababc1195771bc95c15c01c6eafd0",
-      "baseRecordSha256": "c3cb2202448e4eb160fc0b7ea00dd43b68b5fc181da5fe81cdfa7a64e97db3a9",
-      "originalTitle": "Canelés bordelais",
-      "originalCategory": "Biscotti e piccola pasticceria",
-      "originalYield": "12 canelés",
-      "originalTimes": "Preparazione: 10 min (oltre all’infusione); Cottura: 70 min; Riposi: 30 min infusione vaniglia; almeno 12 h in frigorifero (possibile fino a 24–36 h)",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La stessa autrice consente un riposo della pastella di 24–36 ore in frigorifero invece delle 12 ore minime. Non è documentata un'altra formulazione di ingredienti."
     },
     {
       "id": "SRC-f7ae550de0644f35",
@@ -4837,16 +4879,10 @@
       "variants": "La fonte suggerisce, ma non include nella formula base, maggiorana oppure un pizzico di bicarbonato per modificare aroma o consistenza. Prevede anche la possibilità di omettere il maiale o sostituirlo con agnello; sconsiglia di impiegare solo manzo perché troppo magro. Accompagnamenti tradizionali consigliati: cipolla cruda e salsa ajvar, senza dosi nell'elenco degli ingredienti. La variante romena mititei/mici è citata come preparazione affine, non fusa con questo ID."
     },
     {
-      "id": "SAP-GZ-EN-CHEESE-PUFFS",
-      "name": "Bignè salati al formaggio (gougères)",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/cheese-puffs.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Cheese Puffs",
-      "originalYield": "Circa 30 bignè",
-      "originalTimes": "Preparazione dichiarata 20 minuti. La testata riporta 15 minuti di cottura, mentre il procedimento statico prescrive 15 minuti più 10 minuti (totale circa 25), e quello ventilato 30 minuti più 30 minuti di asciugatura a forno spento con sportello socchiuso: discrepanza conservata, non risolta arbitrariamente.",
-      "temperature": "Forno statico 428 °F (circa 220 °C) per 15 minuti, poi 374 °F (circa 190 °C) per altri 10 minuti senza aprire nella prima fase; alternativa ventilato 347 °F (circa 175 °C) per 30 minuti, poi asciugatura a forno spento 30 minuti con sportello socchiuso.",
-      "serves": "Circa 30 bignè",
+      "category": "Antipasti e aperitivi",
+      "description": "Piccoli bignè salati a base di pasta choux con Grana Padano e Fontina, dorati e asciutti in forno.",
+      "id": "SAP-GZ-EN-CHEESE-PUFFS",
       "ingredients": [
         "Pasta choux al formaggio: Acqua: 300 g",
         "Pasta choux al formaggio: Farina tipo 00: 150 g",
@@ -4855,6 +4891,22 @@
         "Pasta choux al formaggio: Burro: 50 g",
         "Pasta choux al formaggio: Uova medie: 4"
       ],
+      "name": "Bignè salati al formaggio (gougères)",
+      "notes": "La fonte menziona 1 cucchiaino di sale durante la lavorazione, ma il sale NON compare nella sua lista degli ingredienti: conservato come indicazione del procedimento, non aggiunto nell'elenco ingredienti approvato. Per conservare meglio i bignè, asciugarli bene; riporre in scatola di latta o contenitore ermetico al fresco e all'asciutto 1–2 giorni, congelamento sconsigliato.",
+      "origin": "I gougères sono specialità francesi di pasta choux al formaggio; questa versione specifica utilizza Grana Padano e Fontina.",
+      "originalTimes": "Preparazione dichiarata 20 minuti. La testata riporta 15 minuti di cottura, mentre il procedimento statico prescrive 15 minuti più 10 minuti (totale circa 25), e quello ventilato 30 minuti più 30 minuti di asciugatura a forno spento con sportello socchiuso: discrepanza conservata, non risolta arbitrariamente.",
+      "originalTitle": "Cheese Puffs",
+      "originalYield": "Circa 30 bignè",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "38c271989ca7c24dbc7adbfa73c4f94f26ebccc969000b0d2511ffea772ead6a",
+        "previousAppSha256": "38c271989ca7c24dbc7adbfa73c4f94f26ebccc969000b0d2511ffea772ead6a",
+        "reviewedDigest": "5099fe3c223ac31b357082df1c22b2c5bc0bc0e6e1ceebb5a97d3ddab7e0675a"
+      },
+      "reviewedRecordSha256": "5099fe3c223ac31b357082df1c22b2c5bc0bc0e6e1ceebb5a97d3ddab7e0675a",
+      "safety_notes": "Allergeni: glutine, uova e latte. Evitare di aprire il forno durante la prima fase statica per non far sgonfiare la pasta choux.",
+      "serves": "Circa 30 bignè",
+      "source": "https://www.giallozafferano.com/recipes/cheese-puffs.html",
       "steps": [
         "Grattugiare entrambi i formaggi.",
         "Scaldare a fuoco basso l’acqua con il burro a pezzi e un cucchiaino di sale, fino a scioglimento del burro.",
@@ -4863,11 +4915,8 @@
         "Spostare il composto in una sac à poche con bocchetta liscia larga e formare circa 30 mucchietti distanziati su carta da forno.",
         "Cuocere in forno statico già caldo a 220 °C per 15 minuti senza aprire lo sportello; abbassare a 190 °C e proseguire per 10 minuti."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "5099fe3c223ac31b357082df1c22b2c5bc0bc0e6e1ceebb5a97d3ddab7e0675a",
-      "description": "Piccoli bignè salati a base di pasta choux con Grana Padano e Fontina, dorati e asciutti in forno.",
-      "origin": "I gougères sono specialità francesi di pasta choux al formaggio; questa versione specifica utilizza Grana Padano e Fontina.",
-      "notes": "La fonte menziona 1 cucchiaino di sale durante la lavorazione, ma il sale NON compare nella sua lista degli ingredienti: conservato come indicazione del procedimento, non aggiunto nell'elenco ingredienti approvato. Per conservare meglio i bignè, asciugarli bene; riporre in scatola di latta o contenitore ermetico al fresco e all'asciutto 1–2 giorni, congelamento sconsigliato."
+      "temperature": "Forno statico 428 °F (circa 220 °C) per 15 minuti, poi 374 °F (circa 190 °C) per altri 10 minuti senza aprire nella prima fase; alternativa ventilato 347 °F (circa 175 °C) per 30 minuti, poi asciugatura a forno spento 30 minuti con sportello socchiuso.",
+      "variants": "In alternativa alla cottura statica, la fonte descrive la cottura in forno ventilato con asciugatura finale. I bignè si possono farcire con crema di formaggio, gorgonzola, prosciutto cotto o altri salumi, senza dosi indicate: nessuna farcitura aggiunta come ingrediente base."
     },
     {
       "author": "Cristina Bowerman",
@@ -5391,16 +5440,10 @@
       "notes": "Ricetta attribuita dalla fonte a Pastèis&Caffé. Conservati due distinti apporti di zucchero (500 g crema, 50 g glassatura) e acqua (250 g crema, 50 g glassatura); cottura ventilata 250 °C per 25–30+5 min."
     },
     {
-      "id": "SAP-GZ-EN-PIEROGI",
-      "name": "Pierogi ruskie polacchi con patate e ricotta",
-      "category": "Primi piatti, pasta e gnocchi",
-      "source": "https://www.giallozafferano.com/recipes/pierogi.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Pierogi",
-      "originalYield": "4 porzioni, circa 40 pierogi",
-      "originalTimes": "Preparazione dichiarata 50 minuti; cottura finale dichiarata 7 minuti (bollitura 5 minuti e ripasso nel burro circa 2 minuti), più circa 30 minuti per lessare le patate; riposo dell'impasto in frigorifero 30 minuti.",
-      "temperature": "Lessatura patate e pierogi in acqua bollente; burro fuso in padella per ripasso finale. Nessuna temperatura numerica prescritta.",
-      "serves": "4 porzioni, circa 40 pierogi",
+      "category": "Primi piatti, pasta e gnocchi",
+      "description": "Mezzelune di pasta fresca all'uovo ripiene di patate e ricotta vaccina, lessate e ripassate nel burro, servite con panna acida ed erba cipollina.",
+      "id": "SAP-GZ-EN-PIEROGI",
       "ingredients": [
         "Pasta: Farina 00 400 g",
         "Pasta: Acqua a temperatura ambiente 150 g",
@@ -5415,6 +5458,22 @@
         "Condimento: Burro 60 g",
         "Condimento: Erba cipollina q.b."
       ],
+      "name": "Pierogi ruskie polacchi con patate e ricotta",
+      "notes": "Sfoglia spessa circa 1,5 mm, dischi circa 7,5 cm; farcitura circa 20 g per ciascuno. Conservare in contenitore ermetico in frigorifero fino a 2 giorni oppure congelare i pierogi crudi e lessarli direttamente da congelati.",
+      "origin": "I pierogi ruskie con patate e ricotta sono una specialità della tradizione culinaria polacca; la variante è distinta da altre farciture di carne, cavolo o frutta.",
+      "originalTimes": "Preparazione dichiarata 50 minuti; cottura finale dichiarata 7 minuti (bollitura 5 minuti e ripasso nel burro circa 2 minuti), più circa 30 minuti per lessare le patate; riposo dell'impasto in frigorifero 30 minuti.",
+      "originalTitle": "Pierogi",
+      "originalYield": "4 porzioni, circa 40 pierogi",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "fa2d215270e8b3ab2e35f348da4d603121e96847f1f276183da5d3d252d03d1a",
+        "previousAppSha256": "fa2d215270e8b3ab2e35f348da4d603121e96847f1f276183da5d3d252d03d1a",
+        "reviewedDigest": "0ab604feaa26f38f22874234f2a3ac21f5f024f3d2d19c353111ad8c2fbe2ebf"
+      },
+      "reviewedRecordSha256": "0ab604feaa26f38f22874234f2a3ac21f5f024f3d2d19c353111ad8c2fbe2ebf",
+      "safety_notes": "Allergeni: glutine, uova, latte e latticini (ricotta, panna acida e burro).",
+      "serves": "4 porzioni, circa 40 pierogi",
+      "source": "https://www.giallozafferano.com/recipes/pierogi.html",
       "steps": [
         "Lessare le patate in acqua salata per circa 30 minuti, fino a cottura.",
         "Impastare farina, sale, uovo, tuorlo e acqua; coprire e riposare 30 minuti in frigorifero.",
@@ -5424,11 +5483,8 @@
         "Lessare i pierogi per circa 5 minuti; trasferirli nel burro fuso e saltarli per altri 2 minuti.",
         "Servire con panna acida ed erba cipollina tritata."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "0ab604feaa26f38f22874234f2a3ac21f5f024f3d2d19c353111ad8c2fbe2ebf",
-      "description": "Mezzelune di pasta fresca all'uovo ripiene di patate e ricotta vaccina, lessate e ripassate nel burro, servite con panna acida ed erba cipollina.",
-      "origin": "I pierogi ruskie con patate e ricotta sono una specialità della tradizione culinaria polacca; la variante è distinta da altre farciture di carne, cavolo o frutta.",
-      "notes": "Sfoglia spessa circa 1,5 mm, dischi circa 7,5 cm; farcitura circa 20 g per ciascuno. Conservare in contenitore ermetico in frigorifero fino a 2 giorni oppure congelare i pierogi crudi e lessarli direttamente da congelati."
+      "temperature": "Lessatura patate e pierogi in acqua bollente; burro fuso in padella per ripasso finale. Nessuna temperatura numerica prescritta.",
+      "variants": "La fonte menziona come alternative tradizionali ripieni di carne, cavolo o frutta, senza formule o quantità. Per il condimento, in alternativa alla panna acida si possono utilizzare cipolle stufate nel burro, anch'esse senza dosi specificate. Nessuna variante è fusa nella ricetta base."
     },
     {
       "author": "Luca Catalfamo — Casa Ramen",
@@ -5547,16 +5603,10 @@
       "variants": "La fonte indica come possibile sostituzione il Pecorino al posto del Parmigiano, senza una dose differente; non sommare entrambi come ingredienti base. L'eventuale uso di altre erbe o pomodori secchi nella presentazione è descrittivo, non una variante quantificata da aggiungere."
     },
     {
-      "id": "SAP-GZ-EN-SAVORY_POTATO_SCONES",
-      "name": "Scones salati alle patate con ricotta e salumi",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/savory-potato-scones.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Savory Potato Scones",
-      "originalYield": "12 scones, diametro circa 6,5 cm",
-      "originalTimes": "Preparazione dichiarata 35 minuti; cottura totale 60 minuti (patate circa 30 minuti, forno 15–20 minuti più lavorazioni; eventuale cottura zucchine). Raffreddamento delle patate prima dell'impasto; riposo dell'impasto 20 minuti in frigorifero, poi riposo dei dischi altri 10–15 minuti.",
-      "temperature": "Forno statico preriscaldato a 392 °F (circa 200 °C) per 15–20 minuti; alternativa ventilato a 356 °F (circa 180 °C) per 10–15 minuti.",
-      "serves": "12 scones, diametro circa 6,5 cm",
+      "category": "Antipasti e aperitivi",
+      "description": "Scones alle patate soffici e saporiti, decorati con semi e farciti, in alternative differenti, con ricotta, zucchine grigliate e salumi.",
+      "id": "SAP-GZ-EN-SAVORY_POTATO_SCONES",
       "ingredients": [
         "Impasto: Patate 420 g",
         "Impasto: Farina 00 220 g",
@@ -5572,6 +5622,22 @@
         "Farcitura: Zucchine 100 g",
         "Decorazione: Semi di sesamo chiari, neri e di papavero q.b."
       ],
+      "name": "Scones salati alle patate con ricotta e salumi",
+      "notes": "Attendere che gli scones siano completamente freddi prima della farcitura. Conservazione indicata dalla fonte: scones anche farciti in frigorifero coperti fino a 1 giorno; impasto congelabile per circa 1 mese, da scongelare in frigorifero e riportare a temperatura ambiente.",
+      "origin": "Ricetta ispirata agli scones britannici e alle varianti scozzesi alle patate; la farcitura con ricotta e salumi è la versione specifica proposta dalla fonte, non una ricetta regionale certificata.",
+      "originalTimes": "Preparazione dichiarata 35 minuti; cottura totale 60 minuti (patate circa 30 minuti, forno 15–20 minuti più lavorazioni; eventuale cottura zucchine). Raffreddamento delle patate prima dell'impasto; riposo dell'impasto 20 minuti in frigorifero, poi riposo dei dischi altri 10–15 minuti.",
+      "originalTitle": "Savory Potato Scones",
+      "originalYield": "12 scones, diametro circa 6,5 cm",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "97889d84c3859f8e22b9fc3e4d69acb5ae0b84c2dfcf3e0582f1f0f1b7115c04",
+        "previousAppSha256": "97889d84c3859f8e22b9fc3e4d69acb5ae0b84c2dfcf3e0582f1f0f1b7115c04",
+        "reviewedDigest": "3f83794006f0a1992bacb173d7d642d880ce6e5a669ca26c8db970c417d3e596"
+      },
+      "reviewedRecordSha256": "3f83794006f0a1992bacb173d7d642d880ce6e5a669ca26c8db970c417d3e596",
+      "safety_notes": "Allergeni: glutine e latte; possibili semi allergenici (sesamo), carne suina nelle farciture con salumi. La versione con mortadella non è vegetariana.",
+      "serves": "12 scones, diametro circa 6,5 cm",
+      "source": "https://www.giallozafferano.com/recipes/savory-potato-scones.html",
       "steps": [
         "Lessare le patate per circa 30 minuti, sbucciarle e schiacciarle; condire con burro, timo, sale e noce moscata.",
         "Raffreddare la purea, poi unirla a farina e lievito con latte versato gradualmente.",
@@ -5580,23 +5646,14 @@
         "Raffreddare altri 10–15 minuti, quindi cuocere a 200 °C statico per 15–20 minuti.",
         "Grigliare le zucchine sottili; dividere gli scones freddi e farcire con ricotta, zucchine e/o salumi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "3f83794006f0a1992bacb173d7d642d880ce6e5a669ca26c8db970c417d3e596",
-      "description": "Scones alle patate soffici e saporiti, decorati con semi e farciti, in alternative differenti, con ricotta, zucchine grigliate e salumi.",
-      "origin": "Ricetta ispirata agli scones britannici e alle varianti scozzesi alle patate; la farcitura con ricotta e salumi è la versione specifica proposta dalla fonte, non una ricetta regionale certificata.",
-      "notes": "Attendere che gli scones siano completamente freddi prima della farcitura. Conservazione indicata dalla fonte: scones anche farciti in frigorifero coperti fino a 1 giorno; impasto congelabile per circa 1 mese, da scongelare in frigorifero e riportare a temperatura ambiente."
+      "temperature": "Forno statico preriscaldato a 392 °F (circa 200 °C) per 15–20 minuti; alternativa ventilato a 356 °F (circa 180 °C) per 10–15 minuti.",
+      "variants": "La fonte distingue farciture con ricotta e zucchine grigliate oppure con ricotta e salumi (prosciutto crudo o mortadella), e ammette altre verdure di stagione o salumi a scelta senza nuove quantità. La cottura delle patate a pressione richiede circa 12 minuti invece di 30; non cambia le dosi di base."
     },
     {
-      "id": "SAP-GZ-EN-SAVORY_SCONES_PEAS",
-      "name": "Scones salati con piselli, pancetta e prosciutto cotto",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/savory-scones-with-peas-and-bacon.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Savory scones with peas and bacon",
-      "originalYield": "18 scones, 6 porzioni dichiarate",
-      "originalTimes": "Preparazione 40 minuti, cottura totale 35 minuti (misto di rosolatura 15–20 minuti e forno 15 minuti); riposo della pasta in frigorifero 30 minuti.",
-      "temperature": "Forno statico preriscaldato a 392 °F (circa 200 °C) per circa 15 minuti; riposo in frigorifero per 30 minuti.",
-      "serves": "18 scones, 6 porzioni dichiarate",
+      "category": "Antipasti e aperitivi",
+      "description": "Scones da forno con dadolata di pancetta, piselli e timo nell'impasto, farciti con formaggio cremoso e prosciutto cotto.",
+      "id": "SAP-GZ-EN-SAVORY_SCONES_PEAS",
       "ingredients": [
         "Impasto: Farina 00 275 g",
         "Impasto: Pancetta 100 g",
@@ -5611,6 +5668,22 @@
         "Farcitura: Formaggio spalmabile 280 g",
         "Farcitura: Prosciutto cotto 200 g"
       ],
+      "name": "Scones salati con piselli, pancetta e prosciutto cotto",
+      "notes": "I scones farciti vanno consumati subito. Gli scones cotti non farciti si conservano in frigorifero 2–3 giorni o possono essere congelati. La pagina menziona pepe nel procedimento senza riportarlo nell'elenco ingredienti: non viene aggiunto come ingrediente autonomo né dosato.",
+      "origin": "Variante salata degli scones di tradizione britannica con piselli, pancetta, formaggio spalmabile e prosciutto cotto; non dichiarare questa farcitura una ricetta tradizionale britannica.",
+      "originalTimes": "Preparazione 40 minuti, cottura totale 35 minuti (misto di rosolatura 15–20 minuti e forno 15 minuti); riposo della pasta in frigorifero 30 minuti.",
+      "originalTitle": "Savory scones with peas and bacon",
+      "originalYield": "18 scones, 6 porzioni dichiarate",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "fa6d93d624c9f2c37d0ac29f01996fae61c2638c01f670f823a6cf14f26296e6",
+        "previousAppSha256": "fa6d93d624c9f2c37d0ac29f01996fae61c2638c01f670f823a6cf14f26296e6",
+        "reviewedDigest": "aacc1f8bbcb9c2890a09268a8d76191e38952b95c914948f29a6a966ab0fb66c"
+      },
+      "reviewedRecordSha256": "aacc1f8bbcb9c2890a09268a8d76191e38952b95c914948f29a6a966ab0fb66c",
+      "safety_notes": "Contiene glutine, latte e carne suina (pancetta e prosciutto cotto). Verificare le etichette del formaggio spalmabile e del lievito istantaneo per allergeni aggiuntivi.",
+      "serves": "18 scones, 6 porzioni dichiarate",
+      "source": "https://www.giallozafferano.com/recipes/savory-scones-with-peas-and-bacon.html",
       "steps": [
         "Tritare cipolla e pancetta, rosolarle con poco olio; aggiungere piselli e cuocere 15–20 minuti, poi raffreddare.",
         "Unire farina, sale, lievito e burro; impastare con latte versato poco per volta.",
@@ -5620,11 +5693,8 @@
         "Cuocere in forno statico a 200 °C per circa 15 minuti, fino a leggera doratura.",
         "Aprire gli scones tiepidi e farcire con formaggio spalmabile e prosciutto cotto."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "aacc1f8bbcb9c2890a09268a8d76191e38952b95c914948f29a6a966ab0fb66c",
-      "description": "Scones da forno con dadolata di pancetta, piselli e timo nell'impasto, farciti con formaggio cremoso e prosciutto cotto.",
-      "origin": "Variante salata degli scones di tradizione britannica con piselli, pancetta, formaggio spalmabile e prosciutto cotto; non dichiarare questa farcitura una ricetta tradizionale britannica.",
-      "notes": "I scones farciti vanno consumati subito. Gli scones cotti non farciti si conservano in frigorifero 2–3 giorni o possono essere congelati. La pagina menziona pepe nel procedimento senza riportarlo nell'elenco ingredienti: non viene aggiunto come ingrediente autonomo né dosato."
+      "temperature": "Forno statico preriscaldato a 392 °F (circa 200 °C) per circa 15 minuti; riposo in frigorifero per 30 minuti.",
+      "variants": "La fonte propone mortadella al pistacchio o prosciutto crudo in alternativa al prosciutto cotto in farcitura, senza fornire nuove quantità; non sono aggiunti alla formulazione base."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non identificato)",
