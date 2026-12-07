@@ -115,7 +115,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Checkout exact public snapshot for explicit restore audit
-        if: steps.admission.outputs.execute == 'true' && github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28'
+        if: >-
+          steps.admission.outputs.execute == 'true' && github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28'
         uses: actions/checkout@v4
         with:
           ref: ${{ github.sha }}
@@ -123,7 +124,8 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-node@v4
-        if: steps.admission.outputs.execute == 'true' && github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28'
+        if: >-
+          steps.admission.outputs.execute == 'true' && github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28'
         with:
           node-version: '22'
       - name: Execute consolidated runner under the R28 lock
@@ -138,7 +140,8 @@ jobs:
           SAPORE_PIPELINE_TOKEN: ${{ secrets.SAPORE_PRIVATE_WRITER_TOKEN }}
           SAPORE_TRIGGER_QA_RUN_ID: ${{ inputs.qa_run_id }}
           SAPORE_TRIGGER_PUBLIC_COMMIT: ${{ inputs.public_commit }}
-          SAPORE_RESTORE_REQUEST: ${{ github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28' }}
+          SAPORE_RESTORE_REQUEST: >-
+            ${{ github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28' }}
         run: |
           set -euo pipefail
           umask 077
