@@ -7855,13 +7855,11 @@
       "photo": null
     },
     {
-      "id": "SAP-20261115-005-KOUIGN",
-      "name": "Kouign-amann bretone al burro e zucchero",
+      "author": "Le delizie di Rossella",
       "category": "Colazione e lievitati dolci",
-      "serves": "10 pezzi",
-      "prep": "20 min",
       "cook": "20 min",
-      "rest": "3 ore in frigorifero; 25 min lievitazione finale",
+      "description": "Piccoli dolci di pasta lievitata sfogliata con abbondante burro e zucchero caramellato.",
+      "id": "SAP-20261115-005-KOUIGN",
       "ingredients": [
         "Impasto e sfogliatura: Farina 00 145 g",
         "Impasto e sfogliatura: Lievito di birra fresco 4 g",
@@ -7872,6 +7870,25 @@
         "Impasto e sfogliatura: Zucchero semolato 90 g",
         "Stampi: Olio extravergine di oliva un velo"
       ],
+      "name": "Kouign-amann bretone al burro e zucchero",
+      "notes": "Blog Le delizie di Rossella: 145g farina,4g lievito fresco,95g burro (5g impasto/90g sfogliatura),vaniglia1cucchiaino,90g acqua,4g sale,90g zucchero,olio per stampi. 3h frigo +25min lievitazione; 170°C ventilato20min; metodo della sfogliatura ripreso fedelmente. Eliminato il consiglio di sformatura non contenuto nei passaggi originali.",
+      "origin": "Bretagna (Douarnenez); il nome bretone richiama il dolce al burro.",
+      "originalTimes": "Preparazione: 20 minuti; Cottura: 20 minuti; Riposi: 3 ore in frigorifero; 25 min di lievitazione finale",
+      "originalTitle": "Kouign-amann",
+      "originalYield": "10 pezzi",
+      "photo": null,
+      "prep": "20 min",
+      "publicationUpdate": {
+        "baseAppSha256": "be2f7bf62bad3748b7e1e967c330110b270e4dd3fcadf65128badc41cc36bbb7",
+        "previousAppSha256": "be2f7bf62bad3748b7e1e967c330110b270e4dd3fcadf65128badc41cc36bbb7",
+        "reviewedDigest": "bbd7c8eedc86032be039181b1443a9a7f0b1afc135565139996ec81c3b212ffd"
+      },
+      "publisher": "Le delizie di Rossella",
+      "rest": "3 ore in frigorifero; 25 min lievitazione finale",
+      "reviewedRecordSha256": "bbd7c8eedc86032be039181b1443a9a7f0b1afc135565139996ec81c3b212ffd",
+      "safety_notes": "Verificare allergeni presenti negli ingredienti; attenzione a forno e utensili caldi.",
+      "serves": "10 pezzi",
+      "source": "https://blog.giallozafferano.it/ledeliziedirossella/kouign-amann/",
       "steps": [
         "Impastare farina, lievito, vaniglia, 5 g di burro, acqua e sale fino a massa omogenea.",
         "Avvolgere e riporre in frigorifero per 3 ore.",
@@ -7880,27 +7897,14 @@
         "Ricavare quadrati di circa 8 cm, piegare i quattro angoli verso il centro e sistemarli negli stampini appena oliati.",
         "Attendere una lievitazione di 25 minuti. Cuocere a 170 °C ventilato per circa 20 minuti, fino a doratura caramellata."
       ],
-      "source": "https://blog.giallozafferano.it/ledeliziedirossella/kouign-amann/",
-      "description": "Piccoli dolci di pasta lievitata sfogliata con abbondante burro e zucchero caramellato.",
-      "reviewedRecordSha256": "bbd7c8eedc86032be039181b1443a9a7f0b1afc135565139996ec81c3b212ffd",
-      "originalTitle": "Kouign-amann",
-      "originalYield": "10 pezzi",
-      "originalTimes": "Preparazione: 20 minuti; Cottura: 20 minuti; Riposi: 3 ore in frigorifero; 25 min di lievitazione finale",
-      "temperature": "Forno ventilato 170 °C per 20 min",
-      "origin": "Bretagna (Douarnenez); il nome bretone richiama il dolce al burro.",
-      "publisher": "Le delizie di Rossella",
-      "notes": "Blog Le delizie di Rossella: 145g farina,4g lievito fresco,95g burro (5g impasto/90g sfogliatura),vaniglia1cucchiaino,90g acqua,4g sale,90g zucchero,olio per stampi. 3h frigo +25min lievitazione; 170°C ventilato20min; metodo della sfogliatura ripreso fedelmente. Eliminato il consiglio di sformatura non contenuto nei passaggi originali.",
-      "photo": null,
-      "author": "Le delizie di Rossella"
+      "temperature": "Forno ventilato 170 °C per 20 min"
     },
     {
-      "id": "SAP-20261115-009-DOBOS",
-      "name": "Torta Dobos ungherese al cioccolato e caramello",
+      "author": "Giovanni Castaldi",
       "category": "Torte e dolci da forno",
-      "serves": "Torta da 18 cm di diametro; numero di porzioni non dichiarato",
-      "prep": "Non dichiarata",
       "cook": "8–10 min per ogni disco",
-      "rest": "Crema almeno 1 ora in frigorifero; raffreddamenti intermedi",
+      "description": "Torta ungherese a sottili dischi di pan di Spagna alternati con crema al cioccolato e sormontati da spicchi caramellati.",
+      "id": "SAP-20261115-009-DOBOS",
       "ingredients": [
         "Dischi di pan di Spagna: Uova 5 (circa 55 g ciascuna)",
         "Dischi di pan di Spagna: Zucchero 155 g",
@@ -7919,6 +7923,25 @@
         "Caramello e guarnizione: Acqua 60 g",
         "Caramello e guarnizione: Granella di nocciole q.b."
       ],
+      "name": "Torta Dobos ungherese al cioccolato e caramello",
+      "notes": "Le quantità e la temperatura dello sciroppo provengono dalla fonte; il procedimento prevede la gestione sicura di sciroppi bollenti.\n\nBlog Giovanni Castaldi: 16 ingredienti, cinque dischi farciti + sesto caramellato, diametro18cm, pan di Spagna a200°C8-10min ogni disco, crema pâte à bombe a121°C e raffreddamento un'ora. CORRETTA la precedente dicitura burro fuso: la fonte richiede burro morbido a temperatura ambiente, incorporato gradualmente. Non inventato numero di porzioni.",
+      "origin": "Ungheria; la fonte attribuisce il dolce al pasticcere József C. Dobos e lo colloca nel XIX secolo.",
+      "originalTimes": "Preparazione: Non specificato in fonte; Cottura: 8–10 minuti per ogni disco sottile; Riposi: Almeno 1 ora di frigorifero per la crema, più raffreddamenti intermedi",
+      "originalTitle": "Torta Dobos",
+      "originalYield": "Torta da 18 cm di diametro; numero di porzioni non dichiarato",
+      "photo": null,
+      "prep": "Non dichiarata",
+      "publicationUpdate": {
+        "baseAppSha256": "61d229b15b360069a5ab1c65089b053d5f0e56bf366664bf37a1295d5c4e4c59",
+        "previousAppSha256": "61d229b15b360069a5ab1c65089b053d5f0e56bf366664bf37a1295d5c4e4c59",
+        "reviewedDigest": "3d4302c5dca7a4b50cb8c41a7b78ffc9cd6ce9f266fc55a871b0fce0229bca2f"
+      },
+      "publisher": "Peccato di gola — Giovanni Castaldi",
+      "rest": "Crema almeno 1 ora in frigorifero; raffreddamenti intermedi",
+      "reviewedRecordSha256": "3d4302c5dca7a4b50cb8c41a7b78ffc9cd6ce9f266fc55a871b0fce0229bca2f",
+      "safety_notes": "Caramello e sciroppo a temperature elevate: rischio ustioni, usare protezione e cautela. Allergeni secondo ingredienti.",
+      "serves": "Torta da 18 cm di diametro; numero di porzioni non dichiarato",
+      "source": "https://blog.giallozafferano.it/peccatodigola/torta-dobos/",
       "steps": [
         "Per il pan di Spagna separare tuorli e albumi; montare separatamente i due composti con metà dello zucchero ciascuno. Incorporare ai tuorli il burro morbido a temperatura ambiente, poco alla volta e solo dopo il completo assorbimento, quindi unire delicatamente gli albumi montati.",
         "Incorporare farina e fecola setacciate con delicatezza. Stendere circa 90 g per volta in cerchio di 18 cm, ottenendo dischi sottili; cuocerli singolarmente a 200 °C per 8–10 minuti.",
@@ -7929,18 +7952,7 @@
         "Sciogliere acqua e zucchero del caramello finché color ambra; versarlo sul sesto disco e, prima che indurisca, dividerlo in spicchi con coltello imburrato.",
         "Decorare la superficie con rosette di crema e adagiare gli spicchi caramellati."
       ],
-      "source": "https://blog.giallozafferano.it/peccatodigola/torta-dobos/",
-      "description": "Torta ungherese a sottili dischi di pan di Spagna alternati con crema al cioccolato e sormontati da spicchi caramellati.",
-      "reviewedRecordSha256": "3d4302c5dca7a4b50cb8c41a7b78ffc9cd6ce9f266fc55a871b0fce0229bca2f",
-      "originalTitle": "Torta Dobos",
-      "originalYield": "Torta da 18 cm di diametro; numero di porzioni non dichiarato",
-      "originalTimes": "Preparazione: Non specificato in fonte; Cottura: 8–10 minuti per ogni disco sottile; Riposi: Almeno 1 ora di frigorifero per la crema, più raffreddamenti intermedi",
-      "temperature": "Dischi: forno 200 °C per 8–10 min ciascuno; sciroppo per la crema: 121 °C",
-      "origin": "Ungheria; la fonte attribuisce il dolce al pasticcere József C. Dobos e lo colloca nel XIX secolo.",
-      "publisher": "Peccato di gola — Giovanni Castaldi",
-      "notes": "Le quantità e la temperatura dello sciroppo provengono dalla fonte; il procedimento prevede la gestione sicura di sciroppi bollenti.\n\nBlog Giovanni Castaldi: 16 ingredienti, cinque dischi farciti + sesto caramellato, diametro18cm, pan di Spagna a200°C8-10min ogni disco, crema pâte à bombe a121°C e raffreddamento un'ora. CORRETTA la precedente dicitura burro fuso: la fonte richiede burro morbido a temperatura ambiente, incorporato gradualmente. Non inventato numero di porzioni.",
-      "photo": null,
-      "author": "Giovanni Castaldi"
+      "temperature": "Dischi: forno 200 °C per 8–10 min ciascuno; sciroppo per la crema: 121 °C"
     },
     {
       "category": "Colazione e lievitati dolci",
@@ -7997,13 +8009,10 @@
       "temperature": "190 °C, forno statico, circa 25 min"
     },
     {
-      "id": "SAP-GZ-EN-CHRISTMAS-CROQUEMBOUCHE",
-      "name": "Croquembouche natalizio di bignè e caramello",
       "category": "Torte e dolci da forno",
-      "serves": "10 porzioni, circa 30-40 bignè",
-      "prep": "1 ora e 30 min",
       "cook": "1 ora e 30 min dichiarati",
-      "rest": "Asciugatura bignè nel forno spento 30 min, raffreddamento completo di gusci e crema",
+      "description": "Piramide di bignè farciti con crema pasticciera, saldati con caramello e decorati con fili di zucchero.",
+      "id": "SAP-GZ-EN-CHRISTMAS-CROQUEMBOUCHE",
       "ingredients": [
         "Pasta choux: Uova: 210 g",
         "Pasta choux: Farina tipo 00: 130 g",
@@ -8020,6 +8029,25 @@
         "Caramello: Zucchero: 250 g",
         "Caramello: Acqua: 50 g"
       ],
+      "name": "Croquembouche natalizio di bignè e caramello",
+      "notes": "Caramello caldo: grave rischio di ustione. Non toccare con le dita e tenere bambini lontani. La fonte indica consumo del croquembouche appena montato.\n\n14 voci/11 passaggi originali verificati: choux 210g uova,130g farina,100g burro,200g acqua; crema latte600ml panna150ml zucchero210g amido67,5g 6 tuorli; caramello250g zucchero/50g acqua; bignè 220°C15min poi190°C10min +30min asciugatura; cono carta diametro10cm altezza25cm. Rischio grave ustioni da caramello documentato.",
+      "origin": "Dolce francese scenografico delle occasioni solenni; il nome richiama la croccantezza. La versione natalizia ricorda un albero.",
+      "originalTimes": "Preparazione: 1 ora e 30 min; Cottura: 1 ora e 30 min; Riposi: Asciugatura bignè nel forno spento: 30 min; raffreddamento completo crema e bignè",
+      "originalTitle": "Christmas Croquembouche",
+      "originalYield": "10 porzioni, circa 30-40 bignè",
+      "photo": null,
+      "prep": "1 ora e 30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "1484556a80336ff91c046cec2bc376cef31e9912d3e8bea20a6fc4c152236983",
+        "previousAppSha256": "1484556a80336ff91c046cec2bc376cef31e9912d3e8bea20a6fc4c152236983",
+        "reviewedDigest": "54743304ddd85e06db1f8da26824da7397ce604aa78d4dcccf69997e57c869b5"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Asciugatura bignè nel forno spento 30 min, raffreddamento completo di gusci e crema",
+      "reviewedRecordSha256": "54743304ddd85e06db1f8da26824da7397ce604aa78d4dcccf69997e57c869b5",
+      "safety_notes": "Caramello e sciroppo a temperature elevate: rischio ustioni, usare protezione e cautela. Allergeni secondo ingredienti.",
+      "serves": "10 porzioni, circa 30-40 bignè",
+      "source": "https://www.giallozafferano.com/recipes/christmas-croquembouche.html",
       "steps": [
         "Portare a ebollizione a fiamma moderata acqua, burro, zucchero e sale; togliere dal fuoco e inserire in una volta la farina setacciata.",
         "Mescolare vigorosamente, rimettere sul fuoco e asciugare il composto fino a ottenere una palla con una patina sul fondo della casseruola. Far intiepidire nella planetaria con foglia o mescolando.",
@@ -8033,17 +8061,7 @@
         "Intingere con estrema cautela i bignè nel caramello caldo e disporli a cerchi attorno al cono, diminuendone il numero a ogni livello fino a chiudere la sommità.",
         "Per i fili lasciare raffreddare leggermente il caramello, poi stenderlo fra due manici paralleli di cucchiai fissati su supporti, così da ottenere fili sottili. Solo se la struttura è stabile, sfilare il cono; avvolgere il dolce con i fili di caramello e servire."
       ],
-      "source": "https://www.giallozafferano.com/recipes/christmas-croquembouche.html",
-      "description": "Piramide di bignè farciti con crema pasticciera, saldati con caramello e decorati con fili di zucchero.",
-      "reviewedRecordSha256": "54743304ddd85e06db1f8da26824da7397ce604aa78d4dcccf69997e57c869b5",
-      "originalTitle": "Christmas Croquembouche",
-      "originalYield": "10 porzioni, circa 30-40 bignè",
-      "originalTimes": "Preparazione: 1 ora e 30 min; Cottura: 1 ora e 30 min; Riposi: Asciugatura bignè nel forno spento: 30 min; raffreddamento completo crema e bignè",
-      "temperature": "Bignè: forno statico 220 °C per 15 min e 190 °C per 10 min; caramello a colore ambrato",
-      "origin": "Dolce francese scenografico delle occasioni solenni; il nome richiama la croccantezza. La versione natalizia ricorda un albero.",
-      "publisher": "GialloZafferano",
-      "notes": "Caramello caldo: grave rischio di ustione. Non toccare con le dita e tenere bambini lontani. La fonte indica consumo del croquembouche appena montato.\n\n14 voci/11 passaggi originali verificati: choux 210g uova,130g farina,100g burro,200g acqua; crema latte600ml panna150ml zucchero210g amido67,5g 6 tuorli; caramello250g zucchero/50g acqua; bignè 220°C15min poi190°C10min +30min asciugatura; cono carta diametro10cm altezza25cm. Rischio grave ustioni da caramello documentato.",
-      "photo": null
+      "temperature": "Bignè: forno statico 220 °C per 15 min e 190 °C per 10 min; caramello a colore ambrato"
     },
     {
       "category": "Biscotti e piccola pasticceria",
@@ -8155,13 +8173,10 @@
       "temperature": "200 °C, forno ventilato, circa 25 min"
     },
     {
-      "id": "SAP-GZ-EN-GATTI_DI_SANTA_LUCIA_LUSSEKATTER",
-      "name": "Lussekatter svedesi allo zafferano e uvetta",
       "category": "Colazione e lievitati dolci",
-      "serves": "20 pezzi",
-      "prep": "30 min",
       "cook": "20–25 min",
-      "rest": "Uvetta in ammollo 15 min; lievitazione 2 ore + 30 min",
+      "description": "Panini dolci lievitati a forma di S, colorati dallo zafferano e decorati con uvetta.",
+      "id": "SAP-GZ-EN-GATTI_DI_SANTA_LUCIA_LUSSEKATTER",
       "ingredients": [
         "Impasto e finitura: Farina 00: 800 g",
         "Impasto e finitura: Burro morbido: 150 g",
@@ -8173,6 +8188,25 @@
         "Impasto e finitura: Sale fino: 1 pizzico",
         "Impasto e finitura: Uvetta: 20 g"
       ],
+      "name": "Lussekatter svedesi allo zafferano e uvetta",
+      "notes": "9 ingredienti/9 passaggi: 800g farina00,150g burro,1 uovo per spennellare,170g zucchero,15g lievito fresco,400g latte,2g zafferano,20g uvetta. Ammollo15min, latte a35°C, lievitazioni2h+30min a25–27°C, 180°C statico20–25min. Tradizione svedese del 13 dicembre. Distinta dagli altri pani festivi.",
+      "origin": "Dolce della festività svedese di Santa Lucia del 13 dicembre. La fonte associa la forma arrotolata ai “gatti” di Lucia.",
+      "originalTimes": "Preparazione: 30 min; Cottura: 20–25 min; Riposi: Uvetta ammollo 15 min; prima lievitazione 2 ore; seconda lievitazione circa 30 min",
+      "originalTitle": "Gatti di Santa Lucia (Lussekatter)",
+      "originalYield": "20 pezzi",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "5bc55f503162ce3b5c79f4bdb0b4917c216d9ecaad0977926d84cf365968270e",
+        "previousAppSha256": "5bc55f503162ce3b5c79f4bdb0b4917c216d9ecaad0977926d84cf365968270e",
+        "reviewedDigest": "09c2710b3482066800945dbd9e2a2e2f739afb9137ce24f9481b5989c1f744ce"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Uvetta in ammollo 15 min; lievitazione 2 ore + 30 min",
+      "reviewedRecordSha256": "09c2710b3482066800945dbd9e2a2e2f739afb9137ce24f9481b5989c1f744ce",
+      "safety_notes": "Verificare allergeni presenti negli ingredienti; attenzione a forno e utensili caldi.",
+      "serves": "20 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/gatti-di-santa-lucia-lussekatter.html",
       "steps": [
         "Ammollare l’uvetta per circa 15 minuti in acqua tiepida, poi scolarla.",
         "Sciogliere il lievito in 50 g del latte a temperatura ambiente; intiepidire il resto del latte con lo zafferano fino a circa 35 °C.",
@@ -8184,17 +8218,7 @@
         "Premere un’uvetta al centro di ciascuna spirale, disporre sulla teglia rivestita e far lievitare altri 30 minuti.",
         "Spennellare con l’uovo sbattuto e cuocere a 180 °C in forno statico per circa 20–25 minuti; fare intiepidire."
       ],
-      "source": "https://www.giallozafferano.com/recipes/gatti-di-santa-lucia-lussekatter.html",
-      "description": "Panini dolci lievitati a forma di S, colorati dallo zafferano e decorati con uvetta.",
-      "reviewedRecordSha256": "09c2710b3482066800945dbd9e2a2e2f739afb9137ce24f9481b5989c1f744ce",
-      "originalTitle": "Gatti di Santa Lucia (Lussekatter)",
-      "originalYield": "20 pezzi",
-      "originalTimes": "Preparazione: 30 min; Cottura: 20–25 min; Riposi: Uvetta ammollo 15 min; prima lievitazione 2 ore; seconda lievitazione circa 30 min",
-      "temperature": "Latte allo zafferano circa 35 °C; lievitazione 25–27 °C; forno statico 180 °C",
-      "origin": "Dolce della festività svedese di Santa Lucia del 13 dicembre. La fonte associa la forma arrotolata ai “gatti” di Lucia.",
-      "publisher": "GialloZafferano",
-      "notes": "9 ingredienti/9 passaggi: 800g farina00,150g burro,1 uovo per spennellare,170g zucchero,15g lievito fresco,400g latte,2g zafferano,20g uvetta. Ammollo15min, latte a35°C, lievitazioni2h+30min a25–27°C, 180°C statico20–25min. Tradizione svedese del 13 dicembre. Distinta dagli altri pani festivi.",
-      "photo": null
+      "temperature": "Latte allo zafferano circa 35 °C; lievitazione 25–27 °C; forno statico 180 °C"
     },
     {
       "category": "Colazione e lievitati dolci",
@@ -8308,13 +8332,10 @@
       "temperature": "Forno statico 200 °C per 20 min, poi 175–180 °C per 20 min"
     },
     {
-      "id": "SRC-HIST-e3578610fde578db",
-      "name": "Grittibänz svizzeri, omini dolci di San Nicola",
       "category": "Colazione e lievitati dolci",
-      "serves": "12 pezzi",
-      "prep": "60 min",
       "cook": "30 min dichiarati, 30–35 min nel procedimento",
-      "rest": "Lievitazione 2–3 ore; raffreddamento non quantificato",
+      "description": "Omini di pane dolce lievitato, simili a piccole brioche, modellati con braccia, gambe e copricapi e decorati con granella di frutta secca e zucchero. La crosta è dorata e la mollica morbida.",
+      "id": "SRC-HIST-e3578610fde578db",
       "ingredients": [
         "farina 00 — 500 g",
         "zucchero — 40 g",
@@ -8327,6 +8348,25 @@
         "pistacchio tritato per decorare — q.b.",
         "granella di zucchero per decorare — q.b."
       ],
+      "name": "Grittibänz svizzeri, omini dolci di San Nicola",
+      "notes": "Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione.\n\nSwiss Grittibänz verificata: 500g farina,40g zucchero,250g latte,60g burro,1 uovo spennellatura,12g lievito, sale q.b. (metodo: un cucchiaino), nocciole,pistacchi,granella zucchero per decorare. 12 pezzi; 60min preparazione, lievitazione2–3h, forno preriscaldato180°C 30–35min; modalità non dichiarata. Rimosso dai passaggi il tail tecnico storico Yield/Times/History, ricollocato in metadati e note; originale intatto.",
+      "origin": null,
+      "originalTimes": "Preparazione 60 min; cottura dichiarata 30 min, metodo 30–35 min; lievitazione 2–3 ore; raffreddamento non quantificato",
+      "originalTitle": "Swiss Grittibänz",
+      "originalYield": "12 pezzi",
+      "photo": null,
+      "prep": "60 min",
+      "publicationUpdate": {
+        "baseAppSha256": "1a36f6c4e7107e6d6e55b2938cc460fab3d26219c95b9f73486ce48f1ba70b53",
+        "previousAppSha256": "1a36f6c4e7107e6d6e55b2938cc460fab3d26219c95b9f73486ce48f1ba70b53",
+        "reviewedDigest": "4e3280a45b4b17bba47753e9f41355a8d0a6b5694eba536a2a127615dd45c6e0"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Lievitazione 2–3 ore; raffreddamento non quantificato",
+      "reviewedRecordSha256": "4e3280a45b4b17bba47753e9f41355a8d0a6b5694eba536a2a127615dd45c6e0",
+      "safety_notes": "Verificare allergeni presenti negli ingredienti; attenzione a forno e utensili caldi.",
+      "serves": "12 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/swiss-grittibanz.html",
       "steps": [
         "Riunire latte e burro in un pentolino e scaldare delicatamente quanto basta per sciogliere il burro; lasciare intiepidire fino a temperatura ambiente prima di aggiungere il lievito fresco sbriciolato.",
         "Versare farina e zucchero nella ciotola della planetaria munita di gancio, oppure in una ciotola capiente per lavorare a mano.",
@@ -8338,17 +8378,7 @@
         "Spennellare le figure con uovo sbattuto e completare con granella di zucchero, nocciole e pistacchi, a piacere.",
         "Disporre gli omini su una teglia foderata di carta forno e cuocere nel forno preriscaldato a 180 °C per circa 30-35 minuti, fino a doratura; lasciare raffreddare prima di servire."
       ],
-      "source": "https://www.giallozafferano.com/recipes/swiss-grittibanz.html",
-      "description": "Omini di pane dolce lievitato, simili a piccole brioche, modellati con braccia, gambe e copricapi e decorati con granella di frutta secca e zucchero. La crosta è dorata e la mollica morbida.",
-      "reviewedRecordSha256": "4e3280a45b4b17bba47753e9f41355a8d0a6b5694eba536a2a127615dd45c6e0",
-      "originalTitle": "Swiss Grittibänz",
-      "originalYield": "12 pezzi",
-      "originalTimes": "Preparazione 60 min; cottura dichiarata 30 min, metodo 30–35 min; lievitazione 2–3 ore; raffreddamento non quantificato",
-      "temperature": "Forno preriscaldato a 180 °C per 30–35 min; modalità non dichiarata dalla fonte",
-      "origin": null,
-      "publisher": "GialloZafferano",
-      "notes": "Recupero tecnico da archivio, non revisione della fonte corrente. Conservati integralmente testo, note, eventuali contraddizioni e unità ambigue in historical_payload.raw_text; nessuna approvazione gastronomica o pubblicazione.\n\nSwiss Grittibänz verificata: 500g farina,40g zucchero,250g latte,60g burro,1 uovo spennellatura,12g lievito, sale q.b. (metodo: un cucchiaino), nocciole,pistacchi,granella zucchero per decorare. 12 pezzi; 60min preparazione, lievitazione2–3h, forno preriscaldato180°C 30–35min; modalità non dichiarata. Rimosso dai passaggi il tail tecnico storico Yield/Times/History, ricollocato in metadati e note; originale intatto.",
-      "photo": null
+      "temperature": "Forno preriscaldato a 180 °C per 30–35 min; modalità non dichiarata dalla fonte"
     },
     {
       "id": "SAP-GZ-EN-MILLEFOGLIE",
