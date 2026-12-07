@@ -45919,6 +45919,57 @@
         "Lasciar lievitare per oltre due ore, quindi cuocere in forno a 180 °C per circa un’ora. All’uscita distribuire sulla superficie miele mescolato con un goccio di rum."
       ],
       "temperature": "180 °C; modalità forno non dichiarata."
+    },
+    {
+      "author": "Irene, chef e patron dell’Antica Locanda Alpina di Pianaccio (Irene Gentilini nella didascalia indicizzata)",
+      "baseRecordSha256": "a0703a2b02ef3de36592aca3abeec79a4e6d4d0ccdf02e809b9ff807658692d5",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "13–15 minuti in forno; glassatura sul fuoco non quantificata.",
+      "description": "Ciambelline della tradizione appenninica bolognese, con semi e liquore all’anice nell’impasto e glassa bianca allo zucchero.",
+      "id": "SRC-ed61437760dda6d1",
+      "ingredients": [
+        "Impasto: 4 uova",
+        "500 g farina 00",
+        "50 g zucchero",
+        "120 g olio di semi di arachide",
+        "60 g liquore all’anice",
+        "2 cucchiai semi di anice",
+        "1 bustina di lievito (tipo e peso non dichiarati)",
+        "Glassa: 300 g zucchero",
+        "70 g acqua",
+        "90 g liquore all’anice"
+      ],
+      "name": "Zuccherini montanari bolognesi all’anice — Irene dell’Antica Locanda Alpina",
+      "notes": "La fonte originale del 28 giugno 2021 indica una bustina di lievito senza precisare tipo o peso. Nella ricetta di famiglia di Una mamma in cucina (https://blog.giallozafferano.it/simona68/zuccherini-montanari/), molto simile per dosi, temperatura e assenza di lievitazione, si usa lievito in polvere per dolci: è un'indicazione pratica comparativa, non una precisazione attribuita a Irene. Non si introduce un peso in grammi. Resa, conservazione e durata della glassatura e del raffreddamento non dichiarate. Nessuna variante autonoma prescritta.",
+      "origin": "Appennino bolognese, Emilia-Romagna, secondo la fonte; formulazione realizzata a Pianaccio.",
+      "originalTimes": {
+        "cook": "13–15 minuti in forno; glassatura sul fuoco non quantificata.",
+        "prep": "Circa 45 minuti, indicati dalla fonte come tempi di preparazione; non è precisato se comprendano cottura e glassatura.",
+        "rest": "Riposo non prescritto; raffreddamento non quantificato.",
+        "total": "La fonte indica circa 45 minuti di preparazione e 13–15 minuti di forno, ma non chiarisce se la cottura sia compresa nei 45 minuti; glassatura e raffreddamento non quantificati. Totale esatto non determinabile."
+      },
+      "originalTitle": "Gli zuccherini montanari della tradizione",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Circa 45 minuti, indicati dalla fonte come tempi di preparazione; non è precisato se comprendano cottura e glassatura.",
+      "publisher": "Italia Mon Amour",
+      "rest": "Riposo non prescritto; raffreddamento non quantificato.",
+      "reviewedRecordSha256": "414f0d7bf071f7ea5541922609dc7cce365b62f03b8ab6cd04562ea62bf56aa9",
+      "serves": "Non dichiarata.",
+      "source": "https://italiamonamour.it/a-tavola/zuccherini-montanari/",
+      "sourceOriginalId": "SRC-ed61437760dda6d1",
+      "sourceReviewRevision": "CUR-ROLES04-20261207-SRC-ed61437760dda6d1-R1",
+      "steps": [
+        "In una ciotola unire uova, liquore e olio; amalgamare con la forchetta.",
+        "Disporre la farina a fontana sulla spianatoia; aggiungere lievito, semi di anice e zucchero, poi versare il composto di uova al centro. Lavorare fino a ottenere una pasta non eccessivamente morbida.",
+        "Ricavare cordoncini di circa 10 cm e chiuderli ad anello. Infornare a 180 °C in forno preriscaldato per 13–15 minuti.",
+        "In un tegame ampio e basso riunire zucchero, acqua e liquore per la glassa. Portare a bollore a fuoco moderato; lo sciroppo deve tendere a formare un filo quando si solleva il cucchiaio di legno.",
+        "Tenendo il fuoco al minimo, immergere le ciambelline nello sciroppo e rigirare con delicatezza sino a quando diventano bianche per la formazione della glassa."
+      ],
+      "temperature": "Forno preriscaldato a 180 °C; modalità non dichiarata. Glassa: bollore a fuoco moderato, poi fuoco minimo, senza temperatura numerica."
     }
   ]
 }
