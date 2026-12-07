@@ -45092,6 +45092,60 @@
         "Completare al servizio con filetti di scorza d’arancia."
       ],
       "temperature": "180 °C; modalità forno e preriscaldamento non dichiarati."
+    },
+    {
+      "author": "Redazione",
+      "baseRecordSha256": "fc5474c4875a82429bbbd340cdd00c264e0ad21c29c1cdee18a77ecc0daf4978",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20–25 minuti.",
+      "description": "Dolcetti pasquali calabresi a mezzaluna, con farcia di mosto, noci, cioccolato e cannella.",
+      "id": "SRC-a520f8099a05be2a",
+      "ingredients": [
+        "Ripieno — 250 g mosto d’uva",
+        "Ripieno — 130 g gherigli di noce",
+        "Ripieno — 70 g cioccolato fondente",
+        "Ripieno — 40 g cacao amaro",
+        "Ripieno — 40 g zucchero",
+        "Ripieno — 15 g cannella in polvere",
+        "Ripieno — vino Zibibbo o Passito: 2 cucchiai nel procedimento",
+        "Chiusura — 1 uovo (poco uovo sbattuto per i bordi)",
+        "Pasta — 500 g farina",
+        "Pasta — 100 g strutto o burro",
+        "Pasta — 100 g zucchero",
+        "Pasta — sale: un bel pizzico",
+        "Pasta — 200 g acqua, indicata nel procedimento"
+      ],
+      "name": "Nepitelle calabresi al mosto d’uva, noci e cioccolato",
+      "notes": "La fonte elenca l’uovo nella sezione ripieno, ma lo impiega esclusivamente per spennellare i bordi; non aggiungerlo alla farcia. L’acqua è quantificata nel procedimento, non nell’elenco. Lo strutto può essere sostituito dal burro secondo la lista originale. Tipo di farina, specifica del mosto (cotto o no), diametro dei dischi, raffreddamento e conservazione non dichiarati. La cannella è riportata come 15 g, senza correzioni arbitrarie.",
+      "origin": "Calabria, secondo la fonte.",
+      "originalTimes": {
+        "cook": "20–25 minuti.",
+        "prep": "Tempo di lavoro attivo non quantificato separatamente.",
+        "rest": "Riposo non prescritto dalla fonte.",
+        "total": "1 ora, tempo complessivo dichiarato in scheda; non sommare di nuovo i 20–25 minuti di cottura. Raffreddamento non quantificato."
+      },
+      "originalTitle": "Nepitelle della Calabria",
+      "originalYield": "20–24 pezzi.",
+      "photo": null,
+      "prep": "Tempo di lavoro attivo non quantificato separatamente.",
+      "publisher": "La Cucina Italiana",
+      "rest": "Riposo non prescritto dalla fonte.",
+      "reviewedRecordSha256": "d80ac30b8d2570eea4821533bba62028e683c505ff6090d7725fcbeb1492d282",
+      "serves": "20–24 pezzi.",
+      "source": "https://www.lacucinaitaliana.it/ricetta/dolci-e-dessert/nepitelle-della-calabria/",
+      "sourceOriginalId": "SRC-a520f8099a05be2a",
+      "sourceReviewRevision": "CUR-ROLES04-20261207-SRC-a520f8099a05be2a-R1",
+      "steps": [
+        "Ridurre finemente noci e cioccolato, quindi unirli al mosto, alla cannella, allo zucchero del ripieno, al cacao e a 2 cucchiai di Zibibbo (la lista ammette anche Passito).",
+        "Lavorare farina, zucchero della pasta, sale e strutto fino a una consistenza sabbiosa. Incorporare gradualmente i 200 g di acqua fino a ottenere una pasta liscia. Il burro è l’alternativa allo strutto indicata nell’elenco.",
+        "Tirare la pasta con il matterello allo spessore di 1 mm; ricavare 20–24 dischi e inumidirne il perimetro con poco uovo sbattuto.",
+        "Distribuire un cucchiaio di farcia al centro di ogni disco; ripiegare a mezzaluna e sigillare i bordi con i rebbi di una forchetta.",
+        "Disporre i dolcetti su una teglia foderata di carta da forno e cuocerli a 180 °C per 20–25 minuti."
+      ],
+      "temperature": "180 °C; modalità forno e preriscaldamento non dichiarati."
     }
   ]
 }
