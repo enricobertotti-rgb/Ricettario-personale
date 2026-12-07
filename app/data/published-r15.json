@@ -2236,16 +2236,12 @@
       "description": "Piccoli calzoni napoletani fritti con impasto lievitato, farciti con ricotta di bufala, provola affumicata, datterini pelati e pesto alla genovese. Versione specifica del pizzaiolo Davide Civitiello, distinta dalle pizze fritte già presenti per dimensione e farcitura."
     },
     {
-      "id": "GZ-EN-creamy-paccheri-with-guanciale-and-pistachio",
-      "name": "Paccheri cremosi con guanciale e pistacchio",
+      "author": "Valeria Ciccotti",
+      "baseRecordSha256": "b93704099f5b96d6fc46de2dcf4d397b74e7480b412f79d9a7b89932d0424d6b",
       "category": "Primi piatti, pasta e gnocchi",
-      "source": "https://www.giallozafferano.com/recipes/creamy-paccheri-with-guanciale-and-pistachio.html",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 15 minuti; cottura dichiarata 20 minuti; rosolatura guanciale circa 10 minuti, tostatura pistacchi 2 minuti, cottura paccheri circa 7–8 minuti; nessun riposo indicato.",
-      "serves": "4 porzioni",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Paccheri al dente saltati con guanciale rosolato, granella di pistacchi, formaggio cremoso e Parmigiano Reggiano.",
+      "id": "GZ-EN-creamy-paccheri-with-guanciale-and-pistachio",
       "ingredients": [
         "320 g paccheri",
         "230 g guanciale pulito",
@@ -2254,6 +2250,28 @@
         "40 g Parmigiano Reggiano DOP da grattugiare",
         "Sale fino q.b."
       ],
+      "name": "Paccheri cremosi con guanciale e pistacchio",
+      "notes": "Fonte originale attribuita a Valeria Ciccotti. Verificate sei voci con dosi, resa per 4 persone, tempi e metodo. La fonte indica il formaggio come cream cheese, non mascarpone o panna: non sostituiti. Nessuna fotografia incorporata.",
+      "origin": "Italia meridionale come ispirazione degli ingredienti della fonte, non una ricetta tradizionale esclusiva di un territorio: paccheri campani, pistacchi associati alla cucina siciliana.",
+      "originalCategory": "Primi piatti",
+      "originalTimes": "Preparazione 15 minuti; cottura dichiarata 20 minuti; rosolatura guanciale circa 10 minuti, tostatura pistacchi 2 minuti, cottura paccheri circa 7–8 minuti; nessun riposo indicato.",
+      "originalTitle": "Creamy paccheri with guanciale and pistachio",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "f7c64c5bdf1b37b1202b14ef90fdb9028248237c6f13dce303c714c541563af6",
+        "previousAppSha256": "f7c64c5bdf1b37b1202b14ef90fdb9028248237c6f13dce303c714c541563af6",
+        "reviewedDigest": "609e6d081f6de6250e1f276fc8a6c84669a830648a756ab3852a7d0afa2dc1cb"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "609e6d081f6de6250e1f276fc8a6c84669a830648a756ab3852a7d0afa2dc1cb",
+      "safety_notes": "Allergeni: glutine, latte e frutta a guscio (pistacchio); contiene carne suina. La fonte raccomanda di consumare il piatto immediatamente, senza attestare una specifica durata di conservazione.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/creamy-paccheri-with-guanciale-and-pistachio.html",
+      "sourceOriginalId": "GZ-EN-creamy-paccheri-with-guanciale-and-pistachio",
+      "sourceReviewRevision": "CUR-R14-20261120-PACCHERI-GUANCIALE-R1",
       "steps": [
         "Eliminare la cotenna dal guanciale, tagliarlo a fette e ridurlo in listarelle.",
         "Rosolare il guanciale in una padella, senza aggiungere olio, per circa 10 minuti a fuoco medio, girando spesso.",
@@ -2263,20 +2281,9 @@
         "Scolare la pasta nella padella con guanciale e pistacchi, incorporare il formaggio cremoso e saltare a fuoco medio.",
         "Aggiungere i 40 g di Parmigiano Reggiano grattugiato, amalgamare e servire subito, correggendo eventualmente la consistenza con ulteriore acqua di cottura."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "609e6d081f6de6250e1f276fc8a6c84669a830648a756ab3852a7d0afa2dc1cb",
-      "author": "Valeria Ciccotti",
       "temperature": "Fuoco medio per rosolatura e mantecatura; acqua in ebollizione per la pasta; temperatura numerica non prescritta.",
-      "description": "Paccheri al dente saltati con guanciale rosolato, granella di pistacchi, formaggio cremoso e Parmigiano Reggiano.",
-      "origin": "Italia meridionale come ispirazione degli ingredienti della fonte, non una ricetta tradizionale esclusiva di un territorio: paccheri campani, pistacchi associati alla cucina siciliana.",
-      "notes": "Fonte originale attribuita a Valeria Ciccotti. Verificate sei voci con dosi, resa per 4 persone, tempi e metodo. La fonte indica il formaggio come cream cheese, non mascarpone o panna: non sostituiti. Nessuna fotografia incorporata.\n\nNote sicurezza: Allergeni: glutine, latte e frutta a guscio (pistacchio); contiene carne suina. La fonte raccomanda di consumare il piatto immediatamente, senza attestare una specifica durata di conservazione.",
-      "originalTitle": "Creamy paccheri with guanciale and pistachio",
-      "originalCategory": "Primi piatti",
-      "baseRecordSha256": "b93704099f5b96d6fc46de2dcf4d397b74e7480b412f79d9a7b89932d0424d6b",
-      "sourceOriginalId": "GZ-EN-creamy-paccheri-with-guanciale-and-pistachio",
-      "sourceReviewRevision": "CUR-R14-20261120-PACCHERI-GUANCIALE-R1",
       "variantNotes": "La fonte ammette la sostituzione del guanciale con pancetta oppure salsiccia, senza indicare dosi alternative; non vengono modificate le dosi dei sei ingredienti base. Aggiungere ulteriore acqua di cottura è una regolazione della consistenza, non un ingrediente con dose prestabilita.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte ammette la sostituzione del guanciale con pancetta oppure salsiccia, senza indicare dosi alternative; non vengono modificate le dosi dei sei ingredienti base. Aggiungere ulteriore acqua di cottura è una regolazione della consistenza, non un ingrediente con dose prestabilita."
     },
     {
       "author": "Antonio Fiore",
@@ -2564,16 +2571,12 @@
       "variants": "La fonte consente pasta fillo già pronta seguendo il medesimo montaggio; è un'alternativa alla pasta fatta in casa, senza equivalenza di dosi inventata. La fonte descrive varianti tradizionali di forma e di ripieno, ma non fornisce dosi per queste varianti."
     },
     {
-      "id": "SAP-GZ-EN-MARITOZZI",
-      "name": "Maritozzi romani con panna montata",
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
+      "baseRecordSha256": "0f1921f4a45d258da1920f7bbe639db5149f71c72b81fee53cd3c435d0c68bd6",
       "category": "Colazione e lievitati dolci",
-      "source": "https://www.giallozafferano.com/recipes/maritozzi.html",
-      "originalYield": "12 maritozzi",
-      "originalTimes": "Preparazione 30 minuti, cottura complessiva dichiarata 30 minuti (18 minuti in forno); lievitazione totale 3 ore e 30 minuti: 2 ore più 30 minuti più 1 ora; ammollo uvetta 10 minuti.",
-      "serves": "12 maritozzi",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Panini dolci soffici e aromatici arricchiti con uvetta, pinoli e arancia candita, lucidi di sciroppo e farciti con panna.",
+      "id": "SAP-GZ-EN-MARITOZZI",
       "ingredients": [
         "Impasto: Farina Manitoba: 500 g",
         "Impasto: Acqua tiepida: 250 ml",
@@ -2592,6 +2595,28 @@
         "Farcitura: Panna fresca liquida da montare: 500 ml",
         "Farcitura: Zucchero a velo: 40 g"
       ],
+      "name": "Maritozzi romani con panna montata",
+      "notes": "Sciroppo preparato con 150 g zucchero e 100 g acqua già indicati separatamente dagli ingredienti dell'impasto. I maritozzi senza panna si conservano alcuni giorni sotto campana, oppure si congelano singolarmente; la farcitura va aggiunta dopo scongelamento e prima del consumo.",
+      "origin": "Dolce tipico del Lazio, associato dalla tradizione romana a pani arricchiti e ad antiche usanze di fidanzamento; dettagli tramandati dalla fonte come curiosità.",
+      "originalCategory": "Dolci",
+      "originalTimes": "Preparazione 30 minuti, cottura complessiva dichiarata 30 minuti (18 minuti in forno); lievitazione totale 3 ore e 30 minuti: 2 ore più 30 minuti più 1 ora; ammollo uvetta 10 minuti.",
+      "originalTitle": "Maritozzi",
+      "originalYield": "12 maritozzi",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "35d1a87f40e60bdd1baf58215a47c96f3a38ed59843b304e97e92eaa138d4ad3",
+        "previousAppSha256": "35d1a87f40e60bdd1baf58215a47c96f3a38ed59843b304e97e92eaa138d4ad3",
+        "reviewedDigest": "5ee9b8d0262c4f7e33a665a22d9fc38783a4125ce3d1c7d88fb3f0c45929d5ca"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "5ee9b8d0262c4f7e33a665a22d9fc38783a4125ce3d1c7d88fb3f0c45929d5ca",
+      "safety_notes": "Allergeni: glutine, uova, latte (panna), frutta a guscio (pinoli). Farcire soltanto i panini freddi; la panna montata richiede corretta conservazione refrigerata.",
+      "serves": "12 maritozzi",
+      "source": "https://www.giallozafferano.com/recipes/maritozzi.html",
+      "sourceOriginalId": "SAP-GZ-EN-MARITOZZI",
+      "sourceReviewRevision": "CUR-R14-20261120-MARITOZZI-R1",
       "steps": [
         "Sciogliere il lievito e il malto in una piccola parte dell’acqua tiepida. Disporre la farina con lo zucchero e cominciare a incorporare il liquido.",
         "Nell’acqua rimasta mescolare sale, olio e scorza di limone; versarla gradualmente nella farina.",
@@ -2603,20 +2628,9 @@
         "Montare la panna fredda con lo zucchero a velo. Spennellare i panini dorati appena sfornati con lo sciroppo; lasciarli raffreddare.",
         "Incidere longitudinalmente ogni maritozzo senza separarlo in due e farcire abbondantemente con panna montata."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "5ee9b8d0262c4f7e33a665a22d9fc38783a4125ce3d1c7d88fb3f0c45929d5ca",
-      "author": "Redazione GialloZafferano (autore individuale non indicato)",
       "temperature": "Forno preriscaldato a 350 °F, circa 177 °C, per 18 minuti; fermentazione in forno spento e coperto, senza temperatura definita.",
-      "description": "Panini dolci soffici e aromatici arricchiti con uvetta, pinoli e arancia candita, lucidi di sciroppo e farciti con panna.",
-      "origin": "Dolce tipico del Lazio, associato dalla tradizione romana a pani arricchiti e ad antiche usanze di fidanzamento; dettagli tramandati dalla fonte come curiosità.",
-      "notes": "Sciroppo preparato con 150 g zucchero e 100 g acqua già indicati separatamente dagli ingredienti dell'impasto. I maritozzi senza panna si conservano alcuni giorni sotto campana, oppure si congelano singolarmente; la farcitura va aggiunta dopo scongelamento e prima del consumo.\n\nNote sicurezza: Allergeni: glutine, uova, latte (panna), frutta a guscio (pinoli). Farcire soltanto i panini freddi; la panna montata richiede corretta conservazione refrigerata.",
-      "originalTitle": "Maritozzi",
-      "originalCategory": "Dolci",
-      "baseRecordSha256": "0f1921f4a45d258da1920f7bbe639db5149f71c72b81fee53cd3c435d0c68bd6",
-      "sourceOriginalId": "SAP-GZ-EN-MARITOZZI",
-      "sourceReviewRevision": "CUR-R14-20261120-MARITOZZI-R1",
       "variantNotes": "La fonte consente di omettere pinoli, uvetta o scorza di arancia candita; l'arancia candita può essere sostituita con scorza grattugiata di un'arancia; il malto con pari quantità di zucchero (un cucchiaino). Il lievito secco da 4 g può essere sostituito con 12 g di lievito fresco. Queste sono alternative, non ulteriori ingredienti della base.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte consente di omettere pinoli, uvetta o scorza di arancia candita; l'arancia candita può essere sostituita con scorza grattugiata di un'arancia; il malto con pari quantità di zucchero (un cucchiaino). Il lievito secco da 4 g può essere sostituito con 12 g di lievito fresco. Queste sono alternative, non ulteriori ingredienti della base."
     },
     {
       "id": "SAP-GZ-EN-PAVLOVA",
@@ -2873,16 +2887,12 @@
       "variants": "La fonte suggerisce pinoli tostati oppure uvetta come eventuali aggiunte, non presenti nella ricetta base. I triangoli spanakopitakia sono una preparazione distinta citata dalla fonte: non fondere con questa ricetta. L'uso di altre verdure nella presentazione è descrittivo e non fornisce dosi."
     },
     {
-      "id": "SAP-GZ-EN-YEAST_FREE_FOCACCIA",
-      "name": "Focaccia senza lievito ripiena di patate, pancetta e provola",
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
+      "baseRecordSha256": "91a54054729a5d00ee53f3f33000fba30afec4c8b9d9c6fd515de752086cb421",
       "category": "Pizze e lievitati salati",
-      "source": "https://www.giallozafferano.com/recipes/yeast-free-focaccia.html",
-      "originalYield": "4 porzioni, stampo di circa 27 cm (10½ pollici) di diametro",
-      "originalTimes": "Preparazione attiva 30 minuti; cottura dichiarata 1 ora e 5 minuti, composta da circa 20 minuti per lessare le patate e 45 minuti in forno; riposo dell'impasto almeno 30 minuti a temperatura ambiente.",
-      "serves": "4 porzioni, stampo di circa 27 cm (10½ pollici) di diametro",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Focaccia chiusa non lievitata, preparata con una pasta semplice di farina, acqua, olio e sale e farcita con patate, pancetta dolce e provola affumicata.",
+      "id": "SAP-GZ-EN-YEAST_FREE_FOCACCIA",
       "ingredients": [
         "Impasto — 133 g acqua a temperatura ambiente",
         "Impasto — 250 g farina tipo 00",
@@ -2892,6 +2902,28 @@
         "Ripieno — 100 g pancetta dolce",
         "Ripieno — 110 g provola affumicata"
       ],
+      "name": "Focaccia senza lievito ripiena di patate, pancetta e provola",
+      "notes": "Confrontati sette ingredienti canonici e metodo. L'olio da 35 g viene ripartito tra l'impasto e le due finiture, senza aggiungerne una seconda quantità non documentata. Il tempo totale cottura della pagina è 1h5 mentre la cottura in forno è 45min e lessatura patate circa 20min: conservate entrambe le informazioni. Nessuna foto incorporata.",
+      "origin": "Preparazione italiana; la fonte richiama il contesto ligure per focacce senza lievitazione, senza dimostrare un'origine esclusiva di questa specifica variante farcita.",
+      "originalCategory": "Torte salate",
+      "originalTimes": "Preparazione attiva 30 minuti; cottura dichiarata 1 ora e 5 minuti, composta da circa 20 minuti per lessare le patate e 45 minuti in forno; riposo dell'impasto almeno 30 minuti a temperatura ambiente.",
+      "originalTitle": "Yeast-Free Focaccia",
+      "originalYield": "4 porzioni, stampo di circa 27 cm (10½ pollici) di diametro",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "53deacdf2a75f5981d4fcec8e4b7d6e06d4ba7df14c18fd75cfa0357f4557767",
+        "previousAppSha256": "53deacdf2a75f5981d4fcec8e4b7d6e06d4ba7df14c18fd75cfa0357f4557767",
+        "reviewedDigest": "f01830ca551393311bbfc9803f70b35a609e693f702daed84aba7dca4d3132b3"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "f01830ca551393311bbfc9803f70b35a609e693f702daed84aba7dca4d3132b3",
+      "safety_notes": "Allergeni: glutine e latte; contiene carne suina. Da cotta, conservare in frigorifero coperta per 1–2 giorni. La fonte permette il congelamento sia da cruda sia da cotta, con scongelamento prima della cottura o riscaldamento.",
+      "serves": "4 porzioni, stampo di circa 27 cm (10½ pollici) di diametro",
+      "source": "https://www.giallozafferano.com/recipes/yeast-free-focaccia.html",
+      "sourceOriginalId": "SAP-GZ-EN-YEAST_FREE_FOCACCIA",
+      "sourceReviewRevision": "CUR-R14-20261120-YEAST-FREE-FOCACCIA-R1",
       "steps": [
         "Mescolare farina e sale in una ciotola e incorporare gradualmente l'acqua a temperatura ambiente. Unire circa due cucchiai dell'olio previsto, mantenendo una parte per lo stampo e la superficie.",
         "Impastare sul piano fino a ottenere una massa liscia ed elastica, morbida ma lavorabile; coprire e lasciare riposare almeno 30 minuti a temperatura ambiente.",
@@ -2901,20 +2933,9 @@
         "Stendere il secondo disco, coprire il ripieno e chiudere bene i bordi pizzicando e arrotolando la pasta. Bucherellare la superficie con una forchetta e spennellare con il restante olio della dose totale.",
         "Cuocere in forno statico già caldo a circa 200 °C per 35 minuti al centro del forno, poi spostare lo stampo sul ripiano inferiore per altri 10 minuti; servire ancora calda."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "f01830ca551393311bbfc9803f70b35a609e693f702daed84aba7dca4d3132b3",
-      "author": "Redazione GialloZafferano (autore individuale non indicato)",
       "temperature": "Forno statico preriscaldato a 390 °F (circa 200 °C), 35 minuti sul ripiano centrale e 10 minuti sul ripiano basso.",
-      "description": "Focaccia chiusa non lievitata, preparata con una pasta semplice di farina, acqua, olio e sale e farcita con patate, pancetta dolce e provola affumicata.",
-      "origin": "Preparazione italiana; la fonte richiama il contesto ligure per focacce senza lievitazione, senza dimostrare un'origine esclusiva di questa specifica variante farcita.",
-      "notes": "Confrontati sette ingredienti canonici e metodo. L'olio da 35 g viene ripartito tra l'impasto e le due finiture, senza aggiungerne una seconda quantità non documentata. Il tempo totale cottura della pagina è 1h5 mentre la cottura in forno è 45min e lessatura patate circa 20min: conservate entrambe le informazioni. Nessuna foto incorporata.\n\nNote sicurezza: Allergeni: glutine e latte; contiene carne suina. Da cotta, conservare in frigorifero coperta per 1–2 giorni. La fonte permette il congelamento sia da cruda sia da cotta, con scongelamento prima della cottura o riscaldamento.",
-      "originalTitle": "Yeast-Free Focaccia",
-      "originalCategory": "Torte salate",
-      "baseRecordSha256": "91a54054729a5d00ee53f3f33000fba30afec4c8b9d9c6fd515de752086cb421",
-      "sourceOriginalId": "SAP-GZ-EN-YEAST_FREE_FOCACCIA",
-      "sourceReviewRevision": "CUR-R14-20261120-YEAST-FREE-FOCACCIA-R1",
       "variantNotes": "La fonte invita a personalizzare il ripieno con ingredienti a scelta, senza formulazioni o quantità, e propone una variante dolce farcita con Nutella, non equivalente alla focaccia salata: nessun ingrediente ulteriore inserito nel payload base.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte invita a personalizzare il ripieno con ingredienti a scelta, senza formulazioni o quantità, e propone una variante dolce farcita con Nutella, non equivalente alla focaccia salata: nessun ingrediente ulteriore inserito nel payload base."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
@@ -4288,16 +4309,10 @@
       "notes": "La fonte distingue uso della crema come farcitura cruda da cuocere in forno e cottura in pentolino fino ad addensamento; non considerarla pronta al consumo senza adeguata cottura."
     },
     {
-      "id": "SAP-20261115-007-a1f99fdd",
-      "name": "Gyoza giapponesi di carne di maiale",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/Japanese-Gyoza-Meat-Dumplings.html",
       "author": "Rosy Chin",
-      "originalTitle": "Japanese Gyoza (Meat Dumplings)",
-      "originalYield": "28 ravioli, circa 4 porzioni",
-      "originalTimes": "Preparazione 30 min; cottura dichiarata 15 min; riposo impasto 30 min; marinatura ripieno in frigorifero 1 ora; fase di cottura coperta 10–12 min.",
-      "temperature": "Rosolatura iniziale a fiamma alta, cottura successiva coperta a fiamma ridotta per 10–12 minuti; nessuna temperatura numerica prescritta.",
-      "serves": "28 ravioli, circa 4 porzioni",
+      "category": "Antipasti e aperitivi",
+      "description": "Ravioli di sfoglia sottile con ripieno di maiale, cavolo cinese, cipollotto e zenzero; rosolati sul fondo e poi cotti al vapore in padella.",
+      "id": "SAP-20261115-007-a1f99fdd",
       "ingredients": [
         "Sfoglia — 300 g farina tipo 00",
         "Sfoglia — 150 g acqua a temperatura ambiente",
@@ -4317,6 +4332,22 @@
         "Servizio — salsa di soia q.b.",
         "Servizio — cipollotto fresco q.b."
       ],
+      "name": "Gyoza giapponesi di carne di maiale",
+      "notes": "Confrontati 17 ingredienti, con quantità e applicazione tra sfoglia, ripieno, cottura e servizio; l'acqua nel ripieno (3 cucchiai) resta distinta dall'acqua della sfoglia (150 g) e della padella (q.b.). Autrice originale Rosy Chin, 28 pezzi, 4 porzioni, 30 min preparazione, 15 min cottura, 30 min riposo della pasta e 60 min di marinatura. Nessuna immagine incorporata.",
+      "origin": "Giappone; rielaborazione dei jiaozi cinesi, diffusasi nella cucina giapponese con ripieno e cottura specifici.",
+      "originalTimes": "Preparazione 30 min; cottura dichiarata 15 min; riposo impasto 30 min; marinatura ripieno in frigorifero 1 ora; fase di cottura coperta 10–12 min.",
+      "originalTitle": "Japanese Gyoza (Meat Dumplings)",
+      "originalYield": "28 ravioli, circa 4 porzioni",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "a1eb7e4d6f3ef8e3d8b8ced6f5ad62abe9069ee4ee28bf5097cb80d9c7e9a0c0",
+        "previousAppSha256": "a1eb7e4d6f3ef8e3d8b8ced6f5ad62abe9069ee4ee28bf5097cb80d9c7e9a0c0",
+        "reviewedDigest": "382bfb18a762df24ce5b8226192ee469bc8d8242ae7277bb58b521bcc112b64a"
+      },
+      "reviewedRecordSha256": "382bfb18a762df24ce5b8226192ee469bc8d8242ae7277bb58b521bcc112b64a",
+      "safety_notes": "Allergeni: glutine, soia e sesamo; contiene carne suina, da cuocere completamente. Conservazione indicata dalla fonte: crudi o cotti in frigorifero fino a 2 giorni; congelare separati su un vassoio e poi trasferire in sacchetti, fino a 3 mesi.",
+      "serves": "28 ravioli, circa 4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/Japanese-Gyoza-Meat-Dumplings.html",
       "steps": [
         "Tritare finemente il cavolo cinese e i due cipollotti, e grattugiare lo zenzero.",
         "Mescolare il maiale macinato con cavolo, cipollotti e zenzero; aggiungere sale, pepe, vino di riso, tre cucchiai d'acqua, un cucchiaio d'olio di sesamo e due cucchiai di salsa di soia. Amalgamare e far marinare in frigorifero, coperto, per un'ora.",
@@ -4327,11 +4358,8 @@
         "Scaldare un filo d'olio di semi in padella e rosolare rapidamente la base dei gyoza a fiamma alta, distanziandoli. Versare acqua fino a circa metà altezza dei ravioli, coprire, abbassare la fiamma e cuocere 10–12 minuti.",
         "Trasferire nei piatti e completare con salsa di soia e cipollotto tritato, secondo il gusto. Servire subito."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "382bfb18a762df24ce5b8226192ee469bc8d8242ae7277bb58b521bcc112b64a",
-      "description": "Ravioli di sfoglia sottile con ripieno di maiale, cavolo cinese, cipollotto e zenzero; rosolati sul fondo e poi cotti al vapore in padella.",
-      "origin": "Giappone; rielaborazione dei jiaozi cinesi, diffusasi nella cucina giapponese con ripieno e cottura specifici.",
-      "notes": "Confrontati 17 ingredienti, con quantità e applicazione tra sfoglia, ripieno, cottura e servizio; l'acqua nel ripieno (3 cucchiai) resta distinta dall'acqua della sfoglia (150 g) e della padella (q.b.). Autrice originale Rosy Chin, 28 pezzi, 4 porzioni, 30 min preparazione, 15 min cottura, 30 min riposo della pasta e 60 min di marinatura. Nessuna immagine incorporata."
+      "temperature": "Rosolatura iniziale a fiamma alta, cottura successiva coperta a fiamma ridotta per 10–12 minuti; nessuna temperatura numerica prescritta.",
+      "variants": "La fonte segnala varianti con gamberi, pollo, verdure o tofu (versione vegetariana/vegana); cita inoltre aromatizzazioni con curry, paprika o erba cipollina. Cotture alternative menzionate: a vapore, in brodo o per immersione in olio. Non sono previste quantità o metodi completi per queste varianti, che restano note e non alterano la ricetta canonica. Altre ricette con identità propria (gyoza vegetariani, cacio e pepe, gamberi e verdure, zafferano) sono collegate dalla fonte ma non fuse. L'impasto avanzato può servire per tagliatelle, secondo la fonte."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
@@ -4565,16 +4593,10 @@
       "variants": "La presentazione suggerisce genericamente alternative con erbe o formaggi, ma senza dosi e senza un procedimento ufficiale dettagliato: non incluse negli ingredienti o nelle istruzioni della ricetta approvata."
     },
     {
-      "id": "SAP-20261115-12H-10-TAJARIN",
-      "name": "Tajarin freschi al pesto e burrata",
-      "category": "Primi piatti, pasta e gnocchi",
-      "source": "https://www.giallozafferano.com/recipes/tajarin-with-basil-pesto-and-burrata.html",
       "author": "Sebastian Fitarau",
-      "originalTitle": "Tajarin with basil pesto and burrata",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 60 minuti, cottura dichiarata 5 minuti; pasta fresca in acqua bollente da 1 a 3 minuti a seconda dello spessore; impasto da far riposare 30–40 minuti a temperatura ambiente.",
-      "temperature": "Nessuna temperatura numerica indicata; lessare i tajarin in abbondante acqua salata in ebollizione. Il pesto non richiede cottura.",
-      "serves": "4 porzioni",
+      "category": "Primi piatti, pasta e gnocchi",
+      "description": "Tajarin freschi all'uovo sottilissimi, conditi a crudo con pesto al basilico, pinoli e formaggi, serviti con una burrata per porzione.",
+      "id": "SAP-20261115-12H-10-TAJARIN",
       "ingredients": [
         "Tajarin: Farina tipo 00 400 g",
         "Tajarin: Uova intere 200 g",
@@ -4592,6 +4614,22 @@
         "Finitura: Basilico q.b.",
         "Finitura: Olio extravergine di oliva q.b."
       ],
+      "name": "Tajarin freschi al pesto e burrata",
+      "notes": "Condire il pesto con poca acqua di cottura e aggiungere una burrata intera per porzione; consumare subito. Il pesto può essere congelato in vasetti, l'impasto crudo conservato in frigorifero 1–2 giorni; i nidi di tajarin crudi possono essere congelati e cotti senza scongelamento con circa un minuto aggiuntivo.",
+      "origin": "I tajarin sono un formato tradizionale piemontese; questa combinazione con pesto al basilico e burrata è una proposta della ricetta originale, senza attribuirla impropriamente a una tradizione regionale specifica.",
+      "originalTimes": "Preparazione 60 minuti, cottura dichiarata 5 minuti; pasta fresca in acqua bollente da 1 a 3 minuti a seconda dello spessore; impasto da far riposare 30–40 minuti a temperatura ambiente.",
+      "originalTitle": "Tajarin with basil pesto and burrata",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "bec8b00e107cec92cc19e94f559e2ff12b81008504b775232620546e6229a9cd",
+        "previousAppSha256": "bec8b00e107cec92cc19e94f559e2ff12b81008504b775232620546e6229a9cd",
+        "reviewedDigest": "2789c937172eacb41010b39497cbde0a2bebdf1e1f439665a56ac16d51bf658c"
+      },
+      "reviewedRecordSha256": "2789c937172eacb41010b39497cbde0a2bebdf1e1f439665a56ac16d51bf658c",
+      "safety_notes": "Allergeni: glutine, uova, latte e frutta a guscio/semi (pinoli). Il pesto contiene formaggi e deve essere conservato correttamente.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/tajarin-with-basil-pesto-and-burrata.html",
       "steps": [
         "Disporre la farina a fontana, aggiungere uova intere, tuorli e poco sale. Iniziare a incorporare con una forchetta.",
         "Lavorare a mano fino a formare un impasto liscio, avvolgere e far riposare per 30–40 minuti a temperatura ambiente.",
@@ -4602,11 +4640,8 @@
         "Cuocere in acqua bollente salata per 1–3 minuti secondo lo spessore. Diluire intanto il pesto in una ciotola con poca acqua di cottura.",
         "Scolare i tajarin, condirli delicatamente con il pesto, distribuire nei piatti e completare ciascuno con una burrata, pepe, basilico e olio."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "2789c937172eacb41010b39497cbde0a2bebdf1e1f439665a56ac16d51bf658c",
-      "description": "Tajarin freschi all'uovo sottilissimi, conditi a crudo con pesto al basilico, pinoli e formaggi, serviti con una burrata per porzione.",
-      "origin": "I tajarin sono un formato tradizionale piemontese; questa combinazione con pesto al basilico e burrata è una proposta della ricetta originale, senza attribuirla impropriamente a una tradizione regionale specifica.",
-      "notes": "Condire il pesto con poca acqua di cottura e aggiungere una burrata intera per porzione; consumare subito. Il pesto può essere congelato in vasetti, l'impasto crudo conservato in frigorifero 1–2 giorni; i nidi di tajarin crudi possono essere congelati e cotti senza scongelamento con circa un minuto aggiuntivo."
+      "temperature": "Nessuna temperatura numerica indicata; lessare i tajarin in abbondante acqua salata in ebollizione. Il pesto non richiede cottura.",
+      "variants": "Se non si dispone della sfogliatrice/taglierina, la fonte suggerisce di tirare la pasta sottile a mattarello, infarinarla, arrotolarla senza stringere e tagliare striscioline di circa 1 mm. Variante tecnica, senza nuovi ingredienti."
     },
     {
       "id": "SAP-20261115-13H-08-BOLOBAO",
@@ -4668,16 +4703,10 @@
       "notes": null
     },
     {
-      "id": "SAP-20261115-13H-09-MISO",
-      "name": "Zuppa giapponese di miso con tofu e wakame",
-      "category": "Zuppe, minestre e vellutate",
-      "source": "https://www.giallozafferano.com/recipes/miso-soup.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Miso soup",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 30 minuti; cottura dichiarata 20 minuti; la ricetta specifica 10 minuti di rosolatura e circa 15 minuti di cottura delle verdure; 5 minuti di raffreddamento prima del servizio; ammollo della wakame senza durata quantificata.",
-      "temperature": "Rosolare a fuoco moderato; dopo l'aggiunta del miso diluito e del tofu spegnere il fuoco, senza riportare a ebollizione.",
-      "serves": "4 porzioni",
+      "category": "Zuppe, minestre e vellutate",
+      "description": "Brodo saporito con pasta di miso fermentata, tofu, alga wakame, radici e verdure.",
+      "id": "SAP-20261115-13H-09-MISO",
       "ingredients": [
         "Zuppa: 1 l acqua",
         "Zuppa: 200 g tofu",
@@ -4690,6 +4719,22 @@
         "Zuppa: 1 cucchiaio olio extravergine d’oliva",
         "Zuppa: Sale fino solo dopo assaggio, quanto necessario"
       ],
+      "name": "Zuppa giapponese di miso con tofu e wakame",
+      "notes": "Regolare il sale soltanto dopo l'assaggio, poiché il miso è già sapido. Fonte: refrigerare in contenitore ermetico fino a 2 giorni; congelamento sconsigliato.",
+      "origin": "La zuppa di miso è una preparazione giapponese diffusa nell’alimentazione quotidiana; esistono numerose varianti territoriali.",
+      "originalTimes": "Preparazione 30 minuti; cottura dichiarata 20 minuti; la ricetta specifica 10 minuti di rosolatura e circa 15 minuti di cottura delle verdure; 5 minuti di raffreddamento prima del servizio; ammollo della wakame senza durata quantificata.",
+      "originalTitle": "Miso soup",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "b8c321b4cf27408bcc3016a6cf571020507a62926645340be55e0003ae90c12c",
+        "previousAppSha256": "b8c321b4cf27408bcc3016a6cf571020507a62926645340be55e0003ae90c12c",
+        "reviewedDigest": "1407f423a721e25927516f531183c3c779c39ee01ab551641cbc2294dd7120c7"
+      },
+      "reviewedRecordSha256": "1407f423a721e25927516f531183c3c779c39ee01ab551641cbc2294dd7120c7",
+      "safety_notes": "Contiene soia (tofu e miso); possibili altri allergeni da verificare sulle etichette degli ingredienti, soprattutto per la pasta di miso.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/miso-soup.html",
       "steps": [
         "Immergere la wakame in acqua fredda per farla reidratare. Pulire e tagliare a piccoli cubetti daikon e carote; eliminare le foglie esterne del porro e affettare la parte adatta alla cottura.",
         "Sbucciare e ridurre in piccoli pezzi anche lo zenzero. Scolare e strizzare l’alga, poi tagliarla a listarelle sottili.",
@@ -4697,23 +4742,14 @@
         "Lasciar cuocere dolcemente per circa 15 minuti. Nel frattempo ridurre il tofu a cubetti di circa 1,2 cm e sciogliere il miso in una ciotolina con una piccola parte del brodo caldo.",
         "Unire il miso diluito e i cubetti di tofu, mescolare e spegnere il fuoco. Attendere circa 5 minuti prima di servire; assaggiare prima di correggere con sale, perché il miso è già salato."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "1407f423a721e25927516f531183c3c779c39ee01ab551641cbc2294dd7120c7",
-      "description": "Brodo saporito con pasta di miso fermentata, tofu, alga wakame, radici e verdure.",
-      "origin": "La zuppa di miso è una preparazione giapponese diffusa nell’alimentazione quotidiana; esistono numerose varianti territoriali.",
-      "notes": "Regolare il sale soltanto dopo l'assaggio, poiché il miso è già sapido. Fonte: refrigerare in contenitore ermetico fino a 2 giorni; congelamento sconsigliato."
+      "temperature": "Rosolare a fuoco moderato; dopo l'aggiunta del miso diluito e del tofu spegnere il fuoco, senza riportare a ebollizione.",
+      "variants": "La fonte consente di sostituire le verdure con funghi o cipollotti e di omettere la wakame o sostituirla con kombu; olio di sesamo come alternativa all'olio extravergine nella rosolatura. Sono proposte alternative, senza nuove dosi nella ricetta base."
     },
     {
-      "id": "SAP-GZ-EN-BUCHTELN",
-      "name": "Buchteln austriaci alla confettura di albicocche",
-      "category": "Colazione e lievitati dolci",
-      "source": "https://www.giallozafferano.com/recipes/buchteln.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Buchteln (yeasted dough pastries)",
-      "originalYield": "6 porzioni, circa 12 pezzi",
-      "originalTimes": "Preparazione dichiarata 1 ora e 50 minuti, cottura 30 minuti. Riposi esplicitati: preimpasto con lievito 20 minuti, prima lievitazione 30 minuti, seconda lievitazione 30 minuti.",
-      "temperature": "Riposo miscela lievito e latte in luogo tiepido a temperatura inferiore a 95 °F (circa 35 °C); forno preriscaldato a 350 °F (circa 175 °C) per 30 minuti.",
-      "serves": "6 porzioni, circa 12 pezzi",
+      "category": "Colazione e lievitati dolci",
+      "description": "Bocconcini di pasta lievitata morbida farciti di confettura, disposti vicini in pirofila e separati dopo la cottura.",
+      "id": "SAP-GZ-EN-BUCHTELN",
       "ingredients": [
         "Impasto: Lievito di birra fresco 25 g",
         "Impasto: Zucchero 60 g",
@@ -4728,6 +4764,22 @@
         "Finitura: Burro fuso 40 g",
         "Finitura: Zucchero a velo q.b."
       ],
+      "name": "Buchteln austriaci alla confettura di albicocche",
+      "notes": "Servire preferibilmente tiepidi. La fonte raccomanda di consumarli caldi perché da freddi perdono parte della fragranza. Lo zucchero a velo è riportato come q.b. e non si attribuisce una dose.",
+      "origin": "Dolcetti lievitati della tradizione austriaca e mitteleuropea; la fonte non riporta un’invenzione precisa.",
+      "originalTimes": "Preparazione dichiarata 1 ora e 50 minuti, cottura 30 minuti. Riposi esplicitati: preimpasto con lievito 20 minuti, prima lievitazione 30 minuti, seconda lievitazione 30 minuti.",
+      "originalTitle": "Buchteln (yeasted dough pastries)",
+      "originalYield": "6 porzioni, circa 12 pezzi",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "337e7b9136ebd913460835a0c10b217fc9ac2348da251373eba118e3e8cdb588",
+        "previousAppSha256": "337e7b9136ebd913460835a0c10b217fc9ac2348da251373eba118e3e8cdb588",
+        "reviewedDigest": "35498dd13afd89cb20be6f431c589ced131537f42a72f5a7542ff74092c9cbf6"
+      },
+      "reviewedRecordSha256": "35498dd13afd89cb20be6f431c589ced131537f42a72f5a7542ff74092c9cbf6",
+      "safety_notes": "Allergeni principali: glutine, latte, uova. I 40 g di burro dell'impasto e i 40 g del rivestimento sono due quantità distinte e documentate.",
+      "serves": "6 porzioni, circa 12 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/buchteln.html",
       "steps": [
         "Sciogliere lievito e zucchero nel latte tiepido e far riposare in luogo caldo per 20 minuti, senza superare 35 °C.",
         "Versare la miscela nella farina con semi di vaniglia, scorza di limone e sale; incorporare 40 g di burro fuso e le uova sbattute.",
@@ -4738,11 +4790,8 @@
         "Coprire e fare lievitare ancora 30 minuti. Irrorare con eventuale burro rimasto e cuocere 30 minuti in forno caldo.",
         "Lasciare intiepidire, separare i panini e spolverizzare con zucchero a velo; servirli ancora tiepidi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "35498dd13afd89cb20be6f431c589ced131537f42a72f5a7542ff74092c9cbf6",
-      "description": "Bocconcini di pasta lievitata morbida farciti di confettura, disposti vicini in pirofila e separati dopo la cottura.",
-      "origin": "Dolcetti lievitati della tradizione austriaca e mitteleuropea; la fonte non riporta un’invenzione precisa.",
-      "notes": "Servire preferibilmente tiepidi. La fonte raccomanda di consumarli caldi perché da freddi perdono parte della fragranza. Lo zucchero a velo è riportato come q.b. e non si attribuisce una dose."
+      "temperature": "Riposo miscela lievito e latte in luogo tiepido a temperatura inferiore a 95 °F (circa 35 °C); forno preriscaldato a 350 °F (circa 175 °C) per 30 minuti.",
+      "variants": "La fonte ammette scorza grattugiata di arancia al posto del limone. La presentazione cita ripieni alternativi, per esempio cioccolato, senza dosi; le alternative restano separate dalla ricetta base. La salsa calda d'arancia con succo e zucchero è un accompagnamento facoltativo privo di quantità documentate e non viene aggiunta agli ingredienti di base."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
@@ -4821,16 +4870,10 @@
       "notes": "La fonte menziona 1 cucchiaino di sale durante la lavorazione, ma il sale NON compare nella sua lista degli ingredienti: conservato come indicazione del procedimento, non aggiunto nell'elenco ingredienti approvato. Per conservare meglio i bignè, asciugarli bene; riporre in scatola di latta o contenitore ermetico al fresco e all'asciutto 1–2 giorni, congelamento sconsigliato."
     },
     {
-      "id": "SAP-GZ-EN-CORNBREAD",
-      "name": "Cornbread americano di mais nero (Cristina Bowerman)",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/cornbread.html",
       "author": "Cristina Bowerman",
-      "originalTitle": "Cornbread",
-      "originalYield": "8 porzioni; teglia rettangolare circa 30 × 23 cm",
-      "originalTimes": "Preparazione 20 minuti; cottura indicata 25 minuti, intervallo effettivo 20–25 minuti. Nessuna lievitazione e nessun riposo indicati.",
-      "temperature": "Forno ventilato preriscaldato a 340 °F (circa 170 °C), 20–25 minuti sul ripiano più basso; regolare in base alla potenza del forno.",
-      "serves": "8 porzioni; teglia rettangolare circa 30 × 23 cm",
+      "category": "Pane, focacce e panini",
+      "description": "Pane veloce americano al mais nero, ricco di latte, burro e uova, preparato con il metodo muffin.",
+      "id": "SAP-GZ-EN-CORNBREAD",
       "ingredients": [
         "Impasto: Farina di mais nero: 500 g",
         "Impasto: Farina 00: 160 g",
@@ -4840,6 +4883,22 @@
         "Impasto: Uova medie: 6",
         "Impasto: Sale fino: 14 g"
       ],
+      "name": "Cornbread americano di mais nero (Cristina Bowerman)",
+      "notes": "Metodo muffin: liquidi e polveri separati, riuniti rapidamente; non lavorare troppo l'impasto. La fonte indica conservazione 1–2 giorni sotto campana e possibile congelamento dopo cottura e raffreddamento.",
+      "origin": "La fonte collega il cornbread alla cucina nordamericana e alla precedente tradizione del mais delle popolazioni native; la versione al mais nero è della chef Cristina Bowerman.",
+      "originalTimes": "Preparazione 20 minuti; cottura indicata 25 minuti, intervallo effettivo 20–25 minuti. Nessuna lievitazione e nessun riposo indicati.",
+      "originalTitle": "Cornbread",
+      "originalYield": "8 porzioni; teglia rettangolare circa 30 × 23 cm",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "96f0f4c3ac215e5d647921a7488d20f225e6fe56f31beb010affc7f1a5967267",
+        "previousAppSha256": "96f0f4c3ac215e5d647921a7488d20f225e6fe56f31beb010affc7f1a5967267",
+        "reviewedDigest": "5d058656b8cc98934b02716bfbabaf60192c59d13d94a3afca0163466df0b898"
+      },
+      "reviewedRecordSha256": "5d058656b8cc98934b02716bfbabaf60192c59d13d94a3afca0163466df0b898",
+      "safety_notes": "Allergeni nella versione base: glutine (farina 00), uova e latte. La sola sostituzione della farina non certifica automaticamente l'assenza di glutine negli altri ingredienti.",
+      "serves": "8 porzioni; teglia rettangolare circa 30 × 23 cm",
+      "source": "https://www.giallozafferano.com/recipes/cornbread.html",
       "steps": [
         "Scaldare il latte con il burro spezzettato finché quest’ultimo si è fuso; lasciare intiepidire per non cuocere le uova.",
         "Mescolare accuratamente in una ciotola farina di mais nero, farina 00, lievito istantaneo e sale.",
@@ -4849,11 +4908,8 @@
         "Trasferire subito il composto nella teglia e infornare sul ripiano più basso per 20–25 minuti; verificare la cottura in base al proprio forno.",
         "Lasciare intiepidire, sformare capovolgendo con due taglieri e tagliare in rettangoli per servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "5d058656b8cc98934b02716bfbabaf60192c59d13d94a3afca0163466df0b898",
-      "description": "Pane veloce americano al mais nero, ricco di latte, burro e uova, preparato con il metodo muffin.",
-      "origin": "La fonte collega il cornbread alla cucina nordamericana e alla precedente tradizione del mais delle popolazioni native; la versione al mais nero è della chef Cristina Bowerman.",
-      "notes": "Metodo muffin: liquidi e polveri separati, riuniti rapidamente; non lavorare troppo l'impasto. La fonte indica conservazione 1–2 giorni sotto campana e possibile congelamento dopo cottura e raffreddamento."
+      "temperature": "Forno ventilato preriscaldato a 340 °F (circa 170 °C), 20–25 minuti sul ripiano più basso; regolare in base alla potenza del forno.",
+      "variants": "La chef utilizza farina di mais nero; la fonte permette farina di mais ordinaria non troppo fine. Per una variante senza farina di frumento la fonte suggerisce di sostituire anche i 160 g di farina 00 con farina di mais: verificarne separatamente idoneità e ingredienti certificati per esigenze senza glutine. Frutta fresca e sciroppo d'acero sono accompagnamenti opzionali, senza dosi, non ingredienti base."
     },
     {
       "id": "SAP-GZ-EN-CUBAN_SANDWICH",
@@ -4901,16 +4957,10 @@
       "notes": "Marinatura del maiale fra 2 e 12 ore in frigorifero; conservate le dosi fonte e il tempo di forno (40–45 min a 180 °C statico)."
     },
     {
-      "id": "SAP-GZ-EN-FLAMENCA_EGGS",
-      "name": "Uova alla flamenca con chorizo e patate",
-      "category": "Secondi di carne",
-      "source": "https://www.giallozafferano.com/recipes/flamenca-eggs.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Flamenca Eggs",
-      "originalYield": "4 cocotte (4 porzioni)",
-      "originalTimes": "Preparazione 20 minuti; cottura complessiva dichiarata 50 minuti; salsa al pomodoro coperta circa 30 minuti, rosolatura chorizo 5 minuti, forno 10 minuti; patate rosolate a parte. Nessun riposo previsto.",
-      "temperature": "Forno statico a 392 °F (200 °C) per circa 10 minuti, dopo la cottura della salsa.",
-      "serves": "4 cocotte (4 porzioni)",
+      "category": "Secondi di carne",
+      "description": "Uova al forno in cocotte con salsa di pomodoro, chorizo, patate, piselli e jamón serrano.",
+      "id": "SAP-GZ-EN-FLAMENCA_EGGS",
       "ingredients": [
         "Ingredienti: Uova — 4",
         "Ingredienti: Passata di pomodoro — 700 g",
@@ -4924,6 +4974,22 @@
         "Ingredienti: Sale fino — quanto basta",
         "Ingredienti: Pepe nero — quanto basta"
       ],
+      "name": "Uova alla flamenca con chorizo e patate",
+      "notes": "La fonte consiglia di consumare subito; in alternativa conservare in frigorifero, in contenitore ermetico, fino a 2 giorni.",
+      "origin": "La fonte presenta gli huevos a la flamenca come ricetta della tradizione andalusa, in Spagna; nessuna data di invenzione è indicata.",
+      "originalTimes": "Preparazione 20 minuti; cottura complessiva dichiarata 50 minuti; salsa al pomodoro coperta circa 30 minuti, rosolatura chorizo 5 minuti, forno 10 minuti; patate rosolate a parte. Nessun riposo previsto.",
+      "originalTitle": "Flamenca Eggs",
+      "originalYield": "4 cocotte (4 porzioni)",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "1dd256edad4ff78e29ae4c867906f6ffe7826cb53a99993c073e918579a5c5c1",
+        "previousAppSha256": "1dd256edad4ff78e29ae4c867906f6ffe7826cb53a99993c073e918579a5c5c1",
+        "reviewedDigest": "3fce01ca2724e234e7c06aefaf53624f2d97f3fe8f8d4d9d89e07ed46f24105a"
+      },
+      "reviewedRecordSha256": "3fce01ca2724e234e7c06aefaf53624f2d97f3fe8f8d4d9d89e07ed46f24105a",
+      "safety_notes": "Contiene uova e carne suina (chorizo e jamón serrano). Verificare la completa cottura delle uova secondo le esigenze di sicurezza alimentare; non prolungare i tempi della fonte senza verifica.",
+      "serves": "4 cocotte (4 porzioni)",
+      "source": "https://www.giallozafferano.com/recipes/flamenca-eggs.html",
       "steps": [
         "Sbucciare le patate e tagliarle a cubetti di circa 6 mm.",
         "Scaldare una parte degli 80 g di olio fino a coprire il fondo di una padella; friggere i dadini di patata a fuoco vivace finché diventano dorati.",
@@ -4935,11 +5001,8 @@
         "Rompere ogni uovo in una ciotolina e versarne uno in ciascuna cocotte senza rompere il tuorlo.",
         "Cuocere in forno statico preriscaldato a 200 °C per circa 10 minuti. Completare con un pizzico di sale e servire caldo."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "3fce01ca2724e234e7c06aefaf53624f2d97f3fe8f8d4d9d89e07ed46f24105a",
-      "description": "Uova al forno in cocotte con salsa di pomodoro, chorizo, patate, piselli e jamón serrano.",
-      "origin": "La fonte presenta gli huevos a la flamenca come ricetta della tradizione andalusa, in Spagna; nessuna data di invenzione è indicata.",
-      "notes": "La fonte consiglia di consumare subito; in alternativa conservare in frigorifero, in contenitore ermetico, fino a 2 giorni."
+      "temperature": "Forno statico a 392 °F (200 °C) per circa 10 minuti, dopo la cottura della salsa.",
+      "variants": "La fonte suggerisce di sostituire il chorizo con salame, piccante oppure non piccante, se indisponibile; nessuna dose aggiuntiva specificata."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
@@ -5235,16 +5298,10 @@
       "notes": "La fonte non specifica una resa numerica. Quantità di fragole e cocco rimangono q.b., così come indicate, senza inventare dosi."
     },
     {
-      "id": "SAP-GZ-EN-ONIGIRI",
-      "name": "Onigiri giapponesi con salmone e tonno",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/onigiri.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Onigiri",
-      "originalYield": "10 onigiri",
-      "originalTimes": "Preparazione 60 minuti; cottura dichiarata 30 minuti; riposo del riso coperto 10 minuti e raffreddamento parziale non quantificato; cottura del riso circa 12–13 minuti, pesce 3 minuti per lato.",
-      "temperature": "Riso portato a bollore e poi cotto a fiamma minima coperto; salmoni e tonno grigliati a fuoco vivo circa 3 minuti per lato; temperatura al cuore non indicata nella fonte.",
-      "serves": "10 onigiri",
+      "category": "Antipasti e aperitivi",
+      "description": "Triangoli di riso giapponese compattato con ripieno di pesce cotto e striscia di alga nori.",
+      "id": "SAP-GZ-EN-ONIGIRI",
       "ingredients": [
         "Riso: Riso per sushi: 400 g",
         "Riso: Acqua: 600 g",
@@ -5255,6 +5312,22 @@
         "Ripieno: Pepe nero: q.b.",
         "Finitura: Alga nori: 1 foglio"
       ],
+      "name": "Onigiri giapponesi con salmone e tonno",
+      "notes": "Per ciascun triangolo circa 100 g di riso cotto, nori in strisce di circa 2×5 cm; conservazione fino a un giorno in frigorifero in contenitore ermetico, congelamento sconsigliato.",
+      "origin": "Specialità giapponese da asporto e per bento. La fonte riferisce la leggenda della forma triangolare ispirata alle montagne, non un’origine accertata.",
+      "originalTimes": "Preparazione 60 minuti; cottura dichiarata 30 minuti; riposo del riso coperto 10 minuti e raffreddamento parziale non quantificato; cottura del riso circa 12–13 minuti, pesce 3 minuti per lato.",
+      "originalTitle": "Onigiri",
+      "originalYield": "10 onigiri",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "3eae6d026340a461b3e6b5928330e470cb6fb1c64483e97dcbb2b7e9c50c4465",
+        "previousAppSha256": "3eae6d026340a461b3e6b5928330e470cb6fb1c64483e97dcbb2b7e9c50c4465",
+        "reviewedDigest": "78b475cbcf7dcd2a8341b86591544fca61127eb41b3d2e7920a7bb696338e2eb"
+      },
+      "reviewedRecordSha256": "78b475cbcf7dcd2a8341b86591544fca61127eb41b3d2e7920a7bb696338e2eb",
+      "safety_notes": "La ricetta base utilizza pesce cotto. Le alternative a pesce crudo sono solo opzionali e richiedono specifici controlli sanitari; non usare la variante cruda senza idonea gestione e abbattimento. Allergeni: pesce.",
+      "serves": "10 onigiri",
+      "source": "https://www.giallozafferano.com/recipes/onigiri.html",
       "steps": [
         "Lavare ripetutamente il riso, prima in un setaccio e poi in acqua, strofinando i chicchi con delicatezza finché l’acqua non risulta limpida.",
         "Versare il riso in pentola con 600 g d’acqua, coprire e portare a bollore; ridurre la fiamma e cuocere con coperchio per circa 12-13 minuti, fino ad assorbimento.",
@@ -5264,11 +5337,8 @@
         "Pressare con delicatezza fino a formare un triangolo compatto; calcolare circa 100 g di riso cotto per onigiri.",
         "Tagliare il foglio di nori in strisce di circa 2 × 5 cm e fissarne una alla base di ogni triangolo. Consumare preferibilmente appena preparati."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "78b475cbcf7dcd2a8341b86591544fca61127eb41b3d2e7920a7bb696338e2eb",
-      "description": "Triangoli di riso giapponese compattato con ripieno di pesce cotto e striscia di alga nori.",
-      "origin": "Specialità giapponese da asporto e per bento. La fonte riferisce la leggenda della forma triangolare ispirata alle montagne, non un’origine accertata.",
-      "notes": "Per ciascun triangolo circa 100 g di riso cotto, nori in strisce di circa 2×5 cm; conservazione fino a un giorno in frigorifero in contenitore ermetico, congelamento sconsigliato."
+      "temperature": "Riso portato a bollore e poi cotto a fiamma minima coperto; salmoni e tonno grigliati a fuoco vivo circa 3 minuti per lato; temperatura al cuore non indicata nella fonte.",
+      "variants": "La fonte menziona salmone affumicato, ripieno con tartare di pesce abbattuto, pollo o verdure e frittata; salsa di soia e wasabi come varianti/accompagnamenti. Non fanno parte della lista base e non se ne inventano dosi."
     },
     {
       "id": "SAP-GZ-EN-PASTEIS_DE_NATA",
