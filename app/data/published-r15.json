@@ -837,13 +837,12 @@
       "variants": "La fonte ammette lievito secco attivo oppure istantaneo, semola facoltativa per lo spolvero e semi di papavero o altri semi in alternativa ai semi di nigella; usare la quantità minore di acqua in condizioni umide e quella maggiore in clima secco. Non considerare questi adattamenti una nuova ricetta con dosi non documentate."
     },
     {
-      "id": "SAP-20261115-12H-05-MILKBISCUITS",
-      "name": "Biscotti rustici al latte e vaniglia",
+      "author": "Monica Pannacci",
+      "baseRecordSha256": "06566e5b29df47adb62e7e69252f6302643b013f13d2a370f736895f04dce26c",
       "category": "Biscotti e piccola pasticceria",
-      "serves": "Circa 40 biscotti",
-      "prep": "15 minuti",
       "cook": "15–18 minuti",
-      "rest": "30 minuti in frigorifero",
+      "description": "Biscotti rettangolari friabili al latte, con vaniglia e breve riposo in frigorifero.",
+      "id": "SAP-20261115-12H-05-MILKBISCUITS",
       "ingredients": [
         "Impasto: Farina tipo 00 360 g",
         "Impasto: Zucchero 140 g",
@@ -855,6 +854,27 @@
         "Impasto: Lievito in polvere per dolci 5 g",
         "Finitura: Latte intero q.b. per spennellare"
       ],
+      "name": "Biscotti rustici al latte e vaniglia",
+      "notes": "Fonte originale verificata: Biscotti al latte / Milk Biscuits, ricetta di Monica Pannacci. Conservazione fino a una settimana in scatola di latta; l'impasto crudo può essere congelato e scongelato in frigorifero. La fonte specifica 40 pezzi e cottura 18 min nella testata, 15–18 min nel procedimento; mantenuti entrambi. Latte per spennellare 'to taste': non assegnare una dose numerica.",
+      "origin": "La fonte presenta i biscotti al latte come preparazione da colazione; nessuna provenienza regionale specifica attestata.",
+      "originalCategory": "Biscotti e piccola pasticceria",
+      "originalTimes": "Preparazione 15 minuti; cottura 15–18 minuti; riposo in frigorifero 30 minuti.",
+      "originalTitle": "Milk Biscuits",
+      "originalYield": "Circa 40 biscotti",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "15 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "8ae0eca8486f806da442e721023f85927daceed935b05cc316e843feb48e089e",
+        "previousAppSha256": "8ae0eca8486f806da442e721023f85927daceed935b05cc316e843feb48e089e",
+        "reviewedDigest": "a26b0e54ba0b701892a832924792718ccb108b712f63142c79c512d8629bc294"
+      },
+      "rest": "30 minuti in frigorifero",
+      "reviewedRecordSha256": "a26b0e54ba0b701892a832924792718ccb108b712f63142c79c512d8629bc294",
+      "safety_notes": "Contiene glutine (farina di frumento), latte e uova. Rispettare le normali precauzioni con forno caldo e conservazione del prodotto.",
+      "serves": "Circa 40 biscotti",
+      "source": "https://www.giallozafferano.com/recipes/milk-biscuits.html",
+      "sourceOriginalId": "SAP-20261115-12H-05-MILKBISCUITS",
       "steps": [
         "Lavorare brevemente il burro morbido con zucchero e sale fino a ottenere un composto sabbioso, senza scaldarlo.",
         "Unire l’uovo e i semi del baccello di vaniglia; amalgamare.",
@@ -864,30 +884,16 @@
         "Tagliare strisce larghe circa 2 cm, ricavando rettangoli lunghi circa 7 cm; bucherellare la superficie.",
         "Distanziare i biscotti su una teglia, spennellare con latte, cuocere 15–18 minuti a 175 °C e raffreddare su una griglia."
       ],
-      "source": "https://www.giallozafferano.com/recipes/milk-biscuits.html",
-      "description": "Biscotti rettangolari friabili al latte, con vaniglia e breve riposo in frigorifero.",
-      "author": "Monica Pannacci",
-      "origin": "La fonte presenta i biscotti al latte come preparazione da colazione; nessuna provenienza regionale specifica attestata.",
       "temperature": "Forno statico preriscaldato a 350 °F (circa 175 °C); cottura 15–18 minuti.",
-      "notes": "Fonte originale verificata: Biscotti al latte / Milk Biscuits, ricetta di Monica Pannacci. Conservazione fino a una settimana in scatola di latta; l'impasto crudo può essere congelato e scongelato in frigorifero. La fonte specifica 40 pezzi e cottura 18 min nella testata, 15–18 min nel procedimento; mantenuti entrambi. Latte per spennellare 'to taste': non assegnare una dose numerica.\n\nLa fonte consiglia in alternativa alla vaniglia scorza di agrumi; opzionale intingere una parte dei biscotti nel cioccolato fuso. Non presenta dosi alternative né un procedimento completo distinto, quindi restano note senza inventare una seconda formula.\n\nContiene glutine (farina di frumento), latte e uova. Rispettare le normali precauzioni con forno caldo e conservazione del prodotto.",
-      "photo": null,
-      "sourceOriginalId": "SAP-20261115-12H-05-MILKBISCUITS",
-      "reviewedRecordSha256": "a26b0e54ba0b701892a832924792718ccb108b712f63142c79c512d8629bc294",
-      "baseRecordSha256": "06566e5b29df47adb62e7e69252f6302643b013f13d2a370f736895f04dce26c",
-      "originalTitle": "Milk Biscuits",
-      "originalCategory": "Biscotti e piccola pasticceria",
-      "originalYield": "Circa 40 biscotti",
-      "originalTimes": "Preparazione 15 minuti; cottura 15–18 minuti; riposo in frigorifero 30 minuti.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte consiglia in alternativa alla vaniglia scorza di agrumi; opzionale intingere una parte dei biscotti nel cioccolato fuso. Non presenta dosi alternative né un procedimento completo distinto, quindi restano note senza inventare una seconda formula."
     },
     {
-      "id": "SRC-f8ad6e4e2dce05b2",
-      "name": "Sarde in saor veneziane con uvetta e pinoli",
+      "author": "Francesca Boscolo (Creando si impara)",
+      "baseRecordSha256": "8ac27dd4614c5916c52ef0e36a7228b6711c98dec1203a6bb3a4ac9361dd76e4",
       "category": "Secondi di pesce",
-      "serves": "8 persone",
-      "prep": "30 minuti",
       "cook": "30 minuti",
-      "rest": "Almeno un giorno in frigorifero",
+      "description": "Sarde fritte disposte a strati con cipolla stufata in agrodolce, aceto, uvetta e pinoli, lasciate riposare in frigorifero almeno un giorno.",
+      "id": "SRC-f8ad6e4e2dce05b2",
       "ingredients": [
         "500 g sarde",
         "2 cipolle dorate",
@@ -901,6 +907,27 @@
         "Pepe q.b.",
         "Olio per friggere, quantità non indicata"
       ],
+      "name": "Sarde in saor veneziane con uvetta e pinoli",
+      "notes": "Ricetta Creando si impara, prima pubblicazione indicata 31 luglio 2020. La fonte presenta preparazione e cottura entrambe 30 minuti, senza temperatura di frittura numerica, e indica riposo in frigorifero almeno un giorno. Olio per friggere, farina, sale e pepe non hanno dosi numeriche: rispettare q.b. Non dichiarare storicamente accertata ogni leggenda sull'origine marinara riportata nell'introduzione.",
+      "origin": "Venezia, Veneto, Italia. Preparazione tradizionale veneziana di pesce in saor.",
+      "originalCategory": "Secondi di pesce",
+      "originalTimes": "Preparazione 30 minuti; cottura 30 minuti; riposo in frigorifero almeno 1 giorno.",
+      "originalTitle": "Sarde in saor",
+      "originalYield": "8 persone",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "30 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "9acb225155ceb376a15127f6e33934e806fc19b1526c71e3229a3025dc7172f1",
+        "previousAppSha256": "9acb225155ceb376a15127f6e33934e806fc19b1526c71e3229a3025dc7172f1",
+        "reviewedDigest": "1771fae5e814dde32abb563be5cec3478eb5aacd24647f604dfec566f8f4d3e7"
+      },
+      "rest": "Almeno un giorno in frigorifero",
+      "reviewedRecordSha256": "1771fae5e814dde32abb563be5cec3478eb5aacd24647f604dfec566f8f4d3e7",
+      "safety_notes": "Allergeni: pesce (sarde), frutta a guscio (pinoli); frumento se si usa farina di grano per infarinare. Il pesce deve essere manipolato e cotto in sicurezza. Conservare sempre in frigorifero durante la marinatura e portare alla temperatura di servizio solo poco prima di consumare.",
+      "serves": "8 persone",
+      "source": "https://blog.giallozafferano.it/creandosiimpara/sarde-in-saor",
+      "sourceOriginalId": "SRC-f8ad6e4e2dce05b2",
       "steps": [
         "Pulire le sarde togliendo squame e interiora; sciacquarle, asciugarle e passarle in poca farina.",
         "Friggere le sarde in olio caldo; scolarle e asciugare l'olio in eccesso su carta assorbente.",
@@ -909,21 +936,8 @@
         "In una pirofila alternare strati di sarde fritte, cipolle, uvetta sgocciolata e pinoli, terminando gli ingredienti.",
         "Coprire e conservare in frigorifero per almeno un giorno. Portare alla temperatura di servizio prima di consumare."
       ],
-      "source": "https://blog.giallozafferano.it/creandosiimpara/sarde-in-saor",
-      "description": "Sarde fritte disposte a strati con cipolla stufata in agrodolce, aceto, uvetta e pinoli, lasciate riposare in frigorifero almeno un giorno.",
-      "author": "Francesca Boscolo (Creando si impara)",
-      "origin": "Venezia, Veneto, Italia. Preparazione tradizionale veneziana di pesce in saor.",
       "temperature": "Frittura in olio caldo; la fonte non indica gradi numerici. Servire a temperatura ambiente dopo conservazione in frigorifero.",
-      "notes": "Ricetta Creando si impara, prima pubblicazione indicata 31 luglio 2020. La fonte presenta preparazione e cottura entrambe 30 minuti, senza temperatura di frittura numerica, e indica riposo in frigorifero almeno un giorno. Olio per friggere, farina, sale e pepe non hanno dosi numeriche: rispettare q.b. Non dichiarare storicamente accertata ogni leggenda sull'origine marinara riportata nell'introduzione.\n\nVersione ricca con 50 g di pinoli e 50 g di uvetta come nella lista originale; la fonte permette di omettere entrambi per una versione più semplice, senza indicare dosi alternative. La versione base con uvetta e pinoli resta distinta.\n\nAllergeni: pesce (sarde), frutta a guscio (pinoli); frumento se si usa farina di grano per infarinare. Il pesce deve essere manipolato e cotto in sicurezza. Conservare sempre in frigorifero durante la marinatura e portare alla temperatura di servizio solo poco prima di consumare.",
-      "photo": null,
-      "sourceOriginalId": "SRC-f8ad6e4e2dce05b2",
-      "reviewedRecordSha256": "1771fae5e814dde32abb563be5cec3478eb5aacd24647f604dfec566f8f4d3e7",
-      "baseRecordSha256": "8ac27dd4614c5916c52ef0e36a7228b6711c98dec1203a6bb3a4ac9361dd76e4",
-      "originalTitle": "Sarde in saor",
-      "originalCategory": "Secondi di pesce",
-      "originalYield": "8 persone",
-      "originalTimes": "Preparazione 30 minuti; cottura 30 minuti; riposo in frigorifero almeno 1 giorno.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Versione ricca con 50 g di pinoli e 50 g di uvetta come nella lista originale; la fonte permette di omettere entrambi per una versione più semplice, senza indicare dosi alternative. La versione base con uvetta e pinoli resta distinta."
     },
     {
       "author": "Ricettando con Dany",
@@ -976,13 +990,12 @@
       "variants": "La stessa autrice consente un riposo della pastella di 24–36 ore in frigorifero invece delle 12 ore minime. Non è documentata un'altra formulazione di ingredienti."
     },
     {
-      "id": "SRC-f7ae550de0644f35",
-      "name": "Zuppa toscana di farro e lenticchie con verdure e pinoli",
+      "author": "PTT Ricette",
+      "baseRecordSha256": "70a21df25c1ac1b474730b7357c4706e3cc57618c5ad959537c04c61ee8731d2",
       "category": "Primi piatti",
-      "serves": "Circa 6 persone",
-      "prep": "5 minuti",
       "cook": "1 ora e 20 minuti",
-      "rest": "Ammollo 3 ore",
+      "description": "Zuppa rustica vegetariana di farro e lenticchie con base di verdure frullate, pinoli e basilico, servita con un filo d'olio a crudo.",
+      "id": "SRC-f7ae550de0644f35",
       "ingredients": [
         "2 bicchieri lenticchie secche",
         "2 bicchieri farro",
@@ -996,6 +1009,27 @@
         "Acqua q.b.",
         "Sale q.b."
       ],
+      "name": "Zuppa toscana di farro e lenticchie con verdure e pinoli",
+      "notes": "Pagina PTT Ricette: 5 minuti preparazione, 3 ore ammollo, 1 ora e 20 minuti cottura, ma totale dichiarato 1 ora e 25 minuti, chiaramente senza le 3 ore di ammollo; mantenere l'informazione distinguendo tempo di lavoro e ammollo. Dei 4 cucchiai di olio extravergine, la fonte ne usa 3 per il soffritto e 1 a crudo nel piatto. Acqua e sale rimangono q.b.; nella preparazione compaiono 3 bicchieri d'acqua per il brodo iniziale senza alterare la lista ingredienti.",
+      "origin": "Toscana, Italia, come attestato dalla pagina.",
+      "originalCategory": "Primi piatti",
+      "originalTimes": "Preparazione 5 minuti; riposo in ammollo 3 ore; cottura 1 ora e 20 minuti; tempo totale dichiarato 1 ora e 25 minuti (non comprende l'ammollo).",
+      "originalTitle": "Zuppa di farro e lenticchie - Specialità toscana",
+      "originalYield": "Circa 6 persone",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "5 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "98fff9b3a577a01a9f14effba7684a99d85fc707c9865be32f0342bce85e7999",
+        "previousAppSha256": "98fff9b3a577a01a9f14effba7684a99d85fc707c9865be32f0342bce85e7999",
+        "reviewedDigest": "336ee486b14e979cbed62dd14a608c588b8da19b9702ad9b39ac8e2b96cdf12b"
+      },
+      "rest": "Ammollo 3 ore",
+      "reviewedRecordSha256": "336ee486b14e979cbed62dd14a608c588b8da19b9702ad9b39ac8e2b96cdf12b",
+      "safety_notes": "Contiene farro (glutine) e pinoli. Cuocere bene i legumi e controllare eventuali indicazioni specifiche del prodotto per ammollo e cottura; attenzione alle ustioni con zuppa bollente.",
+      "serves": "Circa 6 persone",
+      "source": "https://www.prodottitipicitoscani.it/ricette-cucina-toscana/ricette-con-farro/zuppa-farro-lenticchie-ricetta",
+      "sourceOriginalId": "SRC-f7ae550de0644f35",
       "steps": [
         "Tenere in ammollo per tre ore il farro e le lenticchie, quindi scolarli.",
         "Scaldare tre dei quattro cucchiai d'olio con le cipolle affettate; dopo qualche minuto unire pinoli, basilico, carote, sedano e patate tagliati a pezzi.",
@@ -1004,28 +1038,15 @@
         "Unire lenticchie e farro scolati; versare acqua fino a coprire, aggiustare di sale e far sobbollire per circa quarantacinque minuti, mescolando e aggiungendo acqua se occorre.",
         "Servire la zuppa con il cucchiaio di olio extravergine rimasto versato a crudo."
       ],
-      "source": "https://www.prodottitipicitoscani.it/ricette-cucina-toscana/ricette-con-farro/zuppa-farro-lenticchie-ricetta",
-      "description": "Zuppa rustica vegetariana di farro e lenticchie con base di verdure frullate, pinoli e basilico, servita con un filo d'olio a crudo.",
-      "author": "PTT Ricette",
-      "origin": "Toscana, Italia, come attestato dalla pagina.",
       "temperature": "Cottura sul fornello; la fonte non indica temperature numeriche.",
-      "notes": "Pagina PTT Ricette: 5 minuti preparazione, 3 ore ammollo, 1 ora e 20 minuti cottura, ma totale dichiarato 1 ora e 25 minuti, chiaramente senza le 3 ore di ammollo; mantenere l'informazione distinguendo tempo di lavoro e ammollo. Dei 4 cucchiai di olio extravergine, la fonte ne usa 3 per il soffritto e 1 a crudo nel piatto. Acqua e sale rimangono q.b.; nella preparazione compaiono 3 bicchieri d'acqua per il brodo iniziale senza alterare la lista ingredienti.\n\nLa fonte non documenta formule alternative complete con dosi distinte. L'aggiunta di acqua durante la cottura è regolata dalla consistenza, senza quantità prefissata oltre ai tre bicchieri del primo brodo.\n\nContiene farro (glutine) e pinoli. Cuocere bene i legumi e controllare eventuali indicazioni specifiche del prodotto per ammollo e cottura; attenzione alle ustioni con zuppa bollente.",
-      "photo": null,
-      "sourceOriginalId": "SRC-f7ae550de0644f35",
-      "reviewedRecordSha256": "336ee486b14e979cbed62dd14a608c588b8da19b9702ad9b39ac8e2b96cdf12b",
-      "baseRecordSha256": "70a21df25c1ac1b474730b7357c4706e3cc57618c5ad959537c04c61ee8731d2",
-      "originalTitle": "Zuppa di farro e lenticchie - Specialità toscana",
-      "originalCategory": "Primi piatti",
-      "originalYield": "Circa 6 persone",
-      "originalTimes": "Preparazione 5 minuti; riposo in ammollo 3 ore; cottura 1 ora e 20 minuti; tempo totale dichiarato 1 ora e 25 minuti (non comprende l'ammollo).",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte non documenta formule alternative complete con dosi distinte. L'aggiunta di acqua durante la cottura è regolata dalla consistenza, senza quantità prefissata oltre ai tre bicchieri del primo brodo."
     },
     {
-      "id": "SRC-9f1ce821cf54a595",
-      "name": "Ciceri e tria salentini con tagliatelle di semola fritte e ceci",
+      "author": "Redazione Il Cucchiaio d'Argento",
       "category": "Primi piatti, pasta e gnocchi",
-      "source": "https://www.cucchiaio.it/ricetta/ricetta-ciceri-tria",
-      "reviewedRecordSha256": "512f7b4df9972746dfda4b2e26805829375eb30b50c57fc4df79ccec0b797b6b",
+      "cook": "20 minuti",
+      "description": "Pasta fresca di semola in parte lessata e in parte fritta, servita con ceci interi e ridotti in crema e cipolla stufata.",
+      "id": "SRC-9f1ce821cf54a595",
       "ingredients": [
         "PASTA — 350 g semola di grano duro",
         "PASTA — 190 ml acqua",
@@ -1037,6 +1058,23 @@
         "CONDIMENTO — Pepe nero (quantità non indicata)",
         "FRITTURA — Olio di semi di arachidi per friggere (quantità non indicata)"
       ],
+      "name": "Ciceri e tria salentini con tagliatelle di semola fritte e ceci",
+      "notes": "Fonte primaria dell'editore consultata il 20/11/2026. La lista ingredienti fornisce ceci già lessati, non peso di ceci secchi; non dedurre conversioni. La fonte cita alloro nei ceci già lessati e differisce in un passaggio descrittivo che menziona rosmarino: conservato alloro come nella lista ingredienti. Contrasto caratteristico fra pasta fritta croccante e lessata morbida. Scheda rielaborata in italiano, non trascrizione integrale. Le quantità d'olio per friggere e sale/pepe non sono numericamente specificate nella lista ingredienti: non è stato aggiunto q.b. artificiale.",
+      "origin": "Salento, Puglia, Italia",
+      "originalTimes": "Preparazione dichiarata 1 ora, cottura dichiarata 20 minuti, riposo impasto 10 minuti. Se si parte da ceci secchi, la fonte ricorda almeno 12 ore di ammollo e almeno 2 ore di cottura preliminare, non incluse nei tempi operativi della ricetta.",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "1 ora",
+      "publicationUpdate": {
+        "baseAppSha256": "e24747e826e48d8fd552af485c3bd6ec77cb65378b62f48208e6ddb897714c6e",
+        "previousAppSha256": "e24747e826e48d8fd552af485c3bd6ec77cb65378b62f48208e6ddb897714c6e",
+        "reviewedDigest": "512f7b4df9972746dfda4b2e26805829375eb30b50c57fc4df79ccec0b797b6b"
+      },
+      "rest": "10 minuti per la pasta; eventuale ammollo dei ceci secchi escluso dalla ricetta con ceci già lessati",
+      "reviewedRecordSha256": "512f7b4df9972746dfda4b2e26805829375eb30b50c57fc4df79ccec0b797b6b",
+      "safety_notes": "Contiene glutine (semola di grano duro); prestare attenzione all'olio bollente per la frittura della pasta.",
+      "serves": "4 persone",
+      "source": "https://www.cucchiaio.it/ricetta/ricetta-ciceri-tria",
       "steps": [
         "Versare la semola in una ciotola; incorporare progressivamente i 190 ml d'acqua e i due cucchiai d'olio fino a formare un impasto omogeneo.",
         "Lavorare sul piano di lavoro fino a ottenere una massa liscia, coprire e lasciar riposare per 10 minuti.",
@@ -1047,23 +1085,15 @@
         "Lessare la pasta restante in acqua bollente salata per circa due minuti, scolarla e trasferirla nel tegame dei ceci, condendo con poco olio e pepe.",
         "Disporre la pasta con ceci nei piatti, terminare con le strisce fritte e servire subito."
       ],
-      "photo": null,
-      "serves": "4 persone",
-      "prep": "1 ora",
-      "cook": "20 minuti",
-      "rest": "10 minuti per la pasta; eventuale ammollo dei ceci secchi escluso dalla ricetta con ceci già lessati",
-      "description": "Pasta fresca di semola in parte lessata e in parte fritta, servita con ceci interi e ridotti in crema e cipolla stufata.",
-      "author": "Redazione Il Cucchiaio d'Argento",
-      "originalYield": "4 persone",
-      "originalTimes": "Preparazione dichiarata 1 ora, cottura dichiarata 20 minuti, riposo impasto 10 minuti. Se si parte da ceci secchi, la fonte ricorda almeno 12 ore di ammollo e almeno 2 ore di cottura preliminare, non incluse nei tempi operativi della ricetta.",
-      "temperature": "Frittura in olio caldo a fuoco vivace; temperatura numerica non indicata. Pasta lessata in acqua bollente circa 2 minuti."
+      "temperature": "Frittura in olio caldo a fuoco vivace; temperatura numerica non indicata. Pasta lessata in acqua bollente circa 2 minuti.",
+      "variants": "La fonte cita varianti locali: pasta modellata al ferretto, aggiunta di pomodoro o soffritto di cipolla/sedano/carote; sono note senza quantità e metodi completi, non varianti approvate."
     },
     {
-      "id": "SRC-5cb43bc614582531",
-      "name": "Khandvi gujarati: involtini di farina di ceci con cocco e spezie",
+      "author": "Dassana Amit",
       "category": "Antipasti e aperitivi",
-      "source": "https://www.vegrecipesofindia.com/khandvi-recipe-how-to-make-khandvi",
-      "reviewedRecordSha256": "3d306c7448b3746eb832b93886b53301ba1b37b246e3150c35e112ae342360c6",
+      "cook": "20 minuti",
+      "description": "Sottili rotolini vegetariani ottenuti addensando a fuoco basso una pastella di farina di ceci e yogurt, con ripieno di cocco e coriandolo e condimento finale di senape, sesamo e foglie di curry.",
+      "id": "SRC-5cb43bc614582531",
       "ingredients": [
         "PASTELLA — 1 tazza (100 g) farina di ceci besan",
         "PASTELLA — ¾ tazza (circa 150 g) yogurt acidulo naturale, anche vegetale",
@@ -1080,6 +1110,23 @@
         "CONDIMENTO — 2 cucchiaini semi di sesamo bianco",
         "CONDIMENTO — 1 cucchiaino peperoncino verde tritato oppure ½ cucchiaino peperoncino rosso in polvere"
       ],
+      "name": "Khandvi gujarati: involtini di farina di ceci con cocco e spezie",
+      "notes": "Fonte diretta di Dassana Amit, aggiornata 17/02/2026. Rapporto besan/latticello 1:3, decisivo per riuscita. Se lo yogurt non è acido la fonte suggerisce facoltativamente circa ½ cucchiaino di succo di limone, non inserito fra gli ingredienti obbligatori. La presenza di assafetida tradizionale non garantisce l'assenza di glutine; verificare il prodotto. Preparazione parafrasata, quantità e alternative della fonte conservate. La preparazione include il test della pastella su piatto unto prima di stenderla: la consistenza prevale sui 17 minuti dell'esempio, perché il tempo varia con il tegame. Peperoncino verde o rosso nelle dosi alternative riportate dalla fonte.",
+      "origin": "Gujarat, India",
+      "originalTimes": "Preparazione 20 minuti; cottura 20 minuti; totale dichiarato 40 minuti. La fonte riporta circa 17 minuti per la cottura della pastella nel proprio esempio, variabili con tegame e intensità.",
+      "originalYield": "4 persone, circa 25–30 rotolini secondo lo spessore",
+      "photo": null,
+      "prep": "20 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "e2027a143e0bc12b0e21b1b48bca36f7860d138cc6affa59299c304b4529defb",
+        "previousAppSha256": "e2027a143e0bc12b0e21b1b48bca36f7860d138cc6affa59299c304b4529defb",
+        "reviewedDigest": "3d306c7448b3746eb832b93886b53301ba1b37b246e3150c35e112ae342360c6"
+      },
+      "rest": "Tempo di raffreddamento fino a poter tagliare e arrotolare, non quantificato",
+      "reviewedRecordSha256": "3d306c7448b3746eb832b93886b53301ba1b37b246e3150c35e112ae342360c6",
+      "safety_notes": "La fonte segnala che l'assafetida (hing) può contenere glutine a seconda del prodotto. Lo yogurt vaccino contiene latte; per la versione con yogurt vegetale verificare gli ingredienti del prodotto. Condimento con olio molto caldo.",
+      "serves": "4 persone, circa 25–30 rotolini secondo lo spessore",
+      "source": "https://www.vegrecipesofindia.com/khandvi-recipe-how-to-make-khandvi",
       "steps": [
         "Mescolare lo yogurt acidulo con l'acqua per formare un latticello fluido; aggiungere pasta di zenzero e peperoncino, curcuma, sale e assafetida.",
         "Incorporare la farina di ceci con una frusta fino a eliminare tutti i grumi; la pastella deve risultare omogenea.",
@@ -1093,23 +1140,15 @@
         "Unire i semi di sesamo, lasciarli sfrigolare e versare subito il condimento caldo e il suo olio sui rotolini.",
         "Servire; l'autrice suggerisce chutney verde al coriandolo o alla menta. La miscela di cocco e coriandolo può anche essere disposta all'esterno invece che nel ripieno."
       ],
-      "photo": null,
-      "serves": "4 persone, circa 25–30 rotolini secondo lo spessore",
-      "prep": "20 minuti",
-      "cook": "20 minuti",
-      "rest": "Tempo di raffreddamento fino a poter tagliare e arrotolare, non quantificato",
-      "description": "Sottili rotolini vegetariani ottenuti addensando a fuoco basso una pastella di farina di ceci e yogurt, con ripieno di cocco e coriandolo e condimento finale di senape, sesamo e foglie di curry.",
-      "author": "Dassana Amit",
-      "originalYield": "4 persone, circa 25–30 rotolini secondo lo spessore",
-      "originalTimes": "Preparazione 20 minuti; cottura 20 minuti; totale dichiarato 40 minuti. La fonte riporta circa 17 minuti per la cottura della pastella nel proprio esempio, variabili con tegame e intensità.",
-      "temperature": "Fuoco minimo durante l'addensamento, niente temperatura numerica; il condimento si scalda in olio per pochi secondi."
+      "temperature": "Fuoco minimo durante l'addensamento, niente temperatura numerica; il condimento si scalda in olio per pochi secondi.",
+      "variants": "La fonte propone, come variazioni opzionali, cocco e coriandolo solo in guarnizione anziché dentro i rotolini, latticello acidulo al posto di yogurt diluito, yogurt vegetale, oppure peperoncino rosso al posto del verde. Le quantità opzionali sono conservate ove indicate; non si creano versioni autonome senza procedimento completo."
     },
     {
-      "id": "SRC-ea63395fd23b4021",
-      "name": "Babà napoletani del Gran Caffè Gambrinus",
+      "author": "Stefano Avellano e Massimiliano Rosati",
       "category": "Colazione e lievitati dolci",
-      "source": "https://www.giallozafferano.com/recipes/neapolitan-baba.html",
-      "reviewedRecordSha256": "c27433f95dbf005addde7172387cf8108781e8b089d10920f2af1ca905bc10f1",
+      "cook": "30 min dichiarati, 15–20 min per infornata",
+      "description": "Babà morbidi con impasto a due fasi, bagna agrumata al rum e sciroppo finale, ricetta del Gran Caffè Gambrinus.",
+      "id": "SRC-ea63395fd23b4021",
       "ingredients": [
         "Primo impasto: 300 g farina Manitoba",
         "90 g burro freddo",
@@ -1127,6 +1166,23 @@
         "Scorza di 1/2 limone",
         "Scorza di 1/2 arancia"
       ],
+      "name": "Babà napoletani del Gran Caffè Gambrinus",
+      "notes": "Le due preparazioni liquide sono distinte: bagna (1 litro) e sciroppo finale (300 g). Fonte dichiara 10 pezzi ma nel procedimento ne risultano 10-12. Rum a 70° come da fonte, senza conversioni. La fonte specifica un'ulteriore lavorazione di 5–10 minuti dopo il sale e circa 30–40 minuti per incorporare le uova congelate. Il numero 10 dichiarato in testata e i 10–12 del procedimento sono conservati entrambi.",
+      "origin": "Specialità della pasticceria napoletana; la fonte richiama influenze storiche polacche e francesi.",
+      "originalTimes": "Preparazione 1 h 20 min; cottura dichiarata 30 min (singole infornate circa 15-20 min); lievitazione iniziale 2 ore, seconda fino al bordo degli stampini; asciugatura ideale fino a 24 ore.",
+      "originalYield": "10 babà dichiarati nella testata; il procedimento indica 10–12 pezzi in stampini da circa 70 g",
+      "photo": null,
+      "prep": "1 h 20 min",
+      "publicationUpdate": {
+        "baseAppSha256": "42eeceb6441500015b0451d2cc1e334bcf91ab579ae47c64abe03645e8c98319",
+        "previousAppSha256": "42eeceb6441500015b0451d2cc1e334bcf91ab579ae47c64abe03645e8c98319",
+        "reviewedDigest": "c27433f95dbf005addde7172387cf8108781e8b089d10920f2af1ca905bc10f1"
+      },
+      "rest": "2 h prima lievitazione; seconda fino al bordo; asciugatura ideale fino a 24 h",
+      "reviewedRecordSha256": "c27433f95dbf005addde7172387cf8108781e8b089d10920f2af1ca905bc10f1",
+      "safety_notes": "Contiene glutine, latte, uova e rum a 70° indicato dalla fonte; i babà bagnati contengono alcol. Conservare in frigorifero quelli già imbevuti e consumare preferibilmente entro due giorni, come da fonte.",
+      "serves": "10 babà dichiarati nella testata; il procedimento indica 10–12 pezzi in stampini da circa 70 g",
+      "source": "https://www.giallozafferano.com/recipes/neapolitan-baba.html",
       "steps": [
         "Il giorno precedente rompere tre uova in stampini adatti al congelamento e riporle in freezer; tenere freddi burro e altre tre uova.",
         "Per il primo impasto lavorare farina, zucchero, burro freddo, lievito sbriciolato e le tre uova non congelate introdotte poco a poco. Aggiungere il sale e impastare ancora circa 5–10 minuti, finché la massa si raccoglie sul gancio.",
@@ -1137,23 +1193,15 @@
         "Per la bagna far bollire 1 l d’acqua con 500 g di zucchero e le scorze di agrumi, raffreddare, eliminare le scorze e aggiungere 100 g di rum.",
         "Immergere i babà asciutti nella bagna per 2-3 minuti, strizzarli delicatamente e lasciar sgocciolare; completare al servizio con lo sciroppo al rum preparato a parte."
       ],
-      "photo": null,
-      "serves": "10 babà dichiarati nella testata; il procedimento indica 10–12 pezzi in stampini da circa 70 g",
-      "prep": "1 h 20 min",
-      "cook": "30 min dichiarati, 15–20 min per infornata",
-      "rest": "2 h prima lievitazione; seconda fino al bordo; asciugatura ideale fino a 24 h",
-      "description": "Babà morbidi con impasto a due fasi, bagna agrumata al rum e sciroppo finale, ricetta del Gran Caffè Gambrinus.",
-      "author": "Stefano Avellano e Massimiliano Rosati",
-      "originalYield": "10 babà dichiarati nella testata; il procedimento indica 10–12 pezzi in stampini da circa 70 g",
-      "originalTimes": "Preparazione 1 h 20 min; cottura dichiarata 30 min (singole infornate circa 15-20 min); lievitazione iniziale 2 ore, seconda fino al bordo degli stampini; asciugatura ideale fino a 24 ore.",
-      "temperature": "Forno statico 392 °F (200 °C) circa 15-20 min; seconda lievitazione intorno a 79 °F (26 °C)."
+      "temperature": "Forno statico 392 °F (200 °C) circa 15-20 min; seconda lievitazione intorno a 79 °F (26 °C).",
+      "variants": "La pagina cita versioni con panna, frutta, Savarin o babà salati, senza dosi né procedure alternative: esempi documentati, non ricette approvate in questa scheda."
     },
     {
-      "id": "SRC-d4a7710791ebcec3",
-      "name": "Pallotte cacio e ova abruzzesi fritte e ripassate al pomodoro",
+      "author": "Riccardo Carnevali",
       "category": "Antipasti e aperitivi",
-      "source": "https://www.cucchiaio.it/ricetta/pallotte-cacio-e-ova",
-      "reviewedRecordSha256": "afec894b249e11abe2f99dad8e584f4ce8c8671468ec8791b8834e374cf95305",
+      "cook": "20 minuti",
+      "description": "Polpette abruzzesi senza carne, preparate con mollica, pecorino, parmigiano e uova: dopo la frittura, vengono fatte insaporire in salsa di pomodoro con cipolla e peperone verde.",
+      "id": "SRC-d4a7710791ebcec3",
       "ingredients": [
         "POLPETTE — 250 g mollica di pane",
         "POLPETTE — 100 g pecorino grattugiato",
@@ -1169,6 +1217,23 @@
         "SUGO — olio extravergine d'oliva (quantità non indicata dalla fonte)",
         "SUGO — sale grosso (quantità non indicata dalla fonte)"
       ],
+      "name": "Pallotte cacio e ova abruzzesi fritte e ripassate al pomodoro",
+      "notes": "Fonte primaria di Riccardo Carnevali su Il Cucchiaio d'Argento, letta il 20/11/2026. La fonte distingue quattro porzioni e dodici pallotte. Peperone Corno di capra consigliato, alternativo dolce ammesso. Non confondere con l'agnello cacio e ova già nel catalogo: qui non c'è carne e il procedimento prevede polpette di pane e formaggio fritte, poi finite in salsa. Metodo rielaborato in italiano. La lista ingredienti non quantifica sale grosso e olio EVO per il sugo; si evitano quantità arbitrarie. Temperatura dell'olio circa 170 °C citata nei consigli dello chef.",
+      "origin": "Abruzzo, Italia",
+      "originalTimes": "Preparazione 10 minuti; cottura 20 minuti dichiarati. Sugo circa 15 minuti, più 5 minuti di finitura delle pallotte nel sugo.",
+      "originalYield": "4 porzioni; 12 pallotte",
+      "photo": null,
+      "prep": "10 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "d8639e30667fc9cd4ff41da63069639378570d48cd07401f9d1945b870dedce3",
+        "previousAppSha256": "d8639e30667fc9cd4ff41da63069639378570d48cd07401f9d1945b870dedce3",
+        "reviewedDigest": "afec894b249e11abe2f99dad8e584f4ce8c8671468ec8791b8834e374cf95305"
+      },
+      "rest": "Nessun riposo dichiarato",
+      "reviewedRecordSha256": "afec894b249e11abe2f99dad8e584f4ce8c8671468ec8791b8834e374cf95305",
+      "safety_notes": "Contiene glutine (pane), latte (formaggi), uova; attenzione alla frittura in olio a circa 170 °C. La fonte suggerisce frigorifero in contenitore ermetico per 2–3 giorni per le pallotte già cotte.",
+      "serves": "4 porzioni; 12 pallotte",
+      "source": "https://www.cucchiaio.it/ricetta/pallotte-cacio-e-ova",
       "steps": [
         "Mescolare la mollica con pecorino, parmigiano, bicarbonato e pepe, distribuendo bene tutti gli ingredienti secchi.",
         "Aggiungere le cinque uova e amalgamare con le mani fino a ottenere un composto umido ma modellabile.",
@@ -1178,16 +1243,8 @@
         "Trasferire le pallotte fritte nella salsa, in un solo strato se possibile, e lasciarle insaporire altri 5 minuti.",
         "Portare in tavola le pallotte calde con il loro sugo."
       ],
-      "photo": null,
-      "serves": "4 porzioni; 12 pallotte",
-      "prep": "10 minuti",
-      "cook": "20 minuti",
-      "rest": "Nessun riposo dichiarato",
-      "description": "Polpette abruzzesi senza carne, preparate con mollica, pecorino, parmigiano e uova: dopo la frittura, vengono fatte insaporire in salsa di pomodoro con cipolla e peperone verde.",
-      "author": "Riccardo Carnevali",
-      "originalYield": "4 porzioni; 12 pallotte",
-      "originalTimes": "Preparazione 10 minuti; cottura 20 minuti dichiarati. Sugo circa 15 minuti, più 5 minuti di finitura delle pallotte nel sugo.",
-      "temperature": "Olio di arachidi circa 170 °C per la frittura; sugo a leggero bollore."
+      "temperature": "Olio di arachidi circa 170 °C per la frittura; sugo a leggero bollore.",
+      "variants": "La fonte cita l'alternativa di cuocere le pallotte direttamente nel sugo senza frittura, con tempi più lunghi non quantificati; menziona anche prezzemolo facoltativo e proporzioni diverse dei due formaggi, senza dosi. Nessuna variante ulteriore trattata come ricetta completa."
     },
     {
       "id": "SRC-3156a8e9a73620a1",
@@ -1312,11 +1369,11 @@
       "description": "Pane soffice a lievitazione con quattro dischi sovrapposti e tre strati di zucchero alla cannella, inciso e attorcigliato in otto punte di stella."
     },
     {
-      "id": "SRC-f64d97b3f7df276a",
-      "name": "Bao al vapore con costine di wagyu brasate",
+      "author": "Sebastian Fitarau",
       "category": "Piatti unici e cucine del mondo",
-      "source": "https://www.giallozafferano.com/recipes/steamed-bao-with-wagyu-ribs.html",
-      "reviewedRecordSha256": "0cac7a6ba7c7f7fb80668d6db1a14078b788122795d9ec6168eb6cf5af4a0180",
+      "cook": "2 ore e 25 minuti",
+      "description": "Panini al vapore soffici con ripieno di costine di wagyu cotte con vino rosso, ortaggi e arancia.",
+      "id": "SRC-f64d97b3f7df276a",
       "ingredients": [
         "Costine: 1 kg costine di manzo wagyu",
         "1 cipolla bianca",
@@ -1336,6 +1393,23 @@
         "4 g sale fino",
         "Erba cipollina q.b. per finire"
       ],
+      "name": "Bao al vapore con costine di wagyu brasate",
+      "notes": "Le quattro cucchiaiate di olio per la carne e il cucchiaio previsto per i bao sono distinti. La fonte non quantifica i singoli panini. Aglio in camicia secondo il procedimento (non precotto); non è riportata una quantità di olio aggiuntiva per ungere la ciotola.",
+      "origin": "Preparazione fusion: bao ispirati alla cucina cinese farciti con costine di wagyu di origine gastronomica giapponese; la pagina non la presenta come ricetta tradizionale.",
+      "originalTimes": "Preparazione 50 min; cottura dichiarata 2 h 25 min; riposo impasto 2 ore e ulteriore lievitazione 30 min.",
+      "originalYield": "4 porzioni (numero dei bao non precisato).",
+      "photo": null,
+      "prep": "50 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "490b1b4d8fe0b679acdaffa9c062afde453a9e6f8536e65aeb5cc05a6a3caa20",
+        "previousAppSha256": "490b1b4d8fe0b679acdaffa9c062afde453a9e6f8536e65aeb5cc05a6a3caa20",
+        "reviewedDigest": "0cac7a6ba7c7f7fb80668d6db1a14078b788122795d9ec6168eb6cf5af4a0180"
+      },
+      "rest": "Lievitazione 2 ore + 30 minuti",
+      "reviewedRecordSha256": "0cac7a6ba7c7f7fb80668d6db1a14078b788122795d9ec6168eb6cf5af4a0180",
+      "safety_notes": "Glutine (farina del bao); contiene vino rosso nella preparazione della carne. Consumare preferibilmente appena preparato; la fonte indica conservazione in frigorifero in contenitore chiuso fino a 2 giorni.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/steamed-bao-with-wagyu-ribs.html",
       "steps": [
         "Sciogliere il sale nell’acqua tiepida con il cucchiaio d’olio per il pane. Unire a farina, zucchero e lievito e impastare finché elastico.",
         "Formare un panetto, ungere appena una ciotola, coprire e lasciare lievitare per circa due ore in luogo riparato.",
@@ -1346,16 +1420,8 @@
         "Eliminare il grasso in eccesso dal fondo di cottura, frullare il fondo, tagliare la carne e riportarla nella salsa.",
         "Cuocere i bao nella vaporiera coperta per 15 minuti; farcirli con carne e salsa, completando con erba cipollina."
       ],
-      "photo": null,
-      "serves": "4 porzioni",
-      "prep": "50 minuti",
-      "cook": "2 ore e 25 minuti",
-      "rest": "Lievitazione 2 ore + 30 minuti",
-      "description": "Panini al vapore soffici con ripieno di costine di wagyu cotte con vino rosso, ortaggi e arancia.",
-      "author": "Sebastian Fitarau",
-      "originalYield": "4 porzioni (numero dei bao non precisato).",
-      "originalTimes": "Preparazione 50 min; cottura dichiarata 2 h 25 min; riposo impasto 2 ore e ulteriore lievitazione 30 min.",
-      "temperature": "Cottura in casseruola a fuoco moderato 2 ore; cottura al vapore dei bao 15 minuti."
+      "temperature": "Cottura in casseruola a fuoco moderato 2 ore; cottura al vapore dei bao 15 minuti.",
+      "variants": "La fonte suggerisce separatamente un ripieno con pollo marinato con soia e zenzero oppure tofu marinato con cavolo cinese e funghi shiitake; non indica quantità e procedimento completi per queste alternative: solo note, non versioni approvate."
     },
     {
       "author": "Guglielmo Paolucci",
@@ -2091,13 +2157,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-20261115-12H-03-COCONUT",
-      "name": "Girelle dolci al latte di cocco",
+      "author": "Loredana Cavotta",
+      "baseRecordSha256": "2833eca5aa2587c09100881a547ab03b2d854c279fd734c46996056ec536f53e",
       "category": "Colazione e lievitati dolci",
-      "serves": "10 girelle",
-      "prep": "40 minuti",
       "cook": "14–15 minuti",
-      "rest": "3 ore prima lievitazione + 45 minuti appretto",
+      "description": "Dieci panini dolci arrotolati a spirale, con latte e cocco grattugiato nell’impasto.",
+      "id": "SAP-20261115-12H-03-COCONUT",
       "ingredients": [
         "Impasto: Lievito di birra fresco 6 g",
         "Impasto: Latte di cocco a temperatura ambiente 180 g",
@@ -2109,6 +2174,27 @@
         "Copertura: Burro 20 g",
         "Copertura: Zucchero di canna 30 g"
       ],
+      "name": "Girelle dolci al latte di cocco",
+      "notes": "La fonte dichiara 10 pezzi da circa 2.6 oz; con l'impasto preparato in 10 porzioni da circa 75 g. Conservazione: contenitore per circa 48 ore, breve riscaldamento per 3 minuti in forno caldo. Per congelare consiglia di cuocere inizialmente circa 12 minuti, congelare dopo raffreddamento e completare la cottura da scongelato per 5 min. Non sono attestati diritti di riutilizzo fotografico.",
+      "origin": "Ricetta firmata da Loredana Cavotta; non è documentata una precisa origine geografica.",
+      "originalCategory": "Colazione e lievitati dolci",
+      "originalTimes": "Preparazione 40 min; cottura 14–15 min; prima lievitazione 3 ore e seconda lievitazione 45 min.",
+      "originalTitle": "Sweet buns with coconut milk",
+      "originalYield": "10 girelle",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "40 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "ece94f1c585c7205704f290925e13c4caab78047a67c7696bc4460b7b4e4b336",
+        "previousAppSha256": "ece94f1c585c7205704f290925e13c4caab78047a67c7696bc4460b7b4e4b336",
+        "reviewedDigest": "4f8d22efa46c3339d24e4e5de030d5e654615c8b602309647cc9481aaa9758a3"
+      },
+      "rest": "3 ore prima lievitazione + 45 minuti appretto",
+      "reviewedRecordSha256": "4f8d22efa46c3339d24e4e5de030d5e654615c8b602309647cc9481aaa9758a3",
+      "safety_notes": "Contiene frumento, uovo e latte/burro; attenzione agli allergeni e al forno ventilato a 200 °C. Dopo la cottura raffreddare su supporto idoneo.",
+      "serves": "10 girelle",
+      "source": "https://www.giallozafferano.com/recipes/sweet-buns-with-coconut-milk.html",
+      "sourceOriginalId": "SAP-20261115-12H-03-COCONUT",
       "steps": [
         "Sciogliere i 40 g di burro a calore dolce e lasciarli intiepidire.",
         "Sbriciolare il lievito nel latte di cocco a temperatura ambiente; unire zucchero e cocco rapè.",
@@ -2118,30 +2204,16 @@
         "Adagiare le girelle ben distanziate su carta forno e attendere circa 45 minuti.",
         "Spennellare con il burro di copertura fuso, distribuire lo zucchero di canna e cuocere in forno ventilato caldo per 14–15 minuti."
       ],
-      "source": "https://www.giallozafferano.com/recipes/sweet-buns-with-coconut-milk.html",
-      "description": "Dieci panini dolci arrotolati a spirale, con latte e cocco grattugiato nell’impasto.",
-      "author": "Loredana Cavotta",
-      "origin": "Ricetta firmata da Loredana Cavotta; non è documentata una precisa origine geografica.",
       "temperature": "Forno ventilato preriscaldato a 392 °F (200 °C), per 14–15 minuti.",
-      "notes": "La fonte dichiara 10 pezzi da circa 2.6 oz; con l'impasto preparato in 10 porzioni da circa 75 g. Conservazione: contenitore per circa 48 ore, breve riscaldamento per 3 minuti in forno caldo. Per congelare consiglia di cuocere inizialmente circa 12 minuti, congelare dopo raffreddamento e completare la cottura da scongelato per 5 min. Non sono attestati diritti di riutilizzo fotografico.\n\nLa fonte consente la sostituzione dei 40 g di burro dell'impasto con 1.4 oz di olio di oliva o di semi. Suggerisce, per più aroma, di sostituire 1 oz di farina con 0.9 oz di cocco rapè. Trattare come sostituzioni documentate, non nuova ricetta completa senza ulteriori passaggi.\n\nContiene frumento, uovo e latte/burro; attenzione agli allergeni e al forno ventilato a 200 °C. Dopo la cottura raffreddare su supporto idoneo.",
-      "photo": null,
-      "sourceOriginalId": "SAP-20261115-12H-03-COCONUT",
-      "reviewedRecordSha256": "4f8d22efa46c3339d24e4e5de030d5e654615c8b602309647cc9481aaa9758a3",
-      "baseRecordSha256": "2833eca5aa2587c09100881a547ab03b2d854c279fd734c46996056ec536f53e",
-      "originalTitle": "Sweet buns with coconut milk",
-      "originalCategory": "Colazione e lievitati dolci",
-      "originalYield": "10 girelle",
-      "originalTimes": "Preparazione 40 min; cottura 14–15 min; prima lievitazione 3 ore e seconda lievitazione 45 min.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte consente la sostituzione dei 40 g di burro dell'impasto con 1.4 oz di olio di oliva o di semi. Suggerisce, per più aroma, di sostituire 1 oz di farina con 0.9 oz di cocco rapè. Trattare come sostituzioni documentate, non nuova ricetta completa senza ulteriori passaggi."
     },
     {
-      "id": "SRC-15a064915549e1db",
-      "name": "Crostata al cioccolato fondente con frolla all’arancia",
+      "author": "GialloZafferano (redazione; nessuna firma personale indicata)",
+      "baseRecordSha256": "63fc3cf11e652a3ab899c33ed86cf940e87f7a95e9c06b0e136064ff862ca105",
       "category": "Torte e dolci da forno",
-      "serves": "6 porzioni; stampo da 22 cm",
-      "prep": "40 minuti",
       "cook": "60 minuti dichiarati in scheda; 50 minuti nel procedimento finale",
-      "rest": "1 ora frolla in frigorifero; raffreddamenti non quantificati",
+      "description": "Crostata con frolla profumata all’arancia e crema pasticcera al cioccolato, decorata con piccoli quadrati di impasto.",
+      "id": "SRC-15a064915549e1db",
       "ingredients": [
         "Frolla: 180 g burro morbido",
         "Frolla: 300 g farina 00",
@@ -2156,6 +2228,27 @@
         "Crema: 100 g cioccolato fondente",
         "Per spennellare: panna fresca liquida q.b."
       ],
+      "name": "Crostata al cioccolato fondente con frolla all’arancia",
+      "notes": "La pagina indica 60 min nella scheda sintetica e 50 min nel passo finale in forno: discrepanza conservata in modo visibile, senza correggere la fonte. La panna per spennellare compare come 'to taste' e rimane q.b.; non aggiungere quantità dal procedimento. La crema va raffreddata, coperta a contatto e poi refrigerata. Conservazione fonte: 3 giorni in frigorifero, coperta; frolla preparabile il giorno prima o congelabile.",
+      "origin": "Ricetta di crostata alla crema di cioccolato pubblicata da GialloZafferano; la fonte non attesta una specifica provenienza regionale.",
+      "originalCategory": "Torte e dolci da forno",
+      "originalTimes": "Preparazione 40 minuti; cottura dichiarata nella scheda introduttiva 60 minuti, mentre il procedimento finale indica 50 minuti di forno; riposo frolla 1 ora in frigorifero; raffreddamenti di crema e dolce senza durata numerica.",
+      "originalTitle": "Chocolate Tart",
+      "originalYield": "6 porzioni; stampo da 22 cm",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "40 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "4ce667d2fe3440fe22d9322529470b638729755e40dd6fb6cd487119e965f5ab",
+        "previousAppSha256": "4ce667d2fe3440fe22d9322529470b638729755e40dd6fb6cd487119e965f5ab",
+        "reviewedDigest": "21dc9754d7449b95134cc7abf546fa511ca2577f447d4bc8b7b12a46e3a311e7"
+      },
+      "rest": "1 ora frolla in frigorifero; raffreddamenti non quantificati",
+      "reviewedRecordSha256": "21dc9754d7449b95134cc7abf546fa511ca2577f447d4bc8b7b12a46e3a311e7",
+      "safety_notes": "Contiene glutine (farina), latte (burro, latte e panna) e uova. Prestare attenzione alla crema calda e al forno, raffreddare e conservare secondo la fonte in frigorifero.",
+      "serves": "6 porzioni; stampo da 22 cm",
+      "source": "https://www.giallozafferano.com/recipes/chocolate-tart.html",
+      "sourceOriginalId": "SRC-15a064915549e1db",
       "steps": [
         "Setacciare la farina e unire zucchero, lievito, burro morbido e tuorli; impastare brevemente con scorza d’arancia, formando un panetto. Avvolgerlo e refrigerarlo per 1 ora.",
         "Tritare il cioccolato e riscaldare il latte. In una ciotola lavorare le due uova con lo zucchero; incorporare l’amido setacciato fino a eliminare i grumi.",
@@ -2164,21 +2257,8 @@
         "Farcire con la crema al cioccolato ormai fredda e livellare. Stendere i ritagli, tagliare piccoli quadrati e disporli come decorazione a scacchiera; spennellare la pasta con poca panna.",
         "Cuocere nel ripiano basso del forno statico preriscaldato a circa 160 °C per circa 50 minuti. Lasciare raffreddare prima di sformare."
       ],
-      "source": "https://www.giallozafferano.com/recipes/chocolate-tart.html",
-      "description": "Crostata con frolla profumata all’arancia e crema pasticcera al cioccolato, decorata con piccoli quadrati di impasto.",
-      "author": "GialloZafferano (redazione; nessuna firma personale indicata)",
-      "origin": "Ricetta di crostata alla crema di cioccolato pubblicata da GialloZafferano; la fonte non attesta una specifica provenienza regionale.",
       "temperature": "Forno statico preriscaldato a 320 °F (circa 160 °C); ripiano basso, 50 minuti secondo i passaggi.",
-      "notes": "La pagina indica 60 min nella scheda sintetica e 50 min nel passo finale in forno: discrepanza conservata in modo visibile, senza correggere la fonte. La panna per spennellare compare come 'to taste' e rimane q.b.; non aggiungere quantità dal procedimento. La crema va raffreddata, coperta a contatto e poi refrigerata. Conservazione fonte: 3 giorni in frigorifero, coperta; frolla preparabile il giorno prima o congelabile.\n\nPer la frolla si possono sostituire i semi di vaniglia alla scorza d'arancia come suggerisce la fonte, senza quantità numeriche alternative. Per impastare a macchina, la fonte consiglia burro freddo anziché morbido. Non creare una formulazione completa ulteriore senza ulteriori dosi.\n\nContiene glutine (farina), latte (burro, latte e panna) e uova. Prestare attenzione alla crema calda e al forno, raffreddare e conservare secondo la fonte in frigorifero.",
-      "photo": null,
-      "sourceOriginalId": "SRC-15a064915549e1db",
-      "reviewedRecordSha256": "21dc9754d7449b95134cc7abf546fa511ca2577f447d4bc8b7b12a46e3a311e7",
-      "baseRecordSha256": "63fc3cf11e652a3ab899c33ed86cf940e87f7a95e9c06b0e136064ff862ca105",
-      "originalTitle": "Chocolate Tart",
-      "originalCategory": "Torte e dolci da forno",
-      "originalYield": "6 porzioni; stampo da 22 cm",
-      "originalTimes": "Preparazione 40 minuti; cottura dichiarata nella scheda introduttiva 60 minuti, mentre il procedimento finale indica 50 minuti di forno; riposo frolla 1 ora in frigorifero; raffreddamenti di crema e dolce senza durata numerica.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Per la frolla si possono sostituire i semi di vaniglia alla scorza d'arancia come suggerisce la fonte, senza quantità numeriche alternative. Per impastare a macchina, la fonte consiglia burro freddo anziché morbido. Non creare una formulazione completa ulteriore senza ulteriori dosi."
     },
     {
       "author": "Dassana Amit",
