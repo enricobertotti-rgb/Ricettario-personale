@@ -44976,6 +44976,66 @@
         "Cuocere a 160 °C per circa 45 minuti."
       ],
       "temperature": "160 °C; modalità del forno e preriscaldamento non dichiarati."
+    },
+    {
+      "author": "Non dichiarato",
+      "baseRecordSha256": "a1518029f7f89fb2949b70b42b65dc3a8bce59fa705ff5db0cf99b289517f46b",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "30 minuti; rimuovere la carta a metà cottura.",
+      "description": "Torta con guscio di frolla, ripieno di mandorle e canditi e copertura di tagliatelle fresche dolci.",
+      "id": "SRC-1631d817c0eb8aca",
+      "ingredients": [
+        "Frolla: 250 g di farina",
+        "Frolla: 100 g di zucchero",
+        "Frolla: 1 uovo",
+        "Frolla: 80 g di burro",
+        "Frolla: 1 cucchiaino di lievito in polvere",
+        "Frolla: 1 pizzico di sale",
+        "Ripieno: 400 g di mandorle",
+        "Ripieno: 180 g di zucchero",
+        "Ripieno: 100 g di cedro e arancia canditi",
+        "Ripieno e copertura: 200 g di burro",
+        "Copertura: 50 g di zucchero vanigliato",
+        "Ripieno: liquore Sassolino oppure alla mandorla amara (quantità non dichiarata)",
+        "Ripieno: 80 g di amaretti (facoltativi)",
+        "Sfoglia: 200 g di farina",
+        "Sfoglia: 2 uova",
+        "Sfoglia: acqua se necessaria",
+        "Per la teglia: burro (quantità non dichiarata nel procedimento)",
+        "Per finire: zucchero a velo (quantità non dichiarata nel procedimento)"
+      ],
+      "name": "Torta di tagliatelle emiliana con frolla, mandorle e canditi",
+      "notes": "Bologna Welcome riproduce una ricetta da La Mercanzia. La pagina riferisce deposito presso la Camera di commercio di Bologna il 13 ottobre 2005; non è stato consultato l'atto originale. Distinta dalla formulazione mantovana senza frolla e canditi. Conservazione e raffreddamento non dichiarati. Il liquore è previsto dalla fonte senza quantità; anche il burro per ungere e lo zucchero a velo non sono quantificati. I 50 g di burro per la copertura si ricavano dai 200 g totali meno i 150 g indicati per il ripieno. Gli amaretti sono facoltativi.",
+      "origin": "Emilia-Romagna, Bologna: attribuzione secondo Bologna Welcome.",
+      "originalTimes": {
+        "cook": "30 minuti; rimuovere la carta a metà cottura.",
+        "prep": "Non dichiarata",
+        "rest": "Sfoglia: 1 ora; asciugatura e riposo della frolla non quantificati.",
+        "total": "Almeno 1 ora e 30 minuti di fasi note, oltre al lavoro e alle attese non quantificate; durata complessiva non determinabile. Il riposo della frolla può sovrapporsi ad altre fasi, non sommato arbitrariamente."
+      },
+      "originalTitle": "Torta di tagliatelle",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "prep": "Non dichiarata",
+      "publisher": "Bologna Welcome",
+      "rest": "Sfoglia: 1 ora; asciugatura e riposo della frolla non quantificati.",
+      "reviewedRecordSha256": "62ff8d70cb56b34b8f9bde90a44eb5d968eb3950496fcfd2cb1cbc6d135058f4",
+      "serves": "4 porzioni",
+      "source": "https://www.bolognawelcome.com/it/altro/ricette-e-prodotti-tipici/torta-di-tagliatelle-",
+      "sourceOriginalId": "SRC-1631d817c0eb8aca",
+      "sourceReviewRevision": "CUR-ROLES04-20261207-SRC-1631d817c0eb8aca-R1",
+      "steps": [
+        "Impastare la farina della sfoglia con le uova, aiutandosi se necessario con poca acqua. Coprire con un canovaccio e lasciare riposare un'ora.",
+        "Tirare una sfoglia sottile, lasciarla asciugare leggermente, arrotolarla e ricavare tagliatelle molto sottili.",
+        "Per la frolla unire farina, lievito, sale, uovo, burro ammorbidito e zucchero. Lavorare rapidamente fino a ottenere un composto omogeneo, formare una palla, avvolgerla e lasciarla riposare in luogo fresco.",
+        "Tritare finemente mandorle, canditi e, se utilizzati, amaretti. Mescolare con lo zucchero del ripieno, 150 g di burro fuso e il liquore.",
+        "Rivestire una teglia imburrata con la frolla, livellare il ripieno e coprire con le tagliatelle. Distribuire il burro fuso residuo (50 g, per differenza) e lo zucchero vanigliato.",
+        "Coprire con carta da forno, cuocere a 170 °C per 30 minuti; togliere la carta a metà cottura per ottenere la doratura. Terminare con zucchero a velo."
+      ],
+      "temperature": "Forno 170 °C; modalità non dichiarata."
     }
   ]
 }
