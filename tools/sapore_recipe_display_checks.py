@@ -30,8 +30,8 @@ def assert_recipe_display(page, recipe, expected=None, scope='.r3Recipe'):
         result[field] = len(wanted)
     original = recipe.get('originalTimes')
     structured = original if isinstance(original, dict) else {}
-    for field in ('prep', 'cook', 'rest'):
-        value = recipe.get(field)
+    for field in ('prep', 'cook', 'rest', 'total'):
+        value = structured.get(field) if field == 'total' else recipe.get(field)
         if not isinstance(value, str) or not value.strip():
             value = structured.get(field)
         wanted = value if isinstance(value, str) and value.strip() else None

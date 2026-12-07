@@ -53,9 +53,10 @@ try:
                 {'steps': ['Mescolare.'], 'notes': ['Prima nota.', 'Seconda nota.'],
                  'safety_notes': ['Conservazione dichiarata.', 'Allergeni dichiarati.'],
                  'variants': ['Variante A.', 'Variante B.'],
-                 'originalTimes': {'prep': '8 min', 'cook': '20 min', 'rest': 'almeno 1 ora'}},
+                 'originalTimes': {'prep': '8 min', 'cook': '20 min', 'rest': 'almeno 1 ora',
+                                   'total': 'Riferimento parziale: almeno 1 ora e 28 min; totale esatto non calcolabile.'}},
                 {'steps': ['Mescolare.'], 'notes': 'Nota precedente.', 'prep': '10 min',
-                 'originalTimes': {'prep': '8 min', 'cook': '20 min'}, 'variants': []},
+                 'originalTimes': {'prep': '8 min', 'cook': '20 min', 'total': ' '}, 'variants': []},
                 {'steps': ['Mescolare.'], 'notes': [], 'safety_notes': ' ', 'variants': None},
                 {'steps': ['Mescolare.'], 'notes': '<img src=x onerror=alert(1)>',
                  'safety_notes': '<script>alert(1)</script>', 'variants': ['<b>Testo letterale</b>'],
@@ -67,6 +68,19 @@ try:
                 assert_recipe_display(page, fixture, scope='#displayFixture')
                 assert page.locator('#displayFixture script, #displayFixture img, #displayFixture b, #displayFixture em').count() == 0
                 assert json.dumps(fixture, sort_keys=True) == before
+            # Exercise the exact real regression on screen and print, at every viewport.
+            pinza_id = 'SRC-5cae725092afd0bc'
+            pinza_expected = next(row for row in json.loads((ROOT / 'app/data/published-r15.json').read_text())['recipes'] if row['id'] == pinza_id)
+            assert isinstance(pinza_expected['originalTimes']['total'], str) and pinza_expected['originalTimes']['total'].strip()
+            page.locator('#displayFixture').evaluate('(node) => node.remove()')
+            page.goto(url + '#recipe=' + pinza_id)
+            page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'")
+            page.wait_for_selector('.r3Recipe [data-recipe-field="total"] dd')
+            pinza_actual = page.evaluate('id => RECIPES.find(r => r.id === id)', pinza_id)
+            assert_recipe_display(page, pinza_actual, pinza_expected)
+            page.emulate_media(media='print')
+            assert_recipe_display(page, pinza_actual, pinza_expected)
+            page.emulate_media(media='screen')
             assert page.evaluate('JSON.stringify(RECIPES)') == snapshot
             assert not errors, errors
             report.append({'viewport': [width, height], 'screen': screen, 'print': printed,

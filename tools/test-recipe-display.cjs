@@ -23,6 +23,18 @@ for(const key of ['notes','safety_notes','variants'])assert.ok(!absent.includes(
 const legacy=sandbox.recipeMetrics({serves:4,prep:'10 min',originalTimes:{prep:'8 min',cook:'20 min',rest:'1 ora'}});
 assert.ok(legacy.includes('10 min')&&!legacy.includes('8 min'));
 assert.ok(legacy.includes('20 min')&&legacy.includes('1 ora')&&legacy.includes('<dd>4</dd>'));
+// TEMPI06: preserve the source's full total, including qualifications.
+const totalText='Riferimento parziale: circa 5 ore; totale esatto non calcolabile.';
+const structuredTime={prep:'10 min',originalTimes:{total:totalText,rest:'1 ora'}};
+const totalBefore=JSON.stringify(structuredTime), totalHtml=sandbox.recipeMetrics(structuredTime);
+assert.ok(totalHtml.includes('data-recipe-field="total"')&&totalHtml.includes('<dt>Tempo totale</dt>')&&totalHtml.includes('<dd>'+sandbox.esc(totalText)+'</dd>'));
+assert.equal(JSON.stringify(structuredTime),totalBefore);
+for(const missing of [null,' ',{},42])assert.ok(!sandbox.recipeMetrics({originalTimes:{total:missing}}).includes('data-recipe-field="total"'));
+assert.ok(!sandbox.recipeMetrics({originalTimes:'Tempo testuale precedente'}).includes('data-recipe-field="total"'));
+assert.ok(sandbox.recipeMetrics({originalTimes:{total:'<em>Testo letterale</em>'}}).includes('&lt;em&gt;Testo letterale&lt;/em&gt;'));
+const pinza=feed.find(r=>r.id==='SRC-5cae725092afd0bc');
+assert.ok(pinza&&typeof pinza.originalTimes?.total==='string'&&pinza.originalTimes.total.trim(),'Pinza regression fixture missing');
+assert.ok(sandbox.recipeMetrics(pinza).includes('<dd>'+sandbox.esc(pinza.originalTimes.total)+'</dd>'));
 // Every supported field in the current public feed must survive display escaping.
 for(const r of feed){
  const html=sandbox.recipeMethod(r)+sandbox.recipeMetrics(r);
@@ -30,5 +42,6 @@ for(const r of feed){
   if(typeof text==='string'&&text.trim())assert.ok(html.includes(sandbox.esc(text)),r.id+' '+field);
  }
  if(typeof r.originalTimes==='string'&&r.originalTimes.trim())assert.ok(html.includes(sandbox.esc(r.originalTimes)),r.id+' originalTimes');
+ if(typeof r.originalTimes?.total==='string'&&r.originalTimes.total.trim())assert.ok(html.includes('<dd>'+sandbox.esc(r.originalTimes.total)+'</dd>'),r.id+' total');
 }
-console.log(JSON.stringify({ok:true,feed_recipes:feed.length,groups:6,recipe_unchanged:true}));
+console.log(JSON.stringify({ok:true,feed_recipes:feed.length,groups:7,recipe_unchanged:true}));
