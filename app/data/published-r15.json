@@ -45970,6 +45970,60 @@
         "Tenendo il fuoco al minimo, immergere le ciambelline nello sciroppo e rigirare con delicatezza sino a quando diventano bianche per la formazione della glassa."
       ],
       "temperature": "Forno preriscaldato a 180 °C; modalità non dichiarata. Glassa: bollore a fuoco moderato, poi fuoco minimo, senza temperatura numerica."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "bc900766f9d60dadd23c60e0c1af989404811117ed4cf481385867efa17937d9",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Circa 50–60 minuti.",
+      "description": "Dolce da forno di recupero con farine bianca e gialla, pangrattato, frutta fresca ed essiccata, profumato agli agrumi.",
+      "id": "SRC-20eea1afe83dce53",
+      "ingredients": [
+        "100 g farina gialla",
+        "200 g farina bianca",
+        "100 g pangrattato",
+        "200 g zucchero oppure miele",
+        "3 uova",
+        "Mezzo litro di latte",
+        "100 g uva passa",
+        "100 g fichi secchi a pezzetti",
+        "Scorza di 1 limone",
+        "Scorza di 1 arancia",
+        "Mezzo kg di mele sbucciate e a pezzetti",
+        "Mezzo bicchiere di olio extravergine di oliva",
+        "1 cucchiaino di sale"
+      ],
+      "name": "Bustrengo riminese con mele, fichi secchi e uvetta — Riviera di Rimini",
+      "notes": "La fonte Riviera di Rimini indica 200 g di zucchero oppure miele, senza precisare quando unirlo. In una variante romagnola pubblicata da Lo scrigno del buongusto (https://blog.giallozafferano.it/loscrignodelbuongusto/bustrengo-ricetta-romagnola/), il dolcificante viene incorporato nell'impasto prima della frutta: indicazione pratica comparativa, non passaggio attestato dalla fonte originale. Le differenze di olio, lievito e ammollo della variante non vengono trasferite. L'olio per ungere la teglia non è quantificato separatamente. Resa e conservazione non dichiarate.",
+      "origin": "Rimini, Emilia-Romagna; formulazione pubblicata dal portale Riviera di Rimini.",
+      "originalTimes": {
+        "cook": "Circa 50–60 minuti.",
+        "prep": "Preparazione attiva non quantificata.",
+        "rest": "Riposi, lievitazione e raffreddamento non quantificati; la fonte non prescrive ammollo dell’uvetta.",
+        "total": "50–60 minuti di cottura; preparazione e raffreddamento non quantificati. Totale complessivo non determinabile."
+      },
+      "originalTitle": "Bustrengo",
+      "originalYield": "Resa, dimensioni della teglia e numero di porzioni non dichiarati.",
+      "photo": null,
+      "prep": "Preparazione attiva non quantificata.",
+      "publisher": "Riviera di Rimini",
+      "rest": "Riposi, lievitazione e raffreddamento non quantificati; la fonte non prescrive ammollo dell’uvetta.",
+      "reviewedRecordSha256": "c066efb10055beb25bde3b42ba389a0f3ab096ca8eb4ebce06738c3b19aeff66",
+      "serves": "Resa, dimensioni della teglia e numero di porzioni non dichiarati.",
+      "source": "https://riviera.rimini.it/it/enogastronomia/ricette/ricetta-bustrengo",
+      "sourceOriginalId": "SRC-20eea1afe83dce53",
+      "sourceReviewRevision": "CUR-ROLES04-20261207-SRC-20eea1afe83dce53-R1",
+      "steps": [
+        "Mescolare le due farine e il pangrattato con le uova intere, l’olio e il sale, unendo il latte per amalgamare.",
+        "Incorporare le mele, i fichi secchi e l’uvetta; aggiungere le scorze grattugiate degli agrumi.",
+        "Ungere con olio una teglia da forno e trasferirvi l’impasto.",
+        "Cuocere a 160–170 °C per circa 50–60 minuti.",
+        "Servire in pezzi grandi, accompagnati da vino dolce o passito."
+      ],
+      "temperature": "160–170 °C; modalità del forno non dichiarata."
     }
   ]
 }
