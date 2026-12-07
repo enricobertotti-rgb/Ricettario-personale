@@ -28,8 +28,9 @@ on:
         description: 'Optional private SHA, rechecked before mutations'
         type: string
         required: false
-  # MAINTENANCE07: periodic trigger paused by the owner's 7 Dec mandate.
-  # Restore the original cron (17 1,5,9,13,17,21 * * *) after acceptance.
+  # MAINTENANCE07 accepted after W427 restore audit; original schedule restored.
+  schedule:
+    - cron: '17 1,5,9,13,17,21 * * *'
 permissions:
   contents: write
   actions: write
