@@ -45862,6 +45862,63 @@
         "Completare con zucchero a velo."
       ],
       "temperature": "180 °C, forno già caldo; modalità non dichiarata."
+    },
+    {
+      "author": "Non dichiarato",
+      "baseRecordSha256": "48039de4c6d2c0aebb463519531b71fec37dc1dc2618c4426cd7a5f5e72624f5",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "Circa 1 ora.",
+      "description": "Dolce lievitato farcito con mostarda, frutta secca e cacao, chiuso senza foro centrale e rifinito con miele e rum.",
+      "id": "SRC-5cae725092afd0bc",
+      "ingredients": [
+        "1 kg farina",
+        "50 g lievito di birra",
+        "Acqua tiepida: qualche cucchiaio, poi un bicchiere (dal procedimento)",
+        "1 uovo",
+        "300 g mostarda bolognese oppure marmellata di albicocche o susine",
+        "75 g mandorle pelate e sbriciolate",
+        "75 g noci e nocciole tritate (quantità complessiva)",
+        "25 g cacao amaro in polvere",
+        "25 g zibibbo (uvetta nel procedimento)",
+        "1 bicchiere di rum per l’ammollo",
+        "75 g fichi secchi",
+        "75 g burro fuso",
+        "Scorza grattugiata di 1 limone",
+        "Miele per finitura: un po’, dose non quantificata",
+        "Rum per finitura: un goccio"
+      ],
+      "name": "Pinza montanara bolognese lievitata con mostarda, frutta secca e rum",
+      "notes": "La lista usa zibibbo e il procedimento uvetta. Il luogo fresco e asciutto della prima lievitazione è riportato come nella fonte. Noci e nocciole: 75 g complessivi, ripartizione non dichiarata. La fotografia mostra granella chiara in superficie non prescritta nella formula testuale: non aggiunta agli ingredienti. Conservazione e raffreddamento non dichiarati.",
+      "origin": "Bologna, Emilia-Romagna, secondo la fonte.",
+      "originalTimes": {
+        "cook": "Circa 1 ora.",
+        "prep": "Non quantificata separatamente.",
+        "rest": "15–20 minuti; poi 2 ore; infine più di 2 ore. Ammollo uvetta non quantificato.",
+        "total": "Riferimento parziale: circa 5 ore e 15–20 minuti, senza il tempo eccedente le due ore dell’ultima lievitazione, le lavorazioni attive e le eventuali attese non sovrapposte. Totale esatto non calcolabile."
+      },
+      "originalTitle": "Pinza Montanara",
+      "originalYield": "8 persone.",
+      "photo": null,
+      "prep": "Non quantificata separatamente.",
+      "publisher": "Bologna Welcome",
+      "rest": "15–20 minuti; poi 2 ore; infine più di 2 ore. Ammollo uvetta non quantificato.",
+      "reviewedRecordSha256": "2018f187ccd3f4010875daf50992191d47d96b9a3f246b6e1ba31b7440d1a4db",
+      "serves": "8 persone.",
+      "source": "https://www.bolognawelcome.com/it/altro/ricette-e-prodotti-tipici/pinza-montanara-",
+      "sourceOriginalId": "SRC-5cae725092afd0bc",
+      "sourceReviewRevision": "CUR-ROLES04-20261207-SRC-5cae725092afd0bc-R1",
+      "steps": [
+        "Sbriciolare il lievito nella farina, mescolare con alcuni cucchiai di acqua tiepida e lasciare lievitare per 15–20 minuti in luogo fresco e asciutto.",
+        "Aggiungere un bicchiere di acqua tiepida e l’uovo, lavorare l’impasto, coprirlo con un panno e lasciarlo riposare per due ore.",
+        "Riprendere l’impasto sul tagliere, lavorarlo ancora e stenderlo con il mattarello a circa 2 cm di spessore.",
+        "Ammorbidire l’uvetta nel bicchiere di rum. In un recipiente riunire mostarda (o marmellata), mandorle, noci e nocciole, cacao, uvetta ammorbidita, fichi sminuzzati, burro fuso e scorza di limone. Non aggiungere zucchero: la fonte indica che basta quello della marmellata.",
+        "Distribuire il ripieno sulla pasta e racchiuderlo nell’impasto, formando un dolce arrotondato o semirettangolare privo di foro centrale.",
+        "Lasciar lievitare per oltre due ore, quindi cuocere in forno a 180 °C per circa un’ora. All’uscita distribuire sulla superficie miele mescolato con un goccio di rum."
+      ],
+      "temperature": "180 °C; modalità forno non dichiarata."
     }
   ]
 }
