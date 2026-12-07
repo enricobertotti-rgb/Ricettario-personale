@@ -2388,16 +2388,12 @@
       "variants": "La fonte indica che il castagnaccio si può gustare anche tiepido oppure freddo; non segnala una variante alternativa con dosi quantificate."
     },
     {
-      "id": "SAP-20261115-12H-04-FRIEDMILK",
-      "name": "Latte fritto siciliano al limone",
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
+      "baseRecordSha256": "24f8013336f37d3cd7ba2b7555dac7e2af5bfa476a31ddd33f36d956976028ae",
       "category": "Biscotti e piccola pasticceria",
-      "source": "https://www.giallozafferano.com/recipes/fried-milk.html",
-      "originalYield": "8 porzioni, circa 18 pezzi con stampo da 26 × 19 cm",
-      "originalTimes": "Preparazione 10 min; cottura 10 min dichiarati; riposo in frigorifero 12 ore o una notte; frittura circa 1 minuto per lotto.",
-      "serves": "8 porzioni, circa 18 pezzi con stampo da 26 × 19 cm",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Bocconi di crema di latte e amido al limone, rassodati in frigorifero, impanati due volte con uova e pangrattato e fritti fino a doratura.",
+      "id": "SAP-20261115-12H-04-FRIEDMILK",
       "ingredients": [
         "Crema — 800 g latte intero",
         "Crema — 200 g amido di mais",
@@ -2407,6 +2403,28 @@
         "Panatura — 200 g pangrattato",
         "Frittura — olio di semi di arachide q.b. (quantità non indicata dalla fonte)"
       ],
+      "name": "Latte fritto siciliano al limone",
+      "notes": "Confrontati tutti i sette ingredienti con le quantità della lista ufficiale; l'olio di frittura è q.b. perché così indicato nella fonte. Il sito dichiara 8 porzioni e specifica circa 18 pezzi con la teglia indicata, 12 ore di riposo e doppia panatura. Tradizione delle Clarisse presentata come racconto della fonte, non come certezza storica. Nessuna immagine riprodotta.",
+      "origin": "Sicilia, Italia; la fonte racconta un legame con il Carnevale e con la tradizione delle Clarisse, senza che ciò costituisca un'attestazione storica indipendente.",
+      "originalCategory": "Dolci regionali",
+      "originalTimes": "Preparazione 10 min; cottura 10 min dichiarati; riposo in frigorifero 12 ore o una notte; frittura circa 1 minuto per lotto.",
+      "originalTitle": "Fried milk",
+      "originalYield": "8 porzioni, circa 18 pezzi con stampo da 26 × 19 cm",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "440d296944a6be0fc413d8eda7e528fa9e58745538404d9d07d0d0f1827eccf9",
+        "previousAppSha256": "440d296944a6be0fc413d8eda7e528fa9e58745538404d9d07d0d0f1827eccf9",
+        "reviewedDigest": "02ecc27b4a16e55547b06366af285389a6248f854b0e03b55b98ba6c9eb8e452"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "02ecc27b4a16e55547b06366af285389a6248f854b0e03b55b98ba6c9eb8e452",
+      "safety_notes": "Contiene latte, uova e glutine; la frittura usa olio di arachidi. Maneggiare l'olio caldo con cautela. La fonte consiglia consumo immediato e sconsiglia la conservazione del prodotto fritto.",
+      "serves": "8 porzioni, circa 18 pezzi con stampo da 26 × 19 cm",
+      "source": "https://www.giallozafferano.com/recipes/fried-milk.html",
+      "sourceOriginalId": "SAP-20261115-12H-04-FRIEDMILK",
+      "sourceReviewRevision": "CUR-R14-20261120-FRIEDMILK-R1",
       "steps": [
         "Mescolare in una ciotola l'amido di mais, lo zucchero e la scorza grattugiata del limone.",
         "Scaldare il latte quasi a bollore e versarlo gradualmente sulle polveri, mescolando per evitare grumi.",
@@ -2416,20 +2434,9 @@
         "Passare ciascun pezzo prima nelle uova sbattute e poi nel pangrattato; ripetere il passaggio in entrambi per ottenere una doppia panatura.",
         "Portare l'olio di arachidi a circa 170 °C e friggere pochi pezzi alla volta per circa 1 minuto, fino a doratura. Scolare su carta assorbente e servire caldi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "02ecc27b4a16e55547b06366af285389a6248f854b0e03b55b98ba6c9eb8e452",
-      "author": "Redazione GialloZafferano (autore individuale non indicato)",
       "temperature": "Latte quasi a bollore; crema addensata a fuoco basso; olio per frittura a 340 °F, circa 170 °C.",
-      "description": "Bocconi di crema di latte e amido al limone, rassodati in frigorifero, impanati due volte con uova e pangrattato e fritti fino a doratura.",
-      "origin": "Sicilia, Italia; la fonte racconta un legame con il Carnevale e con la tradizione delle Clarisse, senza che ciò costituisca un'attestazione storica indipendente.",
-      "notes": "Confrontati tutti i sette ingredienti con le quantità della lista ufficiale; l'olio di frittura è q.b. perché così indicato nella fonte. Il sito dichiara 8 porzioni e specifica circa 18 pezzi con la teglia indicata, 12 ore di riposo e doppia panatura. Tradizione delle Clarisse presentata come racconto della fonte, non come certezza storica. Nessuna immagine riprodotta.\n\nNote sicurezza: Contiene latte, uova e glutine; la frittura usa olio di arachidi. Maneggiare l'olio caldo con cautela. La fonte consiglia consumo immediato e sconsiglia la conservazione del prodotto fritto.",
-      "originalTitle": "Fried milk",
-      "originalCategory": "Dolci regionali",
-      "baseRecordSha256": "24f8013336f37d3cd7ba2b7555dac7e2af5bfa476a31ddd33f36d956976028ae",
-      "sourceOriginalId": "SAP-20261115-12H-04-FRIEDMILK",
-      "sourceReviewRevision": "CUR-R14-20261120-FRIEDMILK-R1",
       "variantNotes": "La fonte suggerisce come varianti aromatiche cannella o scorza d'arancia e, per il servizio, cioccolato fondente fuso; senza dosi indicate, non aggiunte agli ingredienti base.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte suggerisce come varianti aromatiche cannella o scorza d'arancia e, per il servizio, cioccolato fondente fuso; senza dosi indicate, non aggiunte agli ingredienti base."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non specificato)",
@@ -4327,16 +4334,10 @@
       "notes": "Confrontati 17 ingredienti, con quantità e applicazione tra sfoglia, ripieno, cottura e servizio; l'acqua nel ripieno (3 cucchiai) resta distinta dall'acqua della sfoglia (150 g) e della padella (q.b.). Autrice originale Rosy Chin, 28 pezzi, 4 porzioni, 30 min preparazione, 15 min cottura, 30 min riposo della pasta e 60 min di marinatura. Nessuna immagine incorporata."
     },
     {
-      "id": "SAP-20261115-12H-01-FOUGASSE",
-      "name": "Fougasse provenzale con biga",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/fougasse.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Fougasse",
-      "originalYield": "2 fougasse",
-      "originalTimes": "Preparazione attiva 20 minuti, cottura dichiarata 25 minuti; biga in frigorifero almeno 12 ore; prima lievitazione almeno 1 ora; seconda lievitazione 45 minuti; cottura statica 20–25 minuti o ventilata 15–18 minuti.",
-      "temperature": "Forno statico 375 °F (circa 190 °C); alternativa forno ventilato 340 °F (circa 170 °C). Scongelamento del pane cotto a 250 °F (circa 120 °C) secondo la fonte.",
-      "serves": "2 fougasse",
+      "category": "Pane, focacce e panini",
+      "description": "Pane piatto provenzale preparato con un preimpasto maturato in frigorifero e decorato con incisioni a spiga; bordo croccante e centro morbido.",
+      "id": "SAP-20261115-12H-01-FOUGASSE",
       "ingredients": [
         "Biga — 140 g farina Manitoba",
         "Biga — 90 ml acqua",
@@ -4346,6 +4347,22 @@
         "Impasto — 120 g acqua tiepida",
         "Impasto — 10 g sale fino"
       ],
+      "name": "Fougasse provenzale con biga",
+      "notes": "Confrontati tutti i sette ingredienti e i passaggi della pagina originale. Incoerenza di conversione sulla fonte: per l'acqua della biga compare '2 tbsp (90 ml)', valori non equivalenti; conservati i 90 ml metrici senza attribuire un'equivalenza corretta. 'Tutta la biga' non aggiunta agli ingredienti come ingrediente ulteriore, essendo composta dai primi tre. Nessuna fotografia utilizzata.",
+      "origin": "Provenza, Francia; pane tradizionale della regione con tagli decorativi a spiga.",
+      "originalTimes": "Preparazione attiva 20 minuti, cottura dichiarata 25 minuti; biga in frigorifero almeno 12 ore; prima lievitazione almeno 1 ora; seconda lievitazione 45 minuti; cottura statica 20–25 minuti o ventilata 15–18 minuti.",
+      "originalTitle": "Fougasse",
+      "originalYield": "2 fougasse",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "b58c558ab3a78c12f9b4d4a5d733e78cca341b126bdd5020e8ce1f84a09d6560",
+        "previousAppSha256": "b58c558ab3a78c12f9b4d4a5d733e78cca341b126bdd5020e8ce1f84a09d6560",
+        "reviewedDigest": "a34e99096f95d2cb8626d47f24ecdabdb4bda1bda8b4c6870f0819602d171b31"
+      },
+      "reviewedRecordSha256": "a34e99096f95d2cb8626d47f24ecdabdb4bda1bda8b4c6870f0819602d171b31",
+      "safety_notes": "Allergene: glutine. Consumare preferibilmente entro poche ore; conservare al massimo un paio di giorni in un sacchetto di carta. La fonte indica congelamento del pane già cotto fino a 20 giorni; scongelare lentamente in forno a circa 120 °C.",
+      "serves": "2 fougasse",
+      "source": "https://www.giallozafferano.com/recipes/fougasse.html",
       "steps": [
         "Preparare la biga con 140 g di farina Manitoba, 3 g di lievito di birra e 90 ml d'acqua; impastare rapidamente fino a una massa compatta e rustica.",
         "Coprire il preimpasto e lasciarlo maturare in frigorifero per almeno 12 ore.",
@@ -4356,11 +4373,8 @@
         "Disporre le forme su carta da forno e lasciarle lievitare per ulteriori 45 minuti, evitando che la copertura si attacchi alla pasta.",
         "Cuocere in forno statico preriscaldato a circa 190 °C per 20–25 minuti, oppure in ventilato a circa 170 °C per 15–18 minuti, finché dorate; far raffreddare su gratella."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "a34e99096f95d2cb8626d47f24ecdabdb4bda1bda8b4c6870f0819602d171b31",
-      "description": "Pane piatto provenzale preparato con un preimpasto maturato in frigorifero e decorato con incisioni a spiga; bordo croccante e centro morbido.",
-      "origin": "Provenza, Francia; pane tradizionale della regione con tagli decorativi a spiga.",
-      "notes": "Confrontati tutti i sette ingredienti e i passaggi della pagina originale. Incoerenza di conversione sulla fonte: per l'acqua della biga compare '2 tbsp (90 ml)', valori non equivalenti; conservati i 90 ml metrici senza attribuire un'equivalenza corretta. 'Tutta la biga' non aggiunta agli ingredienti come ingrediente ulteriore, essendo composta dai primi tre. Nessuna fotografia utilizzata."
+      "temperature": "Forno statico 375 °F (circa 190 °C); alternativa forno ventilato 340 °F (circa 170 °C). Scongelamento del pane cotto a 250 °F (circa 120 °C) secondo la fonte.",
+      "variants": "La fonte documenta varianti con olive, noci, erbe aromatiche o formaggi, senza quantità: non inserite tra gli ingredienti base. Nel caso di impasto troppo morbido, la fonte consente 1–2 cucchiai di farina aggiuntiva, solo come correzione condizionale, non inclusa nella formula. Suggerisce accompagnamento con formaggi o salumi, separato dagli ingredienti del pane."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
@@ -4507,16 +4521,10 @@
       "variants": "La fonte propone come alternative funghi trasformati in crema con frullatore a immersione; carciofi al posto dei funghi; pasta brisée al posto della sfoglia. Nessuna equivalenza di quantità riportata per queste varianti."
     },
     {
-      "id": "SAP-20261115-12H-08-CHOUX",
-      "name": "Bignè salati con pancetta, noci e Grana",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/savory-cream-puffs-with-bacon-and-walnuts.html",
       "author": "Marisa Malomo",
-      "originalTitle": "Savory cream puffs with bacon and walnuts",
-      "originalYield": "4 porzioni; numero di bignè non indicato",
-      "originalTimes": "Preparazione 20 minuti, cottura dichiarata 30 minuti; fase in forno circa 20 minuti; raffreddamento della pasta prima delle uova senza durata quantificata.",
-      "temperature": "Forno ventilato preriscaldato a 356 °F, circa 180 °C, per 20 minuti.",
-      "serves": "4 porzioni; numero di bignè non indicato",
+      "category": "Antipasti e aperitivi",
+      "description": "Bignè rustici cotti al forno, in cui pancetta affumicata, Grana Padano e noci sono incorporati direttamente all'impasto di pasta choux.",
+      "id": "SAP-20261115-12H-08-CHOUX",
       "ingredients": [
         "Pasta choux — 125 g acqua",
         "Pasta choux — 80 g farina tipo 00",
@@ -4528,6 +4536,22 @@
         "Aggiunte — 10 gherigli di noci",
         "Finitura — semi di sesamo q.b. (la fonte non specifica quantità)"
       ],
+      "name": "Bignè salati con pancetta, noci e Grana",
+      "notes": "Confrontati i nove ingredienti e il metodo ufficiale. La pancetta e le noci si incorporano direttamente alla massa, non costituiscono un ripieno aggiunto dopo la cottura. Il sito dichiara cottura totale 30 minuti ma prescrive circa 20 minuti di forno; distinzione conservata. Nessuna fotografia utilizzata.",
+      "origin": "Variante salata di pasta choux, senza attribuzione di un'origine regionale specifica per questa versione di Marisa Malomo.",
+      "originalTimes": "Preparazione 20 minuti, cottura dichiarata 30 minuti; fase in forno circa 20 minuti; raffreddamento della pasta prima delle uova senza durata quantificata.",
+      "originalTitle": "Savory cream puffs with bacon and walnuts",
+      "originalYield": "4 porzioni; numero di bignè non indicato",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "3b6a4f6abdc1707900f1bff23837f297311da2999ba9e2432d61afa5fddcf32f",
+        "previousAppSha256": "3b6a4f6abdc1707900f1bff23837f297311da2999ba9e2432d61afa5fddcf32f",
+        "reviewedDigest": "9e93087406f7aecf0805384b04716c19e0323119d8e4e343d532ca1cab78ce4a"
+      },
+      "reviewedRecordSha256": "9e93087406f7aecf0805384b04716c19e0323119d8e4e343d532ca1cab78ce4a",
+      "safety_notes": "Allergeni: glutine, uova, latte, noci e sesamo; contiene carne suina. Cuocere fino al corretto sviluppo e doratura della pasta choux; maneggiare con cautela la teglia calda.",
+      "serves": "4 porzioni; numero di bignè non indicato",
+      "source": "https://www.giallozafferano.com/recipes/savory-cream-puffs-with-bacon-and-walnuts.html",
       "steps": [
         "Scaldare in una casseruola acqua, burro e sale fino all'ebollizione.",
         "Versare tutta la farina in una volta; lavorare sul fuoco dolce finché l'impasto si compatta e si stacca dal fondo. Trasferire in una ciotola e lasciar intiepidire.",
@@ -4537,11 +4561,8 @@
         "Distribuire sopra le porzioni le noci e la pancetta tenute da parte e i semi di sesamo.",
         "Cuocere in forno ventilato già caldo a circa 180 °C per 20 minuti, fino a quando i bignè sono gonfi e dorati. Lasciar intiepidire prima di servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "9e93087406f7aecf0805384b04716c19e0323119d8e4e343d532ca1cab78ce4a",
-      "description": "Bignè rustici cotti al forno, in cui pancetta affumicata, Grana Padano e noci sono incorporati direttamente all'impasto di pasta choux.",
-      "origin": "Variante salata di pasta choux, senza attribuzione di un'origine regionale specifica per questa versione di Marisa Malomo.",
-      "notes": "Confrontati i nove ingredienti e il metodo ufficiale. La pancetta e le noci si incorporano direttamente alla massa, non costituiscono un ripieno aggiunto dopo la cottura. Il sito dichiara cottura totale 30 minuti ma prescrive circa 20 minuti di forno; distinzione conservata. Nessuna fotografia utilizzata."
+      "temperature": "Forno ventilato preriscaldato a 356 °F, circa 180 °C, per 20 minuti.",
+      "variants": "La presentazione suggerisce genericamente alternative con erbe o formaggi, ma senza dosi e senza un procedimento ufficiale dettagliato: non incluse negli ingredienti o nelle istruzioni della ricetta approvata."
     },
     {
       "id": "SAP-20261115-12H-10-TAJARIN",
@@ -4724,16 +4745,10 @@
       "notes": "Servire preferibilmente tiepidi. La fonte raccomanda di consumarli caldi perché da freddi perdono parte della fragranza. Lo zucchero a velo è riportato come q.b. e non si attribuisce una dose."
     },
     {
-      "id": "SAP-GZ-EN-CEVAPCICI",
-      "name": "Ćevapčići balcanici alla griglia",
-      "category": "Secondi di carne",
-      "source": "https://www.giallozafferano.com/recipes/cevapcici.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Cevapcici",
-      "originalYield": "Circa 15 pezzi",
-      "originalTimes": "Preparazione 20 minuti; cottura circa 7 minuti; riposo della carne almeno 2 ore in frigorifero.",
-      "temperature": "Griglia o piastra preriscaldata, temperatura numerica non indicata; cottura circa 7 minuti girando più volte.",
-      "serves": "Circa 15 pezzi",
+      "category": "Secondi di carne",
+      "description": "Piccoli cilindri di carne macinata mista di agnello, manzo e maiale, insaporiti con cipolla, aglio, cumino e paprika, riposati e grigliati.",
+      "id": "SAP-GZ-EN-CEVAPCICI",
       "ingredients": [
         "200 g carne di agnello macinata",
         "150 g carne di manzo macinata",
@@ -4745,6 +4760,22 @@
         "Sale fino q.b. (quantità non precisata)",
         "Pepe nero q.b. (quantità non precisata)"
       ],
+      "name": "Ćevapčići balcanici alla griglia",
+      "notes": "Verificati i nove ingredienti base, i 3 tipi di carne con peso distinto, le due dosi di spezie da ½ cucchiaino e i condimenti senza dose. Pagina originale: 15 pezzi, 20 min preparazione, 7 min cottura, almeno 2 ore riposo. Non aggiunti ajvar, cipolle di accompagnamento, maggiorana o bicarbonato nella lista canonica perché non previsti con dose nel ricettario base. Nessuna immagine riprodotta.",
+      "origin": "Specialità diffusa in vari Paesi dei Balcani, particolarmente in Croazia secondo la fonte; da non attribuire esclusivamente a un singolo Paese.",
+      "originalTimes": "Preparazione 20 minuti; cottura circa 7 minuti; riposo della carne almeno 2 ore in frigorifero.",
+      "originalTitle": "Cevapcici",
+      "originalYield": "Circa 15 pezzi",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "f9cd3c16b87df9f5df98e58f53673c2a2019cfc8c1e8a8883d066d7b14d2ae19",
+        "previousAppSha256": "f9cd3c16b87df9f5df98e58f53673c2a2019cfc8c1e8a8883d066d7b14d2ae19",
+        "reviewedDigest": "63bec4de3746014622f23c2cafd4da7732a6e971c19e9639a823734075428618"
+      },
+      "reviewedRecordSha256": "63bec4de3746014622f23c2cafd4da7732a6e971c19e9639a823734075428618",
+      "safety_notes": "Preparazione a base di carne cruda: mantenere refrigerata durante il riposo, cuocere completamente e seguire le normali norme igieniche per macinati. La fonte indica fino a due giorni in frigorifero per il prodotto già cotto e possibilità di congelare i cilindri crudi.",
+      "serves": "Circa 15 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/cevapcici.html",
       "steps": [
         "Sbucciare la cipolla e lo spicchio d'aglio e tritarli finemente.",
         "Raccogliere in una ciotola le tre carni macinate e aggiungere cipolla e aglio.",
@@ -4753,11 +4784,8 @@
         "Formare circa 15 cilindri di carne lunghi all'incirca 10 cm e con diametro di circa 2 cm.",
         "Scaldare la griglia o piastra e cuocere per circa 7 minuti, rigirando frequentemente per una doratura uniforme e una cottura completa. Servire caldi o tiepidi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "63bec4de3746014622f23c2cafd4da7732a6e971c19e9639a823734075428618",
-      "description": "Piccoli cilindri di carne macinata mista di agnello, manzo e maiale, insaporiti con cipolla, aglio, cumino e paprika, riposati e grigliati.",
-      "origin": "Specialità diffusa in vari Paesi dei Balcani, particolarmente in Croazia secondo la fonte; da non attribuire esclusivamente a un singolo Paese.",
-      "notes": "Verificati i nove ingredienti base, i 3 tipi di carne con peso distinto, le due dosi di spezie da ½ cucchiaino e i condimenti senza dose. Pagina originale: 15 pezzi, 20 min preparazione, 7 min cottura, almeno 2 ore riposo. Non aggiunti ajvar, cipolle di accompagnamento, maggiorana o bicarbonato nella lista canonica perché non previsti con dose nel ricettario base. Nessuna immagine riprodotta."
+      "temperature": "Griglia o piastra preriscaldata, temperatura numerica non indicata; cottura circa 7 minuti girando più volte.",
+      "variants": "La fonte suggerisce, ma non include nella formula base, maggiorana oppure un pizzico di bicarbonato per modificare aroma o consistenza. Prevede anche la possibilità di omettere il maiale o sostituirlo con agnello; sconsiglia di impiegare solo manzo perché troppo magro. Accompagnamenti tradizionali consigliati: cipolla cruda e salsa ajvar, senza dosi nell'elenco degli ingredienti. La variante romena mititei/mici è citata come preparazione affine, non fusa con questo ID."
     },
     {
       "id": "SAP-GZ-EN-CHEESE-PUFFS",
@@ -4914,16 +4942,10 @@
       "notes": "La fonte consiglia di consumare subito; in alternativa conservare in frigorifero, in contenitore ermetico, fino a 2 giorni."
     },
     {
-      "id": "SAP-GZ-EN-FLORENTINE-SCHIACCIATA",
-      "name": "Schiacciata alla fiorentina dolce di Carnevale",
-      "category": "Torte e dolci da forno",
-      "source": "https://www.giallozafferano.com/recipes/florentine-schiacciata.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Florentine Schiacciata",
-      "originalYield": "10 porzioni; teglia circa 35 × 28 cm (14 × 11 pollici)",
-      "originalTimes": "Preparazione attiva 25 minuti; cottura 15 minuti; prima lievitazione circa 2–3 ore; seconda lievitazione 20–30 minuti; impasto circa 10 minuti più incorporazione del burro per 5–10 minuti.",
-      "temperature": "Forno statico preriscaldato a 392 °F, circa 200 °C, per circa 15 minuti.",
-      "serves": "10 porzioni; teglia circa 35 × 28 cm (14 × 11 pollici)",
+      "category": "Torte e dolci da forno",
+      "description": "Dolce lievitato soffice con scorza d'arancia, zafferano e spezie, cotto in teglia e spolverato di zucchero a velo e cacao a forma di giglio.",
+      "id": "SAP-GZ-EN-FLORENTINE-SCHIACCIATA",
       "ingredients": [
         "Impasto — 250 g farina Manitoba",
         "Impasto — 50 g zucchero",
@@ -4939,6 +4961,22 @@
         "Decorazione — zucchero a velo q.b.",
         "Decorazione — cacao amaro in polvere q.b."
       ],
+      "name": "Schiacciata alla fiorentina dolce di Carnevale",
+      "notes": "La presentazione della fonte nomina arancia e succo d'arancia, ma l'elenco degli ingredienti prescrive soltanto la scorza di mezza arancia: non è stato inventato succo aggiuntivo. Zafferano riportato come una bustina senza grammatura. Cacao e zucchero a velo sono nella decorazione con dose non specificata. Foto non utilizzata.",
+      "origin": "Firenze, Toscana, Italia; schiacciata dolce di Carnevale con tipica decorazione del giglio fiorentino.",
+      "originalTimes": "Preparazione attiva 25 minuti; cottura 15 minuti; prima lievitazione circa 2–3 ore; seconda lievitazione 20–30 minuti; impasto circa 10 minuti più incorporazione del burro per 5–10 minuti.",
+      "originalTitle": "Florentine Schiacciata",
+      "originalYield": "10 porzioni; teglia circa 35 × 28 cm (14 × 11 pollici)",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "88e32af062a2bc0f380faf0d07fe5736b3deec2d7b06b7a9e471f967250d1ca1",
+        "previousAppSha256": "88e32af062a2bc0f380faf0d07fe5736b3deec2d7b06b7a9e471f967250d1ca1",
+        "reviewedDigest": "eb7e3f96559f2994a00762d4cc65d7111458f342a77ec6297bd8675ac6b10230"
+      },
+      "reviewedRecordSha256": "eb7e3f96559f2994a00762d4cc65d7111458f342a77ec6297bd8675ac6b10230",
+      "safety_notes": "Allergeni principali: glutine, latte e uova. Conservare in un luogo fresco e asciutto per un paio di giorni; la fonte sconsiglia il congelamento.",
+      "serves": "10 porzioni; teglia circa 35 × 28 cm (14 × 11 pollici)",
+      "source": "https://www.giallozafferano.com/recipes/florentine-schiacciata.html",
       "steps": [
         "Sciogliere il lievito di birra fresco nel latte intero freddo.",
         "Nella ciotola della planetaria inserire la farina Manitoba, lo zucchero, le spezie, lo zafferano e la scorza d'arancia grattugiata.",
@@ -4949,23 +4987,14 @@
         "Cuocere in forno statico preriscaldato a circa 200 °C per 15 minuti, quindi far raffreddare.",
         "Capovolgere il dolce su un piano, spolverare con zucchero a velo, posare uno stencil a giglio e setacciare sopra il cacao amaro; rimuovere lo stencil delicatamente."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "eb7e3f96559f2994a00762d4cc65d7111458f342a77ec6297bd8675ac6b10230",
-      "description": "Dolce lievitato soffice con scorza d'arancia, zafferano e spezie, cotto in teglia e spolverato di zucchero a velo e cacao a forma di giglio.",
-      "origin": "Firenze, Toscana, Italia; schiacciata dolce di Carnevale con tipica decorazione del giglio fiorentino.",
-      "notes": "La presentazione della fonte nomina arancia e succo d'arancia, ma l'elenco degli ingredienti prescrive soltanto la scorza di mezza arancia: non è stato inventato succo aggiuntivo. Zafferano riportato come una bustina senza grammatura. Cacao e zucchero a velo sono nella decorazione con dose non specificata. Foto non utilizzata."
+      "temperature": "Forno statico preriscaldato a 392 °F, circa 200 °C, per circa 15 minuti.",
+      "variants": "La fonte ricorda che una versione più antica usava strutto invece del burro, senza indicarvi una dose; la ricetta base mantiene 100 g di burro. Le famiglie modificano le spezie, aggiungendo per esempio chiodi di garofano o vaniglia senza dosaggi indicati. La schiacciata farcita con panna è citata come preparazione distinta: nessuna fusione con questa identità."
     },
     {
-      "id": "SAP-GZ-EN-FOCACCIA_WITH_RED_ONIONS_AND_TUNA",
-      "name": "Focaccia con cipolle rosse di Tropea e tonno",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/focaccia-with-red-onions-and-tuna.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Focaccia with Red Onions and Tuna",
-      "originalYield": "6 porzioni; teglia 14 × 11 pollici (circa 35 × 28 cm)",
-      "originalTimes": "Preparazione 30 min; cottura 45 min; lievitazioni 2 ore + 30 min; lavorazione in planetaria circa 15 min; cottura cipolle in padella circa 10 min.",
-      "temperature": "Forno preriscaldato a 375 °F (circa 190 °C); cottura 45 min.",
-      "serves": "6 porzioni; teglia 14 × 11 pollici (circa 35 × 28 cm)",
+      "category": "Pane, focacce e panini",
+      "description": "Focaccia morbida a doppia lievitazione, guarnita con cipolle rosse stufate e tonno sott'olio sgocciolato.",
+      "id": "SAP-GZ-EN-FOCACCIA_WITH_RED_ONIONS_AND_TUNA",
       "ingredients": [
         "Impasto: 200 g farina Manitoba",
         "Impasto: 300 g farina tipo 00",
@@ -4979,6 +5008,22 @@
         "Farcitura: 30 g olio extravergine d'oliva",
         "Farcitura: 2 pizzichi sale grosso"
       ],
+      "name": "Focaccia con cipolle rosse di Tropea e tonno",
+      "notes": "La fonte consiglia consumo appena sfornato oppure congelamento del solo impasto privo di farcitura, con scongelamento e successiva lievitazione prima della cottura. In un passaggio cita pepe nella padella delle cipolle ma non nell'elenco ufficiale ingredienti: non aggiunto come ingrediente con quantità non attestata.",
+      "origin": "Abbinamento con cipolla rossa di Tropea presentato come specialità calabrese dalla fonte; non documentata l'origine storica della ricetta",
+      "originalTimes": "Preparazione 30 min; cottura 45 min; lievitazioni 2 ore + 30 min; lavorazione in planetaria circa 15 min; cottura cipolle in padella circa 10 min.",
+      "originalTitle": "Focaccia with Red Onions and Tuna",
+      "originalYield": "6 porzioni; teglia 14 × 11 pollici (circa 35 × 28 cm)",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "7a81b169fbde5b0750a552dcb05c71d8384d5cef75635ad54679bc7ba765fba3",
+        "previousAppSha256": "7a81b169fbde5b0750a552dcb05c71d8384d5cef75635ad54679bc7ba765fba3",
+        "reviewedDigest": "fcb92a422675cd7d318064978b21154ab435f5c79a4a6dd16bcf5137326c0f0f"
+      },
+      "reviewedRecordSha256": "fcb92a422675cd7d318064978b21154ab435f5c79a4a6dd16bcf5137326c0f0f",
+      "safety_notes": "Allergeni: glutine (farine) e pesce (tonno). La fonte indica il tonno già sgocciolato. Conservare e servire il prodotto nel rispetto della sicurezza alimentare, soprattutto se preparato in anticipo.",
+      "serves": "6 porzioni; teglia 14 × 11 pollici (circa 35 × 28 cm)",
+      "source": "https://www.giallozafferano.com/recipes/focaccia-with-red-onions-and-tuna.html",
       "steps": [
         "Setacciare le farine nella ciotola della planetaria, unire il lievito di birra secco e il miele e avviare il gancio.",
         "Versare lentamente circa tre quarti dei 300 g d'acqua; quando l'impasto è formato, unire il sale e incorporare poco alla volta l'acqua rimasta.",
@@ -4989,11 +5034,8 @@
         "Distribuire le cipolle ammorbidite e il tonno sgocciolato, quindi condire con l'olio rimasto della farcitura e i due pizzichi di sale grosso.",
         "Lasciar lievitare ancora 30 minuti, quindi cuocere in forno preriscaldato a circa 190 °C per 45 minuti."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "fcb92a422675cd7d318064978b21154ab435f5c79a4a6dd16bcf5137326c0f0f",
-      "description": "Focaccia morbida a doppia lievitazione, guarnita con cipolle rosse stufate e tonno sott'olio sgocciolato.",
-      "origin": "Abbinamento con cipolla rossa di Tropea presentato come specialità calabrese dalla fonte; non documentata l'origine storica della ricetta",
-      "notes": "La fonte consiglia consumo appena sfornato oppure congelamento del solo impasto privo di farcitura, con scongelamento e successiva lievitazione prima della cottura. In un passaggio cita pepe nella padella delle cipolle ma non nell'elenco ufficiale ingredienti: non aggiunto come ingrediente con quantità non attestata."
+      "temperature": "Forno preriscaldato a 375 °F (circa 190 °C); cottura 45 min.",
+      "variants": "Nei consigli della fonte sono citati timo e pomodorini come aggiunte opzionali oppure 'nduja in sostituzione del tonno, senza quantità; non sono ingredienti della versione base. Alternativa al lievito secco: 18 g lievito fresco, documentata nella lista."
     },
     {
       "id": "SAP-GZ-EN-HOT_CROSS_BUNS",
@@ -5041,16 +5083,10 @@
       "notes": "Sono distinti i 65 g zucchero impasto e 65 g zucchero sciroppo, oltre a 40 g farina per le croci; seconda lievitazione almeno 40 minuti."
     },
     {
-      "id": "SAP-GZ-EN-KAISERSCHMARREN",
-      "name": "Kaiserschmarren austriaco a pezzetti",
-      "category": "Torte e dolci da forno",
-      "source": "https://www.giallozafferano.com/recipes/Kaiserschmarren.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Kaiserschmarren",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 10 min, cottura indicata 10 min; padella circa 4 min coperto e altri circa 3 min dopo il taglio, oltre il tempo di voltare e porzionare. Nessun riposo indicato.",
-      "temperature": "Padella a fuoco medio; nessuna temperatura numerica prevista.",
-      "serves": "4 porzioni",
+      "category": "Torte e dolci da forno",
+      "description": "Frittata dolce soffice a base di uova, farina, latte e vaniglia, spezzettata e leggermente caramellata in padella; servita con zucchero a velo e confettura.",
+      "id": "SAP-GZ-EN-KAISERSCHMARREN",
       "ingredients": [
         "Pastella: 180 g uova (circa 3 uova medie)",
         "Pastella: 100 g farina tipo 00",
@@ -5064,6 +5100,22 @@
         "Per servire: zucchero a velo q.b.",
         "Per servire: confettura di mirtilli rossi q.b."
       ],
+      "name": "Kaiserschmarren austriaco a pezzetti",
+      "notes": "Incoerenza interna della fonte: l'elenco ingredienti indica 'cranberry jam', il procedimento finale scrive 'blueberry jam'; la versione approvata mantiene il dato dell'elenco (mirtilli rossi), riportando la discrepanza senza trattarla come dose/variante approvata. La presentazione parla di separare le uova ma il procedimento prescrive uova intere: seguito il metodo esplicitato nei passaggi. Consumo immediato consigliato.",
+      "origin": "Austria; la fonte segnala diffusione anche in Trentino e Alto Adige, senza attribuire a queste regioni l'invenzione",
+      "originalTimes": "Preparazione 10 min, cottura indicata 10 min; padella circa 4 min coperto e altri circa 3 min dopo il taglio, oltre il tempo di voltare e porzionare. Nessun riposo indicato.",
+      "originalTitle": "Kaiserschmarren",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "2ad99cf80fe5135c81a36d38fd8c74a32ba8f9207a629d7eb47554ef70843fef",
+        "previousAppSha256": "2ad99cf80fe5135c81a36d38fd8c74a32ba8f9207a629d7eb47554ef70843fef",
+        "reviewedDigest": "a491dbbe76112e1611148c8a4937b19e73776951c8511c69feb2e2d26de47bd8"
+      },
+      "reviewedRecordSha256": "a491dbbe76112e1611148c8a4937b19e73776951c8511c69feb2e2d26de47bd8",
+      "safety_notes": "Allergeni: uova, latte e glutine; il rum contiene alcol. Per destinatari che devono evitare l'alcol, la ricetta base documentata non è idonea senza modifica esplicita.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/Kaiserschmarren.html",
       "steps": [
         "Mescolare in una ciotola le uova intere con il latte e i 15 g di rum.",
         "Unire i 20 g di zucchero della pastella, il pizzico di sale e il cucchiaino di estratto di vaniglia.",
@@ -5072,11 +5124,8 @@
         "Dividere in quattro spicchi, voltare ciascuno spicchio, spargere i 20 g di zucchero destinati alla cottura e ridurre la massa in bocconi irregolari.",
         "Proseguire la rosolatura per circa 3 minuti; servire subito con zucchero a velo e confettura di mirtilli rossi."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "a491dbbe76112e1611148c8a4937b19e73776951c8511c69feb2e2d26de47bd8",
-      "description": "Frittata dolce soffice a base di uova, farina, latte e vaniglia, spezzettata e leggermente caramellata in padella; servita con zucchero a velo e confettura.",
-      "origin": "Austria; la fonte segnala diffusione anche in Trentino e Alto Adige, senza attribuire a queste regioni l'invenzione",
-      "notes": "Incoerenza interna della fonte: l'elenco ingredienti indica 'cranberry jam', il procedimento finale scrive 'blueberry jam'; la versione approvata mantiene il dato dell'elenco (mirtilli rossi), riportando la discrepanza senza trattarla come dose/variante approvata. La presentazione parla di separare le uova ma il procedimento prescrive uova intere: seguito il metodo esplicitato nei passaggi. Consumo immediato consigliato."
+      "temperature": "Padella a fuoco medio; nessuna temperatura numerica prevista.",
+      "variants": "La fonte propone, come variante facoltativa, uvetta ammollata nei 15 g di rum già indicati; non fornisce alcuna quantità di uvetta, che pertanto non compare negli ingredienti base. La presentazione menziona altri usi della confettura e variazioni locali non quantificate."
     },
     {
       "id": "SAP-GZ-EN-KEY-LIME-PIE",
@@ -5682,16 +5731,10 @@
       "variants": "La fonte propone, come alternative non incorporate alla ricetta principale, un ripieno con peperoncino; servizio con insalata di cetrioli o salsa yogurt-erba cipollina; cottura in forno a 350 °F (circa 177 °C) per circa 20 minuti spennellando prima con uovo sbattuto. Non aggiungere uovo né peperoncino alla lista ingredienti della preparazione base."
     },
     {
-      "id": "SAP-GZ-EN-VENEZUELAN-AREPAS",
-      "name": "Arepas venezuelane di mais",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/venezuelan-arepas.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Venezuelan Arepas",
-      "originalYield": "8 arepas",
-      "originalTimes": "Preparazione 15 min; cottura 7 min per pezzo (4+3 min); riposo 3 min per idratare la farina.",
-      "temperature": "Padella a fuoco medio; 4 minuti sul primo lato e 3 minuti sul secondo. Nessuna temperatura numerica prevista per la preparazione base.",
-      "serves": "8 arepas",
+      "category": "Pane, focacce e panini",
+      "description": "Otto focaccine tonde di farina bianca di mais precotta per arepas, morbide all'interno e dorate sulla piastra, da consumare appena cotte.",
+      "id": "SAP-GZ-EN-VENEZUELAN-AREPAS",
       "ingredients": [
         "Per impasto: 320 g farina bianca di mais precotta specifica per arepas",
         "Per impasto: 400 g acqua",
@@ -5699,6 +5742,22 @@
         "Per impasto: 1 cucchiaino sale fino",
         "Per la cottura: 2 cucchiaiate olio di mais"
       ],
+      "name": "Arepas venezuelane di mais",
+      "notes": "La ricetta indica 7 minuti di cottura per singolo pezzo, non per tutte le otto arepas in una sola padella. La fonte consiglia di consumare immediatamente o congelare soltanto dopo completa cottura e raffreddamento. Nessuna foto incorporata.",
+      "origin": "Venezuela; la fonte indica varianti e farciture tipiche venezuelane e colombiane",
+      "originalTimes": "Preparazione 15 min; cottura 7 min per pezzo (4+3 min); riposo 3 min per idratare la farina.",
+      "originalTitle": "Venezuelan Arepas",
+      "originalYield": "8 arepas",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "7c3749b2640bc90967ddcdd6279d1e94235266085ebf1309a15e77a4133e06ce",
+        "previousAppSha256": "7c3749b2640bc90967ddcdd6279d1e94235266085ebf1309a15e77a4133e06ce",
+        "reviewedDigest": "3dd4ffadd8f637023756ec2d25c259cfe3a1842dc9bd6d40da5e2199f393aec4"
+      },
+      "reviewedRecordSha256": "3dd4ffadd8f637023756ec2d25c259cfe3a1842dc9bd6d40da5e2199f393aec4",
+      "safety_notes": "Verificare che la farina riporti in etichetta 'per arepas' e sia precotta, secondo l'indicazione esplicita della fonte; far cuocere e consumare appena preparate.",
+      "serves": "8 arepas",
+      "source": "https://www.giallozafferano.com/recipes/venezuelan-arepas.html",
       "steps": [
         "Mettere in ciotola acqua, sale e una cucchiaiata d'olio di mais, mescolando per sciogliere il sale.",
         "Aggiungere gradualmente la farina di mais precotta, amalgamando con le dita fino a ottenere un impasto compatto, morbido e non appiccicoso.",
@@ -5707,23 +5766,14 @@
         "Scaldare in padella le due cucchiaiate d'olio di mais indicate per la cottura; adagiare i dischi e cuocere a fuoco medio 4 minuti sul primo lato.",
         "Voltare le arepas e cuocerle per altri 3 minuti, finché sono leggermente brunite con macchie più scure; servire subito, eventualmente farcite a piacere."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "3dd4ffadd8f637023756ec2d25c259cfe3a1842dc9bd6d40da5e2199f393aec4",
-      "description": "Otto focaccine tonde di farina bianca di mais precotta per arepas, morbide all'interno e dorate sulla piastra, da consumare appena cotte.",
-      "origin": "Venezuela; la fonte indica varianti e farciture tipiche venezuelane e colombiane",
-      "notes": "La ricetta indica 7 minuti di cottura per singolo pezzo, non per tutte le otto arepas in una sola padella. La fonte consiglia di consumare immediatamente o congelare soltanto dopo completa cottura e raffreddamento. Nessuna foto incorporata."
+      "temperature": "Padella a fuoco medio; 4 minuti sul primo lato e 3 minuti sul secondo. Nessuna temperatura numerica prevista per la preparazione base.",
+      "variants": "La fonte elenca farciture possibili con manzo sfilacciato, fagioli, pollo, tonno o avocado; cita Reina Pepiada (pollo e avocado), senza dosi: non incluse negli ingredienti della ricetta base. Cita anche varianti fritte o al forno; per il forno consiglia poco olio in superficie e 350 °F (circa 177 °C) ventilato per circa 30 minuti."
     },
     {
-      "id": "SRC-005eb2eb733a007f",
-      "name": "Empanadas di tonno, cipolle e peperoni di Matias Perdomo",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/tuna-empanadas.html",
       "author": "Matias Perdomo",
-      "originalTitle": "Tuna Empanadas",
-      "originalYield": "18 empanadas",
-      "originalTimes": "Preparazione 60 min; cottura dichiarata 1 h e 10 min; riposo della pasta in frigorifero 30 min; frittura circa 4–5 min per lotto di 1–2 pezzi.",
-      "temperature": "Olio di frittura a 320 °F (circa 160 °C); cottura alternativa al forno suggerita dalla fonte a 375 °F (circa 190 °C) per circa 15 min.",
-      "serves": "18 empanadas",
+      "category": "Antipasti e aperitivi",
+      "description": "Fagottini di pasta sottile con strutto e aceto, ripieni di tonno, cipolle, peperone rosso, pomodoro ed erbe, sigillati e fritti.",
+      "id": "SRC-005eb2eb733a007f",
       "ingredients": [
         "Impasto — 210 g farina tipo 00",
         "Impasto — 70 g acqua tiepida",
@@ -5741,6 +5791,22 @@
         "Ripieno — 1 pizzico sale fino",
         "Frittura — olio di semi di girasole q.b."
       ],
+      "name": "Empanadas di tonno, cipolle e peperoni di Matias Perdomo",
+      "notes": "I 15 ingredienti e le dosi sono stati verificati sulla pagina dell'autore. Lo strutto è presente in due porzioni distinte, 50 g nell'impasto e 15 g nel ripieno. Anche il sale è ripetuto in due pizzichi distinti. Il sito dichiara 1 h 10 min di cottura complessiva mentre ciascun lotto richiede 4–5 minuti; entrambi conservati. Fonte non autorizza alcuna foto.",
+      "origin": "Variante al tonno delle empanadas argentine preparata dallo chef Matias Perdomo; la fonte non attesta che il ripieno al tonno sia l'unico ripieno tradizionale argentino.",
+      "originalTimes": "Preparazione 60 min; cottura dichiarata 1 h e 10 min; riposo della pasta in frigorifero 30 min; frittura circa 4–5 min per lotto di 1–2 pezzi.",
+      "originalTitle": "Tuna Empanadas",
+      "originalYield": "18 empanadas",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "6cfd43c0033ffb2ed05e83c82aa4ff59fd937b2dbc751bcb7aae70924b41d0ba",
+        "previousAppSha256": "6cfd43c0033ffb2ed05e83c82aa4ff59fd937b2dbc751bcb7aae70924b41d0ba",
+        "reviewedDigest": "df00ba81aed521f9c39b6c055dcb6349137ebac9560acde8488944803c6efb18"
+      },
+      "reviewedRecordSha256": "df00ba81aed521f9c39b6c055dcb6349137ebac9560acde8488944803c6efb18",
+      "safety_notes": "Allergeni: pesce e glutine; contiene strutto di origine suina nella versione base. Per conservarle la fonte indica un giorno in frigorifero, riscaldandole in forno; dischi crudi fino a un giorno in frigorifero ben protetti. Con ingredienti freschi le empanadas crude possono essere congelate; se fritte da congelate, la fonte raccomanda anche un passaggio in forno per riscaldare bene il ripieno. Attenzione all'olio di frittura caldo.",
+      "serves": "18 empanadas",
+      "source": "https://www.giallozafferano.com/recipes/tuna-empanadas.html",
       "steps": [
         "Formare una fontana con la farina e incorporare lo strutto, il sale e l'aceto. Versare l'acqua tiepida, impastare fino a una massa liscia e mettere in frigorifero per 30 minuti.",
         "Nel frattempo tagliare cipolla e peperone a cubetti e sgocciolare il tonno. Scaldare in padella i 15 g di strutto con 15 g d'olio e far soffriggere brevemente la cipolla.",
@@ -5750,11 +5816,8 @@
         "Mettere un cucchiaio di ripieno al centro di ogni disco, ripiegare a mezzaluna e sigillare i bordi con pizzicotti per un cordoncino intrecciato; in alternativa premere con i rebbi di una forchetta.",
         "Scaldare l'olio di girasole a circa 160 °C e friggere 1–2 empanadas alla volta per 4–5 minuti, fino a doratura; scolare su carta assorbente."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "df00ba81aed521f9c39b6c055dcb6349137ebac9560acde8488944803c6efb18",
-      "description": "Fagottini di pasta sottile con strutto e aceto, ripieni di tonno, cipolle, peperone rosso, pomodoro ed erbe, sigillati e fritti.",
-      "origin": "Variante al tonno delle empanadas argentine preparata dallo chef Matias Perdomo; la fonte non attesta che il ripieno al tonno sia l'unico ripieno tradizionale argentino.",
-      "notes": "I 15 ingredienti e le dosi sono stati verificati sulla pagina dell'autore. Lo strutto è presente in due porzioni distinte, 50 g nell'impasto e 15 g nel ripieno. Anche il sale è ripetuto in due pizzichi distinti. Il sito dichiara 1 h 10 min di cottura complessiva mentre ciascun lotto richiede 4–5 minuti; entrambi conservati. Fonte non autorizza alcuna foto."
+      "temperature": "Olio di frittura a 320 °F (circa 160 °C); cottura alternativa al forno suggerita dalla fonte a 375 °F (circa 190 °C) per circa 15 min.",
+      "variants": "La fonte permette di sostituire i 50 g di strutto nell'impasto con la stessa quantità di burro, margarina, olio d'oliva oppure olio di semi; per il ripieno propone l'olio di conservazione del tonno in luogo dei 15 g di extravergine. Cottura alternativa al forno a circa 190 °C per circa 15 minuti, da regolare secondo il forno. La presentazione menziona ripieni alternativi generici, senza dosi per questa ricetta: non incorporati alla formula base."
     },
     {
       "author": "Ivana Ester Marra",
@@ -5961,16 +6024,10 @@
       "notes": "Fonte spagnola: riepilogo indica più di 3 ore di lievitazione, i passaggi documentano 2+1 ore; discrepanza conservata. Acqua di ammollo dell'uvetta e diluizione del tuorlo non quantificata nell'elenco principale, non inventata. Il tuorlo diluito viene spennellato dopo i primi 20 minuti di cottura, seguono altri 5 minuti."
     },
     {
-      "id": "SRC-HIST-daf8f918b9d27d76",
-      "name": "Pane esse emiliano",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/pane-esse.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato in pagina)",
-      "originalTitle": "Pane esse",
-      "originalYield": "4 panini",
-      "originalTimes": "Preparazione 30 min; forno 30 min; lievitazione totale almeno 12 h: maturazione biga almeno 8 h, prima lievitazione 2 h, seconda lievitazione 2 h.",
-      "temperature": "Biga a temperatura ambiente; prima lievitazione in ambiente tiepido (es. forno spento con luce accesa); cottura in forno statico preriscaldato 390 °F (circa 200 °C) per 30 min.",
-      "serves": "4 panini",
+      "category": "Pane, focacce e panini",
+      "description": "Quattro panini tradizionali dalla forma a S, preparati con biga a lunga maturazione, farina Manitoba e 00, un poco di strutto e olio.",
+      "id": "SRC-HIST-daf8f918b9d27d76",
       "ingredients": [
         "Per la biga: 100 g farina Manitoba",
         "Per la biga: 45 g acqua",
@@ -5984,6 +6041,22 @@
         "Per l'impasto: 3 g lievito di birra fresco",
         "Per l'impasto: 5 g sale fino"
       ],
+      "name": "Pane esse emiliano",
+      "notes": "La biga preparata con 100g farina + 45g acqua + 1g lievito pesa teoricamente circa 146g, mentre la ricetta ne prescrive 125g nell'impasto: rispettare entrambi i quantitativi, senza sostituire 125g con la dose intera. Conservazione indicata: al massimo un paio di giorni in sacchetto di carta; congelabile dopo cottura.",
+      "origin": "Emilia-Romagna, Italia, attribuzione riportata dalla fonte; non è attestato un inventore o una data d'origine",
+      "originalTimes": "Preparazione 30 min; forno 30 min; lievitazione totale almeno 12 h: maturazione biga almeno 8 h, prima lievitazione 2 h, seconda lievitazione 2 h.",
+      "originalTitle": "Pane esse",
+      "originalYield": "4 panini",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "b8704a995b6140817b328a94f69618335bca7b48e58200954f603438ad60ddd5",
+        "previousAppSha256": "b8704a995b6140817b328a94f69618335bca7b48e58200954f603438ad60ddd5",
+        "reviewedDigest": "c5ac4d6a31e05975c2076b18b368821a12bf58234cf270e8dc3cfa01b3f7e505"
+      },
+      "reviewedRecordSha256": "c5ac4d6a31e05975c2076b18b368821a12bf58234cf270e8dc3cfa01b3f7e505",
+      "safety_notes": "Allergene glutine; contiene strutto animale, quindi non è vegetariano. Impiegare lievito di birra fresco nelle dosi specificate e controllare la cottura completa.",
+      "serves": "4 panini",
+      "source": "https://www.giallozafferano.com/recipes/pane-esse.html",
       "steps": [
         "Preparare la biga almeno 8 ore prima: mescolare 100 g di Manitoba con 1 g lievito fresco e 45 g acqua a temperatura ambiente; lavorare brevemente, formare una palla, coprire e lasciare maturare a temperatura ambiente.",
         "Quando la biga è pronta, mettere nella planetaria le farine dell'impasto, 3 g lievito fresco, 125 g di biga e 85 g d'acqua. Impastare con il gancio a bassa velocità per 7 minuti.",
@@ -5995,11 +6068,8 @@
         "Disporre su teglia, coprire e far lievitare in ambiente tiepido per altre 2 ore.",
         "Cuocere in forno statico preriscaldato a circa 200 °C (390 °F) per 30 minuti, fino a doratura; lasciar intiepidire prima del consumo."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "c5ac4d6a31e05975c2076b18b368821a12bf58234cf270e8dc3cfa01b3f7e505",
-      "description": "Quattro panini tradizionali dalla forma a S, preparati con biga a lunga maturazione, farina Manitoba e 00, un poco di strutto e olio.",
-      "origin": "Emilia-Romagna, Italia, attribuzione riportata dalla fonte; non è attestato un inventore o una data d'origine",
-      "notes": "La biga preparata con 100g farina + 45g acqua + 1g lievito pesa teoricamente circa 146g, mentre la ricetta ne prescrive 125g nell'impasto: rispettare entrambi i quantitativi, senza sostituire 125g con la dose intera. Conservazione indicata: al massimo un paio di giorni in sacchetto di carta; congelabile dopo cottura."
+      "temperature": "Biga a temperatura ambiente; prima lievitazione in ambiente tiepido (es. forno spento con luce accesa); cottura in forno statico preriscaldato 390 °F (circa 200 °C) per 30 min.",
+      "variants": "La fonte indica anche i nomi locali 'crocetta' e 'barilino' in relazione alle forme; nei consigli propone semi di sesamo o papavero da spargere prima del forno, senza quantità: non inclusi nell'impasto base."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
