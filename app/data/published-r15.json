@@ -46024,6 +46024,53 @@
         "Servire in pezzi grandi, accompagnati da vino dolce o passito."
       ],
       "temperature": "160–170 °C; modalità del forno non dichiarata."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "2291eee234372a0535978ed8769902ac8d61387c9263eabbc25b10a80fdb0a07",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Circa 30 minuti.",
+      "description": "Dolce da forno romagnolo di forma allungata, con impasto consistente al burro e scorza di limone.",
+      "id": "SRC-12aedb4178df6e19",
+      "ingredients": [
+        "500 g farina",
+        "200 g burro",
+        "3 uova",
+        "300 g zucchero",
+        "Latte q.b., se necessario",
+        "1 bustina di lievito per dolci",
+        "Scorza grattugiata di 1 limone"
+      ],
+      "name": "Ciambella romagnola a filoni — audioguida del Comune di Cervia",
+      "notes": "L’audioguida del Comune di Cervia distingue la formulazione quantificata dal racconto storico della ricetta della nonna, che cita vanillina e 3 o 4 uova senza dosi complete. La formulazione qui riportata prevede 3 uova e non contiene vanillina. Tipo di farina, peso della bustina di lievito, raffreddamento e conservazione non dichiarati.",
+      "origin": "Cervia, Romagna; formulazione pubblicata nell’audioguida gastronomica del Comune.",
+      "originalTimes": {
+        "cook": "Circa 30 minuti.",
+        "prep": "Preparazione attiva non quantificata.",
+        "rest": "Riposo, lievitazione e raffreddamento non prescritti o quantificati.",
+        "total": "Circa 30 minuti di cottura; preparazione e raffreddamento non quantificati. Totale complessivo non determinabile."
+      },
+      "originalTitle": "Come preparare la tradizionale ciambella romagnola",
+      "originalYield": "Numero e dimensioni dei filoni e porzioni non dichiarati.",
+      "photo": null,
+      "prep": "Preparazione attiva non quantificata.",
+      "publisher": "Turismo Comune di Cervia",
+      "rest": "Riposo, lievitazione e raffreddamento non prescritti o quantificati.",
+      "reviewedRecordSha256": "2137d4f52ee14e2dce37b87b20c0e108da6258085d3ab4809e478cbdf874d3d5",
+      "serves": "Numero e dimensioni dei filoni e porzioni non dichiarati.",
+      "source": "https://www.turismo.comunecervia.it/it/download/audioguide/cervia-gastronomica/come-preparare-la-tradizionale-ciambella-romagnola",
+      "sourceOriginalId": "SRC-12aedb4178df6e19",
+      "sourceReviewRevision": "CUR-ROLES04-20261207-SRC-12aedb4178df6e19-R1",
+      "steps": [
+        "Amalgamare farina, burro, uova e zucchero; aggiungere poco latte solo se occorre per raggiungere una consistenza soda.",
+        "Prima di terminare l’impasto incorporare il lievito per dolci e la scorza grattugiata del limone.",
+        "Disporre l’impasto in filoni su una teglia da forno.",
+        "Cuocere a 170 °C per circa 30 minuti."
+      ],
+      "temperature": "170 °C; modalità del forno non dichiarata."
     }
   ]
 }
