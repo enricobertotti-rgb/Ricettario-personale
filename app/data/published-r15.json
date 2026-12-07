@@ -1247,11 +1247,11 @@
       "variants": "La fonte cita l'alternativa di cuocere le pallotte direttamente nel sugo senza frittura, con tempi più lunghi non quantificati; menziona anche prezzemolo facoltativo e proporzioni diverse dei due formaggi, senza dosi. Nessuna variante ulteriore trattata come ricetta completa."
     },
     {
-      "id": "SRC-3156a8e9a73620a1",
-      "name": "Gyeran-mari coreano: frittata arrotolata a strati",
+      "author": "Maangchi",
       "category": "Uova e secondi vegetariani",
-      "source": "https://www.maangchi.com/recipe/gyeran-mari",
-      "reviewedRecordSha256": "d52a34515e5263e18490815c4da9d00af37f34a46d3c7ad2ad7db871875bbe05",
+      "cook": "1–2 minuti per strato e 3–4 minuti finali",
+      "description": "Frittata coreana sottile farcita con cipolla e verdure, arrotolata gradualmente in strati successivi e tagliata in fette; tradizionalmente accompagnamento del riso o banchan per dosirak.",
+      "id": "SRC-3156a8e9a73620a1",
       "ingredients": [
         "4 uova grandi",
         "1 cucchiaino sale kosher",
@@ -1261,6 +1261,23 @@
         "1 cucchiaio peperone rosso tritato finemente, oppure carota tritata, facoltativo",
         "1–2 cucchiai olio vegetale per ungere la padella"
       ],
+      "name": "Gyeran-mari coreano: frittata arrotolata a strati",
+      "notes": "Autrice Maangchi, ricetta aggiornata 10 agosto 2021. Tecnica del rotolo multistrato diversa dalle frittate italiane semplici del catalogo. Quantità e alternativa peperone/carota conservate esattamente come documentate, senza aggiunta di farciture. La fonte non indica porzioni complessive e non sono state inventate. La fonte consiglia di ridurre il sale se si consuma senza riso; non ne specifica la dose alternativa. Frittata multistrato diversa dalle frittate italiane già nel catalogo.",
+      "origin": "Corea del Sud",
+      "originalTimes": "Tempo complessivo non quantificato dalla fonte. Ogni strato cuoce 1–2 minuti; finitura 3–4 minuti a fuoco basso; raffreddamento 5 minuti prima del taglio.",
+      "originalYield": "1 rotolo di frittata da tagliare a fette; numero di porzioni non dichiarato",
+      "photo": null,
+      "prep": "Non quantificato dalla fonte",
+      "publicationUpdate": {
+        "baseAppSha256": "9f3ac4a013caa2c87b907b85fa9d6e28a870f81d7e465370dd14527a69537883",
+        "previousAppSha256": "9f3ac4a013caa2c87b907b85fa9d6e28a870f81d7e465370dd14527a69537883",
+        "reviewedDigest": "d52a34515e5263e18490815c4da9d00af37f34a46d3c7ad2ad7db871875bbe05"
+      },
+      "rest": "5 minuti prima del taglio",
+      "reviewedRecordSha256": "d52a34515e5263e18490815c4da9d00af37f34a46d3c7ad2ad7db871875bbe05",
+      "safety_notes": "Contiene uova; cuocere completamente il rotolo nei quattro lati seguendo la fonte. In caso di servizio nel lunchbox, mantenere la corretta conservazione degli alimenti deperibili.",
+      "serves": "1 rotolo di frittata da tagliare a fette; numero di porzioni non dichiarato",
+      "source": "https://www.maangchi.com/recipe/gyeran-mari",
       "steps": [
         "Rompere le quattro uova in una ciotola, unire il sale e sbatterle. Incorporare cipolla tritata, pepe ed eventualmente le verdure colorate ridotte in piccoli pezzi.",
         "Scaldare una padella antiaderente a calore medio e poi abbassare la fiamma; spennellare il fondo con poco olio.",
@@ -1270,30 +1287,15 @@
         "Ripetere l'operazione con l'ultima parte di uova, formando un rotolo regolare. A fiamma bassa, girarlo per far cuocere uniformemente i quattro lati per circa 3–4 minuti.",
         "Trasferire su un tagliere, eventualmente modellare con una stuoietta per gimbap, far intiepidire 5 minuti e tagliare trasversalmente a fette spesse 1/2–3/4 di pollice. Servire con riso."
       ],
-      "photo": null,
-      "serves": "1 rotolo di frittata da tagliare a fette; numero di porzioni non dichiarato",
-      "prep": "Non quantificato dalla fonte",
-      "cook": "1–2 minuti per strato e 3–4 minuti finali",
-      "rest": "5 minuti prima del taglio",
-      "description": "Frittata coreana sottile farcita con cipolla e verdure, arrotolata gradualmente in strati successivi e tagliata in fette; tradizionalmente accompagnamento del riso o banchan per dosirak.",
-      "author": "Maangchi",
-      "originalYield": "1 rotolo di frittata da tagliare a fette; numero di porzioni non dichiarato",
-      "originalTimes": "Tempo complessivo non quantificato dalla fonte. Ogni strato cuoce 1–2 minuti; finitura 3–4 minuti a fuoco basso; raffreddamento 5 minuti prima del taglio.",
-      "temperature": "Padella inizialmente a calore medio; proseguire a calore medio-basso o basso. Nessuna temperatura numerica."
+      "temperature": "Padella inizialmente a calore medio; proseguire a calore medio-basso o basso. Nessuna temperatura numerica.",
+      "variants": "La fonte ammette peperone verde facoltativo e peperone rosso oppure carota in quantità specificata (1 cucchiaio). In assenza di verdure facoltative, l'impasto resta a base di uova, cipolla, sale e pepe. Sono scelte di ingredienti, non ricette diverse con procedimenti distinti."
     },
     {
-      "id": "SRC-4a6d5c32446a11e1",
-      "name": "Erbazzone reggiano con bietole, lardo e pasta matta",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.cucchiaio.it/ricetta/ricetta-erbazzone",
       "author": "Redazione Il Cucchiaio d'Argento",
-      "originalYield": "6–8 persone",
-      "originalTimes": "Preparazione 30 min; cottura 50 min–1 ora nella scheda. Procedimento: 5 min lessatura biete e circa 30 min di forno. Riposo della pasta almeno 45 min.",
-      "temperature": "Forno 200 °C; acqua bollente per le biete.",
-      "serves": "6–8 persone",
-      "prep": "30 min",
+      "category": "Antipasti e aperitivi",
       "cook": "scheda 50–60 min; procedimento 30 min",
-      "rest": "pasta almeno 45 min",
+      "description": "Torta rustica reggiana a due sfoglie sottili, con biete, cipollotti, Parmigiano e lardo.",
+      "id": "SRC-4a6d5c32446a11e1",
       "ingredients": [
         "Pasta: 200 g farina 00",
         "Pasta: una noce di strutto",
@@ -1310,6 +1312,23 @@
         "Ripieno: sale, quantità non specificata",
         "Ripieno: pepe, quantità non specificata"
       ],
+      "name": "Erbazzone reggiano con bietole, lardo e pasta matta",
+      "notes": "La scheda della fonte indica cottura 50 minuti–1 ora, ma la procedura specifica 30 minuti a 200 °C: conservare entrambe le indicazioni e la discrepanza. Sale e pepe privi di quantità dichiarate; non aggiungere pesi non attestati.",
+      "origin": "Reggio Emilia, Emilia-Romagna, Italia",
+      "originalTimes": "Preparazione 30 min; cottura 50 min–1 ora nella scheda. Procedimento: 5 min lessatura biete e circa 30 min di forno. Riposo della pasta almeno 45 min.",
+      "originalYield": "6–8 persone",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "46e6d669e6fbc1ab27bd1f6f8ac98930c85b04df161ee06eb415ea0b753fd3cb",
+        "previousAppSha256": "46e6d669e6fbc1ab27bd1f6f8ac98930c85b04df161ee06eb415ea0b753fd3cb",
+        "reviewedDigest": "49f1c27c4a49f5bca65494344476280019ddd73375d8c416b1e510fb41f426a2"
+      },
+      "rest": "pasta almeno 45 min",
+      "reviewedRecordSha256": "49f1c27c4a49f5bca65494344476280019ddd73375d8c416b1e510fb41f426a2",
+      "safety_notes": "Allergeni: glutine (farina) e latte (Parmigiano). Contiene lardo e strutto di origine suina. Lavare e sgocciolare accuratamente le biete.",
+      "serves": "6–8 persone",
+      "source": "https://www.cucchiaio.it/ricetta/ricetta-erbazzone",
       "steps": [
         "Lavorare farina, sale, strutto, olio e acqua fino a una pasta liscia ed elastica; avvolgere e lasciare riposare in frigorifero per almeno 45 minuti.",
         "Pulire e lavare le biete, lessarle per 5 minuti in acqua bollente salata, scolarle e strizzarle accuratamente, quindi tagliarle grossolanamente.",
@@ -1319,23 +1338,15 @@
         "Ricoprire con le sfoglie restanti creando pieghe, ripiegare i bordi, bucherellare con una forchetta e spennellare con poco strutto.",
         "Cuocere in forno a 200 °C per circa 30 minuti o fino a doratura. Lasciare intiepidire e servire a quadrotti."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "49f1c27c4a49f5bca65494344476280019ddd73375d8c416b1e510fb41f426a2",
-      "description": "Torta rustica reggiana a due sfoglie sottili, con biete, cipollotti, Parmigiano e lardo."
+      "temperature": "Forno 200 °C; acqua bollente per le biete.",
+      "variants": "Il Cucchiaio d'Argento descrive anche una variante locale senza sfoglie di pasta, cotta come sformato. Non fornisce ingredienti, dosi e passaggi completi per tale versione: riportata solo come nota, non come ricetta aggiuntiva."
     },
     {
-      "id": "SRC-d324ae197e47221a",
-      "name": "Pane dolce a stella alla cannella di Charlotte Rutledge",
-      "category": "Colazione e lievitati dolci",
-      "source": "https://www.kingarthurbaking.com/recipes/cinnamon-star-bread-recipe",
       "author": "Charlotte Rutledge",
-      "originalYield": "1 pane a stella, circa 8–12 porzioni",
-      "originalTimes": "Lavorazione manuale indicata 20 minuti; cottura dichiarata 12–13 minuti (nel procedimento 12–15 minuti); tempo totale 2 ore e 42 minuti. Prima lievitazione 60 minuti, riposo dei panetti 15 minuti, seconda lievitazione circa 45 minuti.",
-      "temperature": "Forno 400 °F secondo la fonte, temperatura al cuore 200 °F; eventuale riscaldamento 350 °F per circa 15 minuti. Unità Fahrenheit conservate come documentate, senza conversione.",
-      "serves": "1 pane a stella, circa 8–12 porzioni",
-      "prep": "20 min attivi",
+      "category": "Colazione e lievitati dolci",
       "cook": "12–13 min (procedimento 12–15 min)",
-      "rest": "prima lievitazione 60 min; riposo 15 min; seconda lievitazione 45 min",
+      "description": "Pane soffice a lievitazione con quattro dischi sovrapposti e tre strati di zucchero alla cannella, inciso e attorcigliato in otto punte di stella.",
+      "id": "SRC-d324ae197e47221a",
       "ingredients": [
         "IMPASTO — 2 tazze (240 g) farina di frumento per tutti gli usi",
         "IMPASTO — ¼ tazza (46 g) farina di patate oppure ½ tazza (46 g) fiocchi di patate disidratati",
@@ -1350,6 +1361,23 @@
         "RIPIENO E FINITURA — ½ tazza (99 g) zucchero semolato",
         "RIPIENO E FINITURA — 1 cucchiaio cannella in polvere oppure 2 cucchiaini cannella vietnamita"
       ],
+      "name": "Pane dolce a stella alla cannella di Charlotte Rutledge",
+      "notes": "Confronto della fonte King Arthur Baking, aggiornamento 31/08/2024; autrice Charlotte Rutledge. Le temperature sono lasciate in °F come pubblicate. L'eventuale zucchero a velo nella fase finale non ha dose nella lista della fonte e non è inserito negli ingredienti. Metadati 12–13 min forno contro 12–15 min nella procedura conservati.",
+      "origin": "Stati Uniti, panificazione dolce",
+      "originalTimes": "Lavorazione manuale indicata 20 minuti; cottura dichiarata 12–13 minuti (nel procedimento 12–15 minuti); tempo totale 2 ore e 42 minuti. Prima lievitazione 60 minuti, riposo dei panetti 15 minuti, seconda lievitazione circa 45 minuti.",
+      "originalYield": "1 pane a stella, circa 8–12 porzioni",
+      "photo": null,
+      "prep": "20 min attivi",
+      "publicationUpdate": {
+        "baseAppSha256": "356d6c66e8f8837cae0371327081f6656b0c9339cd919e044a32e423ac081133",
+        "previousAppSha256": "356d6c66e8f8837cae0371327081f6656b0c9339cd919e044a32e423ac081133",
+        "reviewedDigest": "f7b44a7b7265b8ccfd67b4d00ba16222cd24288e34040cd5a11fdb025b2195fd"
+      },
+      "rest": "prima lievitazione 60 min; riposo 15 min; seconda lievitazione 45 min",
+      "reviewedRecordSha256": "f7b44a7b7265b8ccfd67b4d00ba16222cd24288e34040cd5a11fdb025b2195fd",
+      "safety_notes": "Contiene glutine, latte (burro e latte in polvere) e uova. Cuocere finché il centro raggiunge 200 °F, temperatura documentata dalla fonte.",
+      "serves": "1 pane a stella, circa 8–12 porzioni",
+      "source": "https://www.kingarthurbaking.com/recipes/cinnamon-star-bread-recipe",
       "steps": [
         "Setacciare farina comune, farina di patate e latte in polvere per disperdere eventuali grumi; omettere la setacciatura dei fiocchi di patate se si usa l'alternativa.",
         "Unire alle polveri tutti gli altri ingredienti dell'impasto, mescolando e impastando a mano o in impastatrice fino a ottenere una massa liscia, morbida ed elastica; regolare l'acqua entro la fascia indicata.",
@@ -1364,9 +1392,8 @@
         "Preriscaldare il forno a 400 °F, spennellare con l'uovo rimasto e cuocere 12–15 minuti fino a doratura; al cuore la fonte indica 200 °F.",
         "Lasciare intiepidire per circa 10 minuti prima di servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "f7b44a7b7265b8ccfd67b4d00ba16222cd24288e34040cd5a11fdb025b2195fd",
-      "description": "Pane soffice a lievitazione con quattro dischi sovrapposti e tre strati di zucchero alla cannella, inciso e attorcigliato in otto punte di stella."
+      "temperature": "Forno 400 °F secondo la fonte, temperatura al cuore 200 °F; eventuale riscaldamento 350 °F per circa 15 minuti. Unità Fahrenheit conservate come documentate, senza conversione.",
+      "variants": "La fonte consente come alternativa alla farina di patate ½ tazza (46 g) di fiocchi di patate, e alla cannella comune 2 cucchiaini di cannella vietnamita. È citata anche una miscela commerciale di zucchero e cannella da ½ tazza (100 g), da considerare sostitutiva, non aggiuntiva. Restano separate dalle dosi base."
     },
     {
       "author": "Sebastian Fitarau",
@@ -1479,13 +1506,11 @@
       "variants": "Fonte: olio di sesamo sostituibile con olio di oliva; cavolo napa con verza; altre farce o vegetali citati senza dosi e metodo completo restano note."
     },
     {
-      "id": "SAP-GZ-EN-SCONES",
-      "name": "Scones inglesi con confettura e crema al mascarpone",
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
       "category": "Colazione e lievitati dolci",
-      "source": "https://www.giallozafferano.com/recipes/scones.html",
-      "reviewedRecordSha256": "83f89266ca131c30a9dba1aae39e8c0930e086b3cf024a8f3826af80cf59a711",
-      "sourceOriginalId": "SAP-GZ-EN-SCONES",
-      "sourceReviewRevision": "CUR-R22-20261120-SCONES-R1",
+      "cook": "Cottura: 20 min",
+      "description": "Focaccine da tè al burro servite con confettura di fragole e crema montata al mascarpone.",
+      "id": "SAP-GZ-EN-SCONES",
       "ingredients": [
         "Impasto: Farina 00 240 g",
         "Impasto: Latte intero 120 g",
@@ -1500,6 +1525,27 @@
         "Farcitura: Confettura di fragole 150 g",
         "Farcitura: Zucchero a velo q.b."
       ],
+      "name": "Scones inglesi con confettura e crema al mascarpone",
+      "notes": "scones circa 10; ripartizione latte 120 g impasto e un cucchiaio doratura; farcitura panna 125 g + mascarpone 125 g; ingredienti facoltativi suggeriti restano note",
+      "origin": "La fonte attribuisce l’origine alla Scozia e collega la loro diffusione all’afternoon tea britannico.",
+      "originalCategory": "Pasticceria internazionale",
+      "originalTimes": "Preparazione: 40 min; Cottura: 20 min; Riposi: Non previsto",
+      "originalTitle": "Scones",
+      "originalYield": "10 scones",
+      "photo": null,
+      "prep": "Preparazione: 40 min",
+      "publicationUpdate": {
+        "baseAppSha256": "835990b873bdf618420112650abfc149bb4adfed050a95d20be1470512ba9f18",
+        "previousAppSha256": "835990b873bdf618420112650abfc149bb4adfed050a95d20be1470512ba9f18",
+        "reviewedDigest": "83f89266ca131c30a9dba1aae39e8c0930e086b3cf024a8f3826af80cf59a711"
+      },
+      "rest": "Riposi: Non previsto",
+      "reviewedRecordSha256": "83f89266ca131c30a9dba1aae39e8c0930e086b3cf024a8f3826af80cf59a711",
+      "safety_notes": "Allergeni: glutine, uova e latticini. Conservare preferibilmente scones non farciti; la fonte indica 4–5 giorni in frigorifero e congelamento.",
+      "serves": "10 scones",
+      "source": "https://www.giallozafferano.com/recipes/scones.html",
+      "sourceOriginalId": "SAP-GZ-EN-SCONES",
+      "sourceReviewRevision": "CUR-R22-20261120-SCONES-R1",
       "steps": [
         "Setacciare farina e lievito, unire sale e cubetti di burro freddo e sabbiare con le dita.",
         "Aggiungere zucchero e latte, lavorando solo quanto basta per compattare la massa.",
@@ -1508,20 +1554,8 @@
         "Montare la panna, ammorbidire il mascarpone e unirli delicatamente.",
         "Aprire gli scones freddi; distribuire confettura e crema, richiudere e spolverare di zucchero a velo."
       ],
-      "photo": null,
-      "serves": "10 scones",
-      "prep": "Preparazione: 40 min",
-      "cook": "Cottura: 20 min",
-      "rest": "Riposi: Non previsto",
-      "description": "Focaccine da tè al burro servite con confettura di fragole e crema montata al mascarpone.",
-      "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "origin": "La fonte attribuisce l’origine alla Scozia e collega la loro diffusione all’afternoon tea britannico.",
-      "originalTitle": "Scones",
-      "originalCategory": "Pasticceria internazionale",
-      "originalYield": "10 scones",
-      "originalTimes": "Preparazione: 40 min; Cottura: 20 min; Riposi: Non previsto",
       "temperature": "180 °C statico per circa 20 min",
-      "notes": "scones circa 10; ripartizione latte 120 g impasto e un cucchiaio doratura; farcitura panna 125 g + mascarpone 125 g; ingredienti facoltativi suggeriti restano note\n\nLa fonte permette uvetta, frutta secca, gocce di cioccolato o erbe per versioni salate, ma senza formulazioni complete: solo note.\n\nAllergeni: glutine, uova e latticini. Conservare preferibilmente scones non farciti; la fonte indica 4–5 giorni in frigorifero e congelamento."
+      "variants": "La fonte permette uvetta, frutta secca, gocce di cioccolato o erbe per versioni salate, ma senza formulazioni complete: solo note."
     },
     {
       "id": "SAP-GZ-EN-TRES-LECHES-CAKE",
@@ -1569,13 +1603,11 @@
       "notes": "300 ml panna nella bagna e altri 300 ml nella decorazione; forno statico circa 175 °C 40 min, ventilato circa 160 °C 30 min; burro/farina per stampo solo nei passaggi, senza dosi\n\nLa fonte accenna a farcitura con crema Chantilly oppure pesche sciroppate e guarnizione con lamponi: nessuna dose o procedimento completo per varianti autonome.\n\nAllergeni: glutine, uova, latte. Conservare in frigorifero; la fonte sconsiglia il congelamento."
     },
     {
-      "id": "SRC-376c1018fc9b9f79",
-      "name": "Pisarei e fasò piacentini con sugo di borlotti",
+      "author": "Redazione de Il Cucchiaio d'Argento",
       "category": "Primi piatti, pasta e gnocchi",
-      "source": "https://www.cucchiaio.it/ricetta/ricetta-pisarei-fagioli",
-      "reviewedRecordSha256": "7424f7e58b10f3093229d0642aee2defd8848392ec801e30878508c6e085cf9d",
-      "sourceOriginalId": "SRC-376c1018fc9b9f79",
-      "sourceReviewRevision": "CUR-R22-20261120-PISAREI-R1",
+      "cook": "cottura dichiarata 25–30 minuti. Il sugo cuoce circa 20 minuti prima di incorporare i pisarei lessati per pochi minuti.",
+      "description": "Gnocchetti piacentini di pane grattugiato e farina, incavati con il pollice e conditi con sugo di fagioli borlotti, pomodoro e battuto di lardo o pancetta, secondo la versione pubblicata da Il Cucchiaio d'Argento.",
+      "id": "SRC-376c1018fc9b9f79",
       "ingredients": [
         "PISAREI — 200 g pangrattato setacciato",
         "PISAREI — 100 g farina 00",
@@ -1590,6 +1622,27 @@
         "SUGO — olio extravergine d'oliva q.b.",
         "SUGO — sale q.b."
       ],
+      "name": "Pisarei e fasò piacentini con sugo di borlotti",
+      "notes": "Ricetta tradizionale piacentina nella versione dell'editore Il Cucchiaio d'Argento. La fonte distingue l'alternativa di lardo o pancetta e la densità del sugo, che può risultare più o meno fluido. Pepe e grana padano appaiono solo nel procedimento: indicati esplicitamente come opzioni non quantificate, senza dosi inventate. Nessuna fusione con ricette di pasta e fagioli o gnocchi, vista la tecnica specifica dei pisarei.\n\ngrana e pepe citati nel metodo senza quantità e non aggiunti agli ingredienti; lardo oppure pancetta: alternativa documentata",
+      "origin": "Italia — Emilia-Romagna, Piacenza",
+      "originalCategory": "Primi piatti / Pasta fresca regionale e legumi",
+      "originalTimes": "Preparazione 40 minuti; cottura dichiarata 25–30 minuti. Il sugo cuoce circa 20 minuti prima di incorporare i pisarei lessati per pochi minuti.",
+      "originalTitle": "Pisarei e fasò",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "prep": "Preparazione 40 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "7d2302a65f36a2a1911694db10da27bf725b951c42ba99d1325ebbd2b3561057",
+        "previousAppSha256": "7d2302a65f36a2a1911694db10da27bf725b951c42ba99d1325ebbd2b3561057",
+        "reviewedDigest": "7424f7e58b10f3093229d0642aee2defd8848392ec801e30878508c6e085cf9d"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "7424f7e58b10f3093229d0642aee2defd8848392ec801e30878508c6e085cf9d",
+      "safety_notes": "Contiene glutine e carne suina nella versione base; rispettare la cottura dei fagioli già lessati.",
+      "serves": "4 porzioni",
+      "source": "https://www.cucchiaio.it/ricetta/ricetta-pisarei-fagioli",
+      "sourceOriginalId": "SRC-376c1018fc9b9f79",
+      "sourceReviewRevision": "CUR-R22-20261120-PISAREI-R1",
       "steps": [
         "In una terrina amalgamare pangrattato setacciato e farina 00; versare poco per volta l'acqua tiepida lavorando il composto, che deve risultare consistente ma non secco e non appiccicoso.",
         "Impastare con energia fino a formare un panetto omogeneo. Staccare piccole parti, allungarle in cordoncini e tagliare bocconcini di circa 1 cm.",
@@ -1602,29 +1655,15 @@
         "Raccogliere gli gnocchetti con una schiumarola, scolarli e trasferirli nel tegame dei fagioli. Mescolare con delicatezza per evitare rotture e far insaporire per qualche minuto.",
         "Completare, se gradito, con prezzemolo. La fonte menziona anche pepe e grana padano grattugiato nel procedimento ma non ne quantifica né elenca le dosi tra gli ingredienti: sono suggerimenti facoltativi, non aggiunti al computo."
       ],
-      "photo": null,
-      "serves": "4 porzioni",
-      "prep": "Preparazione 40 minuti",
-      "cook": "cottura dichiarata 25–30 minuti. Il sugo cuoce circa 20 minuti prima di incorporare i pisarei lessati per pochi minuti.",
-      "rest": "",
-      "description": "Gnocchetti piacentini di pane grattugiato e farina, incavati con il pollice e conditi con sugo di fagioli borlotti, pomodoro e battuto di lardo o pancetta, secondo la versione pubblicata da Il Cucchiaio d'Argento.",
-      "author": "Redazione de Il Cucchiaio d'Argento",
-      "origin": "Italia — Emilia-Romagna, Piacenza",
-      "originalTitle": "Pisarei e fasò",
-      "originalCategory": "Primi piatti / Pasta fresca regionale e legumi",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 40 minuti; cottura dichiarata 25–30 minuti. Il sugo cuoce circa 20 minuti prima di incorporare i pisarei lessati per pochi minuti.",
       "temperature": "Acqua tiepida per l'impasto; padella sul fuoco e acqua di lessatura a bollore. Nessuna temperatura numerica specificata dalla fonte.",
-      "notes": "Ricetta tradizionale piacentina nella versione dell'editore Il Cucchiaio d'Argento. La fonte distingue l'alternativa di lardo o pancetta e la densità del sugo, che può risultare più o meno fluido. Pepe e grana padano appaiono solo nel procedimento: indicati esplicitamente come opzioni non quantificate, senza dosi inventate. Nessuna fusione con ricette di pasta e fagioli o gnocchi, vista la tecnica specifica dei pisarei.\n\ngrana e pepe citati nel metodo senza quantità e non aggiunti agli ingredienti; lardo oppure pancetta: alternativa documentata\n\nAl soffritto si può usare lardo oppure pancetta (stessa quota 50 g); consistenza del sugo più densa o più all'onda, secondo la fonte.\n\nContiene glutine e carne suina nella versione base; rispettare la cottura dei fagioli già lessati."
+      "variants": "Al soffritto si può usare lardo oppure pancetta (stessa quota 50 g); consistenza del sugo più densa o più all'onda, secondo la fonte."
     },
     {
-      "id": "SRC-4ee70cf848d84365",
-      "name": "Canederli allo speck in brodo di manzo",
+      "author": "Redazione Il Cucchiaio d'Argento",
       "category": "Primi piatti, pasta e gnocchi",
-      "source": "https://www.cucchiaio.it/ricetta/ricetta-canederli-speck-brodo",
-      "reviewedRecordSha256": "046d333063e596ec6664c60ddf294278bdb0f693d0a642dc48c69af4efcd8ec7",
-      "sourceOriginalId": "SRC-4ee70cf848d84365",
-      "sourceReviewRevision": "CUR-R22-20261120-CANEDERLI-R1",
+      "cook": "cottura 15 min",
+      "description": "Gnocchi di pane raffermo con speck e cipolla, cotti in acqua e serviti con brodo caldo.",
+      "id": "SRC-4ee70cf848d84365",
       "ingredients": [
         "200 g pane bianco raffermo",
         "100 g speck in un'unica fetta",
@@ -1639,6 +1678,27 @@
         "Sale, quantità non indicata",
         "Pepe, quantità non indicata"
       ],
+      "name": "Canederli allo speck in brodo di manzo",
+      "notes": "La fonte prescrive di lessare in acqua e versare brodo caldo al servizio, non di lessare direttamente nel brodo. Non confondere con canederli ai funghi o altre varianti. Nessun dato di temperatura inventato.\n\nbrodo di manzo non quantificato; canederli lessati in acqua bollente salata 10–12 minuti e serviti nel brodo, non cotti nel brodo",
+      "origin": "Trentino-Alto Adige, Italia; ricetta editoriale con speck e servizio in brodo",
+      "originalCategory": "Primi piatti",
+      "originalTimes": "Preparazione 30 min; cottura 15 min; riposo 30 min; totale dichiarato 1 ora 15 min.",
+      "originalTitle": "Canederli di speck in brodo",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "Preparazione 30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "037994ed3054ec4c4342ebaf82afd1903ab98e683eeb6bbc35603f48ace184b1",
+        "previousAppSha256": "037994ed3054ec4c4342ebaf82afd1903ab98e683eeb6bbc35603f48ace184b1",
+        "reviewedDigest": "046d333063e596ec6664c60ddf294278bdb0f693d0a642dc48c69af4efcd8ec7"
+      },
+      "rest": "riposo 30 min; totale dichiarato 1 ora 15 min.",
+      "reviewedRecordSha256": "046d333063e596ec6664c60ddf294278bdb0f693d0a642dc48c69af4efcd8ec7",
+      "safety_notes": "Allergeni: glutine, uova, latte. Il brodo e i canederli vanno serviti ben caldi.",
+      "serves": "4 persone",
+      "source": "https://www.cucchiaio.it/ricetta/ricetta-canederli-speck-brodo",
+      "sourceOriginalId": "SRC-4ee70cf848d84365",
+      "sourceReviewRevision": "CUR-R22-20261120-CANEDERLI-R1",
       "steps": [
         "Ridurre il pane in dadi. Far appassire cipolla tritata nel burro e lasciarla raffreddare.",
         "Tagliare lo speck a cubetti e infarinarlo, conservando la farina della ricetta per l'impasto.",
@@ -1646,29 +1706,15 @@
         "Con le mani bagnate modellare sfere lisce della grandezza di piccoli mandarini; infarinarle leggermente.",
         "Lessare i canederli in acqua salata bollente per 10–12 minuti; prelevarli e servirli con brodo caldo ed erba cipollina."
       ],
-      "photo": null,
-      "serves": "4 persone",
-      "prep": "Preparazione 30 min",
-      "cook": "cottura 15 min",
-      "rest": "riposo 30 min; totale dichiarato 1 ora 15 min.",
-      "description": "Gnocchi di pane raffermo con speck e cipolla, cotti in acqua e serviti con brodo caldo.",
-      "author": "Redazione Il Cucchiaio d'Argento",
-      "origin": "Trentino-Alto Adige, Italia; ricetta editoriale con speck e servizio in brodo",
-      "originalTitle": "Canederli di speck in brodo",
-      "originalCategory": "Primi piatti",
-      "originalYield": "4 persone",
-      "originalTimes": "Preparazione 30 min; cottura 15 min; riposo 30 min; totale dichiarato 1 ora 15 min.",
       "temperature": "Non sono specificati gradi: acqua di cottura bollente; brodo servito caldo.",
-      "notes": "La fonte prescrive di lessare in acqua e versare brodo caldo al servizio, non di lessare direttamente nel brodo. Non confondere con canederli ai funghi o altre varianti. Nessun dato di temperatura inventato.\n\nbrodo di manzo non quantificato; canederli lessati in acqua bollente salata 10–12 minuti e serviti nel brodo, non cotti nel brodo\n\nNella fonte questa è la ricetta con speck servita in brodo: non unire altre varianti di canederli.\n\nAllergeni: glutine, uova, latte. Il brodo e i canederli vanno serviti ben caldi."
+      "variants": "Nella fonte questa è la ricetta con speck servita in brodo: non unire altre varianti di canederli."
     },
     {
-      "id": "SRC-6efcf9acfac48b50",
-      "name": "Torta pasqualina ligure con spinaci, prescinsêua e uova intere",
+      "author": "Il Cucchiaio d'Argento (redazione)",
       "category": "Antipasti e aperitivi",
-      "source": "https://www.cucchiaio.it/ricetta/ricetta-torta-pasqualina",
-      "reviewedRecordSha256": "a8a35e5d1aae61fcfbd23c7e6fd5e22628acf2be0d9d010e23c584e2331d6fa6",
-      "sourceOriginalId": "SRC-6efcf9acfac48b50",
-      "sourceReviewRevision": "CUR-R22-20261120-PASQUALINA-R1",
+      "cook": "",
+      "description": "Quattro sfoglie sottili di pasta matta racchiudono spinaci, prescinsêua o ricotta, formaggio e uova intere: variante ligure da forno.",
+      "id": "SRC-6efcf9acfac48b50",
       "ingredients": [
         "PASTA — 400 g farina 00",
         "PASTA — 230 ml acqua",
@@ -1685,6 +1731,27 @@
         "RIPIENO — Sale q.b.",
         "RIPIENO — Pepe q.b."
       ],
+      "name": "Torta pasqualina ligure con spinaci, prescinsêua e uova intere",
+      "notes": "Ricetta editoriale del Cucchiaio d'Argento con dosi e metodo verificati. Variante dichiarata con spinaci e prescinsêua o ricotta; la pagina ricorda come versione storica le bietole con prescinsêua e varianti ai carciofi, non fuse con questa. Lo storico cita il nome gattafura nei documenti del XVI secolo. I 5 tuorli e albumi sono 5 uova intere, una amalgamata e quattro posate nel ripieno. Nessun testo copiato integralmente.\n\ncinque uova totali: una nel ripieno, quattro nei pozzetti; scheda indica 60–70 minuti di cottura, procedimento 50–60 minuti a 180 °C; varianti bietole/carciofi solo note",
+      "origin": "Liguria, Italia",
+      "originalCategory": "Torte salate / Cucina regionale",
+      "originalTimes": "Preparazione dichiarata 1 ora, cottura dichiarata 1 ora–1 ora e 10 minuti, riposo della pasta 1 ora. Il passaggio finale specifica forno per circa 50–60 minuti.",
+      "originalTitle": "Torta pasqualina",
+      "originalYield": "6–8 persone; stampo da 26 cm di diametro",
+      "photo": null,
+      "prep": "Preparazione dichiarata 1 ora, cottura dichiarata 1 ora–1 ora e 10 minuti, riposo della pasta 1 ora. Il passaggio finale specifica forno per circa 50–60 minuti.",
+      "publicationUpdate": {
+        "baseAppSha256": "b14dd5a76e4cf903dbfeceb66c4c0d7c98a09c2d862d7dc28db0597f6c84ea8b",
+        "previousAppSha256": "b14dd5a76e4cf903dbfeceb66c4c0d7c98a09c2d862d7dc28db0597f6c84ea8b",
+        "reviewedDigest": "a8a35e5d1aae61fcfbd23c7e6fd5e22628acf2be0d9d010e23c584e2331d6fa6"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "a8a35e5d1aae61fcfbd23c7e6fd5e22628acf2be0d9d010e23c584e2331d6fa6",
+      "safety_notes": "Allergeni: glutine, uova e latte; cuocere correttamente le uova intere della farcia.",
+      "serves": "6–8 persone; stampo da 26 cm di diametro",
+      "source": "https://www.cucchiaio.it/ricetta/ricetta-torta-pasqualina",
+      "sourceOriginalId": "SRC-6efcf9acfac48b50",
+      "sourceReviewRevision": "CUR-R22-20261120-PASQUALINA-R1",
       "steps": [
         "Impastare farina, acqua, olio e sale fino a ottenere un composto omogeneo, liscio ed elastico; suddividerlo in quattro porzioni, coprire e lasciar riposare un'ora a temperatura ambiente.",
         "Tritare la cipolla e ammorbidirla in casseruola con un filo d'olio; unirvi gli spinaci puliti e farli appassire. Salare, pepare e lasciare intiepidire.",
@@ -1695,29 +1762,15 @@
         "Ungere la superficie e cuocere in forno a 180 °C per circa 50–60 minuti, controllando che la sfoglia risulti cotta e dorata.",
         "Lasciare assestare prima del taglio. La fonte segnala che può essere servita sia calda sia fredda."
       ],
-      "photo": null,
-      "serves": "6–8 persone; stampo da 26 cm di diametro",
-      "prep": "Preparazione dichiarata 1 ora, cottura dichiarata 1 ora–1 ora e 10 minuti, riposo della pasta 1 ora. Il passaggio finale specifica forno per circa 50–60 minuti.",
-      "cook": "",
-      "rest": "",
-      "description": "Quattro sfoglie sottili di pasta matta racchiudono spinaci, prescinsêua o ricotta, formaggio e uova intere: variante ligure da forno.",
-      "author": "Il Cucchiaio d'Argento (redazione)",
-      "origin": "Liguria, Italia",
-      "originalTitle": "Torta pasqualina",
-      "originalCategory": "Torte salate / Cucina regionale",
-      "originalYield": "6–8 persone; stampo da 26 cm di diametro",
-      "originalTimes": "Preparazione dichiarata 1 ora, cottura dichiarata 1 ora–1 ora e 10 minuti, riposo della pasta 1 ora. Il passaggio finale specifica forno per circa 50–60 minuti.",
       "temperature": "Forno a 180 °C per circa 50–60 minuti nella sequenza illustrata.",
-      "notes": "Ricetta editoriale del Cucchiaio d'Argento con dosi e metodo verificati. Variante dichiarata con spinaci e prescinsêua o ricotta; la pagina ricorda come versione storica le bietole con prescinsêua e varianti ai carciofi, non fuse con questa. Lo storico cita il nome gattafura nei documenti del XVI secolo. I 5 tuorli e albumi sono 5 uova intere, una amalgamata e quattro posate nel ripieno. Nessun testo copiato integralmente.\n\ncinque uova totali: una nel ripieno, quattro nei pozzetti; scheda indica 60–70 minuti di cottura, procedimento 50–60 minuti a 180 °C; varianti bietole/carciofi solo note\n\nAlternativa documentata: prescinsêua o ricotta nella dose di 500 g. La versione storica con bietole e quella con carciofi sono citate, non documentate con formula completa in questa fonte.\n\nAllergeni: glutine, uova e latte; cuocere correttamente le uova intere della farcia."
+      "variants": "Alternativa documentata: prescinsêua o ricotta nella dose di 500 g. La versione storica con bietole e quella con carciofi sono citate, non documentate con formula completa in questa fonte."
     },
     {
-      "id": "SAP-GZ-EN-PUMPKIN_SCONES",
-      "name": "Scones salati alla zucca e Sbrinz",
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
       "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/pumpkin-scones.html",
-      "reviewedRecordSha256": "5ea18fac1ba2309a048eaa77443d002203b98c47336f25d76080c44983636c77",
-      "sourceOriginalId": "SAP-GZ-EN-PUMPKIN_SCONES",
-      "sourceReviewRevision": "CUR-R22-20261120-SCONES-ZUCCA-R1",
+      "cook": "Cottura: 40 min",
+      "description": "Piccoli scones di zucca con formaggio Sbrinz, farciti con robiola e culatello.",
+      "id": "SAP-GZ-EN-PUMPKIN_SCONES",
       "ingredients": [
         "Impasto: Polpa di zucca Delica 250 g",
         "Impasto: Farina 00 250 g",
@@ -1735,6 +1788,27 @@
         "Farcitura: Culatello 24 fette",
         "Farcitura: Robiola 200 g"
       ],
+      "name": "Scones salati alla zucca e Sbrinz",
+      "notes": "24 scones; zucca 240 °C 25 min, panini 200 °C 10–15 min; riposo frigo 30 min; alternativa Parmigiano in uguale dose allo Sbrinz, oppure salvia al posto del timo, solo in note",
+      "origin": "Interpretazione salata degli scones britannici, senza provenienza storica autonoma documentata.",
+      "originalCategory": "Panificazione salata",
+      "originalTimes": "Preparazione: 35 min; Cottura: 40 min; Riposi: Almeno 30 min in frigorifero",
+      "originalTitle": "Pumpkin Scones",
+      "originalYield": "24 scones",
+      "photo": null,
+      "prep": "Preparazione: 35 min",
+      "publicationUpdate": {
+        "baseAppSha256": "717dc26b17e69f9bb24100a7663babe87378ae8bd39f073315156bd932eb4140",
+        "previousAppSha256": "717dc26b17e69f9bb24100a7663babe87378ae8bd39f073315156bd932eb4140",
+        "reviewedDigest": "5ea18fac1ba2309a048eaa77443d002203b98c47336f25d76080c44983636c77"
+      },
+      "rest": "Riposi: Almeno 30 min in frigorifero",
+      "reviewedRecordSha256": "5ea18fac1ba2309a048eaa77443d002203b98c47336f25d76080c44983636c77",
+      "safety_notes": "Allergeni: glutine, latte, uova; il culatello è carne suina. Scones farciti da consumare in giornata secondo la fonte.",
+      "serves": "24 scones",
+      "source": "https://www.giallozafferano.com/recipes/pumpkin-scones.html",
+      "sourceOriginalId": "SAP-GZ-EN-PUMPKIN_SCONES",
+      "sourceReviewRevision": "CUR-R22-20261120-SCONES-ZUCCA-R1",
       "steps": [
         "Tagliare la zucca, condire con poco olio, sale, pepe e noce moscata, quindi arrostirla a 240 °C per 25 minuti.",
         "Raffreddarla, frullarla e impastarla con latte, burro, Sbrinz, sale, farina e lievito.",
@@ -1743,29 +1817,15 @@
         "Spennellare con uovo e latte; cuocere a 200 °C statico per 10–15 minuti.",
         "Lasciare intiepidire, aprire e farcire con robiola e culatello."
       ],
-      "photo": null,
-      "serves": "24 scones",
-      "prep": "Preparazione: 35 min",
-      "cook": "Cottura: 40 min",
-      "rest": "Riposi: Almeno 30 min in frigorifero",
-      "description": "Piccoli scones di zucca con formaggio Sbrinz, farciti con robiola e culatello.",
-      "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "origin": "Interpretazione salata degli scones britannici, senza provenienza storica autonoma documentata.",
-      "originalTitle": "Pumpkin Scones",
-      "originalCategory": "Panificazione salata",
-      "originalYield": "24 scones",
-      "originalTimes": "Preparazione: 35 min; Cottura: 40 min; Riposi: Almeno 30 min in frigorifero",
       "temperature": "Zucca 240 °C per 25 min; scones 200 °C per 10–15 min, forno statico",
-      "notes": "24 scones; zucca 240 °C 25 min, panini 200 °C 10–15 min; riposo frigo 30 min; alternativa Parmigiano in uguale dose allo Sbrinz, oppure salvia al posto del timo, solo in note\n\nSbrinz sostituibile con pari quantità di Parmigiano; timo sostituibile con salvia secondo la fonte. La farcitura con altri salumi/formaggi resta facoltativa senza dosi.\n\nAllergeni: glutine, latte, uova; il culatello è carne suina. Scones farciti da consumare in giornata secondo la fonte."
+      "variants": "Sbrinz sostituibile con pari quantità di Parmigiano; timo sostituibile con salvia secondo la fonte. La farcitura con altri salumi/formaggi resta facoltativa senza dosi."
     },
     {
-      "id": "SAP-GZ-EN-STRAWBERRY_MADELEINES",
-      "name": "Madeleine alle fragole con glassa rosa",
+      "author": "Redazione GialloZafferano (autore individuale non indicato)",
       "category": "Biscotti e piccola pasticceria",
-      "source": "https://www.giallozafferano.com/recipes/strawberry-madeleines.html",
-      "reviewedRecordSha256": "ff0b07b1f7c10faa6cf7b8b5cfd840a9e5e0c4711e3d03d0db4e250be8efa53a",
-      "sourceOriginalId": "SAP-GZ-EN-STRAWBERRY_MADELEINES",
-      "sourceReviewRevision": "CUR-R22-20261120-MADELEINES-FRAGOLE-R1",
+      "cook": "Cottura: 12 min",
+      "description": "Madeleine morbide con purea di fragole nell’impasto e copertura alla frutta.",
+      "id": "SAP-GZ-EN-STRAWBERRY_MADELEINES",
       "ingredients": [
         "Impasto: Farina 00: 300 g",
         "Impasto: Fragole: 200 g",
@@ -1778,6 +1838,27 @@
         "Glassa: Zucchero a velo: 200 g",
         "Glassa: Succo di 1 limone"
       ],
+      "name": "Madeleine alle fragole con glassa rosa",
+      "notes": "fragole ripartite in 200 g impasto + 200 g glassa; succo di limone espresso dalla fonte come 1; eventuale scorza di limone è suggerimento non dosato",
+      "origin": "Rielaborazione alla fragola del dolcetto francese; nessuna origine storica specifica della variante è indicata.",
+      "originalCategory": "Pasticceria / Francia",
+      "originalTimes": "Preparazione: 30 min; Cottura: 12 min; Riposi: 30 min in frigorifero per l’impasto; asciugatura glassa a temperatura ambiente",
+      "originalTitle": "Strawberry Madeleines",
+      "originalYield": "16 madeleine",
+      "photo": null,
+      "prep": "Preparazione: 30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "7866c67cb9bf544ede16db46ed5af7358f6aaccc6d95970243bd2d306d4672bb",
+        "previousAppSha256": "7866c67cb9bf544ede16db46ed5af7358f6aaccc6d95970243bd2d306d4672bb",
+        "reviewedDigest": "ff0b07b1f7c10faa6cf7b8b5cfd840a9e5e0c4711e3d03d0db4e250be8efa53a"
+      },
+      "rest": "Riposi: 30 min in frigorifero per l’impasto; asciugatura glassa a temperatura ambiente",
+      "reviewedRecordSha256": "ff0b07b1f7c10faa6cf7b8b5cfd840a9e5e0c4711e3d03d0db4e250be8efa53a",
+      "safety_notes": "Allergeni: glutine, uova e latticini. Si conservano in contenitore ermetico a temperatura ambiente fino a 2 giorni secondo la fonte.",
+      "serves": "16 madeleine",
+      "source": "https://www.giallozafferano.com/recipes/strawberry-madeleines.html",
+      "sourceOriginalId": "SAP-GZ-EN-STRAWBERRY_MADELEINES",
+      "sourceReviewRevision": "CUR-R22-20261120-MADELEINES-FRAGOLE-R1",
       "steps": [
         "Lavare e mondare i primi 200 g di fragole; frullarli fino a ottenere una purea.",
         "Fondere il burro e lasciarlo intiepidire; in una ciotola mescolare le uova con lo zucchero senza montarle.",
@@ -1789,20 +1870,8 @@
         "Miscelare la purea filtrata con zucchero a velo e succo di limone.",
         "Intingere una estremità di ogni madeleine nella glassa e lasciarla asciugare a temperatura ambiente."
       ],
-      "photo": null,
-      "serves": "16 madeleine",
-      "prep": "Preparazione: 30 min",
-      "cook": "Cottura: 12 min",
-      "rest": "Riposi: 30 min in frigorifero per l’impasto; asciugatura glassa a temperatura ambiente",
-      "description": "Madeleine morbide con purea di fragole nell’impasto e copertura alla frutta.",
-      "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "origin": "Rielaborazione alla fragola del dolcetto francese; nessuna origine storica specifica della variante è indicata.",
-      "originalTitle": "Strawberry Madeleines",
-      "originalCategory": "Pasticceria / Francia",
-      "originalYield": "16 madeleine",
-      "originalTimes": "Preparazione: 30 min; Cottura: 12 min; Riposi: 30 min in frigorifero per l’impasto; asciugatura glassa a temperatura ambiente",
       "temperature": "Forno statico 200 °C, circa 12 min",
-      "notes": "fragole ripartite in 200 g impasto + 200 g glassa; succo di limone espresso dalla fonte come 1; eventuale scorza di limone è suggerimento non dosato\n\nLa fonte suggerisce scorza di limone facoltativa, senza dose, e regolazione della densità della glassa aggiungendo gradualmente la purea; non è una seconda ricetta completa.\n\nAllergeni: glutine, uova e latticini. Si conservano in contenitore ermetico a temperatura ambiente fino a 2 giorni secondo la fonte."
+      "variants": "La fonte suggerisce scorza di limone facoltativa, senza dose, e regolazione della densità della glassa aggiungendo gradualmente la purea; non è una seconda ricetta completa."
     },
     {
       "id": "SAP-GZ-EN-APPLE-STRUDEL",
@@ -2314,18 +2383,11 @@
       "variants": "L'autrice attesta patate bollite, al vapore o saltate; curry, peperoncino, zenzero e coriandolo facoltativi. In caso di digiuno rituale si conserva il sale di roccia alimentare, per uso ordinario è possibile sale comune. Queste opzioni non diventano ricette distinte prive di quantità."
     },
     {
-      "id": "SRC-e4aee6417f0575dd",
-      "name": "Battilocchio napoletano fritto con ricotta, provola e pesto",
-      "category": "Antipasti e aperitivi",
-      "source": "https://ricette.giallozafferano.it/Battilocchio-napoletano.html",
       "author": "Davide Civitiello",
-      "originalYield": "6 pezzi, panetti di impasto circa 280 g ciascuno",
-      "originalTimes": "Preparazione 60 minuti; cottura 30 minuti (dichiarata dalla fonte); lievitazione circa 6–8 ore a 18–24 °C, oltre ai riposi iniziali di 5 e 30 minuti.",
-      "temperature": "Lievitazione tra circa 18 e 24 °C; olio per frittura a 180 °C. Nessuna temperatura numerica per i passaggi iniziali.",
-      "serves": "6 pezzi, panetti di impasto circa 280 g ciascuno",
-      "prep": "60 min",
+      "category": "Antipasti e aperitivi",
       "cook": "30 min",
-      "rest": "6–8 h lievitazione a 18–24 °C e riposi iniziali",
+      "description": "Piccoli calzoni napoletani fritti con impasto lievitato, farciti con ricotta di bufala, provola affumicata, datterini pelati e pesto alla genovese. Versione specifica del pizzaiolo Davide Civitiello, distinta dalle pizze fritte già presenti per dimensione e farcitura.",
+      "id": "SRC-e4aee6417f0575dd",
       "ingredients": [
         "IMPASTO (6 pezzi) — 1 kg farina tipo 0 W 280",
         "IMPASTO — 700 g acqua",
@@ -2339,6 +2401,23 @@
         "RIPIENO — pepe nero q.b.",
         "FRITTURA — olio di semi di arachide q.b."
       ],
+      "name": "Battilocchio napoletano fritto con ricotta, provola e pesto",
+      "notes": "Fonte GialloZafferano, ricetta proposta da Davide Civitiello; 6 pezzi. Salsa di pomodorini richiamata nel procedimento ma preparazione non descritta: si conservano i 500 g di datterini pelati della lista senza inventare una salsa. Latte, pepe e olio per friggere q.b. come fonte. Distinta dalle pizze fritte nel catalogo per dimensione, chiusura e ripieno. Nessuna foto senza licenza.",
+      "origin": "Italia — Campania, Napoli",
+      "originalTimes": "Preparazione 60 minuti; cottura 30 minuti (dichiarata dalla fonte); lievitazione circa 6–8 ore a 18–24 °C, oltre ai riposi iniziali di 5 e 30 minuti.",
+      "originalYield": "6 pezzi, panetti di impasto circa 280 g ciascuno",
+      "photo": null,
+      "prep": "60 min",
+      "publicationUpdate": {
+        "baseAppSha256": "71c4e5b52dc3a353056684cbb1c2c989408f2564e8e6f30aadf0268fad58a31b",
+        "previousAppSha256": "71c4e5b52dc3a353056684cbb1c2c989408f2564e8e6f30aadf0268fad58a31b",
+        "reviewedDigest": "bca2ffadd1f359bdc088367af325f21ccc0989952e8e291080a9192cdad509a3"
+      },
+      "rest": "6–8 h lievitazione a 18–24 °C e riposi iniziali",
+      "reviewedRecordSha256": "bca2ffadd1f359bdc088367af325f21ccc0989952e8e291080a9192cdad509a3",
+      "safety_notes": "Allergeni: glutine (farina), latte (ricotta, provola, latte intero), possibile frutta a guscio nel pesto. L'olio di arachidi può rilevare per allergie. Friggere con cautela a 180 °C e consumare appena preparati.",
+      "serves": "6 pezzi, panetti di impasto circa 280 g ciascuno",
+      "source": "https://ricette.giallozafferano.it/Battilocchio-napoletano.html",
       "steps": [
         "Unire in una ciotola la farina tipo 0 e il lievito secco. Versare una parte dell'acqua, assorbirla impastando, poi incorporare gradualmente il resto fino a ottenere una massa uniforme.",
         "Aggiungere il sale e trasferire l'impasto sul piano. Lavorarlo anche con pieghe di tipo slap-and-fold per circa 15 minuti complessivi, finché è ben sviluppato.",
@@ -2353,9 +2432,8 @@
         "Friggere girandoli sui due lati e irrorando la superficie con olio caldo finché sono dorati in modo uniforme; scolarli e porli su carta per fritti.",
         "Servire subito, ancora caldi, come indicato dalla fonte."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "bca2ffadd1f359bdc088367af325f21ccc0989952e8e291080a9192cdad509a3",
-      "description": "Piccoli calzoni napoletani fritti con impasto lievitato, farciti con ricotta di bufala, provola affumicata, datterini pelati e pesto alla genovese. Versione specifica del pizzaiolo Davide Civitiello, distinta dalle pizze fritte già presenti per dimensione e farcitura."
+      "temperature": "Lievitazione tra circa 18 e 24 °C; olio per frittura a 180 °C. Nessuna temperatura numerica per i passaggi iniziali.",
+      "variants": "La fonte ricorda un ripieno tradizionale di cicoli e ricotta, ma non ne fornisce dosi o metodo completi: questa variante è menzionata soltanto nelle note. La versione di Davide Civitiello conserva ricotta di bufala, provola, pomodori datterini pelati e pesto."
     },
     {
       "author": "Valeria Ciccotti",
