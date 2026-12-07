@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[2]
 WORKFLOW = ROOT / '.github/workflows/sapore-private-writer-public-runner.yml'
 SIGNAL = 'ops(sapore): process private inbox R28'
 REFRESH_SIGNAL = 'ops(sapore): refresh private capacity R28'
+LEGACY_SIGNAL = 'ops(sapore): process legacy maintenance R28'
 
 
 def expression_after(text, marker):
@@ -92,6 +93,18 @@ class WorkflowGates(unittest.TestCase):
         self.check('push', True, 'audit', message=REFRESH_SIGNAL + ' extra')
         self.check('push', True, None, message=REFRESH_SIGNAL, ref='refs/heads/another')
         self.check('push', True, None, message=REFRESH_SIGNAL, repository='another/repository')
+
+    def test_legacy_maintenance_needs_exact_signal_and_existing_gate(self):
+        for enabled in (False, True):
+            with self.subTest(enabled=enabled):
+                self.check('push', enabled, 'repair-legacy' if enabled else None, message=LEGACY_SIGNAL)
+                self.check('workflow_dispatch', enabled, 'repair-legacy' if enabled else None, mode='repair-legacy')
+                observation, execute = observe('repair-legacy', enabled)
+                self.assertIs(execute, enabled)
+                self.assertIs(observation['writer_admitted'], enabled)
+        self.check('push', True, 'audit', message=LEGACY_SIGNAL + ' extra')
+        self.check('push', True, None, message=LEGACY_SIGNAL, ref='refs/heads/another')
+        self.check('push', True, None, message=LEGACY_SIGNAL, repository='another/repository')
 
     def test_manual_modes_and_schedule(self):
         for enabled in (False, True):

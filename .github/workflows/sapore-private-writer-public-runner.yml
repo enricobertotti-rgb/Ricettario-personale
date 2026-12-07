@@ -1,7 +1,7 @@
 name: Sapore - private serial writer on public runner R28
 run-name: >-
   R28-W${{ github.run_number }}-A${{ github.run_attempt }} ·
-  ${{ (github.event_name == 'workflow_dispatch' && inputs.mode) || (github.event_name == 'schedule' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process private inbox R28' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): refresh private capacity R28' && 'refresh-capacity') || 'audit' }}
+  ${{ (github.event_name == 'workflow_dispatch' && inputs.mode) || ((github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process legacy maintenance R28') && 'repair-legacy') || (github.event_name == 'schedule' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process private inbox R28' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): refresh private capacity R28' && 'refresh-capacity') || 'audit' }}
 on:
   push:
     branches: [main]
@@ -15,7 +15,7 @@ on:
         type: choice
         required: true
         default: audit
-        options: [status, audit, apply, finalize, refresh-capacity]
+        options: [status, audit, apply, finalize, refresh-capacity, repair-legacy]
       qa_run_id:
         description: 'Exact successful QA run (finalize only)'
         type: string
@@ -46,10 +46,11 @@ jobs:
       (github.event_name != 'workflow_dispatch' || inputs.mode != 'finalize' ||
        (inputs.qa_run_id != '' && inputs.public_commit != ''))
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: >-
+      ${{ ((github.event_name == 'workflow_dispatch' && inputs.mode == 'repair-legacy') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process legacy maintenance R28')) && 65 || 25 }}
     env:
       SAPORE_MODE: >-
-        ${{ (github.event_name == 'schedule' || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process private inbox R28')) && 'apply' || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): refresh private capacity R28' && 'refresh-capacity') || inputs.mode || 'audit' }}
+        ${{ ((github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process legacy maintenance R28') && 'repair-legacy') || (github.event_name == 'schedule' || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process private inbox R28')) && 'apply' || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): refresh private capacity R28' && 'refresh-capacity') || inputs.mode || 'audit' }}
       SAPORE_R28_ENABLED: ${{ vars.SAPORE_R28_ENABLED }}
       SAPORE_EXPECTED_PRIVATE_HEAD: ${{ inputs.expected_private_head }}
     steps:
@@ -63,7 +64,7 @@ jobs:
           import datetime, json, os, pathlib
           gate = os.environ.get('SAPORE_R28_ENABLED') == 'true'
           mode = os.environ['SAPORE_MODE']
-          execute = mode == 'audit' or (gate and mode in ('apply', 'finalize', 'refresh-capacity'))
+          execute = mode == 'audit' or (gate and mode in ('apply', 'finalize', 'refresh-capacity', 'repair-legacy'))
           value = {
               'schema': 'sapore.runner-admission.v1',
               'repository': os.environ['GITHUB_REPOSITORY'],
@@ -73,7 +74,7 @@ jobs:
               'run_attempt': os.environ['GITHUB_RUN_ATTEMPT'],
               'observed_at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
               'mode': mode, 'gate_enabled': gate,
-              'writer_admitted': gate and mode in ('apply', 'finalize', 'refresh-capacity'),
+              'writer_admitted': gate and mode in ('apply', 'finalize', 'refresh-capacity', 'repair-legacy'),
           }
           pathlib.Path(os.environ['RUNNER_ADMISSION_PATH']).write_text(json.dumps(value) + '\n')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
@@ -129,7 +130,9 @@ jobs:
           set -euo pipefail
           umask 077
           LOG="$RUNNER_TEMP/sapore-private-runner.log"
-          if ! python -m tools.sapore_runner --mode "$SAPORE_MODE" --max-wait-seconds 600 >>"$LOG" 2>&1; then
+          BUDGET=600
+          if [[ "$SAPORE_MODE" == repair-legacy ]]; then BUDGET=3600; fi
+          if ! python -m tools.sapore_runner --mode "$SAPORE_MODE" --max-wait-seconds "$BUDGET" >>"$LOG" 2>&1; then
             echo '::error::Runner blocked safely; inspect private checkpoint and receipts'
             exit 1
           fi
