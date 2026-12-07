@@ -541,13 +541,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-20261115-010-4ddd1e1a",
-      "name": "Panzanella toscana classica",
+      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
+      "baseRecordSha256": "f5589df348ff0b40a172daf43934367b62ec8fd28425d2e65d04de0d1736cd5a",
       "category": "Antipasti e aperitivi",
-      "serves": "4 porzioni",
-      "prep": "30 minuti",
       "cook": "Nessuna cottura",
-      "rest": "Ammollo del pane senza durata numerica indicata",
+      "description": "Insalata toscana a freddo di pane raffermo ammollato con acqua e aceto bianco, pomodori, cetriolo, cipolla rossa, basilico e olio extravergine.",
+      "id": "SAP-20261115-010-4ddd1e1a",
       "ingredients": [
         "350 g di pane toscano raffermo",
         "220 g di pomodori a grappolo maturi",
@@ -560,6 +559,27 @@
         "Sale fino a piacere (fonte: to taste)",
         "Pepe nero a piacere (fonte: to taste)"
       ],
+      "name": "Panzanella toscana classica",
+      "notes": "Verifica diretta GialloZafferano del 20/11/2026: 350 g pane toscano, 220 g pomodori, 200 g cetrioli, 90 g cipolla, basilico 'to taste', 250 g acqua variabile, 60 g aceto vino bianco, olio/sale/pepe 'to taste'. Quattro porzioni, preparazione 30 minuti e nessuna cottura. Ammollo pane senza minuti determinati. Conservazione entro 2 giorni e varianti in sezione tips separate; nessuna fotografia incorporata.",
+      "origin": "Toscana, Italia; pietanza estiva di recupero con pane raffermo e ortaggi, con varianti locali attestate dalla fonte.",
+      "originalCategory": "Antipasti",
+      "originalTimes": "Preparazione 30 minuti; nessuna cottura. Il pane assorbe l'acqua e l'aceto durante la preparazione, senza riposo numerico specificato; conservazione frigorifero fino a 2 giorni secondo la fonte.",
+      "originalTitle": "Panzanella",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "30 minuti",
+      "publicationUpdate": {
+        "baseAppSha256": "214a3588eea4dc9a9e59ce851752456b3fda41ed830732dfe99014a288e0961b",
+        "previousAppSha256": "214a3588eea4dc9a9e59ce851752456b3fda41ed830732dfe99014a288e0961b",
+        "reviewedDigest": "e831bef19a42a2a022f4ee22dd7ff0e120292c7dc4925db78b4f4bbd30ff229c"
+      },
+      "rest": "Ammollo del pane senza durata numerica indicata",
+      "reviewedRecordSha256": "e831bef19a42a2a022f4ee22dd7ff0e120292c7dc4925db78b4f4bbd30ff229c",
+      "safety_notes": "Allergeni: glutine del pane toscano; controllare gli ingredienti del pane commerciale. Lavare accuratamente le verdure. La fonte indica conservazione in contenitore ermetico in frigorifero fino a 2 giorni; per mantenerne la qualità, aggiungere i pomodori solo al servizio quando si prepara in anticipo.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/Panzanella.html",
+      "sourceOriginalId": "SAP-20261115-010-4ddd1e1a",
       "steps": [
         "Tagliare il pane toscano raffermo prima a fette e poi a cubi grossolani. Trasferirlo in una ciotola.",
         "Bagnare il pane con l'acqua e i 60 g di aceto di vino bianco; mescolare per favorire un assorbimento uniforme e lasciare ammorbidire. La quantità d'acqua può variare in base al pane.",
@@ -569,21 +589,8 @@
         "Spezzettare con le mani le foglie di basilico e unirle alla ciotola; condire con sale, pepe e olio extravergine a piacere.",
         "Mescolare bene e tenere in frigorifero fino al momento di servire."
       ],
-      "source": "https://www.giallozafferano.com/recipes/Panzanella.html",
-      "description": "Insalata toscana a freddo di pane raffermo ammollato con acqua e aceto bianco, pomodori, cetriolo, cipolla rossa, basilico e olio extravergine.",
-      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "origin": "Toscana, Italia; pietanza estiva di recupero con pane raffermo e ortaggi, con varianti locali attestate dalla fonte.",
       "temperature": "Preparazione a freddo e successivo mantenimento in frigorifero fino al momento del servizio; nessuna temperatura numerica nella fonte.",
-      "notes": "Verifica diretta GialloZafferano del 20/11/2026: 350 g pane toscano, 220 g pomodori, 200 g cetrioli, 90 g cipolla, basilico 'to taste', 250 g acqua variabile, 60 g aceto vino bianco, olio/sale/pepe 'to taste'. Quattro porzioni, preparazione 30 minuti e nessuna cottura. Ammollo pane senza minuti determinati. Conservazione entro 2 giorni e varianti in sezione tips separate; nessuna fotografia incorporata.",
-      "photo": null,
-      "sourceOriginalId": "SAP-20261115-010-4ddd1e1a",
-      "reviewedRecordSha256": "e831bef19a42a2a022f4ee22dd7ff0e120292c7dc4925db78b4f4bbd30ff229c",
-      "baseRecordSha256": "f5589df348ff0b40a172daf43934367b62ec8fd28425d2e65d04de0d1736cd5a",
-      "originalTitle": "Panzanella",
-      "originalCategory": "Antipasti",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 30 minuti; nessuna cottura. Il pane assorbe l'acqua e l'aceto durante la preparazione, senza riposo numerico specificato; conservazione frigorifero fino a 2 giorni secondo la fonte.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte propone di usare altri tipi di pane raffermo; sostituire il cetriolo con sedano o zucchine crude tagliate sottili; usare pomodorini al posto dei pomodori a grappolo; scegliere aceto di vino rosso invece di bianco; sostituire il pepe con peperoncino o Tabasco, sempre senza dosi prescritte. Per attenuare la cipolla, ammollo facoltativo in acqua salata per 1 ora e mezza con cambio ogni 30 minuti. Nessuna variante sostituisce automaticamente gli ingredienti della ricetta base."
     },
     {
       "author": "Sebastian Fitarau",
@@ -654,13 +661,12 @@
       "variants": "La fonte segnala come facoltativa una piccola aggiunta di zucchero alla salsa durante la cottura, senza dose prestabilita; non è un ingrediente base. Per una salsa più setosa consiglia eventualmente di frullare il sugo prima di aggiungere il pollo. Naan come accompagnamento alternativo citato, senza inserimento negli ingredienti."
     },
     {
-      "id": "SRC-1e0304f60cccddcb",
-      "name": "Risi e bisi veneti con brodo di baccelli, versione risottata",
+      "author": "Sara Foschini (ricetta; Redazione La Cucina Italiana)",
+      "baseRecordSha256": "0b00e1494b68d6572dd90f497da435dd28ad4350385e0b2e2b5aa34c829821a2",
       "category": "Primi piatti",
-      "serves": "4 persone",
-      "prep": "Non specificata separatamente; durata complessiva 1 h 30 min",
       "cook": "Brodo di baccelli 1 ora; riso 13–15 min",
-      "rest": "Non indicato",
+      "description": "Riso Vialone Nano e piselli freschi cotti insieme in un brodo preparato con i baccelli; mantecatura con burro e Grana Padano. Versione editoriale risottata, senza la pancetta della tradizione.",
+      "id": "SRC-1e0304f60cccddcb",
       "ingredients": [
         "1,3 kg di piselli freschi interi, con baccelli da conservare per il brodo",
         "320 g di riso Vialone Nano",
@@ -672,27 +678,35 @@
         "Sale, quantità non specificata",
         "Pepe, quantità non specificata"
       ],
+      "name": "Risi e bisi veneti con brodo di baccelli, versione risottata",
+      "notes": "Fonte consultata direttamente, ricetta attribuita a Sara Foschini con credito Redazione, data 09/07/2023. È una precisa variante editoriale senza pancetta, più asciutta della minestra tradizionale: non unificare per solo titolo. L'acqua serve per brodo e procedimento, senza dose prefissata nell'elenco. Nessun materiale fotografico o testo protetto riprodotto.",
+      "origin": "Veneto, Italia; reinterpretazione dichiaratamente più asciutta dei risi e bisi tradizionali",
+      "originalCategory": "Primi piatti",
+      "originalTimes": "Tempo complessivo dichiarato: 1 ora e 30 minuti; brodo di baccelli: 1 ora dal bollore; cottura finale del riso: circa 13-15 minuti.",
+      "originalTitle": "Risi e bisi",
+      "originalYield": "4 persone",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "Non specificata separatamente; durata complessiva 1 h 30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "69fc73356f8322d9f1910fc9858a81cb93161478315ff074c3be66764c5af268",
+        "previousAppSha256": "69fc73356f8322d9f1910fc9858a81cb93161478315ff074c3be66764c5af268",
+        "reviewedDigest": "bfd79b7098e8bcf5e0f2e2c6455d2417d0ddd783bc4fbf257f62bc1aac297cfb"
+      },
+      "rest": "Non indicato",
+      "reviewedRecordSha256": "bfd79b7098e8bcf5e0f2e2c6455d2417d0ddd783bc4fbf257f62bc1aac297cfb",
+      "safety_notes": "Contiene latte e derivati (burro e Grana Padano). Non sono state rilevate indicazioni aggiuntive di conservazione nella pagina della ricetta.",
+      "serves": "4 persone",
+      "source": "https://www.lacucinaitaliana.it/ricetta/risi-e-bisi",
+      "sourceOriginalId": "SRC-1e0304f60cccddcb",
       "steps": [
         "Sgranare i piselli e conservare i baccelli. Lavarli, metterne metà in una casseruola, coprirli con acqua e far bollire per un'ora; aggiungere il sale soltanto verso il termine per ottenere il brodo.",
         "Tritare la cipolla e lasciarla ammorbidire in un tegame largo con 2 cucchiai di olio extravergine, senza aggiungere pancetta: l'autrice specifica di averla esclusa da questa interpretazione.",
         "Versare nel tegame i piselli e il riso. Insaporire per un paio di minuti con poco sale e un cucchiaio d'acqua, poi incorporare un mestolo del brodo di baccelli. Cuocere il riso per circa 13–15 minuti, aggiungendo brodo se necessario affinché rimanga morbido.",
         "A cottura completata mantecare con burro e Grana Padano grattugiato. Portare in tavola con consistenza all'onda, rifinendo con prezzemolo e pepe."
       ],
-      "source": "https://www.lacucinaitaliana.it/ricetta/risi-e-bisi",
-      "description": "Riso Vialone Nano e piselli freschi cotti insieme in un brodo preparato con i baccelli; mantecatura con burro e Grana Padano. Versione editoriale risottata, senza la pancetta della tradizione.",
-      "author": "Sara Foschini (ricetta; Redazione La Cucina Italiana)",
-      "origin": "Veneto, Italia; reinterpretazione dichiaratamente più asciutta dei risi e bisi tradizionali",
       "temperature": "Non indicate temperature numeriche. Il brodo viene portato a bollore; il riso è cotto in tegame.",
-      "notes": "Fonte consultata direttamente, ricetta attribuita a Sara Foschini con credito Redazione, data 09/07/2023. È una precisa variante editoriale senza pancetta, più asciutta della minestra tradizionale: non unificare per solo titolo. L'acqua serve per brodo e procedimento, senza dose prefissata nell'elenco. Nessun materiale fotografico o testo protetto riprodotto.",
-      "photo": null,
-      "sourceOriginalId": "SRC-1e0304f60cccddcb",
-      "reviewedRecordSha256": "bfd79b7098e8bcf5e0f2e2c6455d2417d0ddd783bc4fbf257f62bc1aac297cfb",
-      "baseRecordSha256": "0b00e1494b68d6572dd90f497da435dd28ad4350385e0b2e2b5aa34c829821a2",
-      "originalTitle": "Risi e bisi",
-      "originalCategory": "Primi piatti",
-      "originalYield": "4 persone",
-      "originalTimes": "Tempo complessivo dichiarato: 1 ora e 30 minuti; brodo di baccelli: 1 ora dal bollore; cottura finale del riso: circa 13-15 minuti.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Versione specifica risottata, più asciutta, senza pancetta, distinta dalla minestra tradizionale veneta. Preservare l'identità di questa revisione."
     },
     {
       "id": "SRC-cee57022ae788f69",
@@ -2471,16 +2485,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-GZ-EN-BUREK-SPINACH-RICOTTA",
-      "name": "Burek con spinaci e ricotta",
+      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
+      "baseRecordSha256": "8216481922aadb221b47a21f736f3806956564da6daa7d1e6db21470af1a220d",
       "category": "Pizze e lievitati salati",
-      "source": "https://www.giallozafferano.com/recipes/burek-with-spinach-and-ricotta.html",
-      "originalYield": "8 porzioni; teglia di circa 33 cm",
-      "originalTimes": "Preparazione 1 h 15 min; cottura 60 min nella scheda e 50 min nella sequenza; riposo impasto 30 min secondo la nota della fonte.",
-      "serves": "8 porzioni; teglia di circa 33 cm",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Torta salata a strati di pasta filata molto sottile, con ripieno di spinaci e ricotta.",
+      "id": "SAP-GZ-EN-BUREK-SPINACH-RICOTTA",
       "ingredients": [
         "Pasta sfoglia sottile: Farina tipo 00: 500 g",
         "Pasta sfoglia sottile: Acqua tiepida: 260 g",
@@ -2496,6 +2506,28 @@
         "Ripieno e sfogliatura: Sale fino e pepe nero: q.b.",
         "Ripieno e sfogliatura: Amido di mais: q.b. (per stendere)"
       ],
+      "name": "Burek con spinaci e ricotta",
+      "notes": "Verificata la fonte il 20/11/2026: 14 sfoglie totali, otto sotto e sei sopra il ripieno; 500 g farina, 260 g acqua, 20 g olio, 10 g aceto; 700 g spinaci, 160 g cipollotto, 2 uova, 300 g ricotta, 270 g burro e amido/sale/pepe/olio senza dosi numeriche. La fonte dichiara 60 min cottura nella scheda ma 50 min in forno; entrambe le indicazioni preservate. Nessuna immagine incorporata.",
+      "origin": "Preparazione diffusa nell’area balcanica e nella tradizione turca, con varianti di forma e ripieno; nessuna attribuzione cronologica specifica nella fonte.",
+      "originalCategory": "Torte salate",
+      "originalTimes": "Preparazione 1 h 15 min; cottura 60 min nella scheda e 50 min nella sequenza; riposo impasto 30 min secondo la nota della fonte.",
+      "originalTitle": "Burek with spinach and ricotta",
+      "originalYield": "8 porzioni; teglia di circa 33 cm",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "75b178deb963be1770702c5825181e9cb9ec2fa42b9e08e0c2240c193b46149e",
+        "previousAppSha256": "75b178deb963be1770702c5825181e9cb9ec2fa42b9e08e0c2240c193b46149e",
+        "reviewedDigest": "90bfe215e3f17a3e9f4dd6d24f32dc4c159c92a256ff13b269897e05b1292e5e"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "90bfe215e3f17a3e9f4dd6d24f32dc4c159c92a256ff13b269897e05b1292e5e",
+      "safety_notes": "Contiene glutine (farina), uova e latte (ricotta e burro). La fonte consiglia di conservare in frigorifero per 2–3 giorni e di riscaldare prima del servizio; possibile congelamento da crudo e cottura diretta prolungata.",
+      "serves": "8 porzioni; teglia di circa 33 cm",
+      "source": "https://www.giallozafferano.com/recipes/burek-with-spinach-and-ricotta.html",
+      "sourceOriginalId": "SAP-GZ-EN-BUREK-SPINACH-RICOTTA",
+      "sourceReviewRevision": "CUR-R14-20261120-BUREK-SPINACI-R1",
       "steps": [
         "Mescolare farina, sale, aceto e olio; incorporare gradualmente l’acqua tiepida e impastare fino a ottenere una massa liscia. Coprire e lasciare riposare a temperatura ambiente.",
         "Affettare i cipollotti, tagliare gli spinaci e farli appassire in padella con olio per circa 5 minuti, coperti; regolare di sale e pepe.",
@@ -2506,20 +2538,9 @@
         "Distribuire il ripieno. Sovrapporre le sei sfoglie rimaste, ciascuna imburrata; ripiegare e sigillare i lembi.",
         "Imburrare la superficie, praticare piccoli tagli per far uscire il vapore e cuocere a 200 °C statici per circa 50 minuti. Lasciare intiepidire prima di porzionare."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "90bfe215e3f17a3e9f4dd6d24f32dc4c159c92a256ff13b269897e05b1292e5e",
-      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
       "temperature": "Forno statico preriscaldato a 200 °C; indicazione del procedimento: 50 minuti.",
-      "description": "Torta salata a strati di pasta filata molto sottile, con ripieno di spinaci e ricotta.",
-      "origin": "Preparazione diffusa nell’area balcanica e nella tradizione turca, con varianti di forma e ripieno; nessuna attribuzione cronologica specifica nella fonte.",
-      "notes": "Verificata la fonte il 20/11/2026: 14 sfoglie totali, otto sotto e sei sopra il ripieno; 500 g farina, 260 g acqua, 20 g olio, 10 g aceto; 700 g spinaci, 160 g cipollotto, 2 uova, 300 g ricotta, 270 g burro e amido/sale/pepe/olio senza dosi numeriche. La fonte dichiara 60 min cottura nella scheda ma 50 min in forno; entrambe le indicazioni preservate. Nessuna immagine incorporata.\n\nNote sicurezza: Contiene glutine (farina), uova e latte (ricotta e burro). La fonte consiglia di conservare in frigorifero per 2–3 giorni e di riscaldare prima del servizio; possibile congelamento da crudo e cottura diretta prolungata.",
-      "originalTitle": "Burek with spinach and ricotta",
-      "originalCategory": "Torte salate",
-      "baseRecordSha256": "8216481922aadb221b47a21f736f3806956564da6daa7d1e6db21470af1a220d",
-      "sourceOriginalId": "SAP-GZ-EN-BUREK-SPINACH-RICOTTA",
-      "sourceReviewRevision": "CUR-R14-20261120-BUREK-SPINACI-R1",
       "variantNotes": "La fonte consente pasta fillo già pronta seguendo il medesimo montaggio; è un'alternativa alla pasta fatta in casa, senza equivalenza di dosi inventata. La fonte descrive varianti tradizionali di forma e di ripieno, ma non fornisce dosi per queste varianti.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte consente pasta fillo già pronta seguendo il medesimo montaggio; è un'alternativa alla pasta fatta in casa, senza equivalenza di dosi inventata. La fonte descrive varianti tradizionali di forma e di ripieno, ma non fornisce dosi per queste varianti."
     },
     {
       "id": "SAP-GZ-EN-MARITOZZI",
@@ -2671,16 +2692,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SAP-GZ-EN-RED_LENTIL_DAHL",
-      "name": "Dal di lenticchie rosse al latte di cocco con riso basmati",
+      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
+      "baseRecordSha256": "aed4cc1f42e4ad6eed3c996a82f1d59b9461ffb191347c8b96a62ffba9aa9c97",
       "category": "Piatti unici e cucine del mondo",
-      "source": "https://www.giallozafferano.com/recipes/red-lentil-dahl.html",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 10 minuti; cottura totale dichiarata 2 ore; bollitura iniziale delle lenticchie per il tempo sulla confezione, poi stufatura a fuoco dolce circa 1 ora e 30 minuti. Riso basmati bollito per il tempo riportato sulla confezione. Nessun riposo specificato.",
-      "serves": "4 porzioni",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Stufato speziato e cremoso di lenticchie rosse decorticate con latte di cocco, passata di pomodoro, cumino, curcuma e garam masala, accompagnato da riso basmati.",
+      "id": "SAP-GZ-EN-RED_LENTIL_DAHL",
       "ingredients": [
         "200 g di riso basmati",
         "200 g di lenticchie rosse decorticate",
@@ -2697,6 +2714,28 @@
         "Sale fino a piacere (fonte: to taste)",
         "Olio extravergine di oliva a piacere (fonte: to taste)"
       ],
+      "name": "Dal di lenticchie rosse al latte di cocco con riso basmati",
+      "notes": "Fonte GialloZafferano verificata direttamente il 20/11/2026: 14 ingredienti con quantità conformi (riso 200g, lenticchie 200g, acqua dal 200g, latte cocco 200g, passata 100g, cipolla ½, zenzero 20g, cumino/curcuma/garam masala 1 cucchiaino ciascuno, aglio 1 pizzico, peperoncino/sale/EVO to taste). Il testo prescrive anche acqua abbondante non quantificata per lessare le lenticchie, distinta dai 200g d'acqua del dal. Prep 10 min, cottura 2h, 1h30 di stufatura; 4 porzioni, foto non riprodotta.",
+      "origin": "India; adattamento di dal di lenticchie rosse servito con riso basmati, come presentato dalla fonte GialloZafferano.",
+      "originalCategory": "Secondi piatti",
+      "originalTimes": "Preparazione 10 minuti; cottura totale dichiarata 2 ore; bollitura iniziale delle lenticchie per il tempo sulla confezione, poi stufatura a fuoco dolce circa 1 ora e 30 minuti. Riso basmati bollito per il tempo riportato sulla confezione. Nessun riposo specificato.",
+      "originalTitle": "Red Lentil Dahl",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "432ee7a6b930975332bdef1a0010a02fa6c76cca751d3c0d1632a171737630af",
+        "previousAppSha256": "432ee7a6b930975332bdef1a0010a02fa6c76cca751d3c0d1632a171737630af",
+        "reviewedDigest": "d575fce4a3ab8b2c580a46a95f251e2a4f4ea74d996eda2cb9d0fe754b0406e6"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "d575fce4a3ab8b2c580a46a95f251e2a4f4ea74d996eda2cb9d0fe754b0406e6",
+      "safety_notes": "Ricetta base priva di ingredienti animali e dichiarata vegana dalla fonte; verificare l'eventuale presenza di allergeni e contaminazioni nei prodotti confezionati. Lavare gli ingredienti freschi e conservare il dal in frigorifero per 2–3 giorni, secondo l'indicazione riportata nella pagina. Prestare attenzione ai liquidi bollenti.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/red-lentil-dahl.html",
+      "sourceOriginalId": "SAP-GZ-EN-RED_LENTIL_DAHL",
+      "sourceReviewRevision": "CUR-R14-20261120-RED-LENTIL-DAHL-R1",
       "steps": [
         "Lessare le lenticchie rosse decorticate in una pentola con abbondante acqua per il tempo indicato sulla confezione. Questa acqua iniziale non ha una quantità prescritta nella fonte.",
         "Nel frattempo tritare finemente la mezza cipolla bianca e i 20 g di zenzero fresco.",
@@ -2707,20 +2746,9 @@
         "Proseguire la cottura a fuoco basso per circa un'ora e mezza, finché le lenticchie diventano cremose.",
         "Nel frattempo lessare il riso basmati in acqua salata per il tempo riportato sulla confezione, poi scolarlo e servirlo a fianco del dal cremoso."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "d575fce4a3ab8b2c580a46a95f251e2a4f4ea74d996eda2cb9d0fe754b0406e6",
-      "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
       "temperature": "Bollitura in acqua; cottura del dal a fuoco basso per circa 1 ora e mezza. Nessuna temperatura numerica riportata dalla fonte.",
-      "description": "Stufato speziato e cremoso di lenticchie rosse decorticate con latte di cocco, passata di pomodoro, cumino, curcuma e garam masala, accompagnato da riso basmati.",
-      "origin": "India; adattamento di dal di lenticchie rosse servito con riso basmati, come presentato dalla fonte GialloZafferano.",
-      "notes": "Fonte GialloZafferano verificata direttamente il 20/11/2026: 14 ingredienti con quantità conformi (riso 200g, lenticchie 200g, acqua dal 200g, latte cocco 200g, passata 100g, cipolla ½, zenzero 20g, cumino/curcuma/garam masala 1 cucchiaino ciascuno, aglio 1 pizzico, peperoncino/sale/EVO to taste). Il testo prescrive anche acqua abbondante non quantificata per lessare le lenticchie, distinta dai 200g d'acqua del dal. Prep 10 min, cottura 2h, 1h30 di stufatura; 4 porzioni, foto non riprodotta.\n\nNote sicurezza: Ricetta base priva di ingredienti animali e dichiarata vegana dalla fonte; verificare l'eventuale presenza di allergeni e contaminazioni nei prodotti confezionati. Lavare gli ingredienti freschi e conservare il dal in frigorifero per 2–3 giorni, secondo l'indicazione riportata nella pagina. Prestare attenzione ai liquidi bollenti.",
-      "originalTitle": "Red Lentil Dahl",
-      "originalCategory": "Secondi piatti",
-      "baseRecordSha256": "aed4cc1f42e4ad6eed3c996a82f1d59b9461ffb191347c8b96a62ffba9aa9c97",
-      "sourceOriginalId": "SAP-GZ-EN-RED_LENTIL_DAHL",
-      "sourceReviewRevision": "CUR-R14-20261120-RED-LENTIL-DAHL-R1",
       "variantNotes": "La fonte indica come variante la possibilità di usare altre varietà di lenticchie invece delle rosse, senza dosi o tempi alternativi specificati. La presentazione menziona naan o chapati come possibili accompagnamenti, non compresi tra gli ingredienti o il metodo della versione base.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte indica come variante la possibilità di usare altre varietà di lenticchie invece delle rosse, senza dosi o tempi alternativi specificati. La presentazione menziona naan o chapati come possibili accompagnamenti, non compresi tra gli ingredienti o il metodo della versione base."
     },
     {
       "id": "SAP-GZ-EN-SHAKSHUKA",
@@ -3336,16 +3364,12 @@
       "variants": "La ricetta di Maangchi permette di preparare una variante vegetariana eliminando il manzo; per quella vegana eliminare sia manzo sia uovo e utilizzare più funghi o verdure. Il manzo può essere sostituito con spalla di maiale in striscioline come indicato nell'elenco della fonte. Peperone rosso facoltativo. La versione 'Easy Japchae' sul sito è una ricetta distinta, con metodo diverso e non fusa con questa. Le dosi generali di olio vegetale, sale kosher e pepe nell'elenco base non sono numeriche; dosi operative specifiche sono solo quelle riportate dalla fonte nei passaggi."
     },
     {
-      "id": "SRC-81ae4cbd5b2dfbfc",
-      "name": "Zaalouk marocchino di melanzane e pomodori speziati",
+      "author": "Christine Benlafquih",
+      "baseRecordSha256": "690becf79cb8faa6d147f1585a187d50d2ebd34004588d9a2370a0c2a88cba3c",
       "category": "Verdure e contorni",
-      "source": "https://tasteofmaroc.com/moroccan-zaalouk-recipe",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 20 minuti; cottura 40 minuti; totale 1 ora. Melanzane al grill 20–25 minuti; salsa di pomodoro 10–20 minuti; riduzione finale 5–10 minuti nel metodo con melanzane arrostite.",
-      "serves": "4 porzioni",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Insalata marocchina cotta e schiacciata, composta da melanzane, pomodori, aglio, prezzemolo, coriandolo, cumino, paprika e olio d'oliva. Può essere servita come antipasto o salsa con pane marocchino.",
+      "id": "SRC-81ae4cbd5b2dfbfc",
       "ingredients": [
         "2 melanzane grandi oppure 3 medie",
         "2 pomodori medi o grandi, oppure di più secondo il gusto",
@@ -3361,6 +3385,28 @@
         "GUARNIZIONE FACOLTATIVA — prezzemolo o coriandolo tritato",
         "GUARNIZIONE FACOLTATIVA — olio d'oliva da versare a filo"
       ],
+      "name": "Zaalouk marocchino di melanzane e pomodori speziati",
+      "notes": "Fonte Taste of Maroc di Christine Benlafquih verificata il 20/11/2026, ricetta originale aggiornata a marzo 2021. Conservati 9 ingredienti base e 4 guarnizioni/opzioni della fonte. Due tecniche alternative documentate (melanzane al grill e cottura in pentola) non rappresentano due nuove identità sorgente. Acqua per metodo in pentola citata solo nel procedimento, non aggiunta tra gli ingredienti canonici. Nessuna fotografia riprodotta.",
+      "origin": "Marocco; insalata cotta tradizionale di melanzane e pomodori documentata dall'autrice",
+      "originalCategory": "Antipasti e stuzzichini",
+      "originalTimes": "Preparazione 20 minuti; cottura 40 minuti; totale 1 ora. Melanzane al grill 20–25 minuti; salsa di pomodoro 10–20 minuti; riduzione finale 5–10 minuti nel metodo con melanzane arrostite.",
+      "originalTitle": "Moroccan Zaalouk Recipe — Eggplant and Tomato Salad or Dip",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "91330d54fb031dcd58f9ed0996d76743a826f3954df070a5c75a34c718c3bbc4",
+        "previousAppSha256": "91330d54fb031dcd58f9ed0996d76743a826f3954df070a5c75a34c718c3bbc4",
+        "reviewedDigest": "1585918e4061c07df068e2490a85eed3ec95e381f57de6ce5837d550286b063c"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "1585918e4061c07df068e2490a85eed3ec95e381f57de6ce5837d550286b063c",
+      "safety_notes": "Servire tiepido, freddo oppure a temperatura ambiente. Fonte: conservazione in frigorifero per diversi giorni o congelatore per 2–3 mesi; scongelare e ridurre eventuale liquido in eccesso in padella.",
+      "serves": "4 porzioni",
+      "source": "https://tasteofmaroc.com/moroccan-zaalouk-recipe",
+      "sourceOriginalId": "SRC-81ae4cbd5b2dfbfc",
+      "sourceReviewRevision": "CUR-R14-20261120-ZAALOUK-R1",
       "steps": [
         "Per il metodo con melanzane arrostite, tagliare il picciolo delle melanzane e dividerle a metà per il lungo. Disporle con la buccia verso l'alto su una teglia rivestita di alluminio e sistemarle sotto il grill, vicino alla fonte di calore.",
         "Arrostire per 20–25 minuti circa, finché la buccia risulta molto scura, screpolata e la polpa completamente morbida.",
@@ -3372,20 +3418,9 @@
         "Per la versione in pentola mescolare e proseguire coperto altri 15–20 minuti, fino a verdure molto morbide; eventualmente aggiungere peperoncino e limone. Scoprire e far restringere mescolando, schiacciando le verdure per una salsa più omogenea, senza farle bruciare.",
         "Servire tiepido, freddo o a temperatura ambiente come antipasto, con eventuale prezzemolo, coriandolo e filo d'olio di guarnizione."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "1585918e4061c07df068e2490a85eed3ec95e381f57de6ce5837d550286b063c",
-      "author": "Christine Benlafquih",
       "temperature": "Grill del forno molto vicino alla resistenza o alla fiamma; fiamma media sul fornello per i pomodori, senza temperatura numerica prescritta.",
-      "description": "Insalata marocchina cotta e schiacciata, composta da melanzane, pomodori, aglio, prezzemolo, coriandolo, cumino, paprika e olio d'oliva. Può essere servita come antipasto o salsa con pane marocchino.",
-      "origin": "Marocco; insalata cotta tradizionale di melanzane e pomodori documentata dall'autrice",
-      "notes": "Fonte Taste of Maroc di Christine Benlafquih verificata il 20/11/2026, ricetta originale aggiornata a marzo 2021. Conservati 9 ingredienti base e 4 guarnizioni/opzioni della fonte. Due tecniche alternative documentate (melanzane al grill e cottura in pentola) non rappresentano due nuove identità sorgente. Acqua per metodo in pentola citata solo nel procedimento, non aggiunta tra gli ingredienti canonici. Nessuna fotografia riprodotta.\n\nNote sicurezza: Servire tiepido, freddo oppure a temperatura ambiente. Fonte: conservazione in frigorifero per diversi giorni o congelatore per 2–3 mesi; scongelare e ridurre eventuale liquido in eccesso in padella.",
-      "originalTitle": "Moroccan Zaalouk Recipe — Eggplant and Tomato Salad or Dip",
-      "originalCategory": "Antipasti e stuzzichini",
-      "baseRecordSha256": "690becf79cb8faa6d147f1585a187d50d2ebd34004588d9a2370a0c2a88cba3c",
-      "sourceOriginalId": "SRC-81ae4cbd5b2dfbfc",
-      "sourceReviewRevision": "CUR-R14-20261120-ZAALOUK-R1",
       "variantNotes": "Conservati entrambi i metodi ufficiali: melanzane arrostite sotto grill con salsa di pomodoro ridotta e cottura in pentola di verdure crude con ¼–⅓ tazza d'acqua nel metodo. Varianti facoltative della fonte: peperoncino di Cayenna o peperoncini interi, limone, olio ed erbe per guarnire; dosi indicate come a piacere. La fonte cita altresì possibili proporzioni diverse pomodori/melanzane.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "Conservati entrambi i metodi ufficiali: melanzane arrostite sotto grill con salsa di pomodoro ridotta e cottura in pentola di verdure crude con ¼–⅓ tazza d'acqua nel metodo. Varianti facoltative della fonte: peperoncino di Cayenna o peperoncini interi, limone, olio ed erbe per guarnire; dosi indicate come a piacere. La fonte cita altresì possibili proporzioni diverse pomodori/melanzane."
     },
     {
       "author": "Redazione GialloZafferano (pagina senza firma individuale)",
@@ -3501,16 +3536,12 @@
       "photoDisplayPolicy": "no_image_without_license"
     },
     {
-      "id": "SRC-e0241e938974b074",
-      "name": "Quiche salata di porri e ricotta di pecora con pecorino",
+      "author": "Sale&Pepe (redazione; autore personale non indicato)",
+      "baseRecordSha256": "cdafa8e9dea2eb04b11dd8c0e558e5112804239ad4c9f578ca41cdc4c89342e5",
       "category": "Pizze e lievitati salati",
-      "source": "https://www.salepepe.it/ricette/torte-salate-souffle/torte-salate/quiche-di-porri-e-ricotta-ricetta",
-      "originalYield": "6 porzioni",
-      "originalTimes": "Preparazione 15 minuti; cottura 50 minuti; totale dichiarato 65 minuti. Saltare i porri circa 5 minuti e cuocere il guscio ripieno in forno 45 minuti.",
-      "serves": "6 porzioni",
-      "prep": "",
       "cook": "",
-      "rest": "",
+      "description": "Torta salata in guscio di pasta sfoglia, farcita con crema di ricotta di pecora, uova e Parmigiano, porri rosolati e una finitura di pecorino stagionato.",
+      "id": "SRC-e0241e938974b074",
       "ingredients": [
         "1 rotolo di pasta sfoglia rotonda",
         "3 porri",
@@ -3522,6 +3553,28 @@
         "Sale — quantità non indicata",
         "Pepe — quantità non indicata"
       ],
+      "name": "Quiche salata di porri e ricotta di pecora con pecorino",
+      "notes": "Fonte consultata 20/11/2026. Nove ingredienti, tempi e temperatura fedeli. La pagina menziona 3 cucchiai di olio soltanto nell'esecuzione, ma non nella lista ingredienti; la lista qui conserva la dose come non specificata e i passaggi non inventano conversioni. La somma delle fasi 5+45 min corrisponde ai 50 min di cottura dichiarati. Nessuna foto incorporata.",
+      "origin": "Ricetta di torta salata pubblicata dalla redazione italiana Sale&Pepe; quiche di tradizione francese con ricotta ovina e formaggi italiani.",
+      "originalCategory": "Torte salate",
+      "originalTimes": "Preparazione 15 minuti; cottura 50 minuti; totale dichiarato 65 minuti. Saltare i porri circa 5 minuti e cuocere il guscio ripieno in forno 45 minuti.",
+      "originalTitle": "Quiche di porri e ricotta",
+      "originalYield": "6 porzioni",
+      "photo": null,
+      "photoDisplayPolicy": "no_image_without_license",
+      "prep": "",
+      "publicationUpdate": {
+        "baseAppSha256": "f1b42d656a6e2eb954ce73fde8b6238a662a28f9f53cb50adb63da9253784adc",
+        "previousAppSha256": "f1b42d656a6e2eb954ce73fde8b6238a662a28f9f53cb50adb63da9253784adc",
+        "reviewedDigest": "f9cea5df32d51eac6ecbdbdd7aa42dabf95659f48918d5ebd1910bc0d28ab464"
+      },
+      "rest": "",
+      "reviewedRecordSha256": "f9cea5df32d51eac6ecbdbdd7aa42dabf95659f48918d5ebd1910bc0d28ab464",
+      "safety_notes": "Allergeni deducibili dagli ingredienti dichiarati: glutine (sfoglia), latte (ricotta, Parmigiano, pecorino), uova. Nessuna istruzione specifica di conservazione attestata.",
+      "serves": "6 porzioni",
+      "source": "https://www.salepepe.it/ricette/torte-salate-souffle/torte-salate/quiche-di-porri-e-ricotta-ricetta",
+      "sourceOriginalId": "SRC-e0241e938974b074",
+      "sourceReviewRevision": "CUR-R14-20261120-QUICHE-PORRI-R1",
       "steps": [
         "Mondare e lavare i porri; affettarli a rondelle regolari.",
         "Scaldare in padella antiaderente l'olio extravergine e farvi saltare i porri per circa 5 minuti, finché cominciano a colorire; condire con sale e pepe.",
@@ -3529,20 +3582,9 @@
         "Foderare uno stampo da crostata con la pasta sfoglia, mantenendo la carta sottostante; eliminare la pasta in eccesso sul bordo. Versare la crema di ricotta e distribuire sulla superficie i porri rosolati.",
         "Cuocere in forno già caldo a 200 °C per circa 45 minuti. Servire calda o tiepida, completando con scaglie del pecorino stagionato previsto."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "f9cea5df32d51eac6ecbdbdd7aa42dabf95659f48918d5ebd1910bc0d28ab464",
-      "author": "Sale&Pepe (redazione; autore personale non indicato)",
       "temperature": "Forno preriscaldato a 200 °C; padella antiaderente per i porri, temperatura non numerica.",
-      "description": "Torta salata in guscio di pasta sfoglia, farcita con crema di ricotta di pecora, uova e Parmigiano, porri rosolati e una finitura di pecorino stagionato.",
-      "origin": "Ricetta di torta salata pubblicata dalla redazione italiana Sale&Pepe; quiche di tradizione francese con ricotta ovina e formaggi italiani.",
-      "notes": "Fonte consultata 20/11/2026. Nove ingredienti, tempi e temperatura fedeli. La pagina menziona 3 cucchiai di olio soltanto nell'esecuzione, ma non nella lista ingredienti; la lista qui conserva la dose come non specificata e i passaggi non inventano conversioni. La somma delle fasi 5+45 min corrisponde ai 50 min di cottura dichiarati. Nessuna foto incorporata.\n\nNote sicurezza: Allergeni deducibili dagli ingredienti dichiarati: glutine (sfoglia), latte (ricotta, Parmigiano, pecorino), uova. Nessuna istruzione specifica di conservazione attestata.",
-      "originalTitle": "Quiche di porri e ricotta",
-      "originalCategory": "Torte salate",
-      "baseRecordSha256": "cdafa8e9dea2eb04b11dd8c0e558e5112804239ad4c9f578ca41cdc4c89342e5",
-      "sourceOriginalId": "SRC-e0241e938974b074",
-      "sourceReviewRevision": "CUR-R14-20261120-QUICHE-PORRI-R1",
       "variantNotes": "La fonte menziona la pasta brisée come possibile alternativa alla pasta sfoglia, senza fornire nella scheda dosi diverse per questa variante.",
-      "photoDisplayPolicy": "no_image_without_license"
+      "variants": "La fonte menziona la pasta brisée come possibile alternativa alla pasta sfoglia, senza fornire nella scheda dosi diverse per questa variante."
     },
     {
       "id": "SRC-ecb081b2c2ceb6b0",
@@ -5533,16 +5575,10 @@
       "notes": "La fonte raccomanda la conservazione in recipiente ermetico in frigorifero per un giorno; indicato il riposo per raffreddamento non quantificato. Nessuna temperatura numerica fornita."
     },
     {
-      "id": "SAP-GZ-EN-TUNA_SAMOSA",
-      "name": "Samosa al tonno e patate in pasta fillo",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/tuna-samosa.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "originalTitle": "Tuna Samosa",
-      "originalYield": "10 samosa",
-      "originalTimes": "Preparazione: 30 min; Cottura: 1 h 20 min; Riposi: Nessun riposo strutturato; raffreddamento ripieno",
-      "temperature": "Olio a 170 °C; frittura circa 3 min ciascuno",
-      "serves": "10 samosa",
+      "category": "Antipasti e aperitivi",
+      "description": "Fagottini triangolari croccanti di fillo, ripieni di patate lessate, tonno e aromi.",
+      "id": "SAP-GZ-EN-TUNA_SAMOSA",
       "ingredients": [
         "Fagottini: Tonno sott’olio sgocciolato 100 g",
         "Fagottini: Patate 750 g",
@@ -5555,6 +5591,22 @@
         "Fagottini: Pepe nero q.b.",
         "Frittura: Olio vegetale q.b."
       ],
+      "name": "Samosa al tonno e patate in pasta fillo",
+      "notes": "Confrontata pagina GialloZafferano: dieci porzioni; 100 g tonno sgocciolato, 750 g patate, 250 g fillo, uno scalogno, uno spicchio aglio, un mazzetto prezzemolo, un cucchiaio olio EVO, sale/pepe e olio di frittura senza quantità. Frittura 340 °F = 170 °C, 3 min; patate 40 min, soffritto 10 min, patate in padella 5 min. Variante non tradizionale indiana. Conservate alternative opzionali fuori dagli ingredienti base.",
+      "origin": "Variante fusion ispirata ai samosa indiani, con involucro di pasta fillo e ripieno di tonno e patate; non presentare come samosa tradizionale indiano.",
+      "originalTimes": "Preparazione: 30 min; Cottura: 1 h 20 min; Riposi: Nessun riposo strutturato; raffreddamento ripieno",
+      "originalTitle": "Tuna Samosa",
+      "originalYield": "10 samosa",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "234742ffa3d2c3d445e09d65d3ba792bf3672c8a9c59f0563e1d6607e40f79db",
+        "previousAppSha256": "234742ffa3d2c3d445e09d65d3ba792bf3672c8a9c59f0563e1d6607e40f79db",
+        "reviewedDigest": "7e12dfdca147488f0da9bd4af049a9af586d4daa021f2d1762a7d28aedb1db85"
+      },
+      "reviewedRecordSha256": "7e12dfdca147488f0da9bd4af049a9af586d4daa021f2d1762a7d28aedb1db85",
+      "safety_notes": "Il metodo di frittura richiede olio a 170 °C. La fonte raccomanda servizio immediato; il ripieno può essere preparato prima e conservato in frigo fino a 3 giorni; scongelamento non consigliato. Contiene pesce (tonno) e glutine (pasta fillo).",
+      "serves": "10 samosa",
+      "source": "https://www.giallozafferano.com/recipes/tuna-samosa.html",
       "steps": [
         "Lessare le patate intere per circa 40 minuti; mondare e tritare scalogno, aglio e prezzemolo.",
         "Rosolare aglio e scalogno con olio per 10 minuti, poi unire le patate a pezzi per circa 5 minuti.",
@@ -5563,11 +5615,8 @@
         "Farcire l’estremità di ogni striscia e ripiegare a triangolo, bagnando i bordi per sigillare.",
         "Friggere un pezzo alla volta a 170 °C per circa 3 minuti, girandolo; sgocciolare su carta assorbente."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "7e12dfdca147488f0da9bd4af049a9af586d4daa021f2d1762a7d28aedb1db85",
-      "description": "Fagottini triangolari croccanti di fillo, ripieni di patate lessate, tonno e aromi.",
-      "origin": "Variante fusion ispirata ai samosa indiani, con involucro di pasta fillo e ripieno di tonno e patate; non presentare come samosa tradizionale indiano.",
-      "notes": "Confrontata pagina GialloZafferano: dieci porzioni; 100 g tonno sgocciolato, 750 g patate, 250 g fillo, uno scalogno, uno spicchio aglio, un mazzetto prezzemolo, un cucchiaio olio EVO, sale/pepe e olio di frittura senza quantità. Frittura 340 °F = 170 °C, 3 min; patate 40 min, soffritto 10 min, patate in padella 5 min. Variante non tradizionale indiana. Conservate alternative opzionali fuori dagli ingredienti base."
+      "temperature": "Olio a 170 °C; frittura circa 3 min ciascuno",
+      "variants": "La fonte propone, come alternative non incorporate alla ricetta principale, un ripieno con peperoncino; servizio con insalata di cetrioli o salsa yogurt-erba cipollina; cottura in forno a 350 °F (circa 177 °C) per circa 20 minuti spennellando prima con uovo sbattuto. Non aggiungere uovo né peperoncino alla lista ingredienti della preparazione base."
     },
     {
       "id": "SAP-GZ-EN-VENEZUELAN-AREPAS",
@@ -5767,16 +5816,10 @@
       "notes": "Il riquadro riepilogativo del sito indica 30–40 minuti di cottura, mentre il procedimento indica 25–35 minuti: mantenute entrambe le indicazioni senza arbitraria correzione. I diritti fotografici non sono verificati: nessuna immagine incorporata."
     },
     {
-      "id": "SRC-92fdc9de24e18460",
-      "name": "Ceviche peruviano di cernia e sgombro",
-      "category": "Antipasti e aperitivi",
-      "source": "https://www.giallozafferano.com/recipes/ceviche.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "originalTitle": "Ceviche",
-      "originalYield": "4 porzioni",
-      "originalTimes": "Preparazione 20 minuti; marinatura in frigorifero per circa 1 ora; nessuna cottura con calore. La fonte indica servizio immediato al termine della marinatura.",
-      "temperature": "Marinatura in frigorifero, senza temperatura numerica prescritta. Per sicurezza della materia prima destinata a consumo crudo la fonte riporta trattamento domestico preventivo per almeno 96 ore a −18 °C (−0 °F) in congelatore a tre o più stelle, secondo le indicazioni sanitarie citate; il requisito concreto va verificato secondo le norme applicabili.",
-      "serves": "4 porzioni",
+      "category": "Antipasti e aperitivi",
+      "description": "Cernia e sgombro a pezzi marinati in frigorifero con lime, cipolla rossa, habanero verde, coriandolo e olio extravergine, serviti subito dopo la marinatura.",
+      "id": "SRC-92fdc9de24e18460",
       "ingredients": [
         "250 g di filetti di cernia (peso da pulire)",
         "200 g di filetti di sgombro (peso da pulire)",
@@ -5787,6 +5830,22 @@
         "45 g di olio extravergine di oliva",
         "Coriandolo fresco a piacere (fonte: to taste)"
       ],
+      "name": "Ceviche peruviano di cernia e sgombro",
+      "notes": "Fonte GialloZafferano controllata il 20/11/2026: cernia 250 g, sgombro 200 g, succo lime 75 g, scorza 2 lime, cipolla rossa 50 g, ½ habanero verde, EVO 45 g, coriandolo 'to taste'. Quattro porzioni, preparazione 20 min, circa un'ora in frigorifero, servizio immediato. Il riferimento a spicchi di lime decorativi nel testo non è aggiunto alla lista ingredienti. La fonte avverte sul congelamento preventivo per pesce crudo. Nessuna fotografia riprodotta.",
+      "origin": "Perù; la fonte identifica la preparazione come ceviche peruviano, con possibili varianti di pesce e accompagnamenti.",
+      "originalTimes": "Preparazione 20 minuti; marinatura in frigorifero per circa 1 ora; nessuna cottura con calore. La fonte indica servizio immediato al termine della marinatura.",
+      "originalTitle": "Ceviche",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "645891a7397fc34881d059a9c01631fea7fc412105d5dae5463d73ad38d5538b",
+        "previousAppSha256": "645891a7397fc34881d059a9c01631fea7fc412105d5dae5463d73ad38d5538b",
+        "reviewedDigest": "6bad8367d1daa11ecc43899ff6d66e6a6c515baf3af98047f26375869991f79b"
+      },
+      "reviewedRecordSha256": "6bad8367d1daa11ecc43899ff6d66e6a6c515baf3af98047f26375869991f79b",
+      "safety_notes": "Piatto a base di pesce crudo marinato: la marinatura acida non equivale a cottura termica né elimina i rischi parassitari o microbiologici. Seguire le indicazioni vigenti e usare materia prima correttamente bonificata. La pagina GialloZafferano richiama, per uso domestico, almeno 96 ore a −18 °C in congelatore a tre o più stelle prima del consumo crudo; verificare sempre il trattamento con il fornitore e le regole applicabili. Consumare immediatamente dopo la marinatura. Allergeni: pesce.",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/ceviche.html",
       "steps": [
         "Prima di preparare il ceviche accertarsi che il pesce sia idoneo al consumo crudo e abbia ricevuto l'eventuale trattamento di bonifica richiesto. La marinatura nel lime non sostituisce la sicurezza sanitaria del pesce crudo.",
         "Tritare il coriandolo, sbucciare e affettare sottilmente la cipolla rossa e tagliare grossolanamente il peperoncino habanero verde.",
@@ -5796,11 +5855,8 @@
         "Coprire la pirofila con pellicola e lasciare marinare in frigorifero per circa un'ora.",
         "Servire il ceviche subito dopo il riposo in frigorifero."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "6bad8367d1daa11ecc43899ff6d66e6a6c515baf3af98047f26375869991f79b",
-      "description": "Cernia e sgombro a pezzi marinati in frigorifero con lime, cipolla rossa, habanero verde, coriandolo e olio extravergine, serviti subito dopo la marinatura.",
-      "origin": "Perù; la fonte identifica la preparazione come ceviche peruviano, con possibili varianti di pesce e accompagnamenti.",
-      "notes": "Fonte GialloZafferano controllata il 20/11/2026: cernia 250 g, sgombro 200 g, succo lime 75 g, scorza 2 lime, cipolla rossa 50 g, ½ habanero verde, EVO 45 g, coriandolo 'to taste'. Quattro porzioni, preparazione 20 min, circa un'ora in frigorifero, servizio immediato. Il riferimento a spicchi di lime decorativi nel testo non è aggiunto alla lista ingredienti. La fonte avverte sul congelamento preventivo per pesce crudo. Nessuna fotografia riprodotta."
+      "temperature": "Marinatura in frigorifero, senza temperatura numerica prescritta. Per sicurezza della materia prima destinata a consumo crudo la fonte riporta trattamento domestico preventivo per almeno 96 ore a −18 °C (−0 °F) in congelatore a tre o più stelle, secondo le indicazioni sanitarie citate; il requisito concreto va verificato secondo le norme applicabili.",
+      "variants": "La fonte propone di arricchire il ceviche con fette di avocado, mais e patate dolci lessate, senza dosi; sono accompagnamenti facoltativi e non ingredienti della ricetta base. È suggerita anche la sostituzione dell'habanero con peperoncino rosso fresco e del coriandolo con prezzemolo, specificando che il gusto cambia. Nessuna quantità non attestata viene aggiunta."
     },
     {
       "id": "SRC-HIST-a0471b48fe476d37",
@@ -5883,16 +5939,10 @@
       "notes": "La biga preparata con 100g farina + 45g acqua + 1g lievito pesa teoricamente circa 146g, mentre la ricetta ne prescrive 125g nell'impasto: rispettare entrambi i quantitativi, senza sostituire 125g con la dose intera. Conservazione indicata: al massimo un paio di giorni in sacchetto di carta; congelabile dopo cottura."
     },
     {
-      "id": "SRC-a3cee979fdb022d6",
-      "name": "Biscotti morbidi al pistacchio",
-      "category": "Biscotti e piccola pasticceria",
-      "source": "https://www.giallozafferano.com/recipes/pistachio-cookies.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato)",
-      "originalTitle": "Pistachio Cookies",
-      "originalYield": "Circa 20 biscotti.",
-      "originalTimes": "Preparazione 10 min; cottura 15 min; riposo in frigorifero circa 1 ora; raffreddamento a temperatura ambiente non quantificato.",
-      "temperature": "Forno statico 350 °F (circa 177 °C).",
-      "serves": "Circa 20 biscotti.",
+      "category": "Biscotti e piccola pasticceria",
+      "description": "Dolcetti friabili al pistacchio ricoperti di zucchero a velo e guarniti con un pistacchio intero.",
+      "id": "SRC-a3cee979fdb022d6",
       "ingredients": [
         "160 g farina di pistacchio",
         "100 g zucchero",
@@ -5904,6 +5954,22 @@
         "30 g zucchero a velo",
         "20 pistacchi sgusciati per guarnire"
       ],
+      "name": "Biscotti morbidi al pistacchio",
+      "notes": "La pagina ingredienti mostra un evidente errore di etichetta accanto a «20 pistacchi»: riporta «peeled tomatoes», mentre il metodo conferma i pistacchi interi. Annotazione editoriale mantenuta. Fonte GialloZafferano: la parola «peeled tomatoes» accanto a 20 pistacchi è un errore di etichetta: lista e procedimento confermano pistacchi; non inserire pomodori.",
+      "origin": "Biscotti al pistacchio pubblicati da GialloZafferano; la fonte non documenta un'origine regionale univoca.",
+      "originalTimes": "Preparazione 10 min; cottura 15 min; riposo in frigorifero circa 1 ora; raffreddamento a temperatura ambiente non quantificato.",
+      "originalTitle": "Pistachio Cookies",
+      "originalYield": "Circa 20 biscotti.",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "f0d31ca0ad5543d7b7a26e5634d651a30d6f3f1f2b48a73821ee4bc9d865629a",
+        "previousAppSha256": "f0d31ca0ad5543d7b7a26e5634d651a30d6f3f1f2b48a73821ee4bc9d865629a",
+        "reviewedDigest": "43121636dbd65f3d0a54081e3f1294f2f0d808e58c48e79412f1fa8b89a375fd"
+      },
+      "reviewedRecordSha256": "43121636dbd65f3d0a54081e3f1294f2f0d808e58c48e79412f1fa8b89a375fd",
+      "safety_notes": "Allergeni deducibili: frutta a guscio (pistacchio), glutine (farina), latte (burro), uova. La fonte richiede un riposo in frigorifero di circa 1 ora prima della formatura.",
+      "serves": "Circa 20 biscotti.",
+      "source": "https://www.giallozafferano.com/recipes/pistachio-cookies.html",
       "steps": [
         "Fondere il burro a calore dolce e lasciarlo intiepidire. Sbattere uovo e zucchero con le fruste sino a ottenere una consistenza spumosa.",
         "Incorporare il burro fuso, poi la farina di pistacchio. Unire farina 00, fecola e lievito poco per volta, usando una spatola e infine le mani per compattare.",
@@ -5911,11 +5977,8 @@
         "Passare le palline nello zucchero a velo; distribuirle distanziate su carta da forno, schiacciarle leggermente e premere un pistacchio sulla sommità di ciascuna.",
         "Cuocere a forno statico preriscaldato a 350 °F per circa 15 minuti sul ripiano centrale; far raffreddare prima di servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "43121636dbd65f3d0a54081e3f1294f2f0d808e58c48e79412f1fa8b89a375fd",
-      "description": "Dolcetti friabili al pistacchio ricoperti di zucchero a velo e guarniti con un pistacchio intero.",
-      "origin": "Biscotti al pistacchio pubblicati da GialloZafferano; la fonte non documenta un'origine regionale univoca.",
-      "notes": "La pagina ingredienti mostra un evidente errore di etichetta accanto a «20 pistacchi»: riporta «peeled tomatoes», mentre il metodo conferma i pistacchi interi. Annotazione editoriale mantenuta. Fonte GialloZafferano: la parola «peeled tomatoes» accanto a 20 pistacchi è un errore di etichetta: lista e procedimento confermano pistacchi; non inserire pomodori."
+      "temperature": "Forno statico 350 °F (circa 177 °C).",
+      "variants": "Nessuna variante di dosaggio attestata nella ricetta consultata; nessuna ricetta accorpata."
     },
     {
       "id": "SRC-b5ee8b977841dbdf",
@@ -6053,16 +6116,10 @@
       "variants": "La fonte segnala come alternative, NON ingredienti della ricetta base: radice di loto (renkon) al posto delle verdure; shichimi togarashi al posto del peperoncino; più sesamo; aggiunta di proteine come manzo, maiale, pollo, chikuwa o aburaage; preparazione con sola carota. Se il gobo è molto spesso la fonte suggerisce più cottura o ¾ di tazza di dashi da far sobbollire: tecnica opzionale non aggiunta agli ingredienti base."
     },
     {
-      "id": "SRC-cace3b1640078767",
-      "name": "Pane con lievito madre e semola rimacinata",
-      "category": "Pane, focacce e panini",
-      "source": "https://www.giallozafferano.com/recipes/sourdough-bread.html",
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
-      "originalTitle": "Sourdough Bread",
-      "originalYield": "4 porzioni, come dichiarato nella pagina (peso/numero di pagnotte non specificato).",
-      "originalTimes": "Preparazione 30 minuti; cottura 30 minuti; lievitazione circa 7 ore indicata dalla fonte. Riposi tra le pieghe 15–20 minuti, quattro giri complessivi; prima lievitazione circa 3 ore fino al raddoppio; seconda lievitazione 2–3 ore fino al raddoppio. I tempi effettivi possono variare con la temperatura.",
-      "temperature": "437 °F (circa 225 °C): primi 20 minuti forno statico preriscaldato con 10 cubetti di ghiaccio sul fondo del forno per generare vapore, poi 10 minuti in modalità ventilata; la fonte non indica un nuovo setpoint per la seconda fase.",
-      "serves": "4 porzioni, come dichiarato nella pagina (peso/numero di pagnotte non specificato).",
+      "category": "Pane, focacce e panini",
+      "description": "Filone a fermentazione naturale con farina 00 di media forza, semola rimacinata di grano duro e lievito madre, sottoposto a quattro giri di pieghe e cotto con apporto iniziale di vapore.",
+      "id": "SRC-cace3b1640078767",
       "ingredients": [
         "250 g di farina 00 di media forza",
         "60 g di semola rimacinata di grano duro",
@@ -6073,6 +6130,22 @@
         "10 g di olio extravergine di oliva",
         "Farina di riso per spolverare, quantità a piacere (fonte: to taste)"
       ],
+      "name": "Pane con lievito madre e semola rimacinata",
+      "notes": "Confronto puntuale della ricetta GialloZafferano 20/11/2026: otto ingredienti, 250 g farina, 60 g semola, 170 g acqua, 80 g lievito madre, 1 g malto, 6 g sale, 10 g EVO, farina riso to taste. Quattro giri di pieghe 15–20 minuti, 3 ore fermentazione e 2–3 ore appretto, forno statico 437°F 20 minuti con 10 cubetti di ghiaccio + ventilato 10 minuti. Il ghiaccio è specificato solo nel procedimento della fonte, non inserito come ingrediente dosato. Nessuna fotografia riutilizzata.",
+      "origin": "Preparazione casalinga di pane con lievito madre e semola rimacinata; la pagina non attesta un'origine regionale specifica.",
+      "originalTimes": "Preparazione 30 minuti; cottura 30 minuti; lievitazione circa 7 ore indicata dalla fonte. Riposi tra le pieghe 15–20 minuti, quattro giri complessivi; prima lievitazione circa 3 ore fino al raddoppio; seconda lievitazione 2–3 ore fino al raddoppio. I tempi effettivi possono variare con la temperatura.",
+      "originalTitle": "Sourdough Bread",
+      "originalYield": "4 porzioni, come dichiarato nella pagina (peso/numero di pagnotte non specificato).",
+      "photo": null,
+      "publicationUpdate": {
+        "baseAppSha256": "a0aae6f0e8216407b2ec15f4e30ffaac86a911d04c26c802f25a6cfd1cbc2fb5",
+        "previousAppSha256": "a0aae6f0e8216407b2ec15f4e30ffaac86a911d04c26c802f25a6cfd1cbc2fb5",
+        "reviewedDigest": "2a81f936d9b84aee37ec2960f6d25e51b8bee63bb800b97c97ee53e33119a00f"
+      },
+      "reviewedRecordSha256": "2a81f936d9b84aee37ec2960f6d25e51b8bee63bb800b97c97ee53e33119a00f",
+      "safety_notes": "Allergeni: glutine in farina 00 e semola di grano duro. Attenzione al vapore e al calore del forno quando si aggiungono cubetti di ghiaccio. La fonte indica conservazione 3–4 giorni in sacchetto di carta o congelamento dopo completo raffreddamento.",
+      "serves": "4 porzioni, come dichiarato nella pagina (peso/numero di pagnotte non specificato).",
+      "source": "https://www.giallozafferano.com/recipes/sourdough-bread.html",
       "steps": [
         "Versare in una ciotola 250 g di farina 00 e 60 g di semola rimacinata, aggiungere 1 g di malto e versare gradualmente i 170 g di acqua a temperatura ambiente, iniziando a impastare.",
         "Quando l'acqua è assorbita, incorporare gli 80 g di lievito madre rinfrescato, poi i 10 g di olio extravergine e i 6 g di sale. Lavorare fino a ottenere un impasto uniforme.",
@@ -6083,11 +6156,8 @@
         "Rovesciare l'impasto su una teglia spolverata, togliere delicatamente l'eccesso di farina e praticare un'incisione longitudinale con una lama affilata.",
         "Cuocere nel forno statico preriscaldato a 437 °F (circa 225 °C) per 20 minuti, introducendo 10 cubetti di ghiaccio sul fondo del forno come indicato dalla fonte per generare umidità; proseguire 10 minuti in modalità ventilata. Trasferire su una gratella e lasciar raffreddare prima di servire."
       ],
-      "photo": null,
-      "reviewedRecordSha256": "2a81f936d9b84aee37ec2960f6d25e51b8bee63bb800b97c97ee53e33119a00f",
-      "description": "Filone a fermentazione naturale con farina 00 di media forza, semola rimacinata di grano duro e lievito madre, sottoposto a quattro giri di pieghe e cotto con apporto iniziale di vapore.",
-      "origin": "Preparazione casalinga di pane con lievito madre e semola rimacinata; la pagina non attesta un'origine regionale specifica.",
-      "notes": "Confronto puntuale della ricetta GialloZafferano 20/11/2026: otto ingredienti, 250 g farina, 60 g semola, 170 g acqua, 80 g lievito madre, 1 g malto, 6 g sale, 10 g EVO, farina riso to taste. Quattro giri di pieghe 15–20 minuti, 3 ore fermentazione e 2–3 ore appretto, forno statico 437°F 20 minuti con 10 cubetti di ghiaccio + ventilato 10 minuti. Il ghiaccio è specificato solo nel procedimento della fonte, non inserito come ingrediente dosato. Nessuna fotografia riutilizzata."
+      "temperature": "437 °F (circa 225 °C): primi 20 minuti forno statico preriscaldato con 10 cubetti di ghiaccio sul fondo del forno per generare vapore, poi 10 minuti in modalità ventilata; la fonte non indica un nuovo setpoint per la seconda fase.",
+      "variants": "La fonte suggerisce di usare farina più forte per fermentazioni più lunghe, eventualmente facendo riposare in frigorifero dopo la formatura. Per lo spolvero si può usare semola al posto della farina di riso; per il malto si può usare la stessa quantità di miele o zucchero (1 g). La sostituzione della semola nell'impasto con farina comune richiede una regolazione dell'acqua non quantificata. Il lievito madre disidratato non è indicato come sostituzione equivalente. Nessuna variante è inclusa automaticamente nell'impasto base."
     },
     {
       "author": "Redazione GialloZafferano (autore individuale non indicato nella pagina)",
