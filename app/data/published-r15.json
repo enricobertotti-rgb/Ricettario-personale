@@ -46982,6 +46982,244 @@
         "Versare un cucchiaino di pasta su una piastra, chiuderla con l'altra e cuocere per pochi secondi, sino a ottenere una cialda croccante."
       ],
       "temperature": "Piastre molto calde; temperatura numerica non dichiarata."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "ba934649a7750e13d82a989c865b6847623b88a4ae83b1568fddeef36da9804d",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "5 min (riepilogo; metodo in padella 2–3 min più qualche minuto)",
+      "description": "Focaccine sottili di farina di castagne cotte nei testi e arrotolate con ricotta.",
+      "id": "SRC-b1b6e941949c66aa",
+      "ingredients": [
+        "400 g farina di castagne",
+        "1 pizzico di sale",
+        "Acqua (dose non dichiarata, fino a pastella morbida)",
+        "500 g ricotta fresca",
+        "1/2 patata (per ungere, dal metodo)",
+        "Olio d'oliva (per ungere, dal metodo, dose non dichiarata)"
+      ],
+      "name": "Necci della Garfagnana con ricotta fresca",
+      "notes": "Acqua e olio non quantificati; numero necci e durata cottura del lotto non dichiarati. URL originale ha uno slug storico riferito al castagnaccio: titolo e contenuto effettivo attestano i necci. Conservazione: Non dichiarata; ripieno di ricotta fresca.",
+      "origin": "Italia — Toscana, Garfagnana e Media Valle del Serchio",
+      "originalTimes": {
+        "cook": "5 min (riepilogo; metodo in padella 2–3 min più qualche minuto)",
+        "prep": "20 min (riepilogo)",
+        "rest": "Non dichiarato",
+        "total": "25 min parziali da riepilogo; non è chiaro se i 5 min siano per ciascun neccio o per tutto il lotto."
+      },
+      "originalTitle": "La ricetta dei necci con la ricotta",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "20 min (riepilogo)",
+      "publisher": "Visit Tuscany",
+      "rest": "Non dichiarato",
+      "reviewedRecordSha256": "c8a12773bf91eea20db323adcd3bbd936a904b355b8908a5fa86494ab4323c4b",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittuscany.com/it/ricette/La-Torta-di-Neccio-o-Castagnaccio-di-Stazzema/",
+      "sourceOriginalId": "SRC-b1b6e941949c66aa",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-b1b6e941949c66aa-R1",
+      "steps": [
+        "Mescolare farina di castagne e sale; aggiungere acqua fino a ottenere un composto morbido, più fluido di una crema.",
+        "Scaldare i testi sul fuoco e ungerli servendosi di mezza patata intinta nell'olio.",
+        "Versare una cucchiaiata di pastella al centro del testo, pressare con il secondo e cuocere girando per una cottura uniforme. In padella: 2–3 minuti su un lato, quindi qualche minuto sull'altro.",
+        "Farcire con ricotta fresca e arrotolare a cannolo, da servire caldo secondo la tradizione descritta."
+      ],
+      "temperature": "Testi o padella sul fuoco; temperatura numerica non dichiarata; forno non applicabile."
+    },
+    {
+      "author": "Ilaria Giannini",
+      "baseRecordSha256": "eaa83464423f74f8a1f5405d0d9492525b003146306bbc61cdf09efac9ffe48b",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "circa 15 min",
+      "description": "Biscotti di frolla decorati, tradizionali dell'Epifania.",
+      "id": "SRC-d61eb7a06faf1273",
+      "ingredients": [
+        "500 g farina",
+        "300 g zucchero semolato",
+        "200 g burro ammorbidito",
+        "100 g zucchero vanigliato",
+        "5 uova (4 impasto, 1 spennellatura)",
+        "1/2 bicchiere latte",
+        "1/2 bicchiere liquore",
+        "1 limone (scorza)",
+        "1 bustina lievito per dolci",
+        "Zuccherini colorati (dose non dichiarata)",
+        "1 pizzico di sale (dal procedimento)"
+      ],
+      "name": "Befanini lucchesi con zuccherini colorati",
+      "notes": "Tipo di liquore, peso bustina, spessore e numero di biscotti non dichiarati. Sale dal metodo. Conservazione: Non dichiarata.",
+      "origin": "Italia — Toscana, Versilia e Garfagnana",
+      "originalTimes": {
+        "cook": "circa 15 min",
+        "prep": "2 h (riepilogo fonte, inclusione del riposo non esplicitata)",
+        "rest": "30 min in frigorifero",
+        "total": "45 min di fasi consecutive esplicite (riposo + forno), altre fasi non quantificate separatamente; riepilogo fonte 2 h preparazione + 15 min cottura, non aggiungere di nuovo il riposo."
+      },
+      "originalTitle": "Befanini",
+      "originalYield": "4 persone dichiarate.",
+      "photo": null,
+      "prep": "2 h (riepilogo fonte, inclusione del riposo non esplicitata)",
+      "publisher": "Visit Tuscany",
+      "rest": "30 min in frigorifero",
+      "reviewedRecordSha256": "93b8206fe95721da29351b1a868e050a45bcb0eaa806dd0e13f3832ee921a24b",
+      "serves": "4 persone dichiarate.",
+      "source": "https://www.visittuscany.com/it/ricette/befanini/",
+      "sourceOriginalId": "SRC-d61eb7a06faf1273",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-d61eb7a06faf1273-R1",
+      "steps": [
+        "Sbattere quattro uova con lo zucchero semolato; aggiungere farina, burro morbido, zucchero vanigliato e sale.",
+        "Lavorare con liquore e latte, fino ad ammorbidire l'impasto.",
+        "Unire scorza di limone grattugiata e lievito; refrigerare 30 minuti.",
+        "Stendere al mattarello, ritagliare con stampini, spennellare con il quinto uovo sbattuto e decorare con gli zuccherini.",
+        "Cuocere nel forno preriscaldato a 180 °C per circa 15 minuti, fino a doratura."
+      ],
+      "temperature": "180 °C forno preriscaldato; modalità non dichiarata."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "ef6f472ed84102272a7d370b3a4b64c4d7be1a30b57d311dc8f8216bd0950413",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "15–20 min (metodo; riepilogo 20 min)",
+      "description": "Dolce da forno di mandorle e albumi, tradizionale di San Biagio.",
+      "id": "SRC-870f91b7da62414c",
+      "ingredients": [
+        "400 g mandorle sbucciate",
+        "400 g zucchero",
+        "4 albumi",
+        "Burro per lo stampo (dal metodo, dose non dichiarata)"
+      ],
+      "name": "Marzapane cotto di Pietrasanta alle mandorle",
+      "notes": "Temperatura numerica e resa non dichiarate. Zucchero a velo visibile nella foto ma non menzionato negli ingredienti o nel metodo; non aggiunto. Distinto dalla base di marzapane non cotta LuCake. Conservazione: Non dichiarata.",
+      "origin": "Italia — Toscana, Pietrasanta",
+      "originalTimes": {
+        "cook": "15–20 min (metodo; riepilogo 20 min)",
+        "prep": "20 min (riepilogo)",
+        "rest": "Raffreddamento non dichiarato",
+        "total": "35–40 min parziali, raffreddamento non quantificato"
+      },
+      "originalTitle": "La ricetta del marzapane di Pietrasanta",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "20 min (riepilogo)",
+      "publisher": "Visit Tuscany",
+      "rest": "Raffreddamento non dichiarato",
+      "reviewedRecordSha256": "5e4f5b7230e462d01d26702980817baafd2897ce18508800b6c4bb9feab5e201",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittuscany.com/it/ricette/la-ricetta-del-marzapane-di-pietrasanta/",
+      "sourceOriginalId": "SRC-870f91b7da62414c",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-870f91b7da62414c-R1",
+      "steps": [
+        "Tritare abbastanza fini le mandorle; amalgamarle con lo zucchero.",
+        "Montare gli albumi a neve soda e incorporarli delicatamente al composto.",
+        "Distribuire in uno stampo antiaderente da ciambella leggermente imburrato.",
+        "Cuocere a calore moderato per 15–20 minuti."
+      ],
+      "temperature": "Calore moderato; gradi e modalità non dichiarati."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "714be9dd3f21bf87986e45149a8e56df48c8276b915157c8e869ec802cf6cc5c",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "circa 15 min",
+      "description": "Biscotti di albumi e cacao sagomati a lettere.",
+      "id": "SRC-a1deb47e0a83d694",
+      "ingredients": [
+        "3 albumi a temperatura ambiente",
+        "200 g zucchero",
+        "50 g nocciole ridotte in pasta",
+        "150 g farina 00",
+        "50 g cacao amaro",
+        "1 cucchiaino lievito per dolci",
+        "1 pizzico di sale"
+      ],
+      "name": "Quaresimali toscani al cacao e nocciole",
+      "notes": "Alternativa della fonte: 50 g burro di nocciole in luogo delle nocciole. Resa, preparazione e modalità del forno non dichiarate. Conservazione: Fonte: molti giorni in scatola di latta, dopo raffreddamento; durata esatta non dichiarata.",
+      "origin": "Italia — Toscana, Prato e Firenze",
+      "originalTimes": {
+        "cook": "circa 15 min",
+        "prep": "Non dichiarata",
+        "rest": "Raffreddamento non quantificato",
+        "total": "15 min parziali"
+      },
+      "originalTitle": "Quaresimali",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Non dichiarata",
+      "publisher": "Visit Tuscany",
+      "rest": "Raffreddamento non quantificato",
+      "reviewedRecordSha256": "1fae0b012f03d3e67717d6fbf9be73ba68ad47d2bae54cbb15ccfcc80e066e92",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittuscany.com/it/ricette/quaresimali/",
+      "sourceOriginalId": "SRC-a1deb47e0a83d694",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-a1deb47e0a83d694-R1",
+      "steps": [
+        "Montare gli albumi ben sodi; incorporare gradualmente lo zucchero fino a ottenere una massa lucida e aerata.",
+        "Incorporare le nocciole finemente lavorate.",
+        "Setacciare insieme farina, cacao, lievito e sale e unirli alla massa.",
+        "Formare le lettere con la sac à poche: l'impasto deve sostenere la forma. Disporle distanziate.",
+        "Cuocere a 150 °C per circa 15 minuti; lasciare raffreddare."
+      ],
+      "temperature": "Forno 150 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "27bffdb9ca6dbe4bde2d21122718d68352b09e78319d25ba12711de5f9a1d257",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "circa 30 min",
+      "description": "Focaccia dolce lievitata con due strati di pasta e uva nera da vino.",
+      "id": "SRC-5e14d0aa1a5b1526",
+      "ingredients": [
+        "450 g farina",
+        "circa 15 g lievito di birra (dal metodo)",
+        "1 kg uva nera da vino",
+        "Zucchero semolato (qualche cucchiaio nel ripieno, abbondante in superficie)",
+        "Semi di finocchio (qualche seme)",
+        "Olio extravergine d'oliva (1 cucchiaio nell'impasto, per teglia e superficie a filo)",
+        "Acqua (dose non dichiarata)"
+      ],
+      "name": "Schiacciata toscana all'uva nera e finocchio",
+      "notes": "Acqua e zucchero non quantificati esattamente; tipo specifico di lievito, dimensioni teglia, resa e modalità forno non dichiarati. Fonte indica uva di norma Sangiovese. Conservazione: Non dichiarata.",
+      "origin": "Italia — Toscana, area fiorentina",
+      "originalTimes": {
+        "cook": "circa 30 min",
+        "prep": "15 min di impasto, altre lavorazioni non quantificate",
+        "rest": "Almeno 60 min prima lievitazione + 45 min seconda lievitazione",
+        "total": "Almeno 150 min parziali (15+60+45+30); formatura e raffreddamento non quantificati"
+      },
+      "originalTitle": "La ricetta della schiacciata con l'uva",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "15 min di impasto, altre lavorazioni non quantificate",
+      "publisher": "Visit Tuscany",
+      "rest": "Almeno 60 min prima lievitazione + 45 min seconda lievitazione",
+      "reviewedRecordSha256": "e77acdc05d78124dcd1499097eb35fe3eae339d80972204a7a1b29e7ddd725de",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittuscany.com/it/ricette/la-ricetta-della-schiacciata-con-luva/",
+      "sourceOriginalId": "SRC-5e14d0aa1a5b1526",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-5e14d0aa1a5b1526-R1",
+      "steps": [
+        "Impastare la farina con acqua, lievito diluito e un cucchiaio d'olio.",
+        "Lavorare per 15 minuti; lasciare lievitare al tiepido per almeno un'ora.",
+        "Ungere una teglia bassa e ampia; stendere metà della pasta. Distribuire due terzi degli acini lavati e asciugati, romperli con una forchetta e cospargere con qualche cucchiaio di zucchero.",
+        "Sovrapporre l'altra metà della pasta, aggiungere gli acini rimanenti premendoli nell'impasto; completare con abbondante zucchero, olio a filo e semi di finocchio.",
+        "Lasciare lievitare 45 minuti; cuocere in forno preriscaldato a 200 °C per circa 30 minuti."
+      ],
+      "temperature": "200 °C forno preriscaldato; modalità non dichiarata."
     }
   ]
 }
