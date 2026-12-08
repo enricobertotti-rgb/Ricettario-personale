@@ -46219,6 +46219,62 @@
         "Servire freddi, come indicato nella scheda della fonte."
       ],
       "temperature": "180 °C; modalità forno non dichiarata"
+    },
+    {
+      "author": "Stefania Di Leo (a cura di)",
+      "baseRecordSha256": "b2d45ef87c641dd01bc565199f86cbcc12310655cc78396287ef5177803d4967",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15 minuti dichiarati in intestazione; forno circa 10 minuti nel procedimento, durata della glassatura non separata.",
+      "description": "Ciambelline di pasta all’anice, cotte al forno e rivestite con sciroppo aromatico.",
+      "id": "SRC-24acb41afc9a4755",
+      "ingredients": [
+        "Impasto — 1,15 kg farina 00",
+        "Impasto — 450 g uova",
+        "Impasto — 260 g zucchero semolato",
+        "Impasto — 170 ml olio di semi di arachidi",
+        "Impasto — 80 ml liquore all’anice",
+        "Impasto — 18 g semi di anice",
+        "Impasto — 16 g lievito in polvere per dolci",
+        "Impasto — sale q.b.",
+        "Glassa — 600 g zucchero semolato",
+        "Glassa — 300 ml acqua",
+        "Glassa — 160 ml liquore all’anice"
+      ],
+      "name": "Zuccherini montanari all’anice — Stefania Di Leo",
+      "notes": "Cookist (a cura di Stefania Di Leo) dichiara circa 40 biscotti e pezzi da circa 20 g (circa 800 g di impasto); le sole quantità in grammi di farina, uova, zucchero, semi di anice e lievito sommano già 1.894 g, prima di olio, liquore e sale. Le dosi e la pezzatura sono mantenute come in fonte, senza stimare una nuova resa. La fonte indica conservazione in scatola di latta chiusa a temperatura ambiente fino a 10 giorni e cita l'uso facoltativo della planetaria e la possibilità di una glassa senza liquore, senza una formulazione separata nel dossier. Variante distinta dalla ricetta di Irene per proporzioni dell'impasto e della glassa.",
+      "origin": "Appennino tosco-emiliano, secondo la fonte.",
+      "originalTimes": {
+        "cook": "15 minuti dichiarati in intestazione; forno circa 10 minuti nel procedimento, durata della glassatura non separata.",
+        "prep": "30 minuti dichiarati in intestazione; perimetro del tempo attivo non chiarito.",
+        "rest": "Due raffreddamenti prescritti senza durata; nessun riposo o lievitazione indicati.",
+        "total": "Totale esatto N.D.; 45 minuti come somma nominale dei due tempi in intestazione, senza aggiungere di nuovo il forno; raffreddamenti non quantificati."
+      },
+      "originalTitle": "Zuccherini montanari",
+      "originalYield": "Circa 40 biscotti dichiarati dalla fonte; porzioni di impasto da circa 20 g nel procedimento. Dati di resa non conciliabili con le dosi riportate; resa effettiva non determinata.",
+      "photo": null,
+      "prep": "30 minuti dichiarati in intestazione; perimetro del tempo attivo non chiarito.",
+      "publisher": "Cookist",
+      "rest": "Due raffreddamenti prescritti senza durata; nessun riposo o lievitazione indicati.",
+      "reviewedRecordSha256": "ff8cb705078750ec6ca4ee944c22b9ff35389660a7e7849c39f98e17ec6f1abe",
+      "serves": "Circa 40 biscotti dichiarati dalla fonte; porzioni di impasto da circa 20 g nel procedimento. Dati di resa non conciliabili con le dosi riportate; resa effettiva non determinata.",
+      "source": "https://www.cookist.it/zuccherini-montanari-ricetta/",
+      "sourceOriginalId": "SRC-24acb41afc9a4755",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-24acb41afc9a4755-R1",
+      "steps": [
+        "Formare una fontana di farina; al centro versare le uova già sbattute e lo zucchero dell’impasto.",
+        "Incorporare brevemente il lievito e l’olio; aggiungere semi, liquore all’anice e sale.",
+        "Mescolare con una forchetta, poi lavorare a mano fino a ottenere una massa uniforme e liscia.",
+        "Suddividere in pezzi di circa 20 g, allungarli a 10–12 cm e unire le estremità ad anello.",
+        "Adagiare su una teglia foderata e infornare a 180 °C per circa 10 minuti; lasciare raffreddare.",
+        "Per la glassa sciogliere lo zucchero nell’acqua e nel liquore, mescolando con un cucchiaio di legno.",
+        "Trasferire in un tegame ampio e raggiungere il bollore.",
+        "Mettere i biscotti nello sciroppo caldo e voltarli continuamente per rivestirli su entrambe le facce; spegnere quando sono glassati.",
+        "Sistemare su carta da forno, lasciare raffreddare completamente e servire."
+      ],
+      "temperature": "Forno caldo a 180 °C, modalità non dichiarata; sciroppo a bollore, temperatura numerica non dichiarata."
     }
   ]
 }
