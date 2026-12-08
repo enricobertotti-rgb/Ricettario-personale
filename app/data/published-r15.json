@@ -46670,6 +46670,318 @@
         "Raffreddare circa 10 ore e confezionare in sacchetti di moplefan."
       ],
       "temperature": "Massa 26–28 °C per entrambi gli impasti; prima lievitazione 20–22 °C; puntata e finale 28–30 °C; finale circa 70% UR; forno statico 180–190 °C."
+    },
+    {
+      "author": "Elisa Scarton Detti",
+      "baseRecordSha256": "f2e5faf32440ff5e6d2b5b88e959af2537c1bd657afa519038cf6e83c83ac3c4",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "40 min nel riepilogo; forno 25 min nel metodo. Caramellizzazione non quantificata separatamente.",
+      "description": "Involucro dolce al vino bianco che racchiude un cilindro di miele e noci, poi servito a rondelle.",
+      "id": "SRC-7fd67f6c5becea25",
+      "ingredients": [
+        "Impasto: 125 g farina bianca",
+        "1 uovo",
+        "Scorza d'arancia (dose non dichiarata)",
+        "¼ bicchiere vino bianco dolce",
+        "80 g burro",
+        "Ripieno: 150 g miele",
+        "150 g noci",
+        "½ cucchiaino noce moscata grattugiata",
+        "1 tuorlo extra per spennellare",
+        "Olio per il piano e farina per stendere (dosi non dichiarate, dal metodo)"
+      ],
+      "name": "Sfratto di Pitigliano al miele e noci — Elisa Scarton Detti",
+      "notes": "Elisa Scarton Detti presenta una versione domestica più piccola di quella commerciale. I 70 minuti del riepilogo non includono necessariamente tutti i raffreddamenti. Conservazione non dichiarata.",
+      "origin": "Italia — Toscana, Pitigliano e Sorano",
+      "originalTimes": {
+        "cook": "40 min nel riepilogo; forno 25 min nel metodo. Caramellizzazione non quantificata separatamente.",
+        "prep": "30 min (riepilogo della fonte)",
+        "rest": "Riposo e raffreddamenti non quantificati.",
+        "total": "70 min risultanti dal riepilogo preparazione + cottura; raffreddamenti non quantificati, totale effettivo incompleto."
+      },
+      "originalTitle": "La ricetta dello sfratto di Pitigliano",
+      "originalYield": "6 persone (fonte).",
+      "photo": null,
+      "prep": "30 min (riepilogo della fonte)",
+      "publisher": "Visit Tuscany",
+      "rest": "Riposo e raffreddamenti non quantificati.",
+      "reviewedRecordSha256": "3a6efc5f7dae28471638cd5987d14e124752223f19bb6a8c435a046d1621c1c8",
+      "safety_notes": "Il miele caramellato può provocare ustioni gravi: usare utensili resistenti al calore e non toccare né aggiungere acqua al composto ancora molto caldo. Modellare solo quando sufficientemente raffreddato per poterlo maneggiare in sicurezza.",
+      "serves": "6 persone (fonte).",
+      "source": "https://www.visittuscany.com/it/ricette/la-ricetta-dello-sfratto-di-pitigliano/",
+      "sourceOriginalId": "SRC-7fd67f6c5becea25",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-7fd67f6c5becea25-R1",
+      "steps": [
+        "Riunire gli ingredienti dell'impasto nel frullatore elettrico e lavorarli fino a ottenere una pasta liscia e soffice; tenerla da parte durante la preparazione del ripieno.",
+        "Sciogliere il miele a fiamma minima in una casseruola; incorporare noci e noce moscata e mescolare a intervalli sino a un colore caramello scuro, evitando di bruciarlo. Togliere dal calore e far intiepidire.",
+        "Ungere il piano o una grande teglia. Con attenzione e mani bagnate modellare il ripieno in un cilindro di 3 cm di spessore; lasciarlo raffreddare e rassodare.",
+        "Portare il forno a 180 °C. Stendere la pasta sul piano infarinato in un rettangolo di circa 8 × 20 cm; avvolgerla attorno al ripieno.",
+        "Pennellare con tuorlo e trasferire su una teglia con carta forno. Cuocere per 25 minuti, fino a doratura. Far raffreddare del tutto prima di affettare."
+      ],
+      "temperature": "Forno 180 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Non indicato (pagina Visit Tuscany)",
+      "baseRecordSha256": "bab4ce3585a540019206487c9ae3c3c8c5d944aa4e7021cb7653cc8928c4a36c",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "45 min",
+      "description": "Ciambella carnevalesca toscana con albumi montati, latte e burro.",
+      "id": "SRC-286bb9920381c7e3",
+      "ingredients": [
+        "4 uova",
+        "300 g zucchero",
+        "400 g farina",
+        "100 g burro",
+        "1 bustina di lievito (tipo/peso non precisati)",
+        "1 bicchiere di latte",
+        "Semi di anice (dose non dichiarata)",
+        "1 pizzichino di sale",
+        "Burro per ungere lo stampo (dal metodo, dose non dichiarata)"
+      ],
+      "name": "Berlingozzo toscano al burro, latte e anice",
+      "notes": "La fonte elenca i semi di anice ma non precisa la dose né il momento di incorporazione. Non specifica il tipo/peso della bustina di lievito, la resa o la conservazione. Il totale di 55 minuti è parziale: il raffreddamento non è quantificato.",
+      "origin": "Italia — Toscana",
+      "originalTimes": {
+        "cook": "45 min",
+        "prep": "10 min (riepilogo fonte)",
+        "rest": "Raffreddamento non quantificato.",
+        "total": "55 min parziali risultanti dal riepilogo; raffreddamento non quantificato."
+      },
+      "originalTitle": "La ricetta del Berlingozzo",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "10 min (riepilogo fonte)",
+      "publisher": "Visit Tuscany",
+      "rest": "Raffreddamento non quantificato.",
+      "reviewedRecordSha256": "46b56d653d56d6d5289561baf824d1b85814f2eb46d301c6bc041c1d35c2f23e",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittuscany.com/it/ricette/la-ricetta-del-berlingozzo/",
+      "sourceOriginalId": "SRC-286bb9920381c7e3",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-286bb9920381c7e3-R1",
+      "steps": [
+        "Sciogliere il burro nel latte.",
+        "Amalgamare i tuorli con il composto di latte e burro, zucchero, farina e lievito.",
+        "Montare gli albumi con il pizzico di sale e incorporarli al composto. I semi di anice sono nell'elenco ma la fonte non ne indica il momento di inserimento.",
+        "Trasferire in uno stampo da ciambella ben imburrato e cuocere 45 minuti a 180 °C."
+      ],
+      "temperature": "Forno 180 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Ricette di Sardegna (firma redazionale)",
+      "baseRecordSha256": "2ab7e44517df9c312059bd5c6271260117585c1bebcdedf916b0b2bf3d9b3a3f",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Forno circa 16 min, bagnomaria non quantificato.",
+      "description": "Biscotti a rombo con frutta secca, strutto e uvetta, ricoperti di glassa e decorazioni.",
+      "id": "SRC-faa6224fe89add3e",
+      "ingredients": [
+        "250 g farina 00",
+        "100 g mandorle a piacere",
+        "100 g uva sultanina",
+        "100 g noci",
+        "100 g zucchero",
+        "150 g strutto",
+        "1 uovo intero",
+        "1 tuorlo",
+        "1 limone (scorza nel metodo)",
+        "150 ml marsala oppure sapa",
+        "Glassa: 90 g zucchero",
+        "1 albume",
+        "Mompariglia e perline d'argento (dosi non dichiarate)",
+        "Pizzico di sale, acqua per ammollo e farina per infarinare (dal metodo)"
+      ],
+      "name": "Pabassinas sarde al marsala o sapa — Ricette di Sardegna",
+      "notes": "Marsala o sapa sono alternative della stessa formulazione; il metodo ammette mandorle e/o noci, pur elencandole entrambe. Il riepilogo della fonte indica 30 minuti, mentre ammollo e forno danno 26 minuti parziali, senza bagnomaria, preparazione e raffreddamento quantificati. Conservazione non dichiarata.",
+      "origin": "Italia — Sardegna",
+      "originalTimes": {
+        "cook": "Forno circa 16 min, bagnomaria non quantificato.",
+        "prep": "Non quantificata.",
+        "rest": "Ammollo 10 min, raffreddamenti non quantificati.",
+        "total": "26 min parziali di ammollo e forno; riepilogo della fonte 30 min, portata non dichiarata."
+      },
+      "originalTitle": "Pabassinas",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Non quantificata.",
+      "publisher": "Ricette di Sardegna",
+      "rest": "Ammollo 10 min, raffreddamenti non quantificati.",
+      "reviewedRecordSha256": "c0c202bfd2d41387972a70b39d8a8a8f03a65b7ccd4ee8325908e0e83d80dc9e",
+      "safety_notes": "Per la glassa usare albume pastorizzato idoneo al consumo senza cottura. Il semplice scioglimento dello zucchero a bagnomaria, senza temperatura e durata controllate, non garantisce la sicurezza dell’albume.",
+      "serves": "Non dichiarata.",
+      "source": "https://www.ricettedisardegna.it/recipe/pabassinas/",
+      "sourceOriginalId": "SRC-faa6224fe89add3e",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-faa6224fe89add3e-R1",
+      "steps": [
+        "Ammollare l'uvetta in acqua circa 10 min, asciugarla e infarinarla.",
+        "Lavorare farina e strutto con le dita; aggiungere uovo, tuorlo, zucchero, scorza di limone, marsala o sapa, sale, mandorle e/o noci tritate e a scaglie, uvetta.",
+        "Stendere a circa 1,5 cm e tagliare a rombi. Sistemare su placca con carta forno.",
+        "Cuocere a 175 °C circa 16 min fino a lieve doratura; lasciar raffreddare.",
+        "Per la glassa, sbattere albume e zucchero in un pentolino, scaldando a bagnomaria sino a scioglimento dello zucchero. Far raffreddare e addensare, mescolando a intervalli.",
+        "Pennellare la glassa sui biscotti freddi e decorare con mompariglia e perline."
+      ],
+      "temperature": "Forno 175 °C; modalità non dichiarata. Bagnomaria senza temperatura numerica."
+    },
+    {
+      "author": "Ricette Calabresi (firma redazionale)",
+      "baseRecordSha256": "b62dd3f17042b61c8bc198f3666c45d6ab67d4b504e2125a16055fab728f8b72",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Frittura, riscaldamento e glassatura non quantificati numericamente (rivestimento: alcuni secondi).",
+      "description": "Dolcetti fritti rigati, rivestiti di melassa di fichi e miele.",
+      "id": "SRC-ed6c3d632e569db6",
+      "ingredients": [
+        "450 g farina 00",
+        "200 ml vermouth bianco",
+        "100 ml olio EVO",
+        "50 g zucchero",
+        "Scorza di ½ arancia",
+        "1 g cannella",
+        "1 l olio di semi di girasole (frittura)",
+        "150 ml miele di fichi (melassa)",
+        "40 ml miele d'api"
+      ],
+      "name": "Turdiddri calabresi al vermouth e miele di fichi",
+      "notes": "Il miele di fichi è una melassa distinta dal miele d’api. I due minuti vicino all’autore indicano tempo di lettura, non di preparazione. I 25 minuti calcolati sono parziali; non comprendono lavorazione, frittura o glassatura. Conservazione non dichiarata.",
+      "origin": "Italia — Calabria, tradizione cosentina",
+      "originalTimes": {
+        "cook": "Frittura, riscaldamento e glassatura non quantificati numericamente (rivestimento: alcuni secondi).",
+        "prep": "Non quantificata.",
+        "rest": "Intiepidimento 5 min; riposo impasto circa 20 min.",
+        "total": "25 min parziali, esclusi lavorazione, frittura e altre fasi non quantificate."
+      },
+      "originalTitle": "Turdiddri",
+      "originalYield": "Peso unitario 15–20 g, numero di pezzi non dichiarato.",
+      "photo": null,
+      "prep": "Non quantificata.",
+      "publisher": "Ricette Calabresi",
+      "rest": "Intiepidimento 5 min; riposo impasto circa 20 min.",
+      "reviewedRecordSha256": "bde10142b94079d55b927eb39efbe89d6ab1bf24db0c0376a27fc947d0b982b1",
+      "safety_notes": "Scaldare vermouth e olio evitando fiamme libere, fonti di accensione e schizzi; non versare liquidi acquosi o alcolici in olio di frittura caldo. Lasciare intiepidire il composto prima di impastare.",
+      "serves": "Peso unitario 15–20 g, numero di pezzi non dichiarato.",
+      "source": "https://ricettecalabresi.it/ricette/turdiddri/",
+      "sourceOriginalId": "SRC-ed6c3d632e569db6",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-ed6c3d632e569db6-R1",
+      "steps": [
+        "Portare a bollore vermouth e olio EVO in un pentolino, quindi spegnere e far intiepidire per 5 min. Nel frattempo mescolare in ciotola farina, cannella e scorza d'arancia grattugiata.",
+        "Incorporare lo zucchero e poi i liquidi tiepidi. Lavorare sino a ottenere un impasto compatto e morbido; passarlo sul piano fino a formare una palla liscia. Riposo circa 20 min.",
+        "Dividere in almeno quattro parti, formare filoncini di circa 2 cm di spessore e tagliare porzioni da 15–20 g, larghe 3–4 cm circa.",
+        "Rigate ogni porzione su rigagnocchi o forchetta, premendo e trascinando per creare scanalature e cavità.",
+        "Friggere in olio di semi profondo a fuoco medio, pochi pezzi per volta, fino a imbrunimento uniforme e cottura interna; scolare su carta assorbente.",
+        "Scaldare a fiamma bassa i due mieli fino a fluidificarli; passare i dolcetti nella miscela a piccoli gruppi per alcuni secondi.",
+        "Disporre a piramide e versare sopra il miele residuo."
+      ],
+      "temperature": "Fuoco medio per friggere, basso per il miele; temperatura numerica non dichiarata."
+    },
+    {
+      "author": "Cuochinprogress (firma del blog)",
+      "baseRecordSha256": "6325d65a6cde1d8a20377f87816a50d1d30e72806edef6d21388d83733d963e4",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "40 min complessivi da riepilogo, castagne 30 min nel metodo; frittura non separatamente quantificata.",
+      "description": "Ravioli dolci fritti con farcia di castagne, cioccolato e vincotto.",
+      "id": "SRC-202b814b1c666e9e",
+      "ingredients": [
+        "Pasta: 500 g farina 00",
+        "140 ml vino bianco",
+        "120 ml olio EVO",
+        "35 g zucchero",
+        "Ripieno: 300 g castagne",
+        "1 foglia alloro",
+        "1 pizzico sale grosso",
+        "100 g cioccolato fondente 60–69%",
+        "50 ml vincotto",
+        "½ cucchiaino cannella",
+        "Scorza d'arancia (dose non dichiarata)",
+        "Frittura: ½ l olio di semi di arachide",
+        "Acqua per lessare e sigillare, zucchero a velo per servizio (dosi non dichiarate, dal metodo)"
+      ],
+      "name": "Calzoncelli di castagne al cioccolato e vincotto — Cuochinprogress",
+      "notes": "La fonte suggerisce anche ceci ammollati, lessati e ridotti in purea, senza dosi: non è una formulazione autonoma completa. I 160 minuti sono la somma nominale dei tempi dichiarati, non una durata effettiva garantita; riposo e bollitura possono sovrapporsi. Conservazione in credenza indicata dalla fonte, senza durata.",
+      "origin": "Italia — tradizione lucana, salernitana e pugliese",
+      "originalTimes": {
+        "cook": "40 min complessivi da riepilogo, castagne 30 min nel metodo; frittura non separatamente quantificata.",
+        "prep": "30 min (riepilogo)",
+        "rest": "1 h 30 min nel riepilogo; impasto almeno 30 min nel metodo; farcia da rassodare senza tempo dichiarato.",
+        "total": "160 min come somma del riepilogo, non attestato come tempo trascorso: possibili sovrapposizioni; 30 min di riposo e 30 min di bollitura non sommati di nuovo."
+      },
+      "originalTitle": "Calzoncelli di castagne",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "30 min (riepilogo)",
+      "publisher": "GialloZafferano – Cuochinprogress",
+      "rest": "1 h 30 min nel riepilogo; impasto almeno 30 min nel metodo; farcia da rassodare senza tempo dichiarato.",
+      "reviewedRecordSha256": "effb9808f5c349b61e9d03f9cec9ca7e29649832a72d585596a2f3b9bc3e3691",
+      "serves": "Non dichiarata.",
+      "source": "https://blog.giallozafferano.it/cuochinprogress/ricetta-calzoncelli-castagne/",
+      "sourceOriginalId": "SRC-202b814b1c666e9e",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-202b814b1c666e9e-R1",
+      "steps": [
+        "Miscelare farina e zucchero; aggiungere al centro olio e vino a temperatura ambiente, impastando con forchetta e mani fino a un panetto liscio. In alternativa planetaria con foglia e poi spirale.",
+        "Avvolgere con pellicola e riposare almeno 30 min a temperatura ambiente.",
+        "Lavare e incidere le castagne. Far bollire acqua con alloro e sale, lessare per circa 30 min, scolare e sbucciare ancora calde.",
+        "Ridurre le castagne in purea, unire cioccolato fuso, vincotto, cannella e scorza d'arancia; lasciare rassodare.",
+        "Stendere la pasta a 2 mm. Distribuire palline di ripieno, inumidire i bordi con acqua, coprire con seconda sfoglia, ritagliare a ravioli con rotella e sigillare con forchetta.",
+        "Friggere a fuoco medio nell'olio di arachide caldo sino a doratura, scolare su carta assorbente e servire con zucchero a velo."
+      ],
+      "temperature": "Frittura a fuoco medio; °C non dichiarati."
+    },
+    {
+      "author": "Marta Mancini",
+      "baseRecordSha256": "a2c72c72834265bc75349a15c6b41739df273c48681657fbebfea9192ade5163",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Pochi secondi per pezzo; durata complessiva non dichiarata.",
+      "description": "Cialde croccanti toscane all'anice, cotte fra due piastre calde.",
+      "id": "SRC-b9e4e0d0d4a0165b",
+      "ingredients": [
+        "1 tazza di farina per torte",
+        "⅔ di tazza di zucchero",
+        "3 uova",
+        "1 cucchiaio da tavola di semi di anice",
+        "1 pizzico di sale",
+        "1 pizzico di estratto di vaniglia (facoltativo)"
+      ],
+      "name": "Brigidini di Lamporecchio all'anice — Marta Mancini",
+      "notes": "Marta Mancini distingue la formatura storica in palline dalla tecnica attuale al cucchiaino qui descritta. Le tazze e i cucchiai sono le misure originali; nessuna conversione in grammi è dichiarata. Durata complessiva e conservazione non dichiarate.",
+      "origin": "Italia — Toscana, Lamporecchio (Pistoia)",
+      "originalTimes": {
+        "cook": "Pochi secondi per pezzo; durata complessiva non dichiarata.",
+        "prep": "Non quantificata.",
+        "rest": "Raffreddamento non quantificato.",
+        "total": "Non calcolabile; solo cottura per pezzo indicata qualitativamente."
+      },
+      "originalTitle": "La ricetta dei Brigidini di Lamporecchio",
+      "originalYield": "Circa 30 brigidini.",
+      "photo": null,
+      "prep": "Non quantificata.",
+      "publisher": "Visit Tuscany",
+      "rest": "Raffreddamento non quantificato.",
+      "reviewedRecordSha256": "93bd587c83fbb66c0a6665f337acc5e52980bdde2f1777a745ea16d556c768b0",
+      "serves": "Circa 30 brigidini.",
+      "source": "https://www.visittuscany.com/it/ricette/la-ricetta-dei-brigidini-di-lamporecchio/",
+      "sourceOriginalId": "SRC-b9e4e0d0d4a0165b",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-b9e4e0d0d4a0165b-R1",
+      "steps": [
+        "Lavorare le uova fino a renderle schiumose.",
+        "Unire zucchero e anice; aggiungere farina, sale e vaniglia facoltativa fino a un impasto liscio e morbido.",
+        "Riscaldare le due piastre dello stampo per brigidini.",
+        "Versare un cucchiaino di pasta su una piastra, chiuderla con l'altra e cuocere per pochi secondi, sino a ottenere una cialda croccante."
+      ],
+      "temperature": "Piastre molto calde; temperatura numerica non dichiarata."
     }
   ]
 }
