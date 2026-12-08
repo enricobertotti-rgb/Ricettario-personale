@@ -46435,6 +46435,57 @@
         "Guarnire con le mandorle rimaste, disporre su teglie foderate con carta forno e cuocere circa 10–15 minuti."
       ],
       "temperature": "Forno preriscaldato a 180 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "98790c73fa3f3485cce10bc5dca91e9dad104eec1e7eb28c5db16dc3659f9a71",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 minuti a 180 °C + circa 40 minuti a 150 °C = circa 60 minuti; coerente con intestazione.",
+      "description": "Biscotti siciliani a spirale, all’anice, con doppia lievitazione e doppia cottura per ottenere una consistenza asciutta e dura.",
+      "id": "SRC-32ec4c8fb6ebf766",
+      "ingredients": [
+        "500 g farina 00",
+        "150 g zucchero semolato",
+        "100 g strutto a temperatura ambiente",
+        "7 g lievito di birra disidratato",
+        "20 g semi di anice",
+        "1 pizzico cannella (facoltativa)",
+        "170 ml acqua",
+        "5 g sale"
+      ],
+      "name": "Biscotti secchi di San Martino — Cucchiaio d’Argento",
+      "notes": "La fonte indica impasto a mano o planetaria, cannella facoltativa e consumo tradizionale con vino. Strutto per ungere e acqua per saldare citati nel metodo, senza quantità aggiuntive distinte. La misura del cordoncino è espressa come diametro nella fonte; conservare l’indicazione e chiarire in curatela. Conservazione non dichiarata. La fonte usa il termine «diametro» per i cordoncini di 14–15 cm: misura ambigua riportata senza reinterpretarla. La testata indica 24 porzioni; non è accertato che corrispondano a 24 biscotti da 60 g. Distinta dalle altre formulazioni di San Martino per dosi, doppia lievitazione e doppia cottura.",
+      "origin": "Sicilia, tradizione dell’11 novembre secondo la fonte.",
+      "originalTimes": {
+        "cook": "20 minuti a 180 °C + circa 40 minuti a 150 °C = circa 60 minuti; coerente con intestazione.",
+        "prep": "30 minuti dichiarati in intestazione; perimetro del lavoro attivo non ulteriormente specificato.",
+        "rest": "Prima lievitazione 2 ore; seconda 1–1,5 ore; asciugatura finale nel forno spento senza durata dichiarata.",
+        "total": "4 ore e 30 minuti – 5 ore come somma parziale nominale di preparazione, due lievitazioni e due cotture; esclusi preriscaldamento e asciugatura non quantificati."
+      },
+      "originalTitle": "Biscotti di San Martino",
+      "originalYield": "24 porzioni secondo intestazione, pezzatura circa 60 g nel procedimento; numero effettivo di biscotti non dichiarato. Se intese come 24 pezzi, le due indicazioni non sono compatibili con la massa nominale.",
+      "photo": null,
+      "prep": "30 minuti dichiarati in intestazione; perimetro del lavoro attivo non ulteriormente specificato.",
+      "publisher": "Il Cucchiaio d’Argento",
+      "rest": "Prima lievitazione 2 ore; seconda 1–1,5 ore; asciugatura finale nel forno spento senza durata dichiarata.",
+      "reviewedRecordSha256": "bdfecf4532880b52a2f395fe44dbb12d3e37c6de8133bc62c9c7a12a690ca010",
+      "serves": "24 porzioni secondo intestazione, pezzatura circa 60 g nel procedimento; numero effettivo di biscotti non dichiarato. Se intese come 24 pezzi, le due indicazioni non sono compatibili con la massa nominale.",
+      "source": "https://www.cucchiaio.it/ricetta/biscotti-di-san-martino/",
+      "sourceOriginalId": "SRC-32ec4c8fb6ebf766",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-32ec4c8fb6ebf766-R1",
+      "steps": [
+        "Riunire in una ciotola farina, lievito, zucchero, strutto morbido, cannella facoltativa, sale e anice. Incorporare gradualmente l’acqua e impastare fino a ottenere una massa morbida ma sostenuta.",
+        "Arrotondare l’impasto, trasferirlo in una ciotola, ungere la superficie con strutto, coprire e far lievitare per 2 ore in luogo asciutto senza correnti.",
+        "Con un tarocco dividere l’impasto in quattro parti uguali; ricavarne cilindri e poi porzioni da circa 60 g. Modellare in cordoncini di circa 14–15 cm (la fonte usa la parola diametro).",
+        "Avvolgere ogni cordoncino attorno a un dito formando una spirale; bagnare leggermente la coda per saldarla. Far lievitare ancora da 1 ora a 1 ora e 30 minuti.",
+        "Preriscaldare a 200 °C, abbassare a 180 °C e cuocere i biscotti per 20 minuti.",
+        "Sfornare, ridurre a 150 °C e cuocere nuovamente per circa 40 minuti; usare un foglio di alluminio se la superficie scurisce troppo.",
+        "Spegnere il forno e lasciare asciugare completamente con lo sportello appena aperto."
+      ],
+      "temperature": "Preriscaldamento 200 °C; prima cottura 180 °C, seconda 150 °C; modalità forno non dichiarata."
     }
   ]
 }
