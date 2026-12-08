@@ -46384,6 +46384,57 @@
         "Far raffreddare completamente i biscotti, distribuire la glassa a zigzag con cucchiaino e lasciarla asciugare del tutto."
       ],
       "temperature": "Forno statico preriscaldato a 180 °C; fichi in acqua bollente."
+    },
+    {
+      "author": "Nonna Assunta, ricetta tramandata a Francesca Cincotta; articolo di Valeria Zingale",
+      "baseRecordSha256": "2b30c49dee0a63bfa451f8de6fdb5e9aefa733d9d52df276657c232498b62fd2",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "10–15 minuti in forno.",
+      "description": "Biscotti tradizionali delle Eolie con mosto cotto, mandorle e spezie, modellati in doppia spirale.",
+      "id": "SRC-fc095e46ebb97f35",
+      "ingredients": [
+        "1 kg farina 00",
+        "450–500 ml mosto cotto",
+        "500 g mandorle sgusciate e tostate (metà nell’impasto, metà per decorare)",
+        "150 g strutto a temperatura ambiente",
+        "10 g bicarbonato oppure lievito per dolci (alternativa indicata dalla fonte)",
+        "Scorza grattugiata di 1 mandarino",
+        "Scorza grattugiata di 1 limone",
+        "2 cucchiaini cannella",
+        "200 g zucchero",
+        "1 pizzico chiodi di garofano macinati"
+      ],
+      "name": "Spicchiteddi eoliani al mosto cotto e mandorle — Belvedere Salina",
+      "notes": "Lievito per dolci indicato come alternativa al bicarbonato; metodo descritto soltanto per il bicarbonato. Le mandorle sono ripartite a metà fra impasto e decorazione (250 g ciascuna per calcolo). Non sono dichiarate resa, conservazione o durata della preparazione.",
+      "origin": "Italia — Sicilia, isola di Salina, Leni.",
+      "originalTimes": {
+        "cook": "10–15 minuti in forno.",
+        "prep": "Non quantificata dalla fonte.",
+        "rest": "Circa 20 minuti. Raffreddamento non dichiarato.",
+        "total": "30–35 minuti parziali (riposo + forno); preparazione e altre fasi non quantificate."
+      },
+      "originalTitle": "Spicchiteddi, la ricetta del Belvedere Salina",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Non quantificata dalla fonte.",
+      "publisher": "Rossetto e Cioccolato foodnews",
+      "rest": "Circa 20 minuti. Raffreddamento non dichiarato.",
+      "reviewedRecordSha256": "844a73d7f23f2c839b521522f6831ef567bdb23343a102f2fa99116e9174c224",
+      "serves": "Non dichiarata.",
+      "source": "https://rossettoecioccolato.net/spicchiteddi-la-ricetta-del-belvedere-salina/",
+      "sourceOriginalId": "SRC-fc095e46ebb97f35",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-fc095e46ebb97f35-R1",
+      "steps": [
+        "Predisporre la farina a fontana sulla spianatoia. Al centro riunire zucchero, strutto a pezzi, scorze, cannella, garofano, metà delle mandorle tostate tritate grossolanamente e bicarbonato sciolto in poco mosto cotto.",
+        "Aggiungere gradualmente il mosto rimanente, lavorando fino a un impasto uniforme, di consistenza media e non appiccicoso.",
+        "Far riposare circa 20 minuti e preriscaldare il forno a 180 °C.",
+        "Porzionare, quindi modellare cordoncini di 2 cm di spessore e 10–15 cm di lunghezza; avvolgere separatamente le due estremità a spirale.",
+        "Guarnire con le mandorle rimaste, disporre su teglie foderate con carta forno e cuocere circa 10–15 minuti."
+      ],
+      "temperature": "Forno preriscaldato a 180 °C; modalità non dichiarata."
     }
   ]
 }
