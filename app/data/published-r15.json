@@ -46071,6 +46071,51 @@
         "Cuocere a 170 °C per circa 30 minuti."
       ],
       "temperature": "170 °C; modalità del forno non dichiarata."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "43ed4015a00bcf7bfcc9aa1e6b4de406b818bd8880701cda1a42236ed1a774f8",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Durata non dichiarata.",
+      "description": "Dolcetti piatti di farina di castagne, aromatizzati con anice, arrostiti su piastra e serviti caldi.",
+      "id": "SRC-55ca470774b94e2c",
+      "ingredients": [
+        "80 g farina di castagne",
+        "Circa 40 g acqua",
+        "Qualche goccia di anice",
+        "Zucchero a velo q.b. (facoltativo per servire)"
+      ],
+      "name": "Mistocchine bolognesi all’anice — Agribologna",
+      "notes": "Agribologna non specifica il tipo di anice: mantenere qualche goccia, senza convertirla in semi o in una quantità di liquore. La fonte indica una breve asciugatura, ma non quantifica separatamente la cottura né la temperatura della piastra. Lo zucchero a velo è facoltativo; il vino novello è suggerito in accompagnamento, non è ingrediente.",
+      "origin": "Bologna, Emilia-Romagna; variante all’anice pubblicata da Agribologna.",
+      "originalTimes": {
+        "cook": "Durata non dichiarata.",
+        "prep": "Durata attiva non separatamente quantificata.",
+        "rest": "Asciugatura per qualche minuto, senza durata precisa; lievitazione non prevista.",
+        "total": "15 minuti indicati dalla fonte come tempo della ricetta; ripartizione tra fasi non dichiarata, non sommare altri tempi."
+      },
+      "originalTitle": "Castagne - Mistocchine bolognesi",
+      "originalYield": "4 persone; numero dei dischetti non dichiarato.",
+      "photo": null,
+      "prep": "Durata attiva non separatamente quantificata.",
+      "publisher": "Agribologna — Questo l’ho fatto io",
+      "rest": "Asciugatura per qualche minuto, senza durata precisa; lievitazione non prevista.",
+      "reviewedRecordSha256": "5fbae584e5b612cea0546759c84fcc653636b28c8e41480ba9ec4de6514e3495",
+      "serves": "4 persone; numero dei dischetti non dichiarato.",
+      "source": "https://questolhofattoio.agribologna.it/it-IT/Ricette/Autunno/Mistocchine-bolognesi",
+      "sourceOriginalId": "SRC-55ca470774b94e2c",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-55ca470774b94e2c-R1",
+      "steps": [
+        "Impastare la farina di castagne con acqua tiepida e anice sulla spianatoia fino a ottenere una massa soda e compatta.",
+        "Stendere al mattarello a circa 5 mm e ricavare dischetti con una tazza; in alternativa formare palline delle dimensioni di una noce e appiattirle a mano.",
+        "Fare asciugare i dischetti per qualche minuto.",
+        "Arrostirli su una piastra ben calda oppure in padella antiaderente.",
+        "Servire caldi, eventualmente spolverizzati di zucchero a velo."
+      ],
+      "temperature": "Acqua tiepida; piastra bollente; temperatura numerica non dichiarata."
     }
   ]
 }
