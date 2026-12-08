@@ -46275,6 +46275,56 @@
         "Sistemare su carta da forno, lasciare raffreddare completamente e servire."
       ],
       "temperature": "Forno caldo a 180 °C, modalità non dichiarata; sciroppo a bollore, temperatura numerica non dichiarata."
+    },
+    {
+      "author": "Emanuele Frigerio",
+      "baseRecordSha256": "e2f9488b5eb603a0dab19c088d1bb352aebe47cc41b1580346a69980b4d91888",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Circa 2 minuti di frittura; numero di lotti e durata del riscaldamento/immersione non dichiarati.",
+      "description": "Rose di pasta al vino bianco fritte, condite con vincotto, miele e spezie; croccanti e profumate.",
+      "id": "SRC-269defdd675a2f30",
+      "ingredients": [
+        "500 g farina 00",
+        "100 g vino bianco secco",
+        "50 g olio extravergine di oliva",
+        "500 g vincotto",
+        "100 g miele",
+        "2 chiodi di garofano interi (quantità nel metodo)",
+        "2 stelle di anice (quantità nel metodo)",
+        "Olio di arachide per friggere, quantità non dichiarata"
+      ],
+      "name": "Cartellate pugliesi al vincotto, miele e spezie — Emanuele Frigerio",
+      "notes": "La fonte indica la decorazione finale a piacere, senza specificarne tipo o dose. Conservazione e raffreddamento non dichiarati. Nessuna asciugatura intermedia prescritta nella fonte. Formulazione distinta dalla versione di Mary Calò per dosi, condimento e assenza di asciugatura intermedia dichiarata.",
+      "origin": "Italia — Puglia, tradizione natalizia.",
+      "originalTimes": {
+        "cook": "Circa 2 minuti di frittura; numero di lotti e durata del riscaldamento/immersione non dichiarati.",
+        "prep": "Non dichiarata separatamente.",
+        "rest": "30 minuti coperto a temperatura ambiente.",
+        "total": "1 ora e 30 minuti dichiarati dalla fonte; somma parziale delle sole fasi quantificate circa 32 minuti, senza moltiplicare fritture o stimare le fasi mancanti."
+      },
+      "originalTitle": "Cartellate, i dolci pugliesi di Natale",
+      "originalYield": "4 persone; numero di pezzi non dichiarato.",
+      "photo": null,
+      "prep": "Non dichiarata separatamente.",
+      "publisher": "La Cucina Italiana",
+      "rest": "30 minuti coperto a temperatura ambiente.",
+      "reviewedRecordSha256": "909e13b618b004c946bf639a65ac57f4f8b8509afc4275be73785564450a0657",
+      "serves": "4 persone; numero di pezzi non dichiarato.",
+      "source": "https://www.lacucinaitaliana.it/ricetta/dolci-e-dessert/cartellate-pugliesi/",
+      "sourceOriginalId": "SRC-269defdd675a2f30",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-269defdd675a2f30-R1",
+      "steps": [
+        "Impastare la farina con il vino bianco e l'olio extravergine, fino a ottenere una pasta uniforme, morbida ed elastica. Coprire e far riposare 30 minuti a temperatura ambiente.",
+        "Tirare sfoglie spesse 1 mm; con una rotella dentellata ricavare nastri di 30 × 4 cm.",
+        "Piegare longitudinalmente e saldare a intervalli di circa 6 cm. Formare spirali, fissando i lembi in alcuni punti per mantenere la forma.",
+        "Friggere in olio di arachide per circa 2 minuti e scolare su carta da cucina.",
+        "In una casseruola larga e bassa scaldare insieme vincotto, miele, 2 chiodi di garofano e 2 stelle di anice, senza raggiungere l'ebollizione.",
+        "Immergere le rose fritte nel condimento affinché lo assorbano, scolare e decorare a piacere."
+      ],
+      "temperature": "Temperatura numerica dell'olio non dichiarata; condimento scaldato senza raggiungere il bollore."
     }
   ]
 }
