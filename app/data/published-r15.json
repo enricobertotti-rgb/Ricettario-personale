@@ -46325,6 +46325,65 @@
         "Immergere le rose fritte nel condimento affinché lo assorbano, scolare e decorare a piacere."
       ],
       "temperature": "Temperatura numerica dell'olio non dichiarata; condimento scaldato senza raggiungere il bollore."
+    },
+    {
+      "author": "Mastercheffa (firma della pagina)",
+      "baseRecordSha256": "b8f4bb7437e8d847de2a770b2d981ec728df0573412ce453784930286d3e2ede",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 minuti di forno dichiarati; fichi bolliti 10 minuti durante la lievitazione, non sommare di nuovo.",
+      "description": "Biscotti ragusani a S, con involucro lievitato aperto, ripieno di fichi e frutta a guscio e glassa all'acqua.",
+      "id": "SRC-a918729fe95a344e",
+      "ingredients": [
+        "Involucro: 250 g farina 00",
+        "Involucro: 50 g strutto",
+        "Involucro: 50 g zucchero",
+        "Involucro: 1/2 cucchiaino lievito di birra secco",
+        "Involucro: circa 120 ml latte",
+        "Ripieno: 100 g fichi secchi",
+        "Ripieno: 100 g frutta a guscio (mandorle, noci, pistacchi ecc.)",
+        "Ripieno: 25 g marmellata d'arancia (oppure limone o zuccata)",
+        "Ripieno: 1 stecca di cannella",
+        "Ripieno: scorza di 1 limone",
+        "Glassa: 100 g zucchero a velo",
+        "Glassa: 1 cucchiaino acqua"
+      ],
+      "name": "Mucatoli (nucatoli) ragusani ai fichi e frutta secca — Mastercheffa",
+      "notes": "Varianti indicate dalla fonte: farina Maiorca, vino bianco invece del latte, scelta della frutta a guscio (anche sole mandorle), 1 cucchiaino lievito fresco oppure 1 cucchiaio lievito madre in sostituzione del secco, glassa facoltativa. Conservazione dichiarata: circa due settimane; condizioni non precisate. Quantità latte indicativa; eventuale ulteriore zucchero a velo per la glassa non quantificato. La durata di conservazione è un'indicazione della fonte, non una durata verificata per tutte le condizioni.",
+      "origin": "Italia — Sicilia, provincia di Ragusa.",
+      "originalTimes": {
+        "cook": "20 minuti di forno dichiarati; fichi bolliti 10 minuti durante la lievitazione, non sommare di nuovo.",
+        "prep": "20 minuti dichiarati.",
+        "rest": "60 minuti di lievitazione; raffreddamento e asciugatura della glassa non quantificati.",
+        "total": "100 minuti parziali (20 preparazione + 60 lievitazione + 20 forno); cottura fichi in parallelo; raffreddamento, asciugatura e preriscaldamento non quantificati."
+      },
+      "originalTitle": "Mucatoli (o nucatoli) ragusani",
+      "originalYield": "25–30 biscotti dichiarati.",
+      "photo": null,
+      "prep": "20 minuti dichiarati.",
+      "publisher": "Mastercheffa — blog GialloZafferano",
+      "rest": "60 minuti di lievitazione; raffreddamento e asciugatura della glassa non quantificati.",
+      "reviewedRecordSha256": "b3c6e4ed7182e0a83240ba10aaa9bb3f25bed0d7d41790db3113301ce0beb896",
+      "serves": "25–30 biscotti dichiarati.",
+      "source": "https://blog.giallozafferano.it/mastercheffa/mucatoli-o-nucatoli-ragusani/",
+      "sourceOriginalId": "SRC-a918729fe95a344e",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-a918729fe95a344e-R1",
+      "steps": [
+        "Riunire farina, strutto e zucchero in una ciotola; sciogliere il lievito in parte del latte e unirlo.",
+        "Lavorare aggiungendo gradualmente il latte fino a impasto morbido, non appiccicoso; completare sulla spianatoia infarinata.",
+        "Formare una palla, coprire nella ciotola e lasciare lievitare un'ora.",
+        "Durante la lievitazione lessare i fichi per 10 minuti con cannella e scorza di limone; nel frattempo tritare al mixer la frutta a guscio e unirla alla marmellata.",
+        "Scolare i fichi, sminuzzarli al coltello e amalgamarli a mano con il ripieno.",
+        "Stendere la pasta in rettangolo sottile, tagliare con rotella strisce larghe 4–5 cm.",
+        "Disporre al centro cilindri di ripieno larghi circa due terzi della striscia; sollevare i lati della pasta lasciando aperta la sommità.",
+        "Tagliare segmenti da 6–8 cm e curvarli a S.",
+        "Adagiare su teglia con carta forno; cuocere in forno statico preriscaldato a 180 °C per circa 20 minuti.",
+        "Durante la cottura sbattere zucchero a velo e acqua fino a crema bianca e liscia; se troppo fluida e trasparente aggiungere zucchero.",
+        "Far raffreddare completamente i biscotti, distribuire la glassa a zigzag con cucchiaino e lasciarla asciugare del tutto."
+      ],
+      "temperature": "Forno statico preriscaldato a 180 °C; fichi in acqua bollente."
     }
   ]
 }
