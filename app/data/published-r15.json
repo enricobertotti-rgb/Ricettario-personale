@@ -46165,6 +46165,60 @@
         "Forno ventilato preriscaldato: 200 °C 10 min, poi 180 °C 20–30 min. Per la versione secca, ulteriore passaggio a 150 °C per circa 30–40 min."
       ],
       "temperature": "Forno ventilato: 200 °C, 180 °C e seconda infornata a 150 °C"
+    },
+    {
+      "author": "Luca Pappagallo",
+      "baseRecordSha256": "aaa987d82082f54420f64db144e1c84f867f935b918a25ca92246e12803f2067",
+      "categories": [
+        "Biscotti e piccola pasticceria",
+        "Dolci regionali",
+        "Pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "30 min circa",
+      "description": "Biscotti friulani a S; variante con burro fuso raffreddato, due uova e un tuorlo, riposo a temperatura ambiente.",
+      "id": "SRC-69a9f2a8619833ac",
+      "ingredients": [
+        "500 g farina 00",
+        "250 g burro",
+        "250 g zucchero",
+        "2 uova",
+        "1 tuorlo d’uovo",
+        "1 bustina lievito per dolci",
+        "Semi di vaniglia: 1 bastoncino (unità riportata dalla fonte)",
+        "1 pizzico sale"
+      ],
+      "name": "Esse di Raveo con burro fuso e riposo a temperatura ambiente — Luca Pappagallo",
+      "notes": "Luca Pappagallo elenca due uova e un tuorlo, ma nel procedimento parla genericamente di uova: l'incorporazione del tuorlo insieme alle uova è una lettura editoriale. La bustina di lievito e il bastoncino di vaniglia non hanno peso dichiarato. L'autore indica di servire freddi e di conservare in scatola di latta per più giorni, senza precisare la durata. Distinta dalla ricetta di Chiara Selenati per proporzioni di uova e tuorlo, burro fuso anziché morbido, riposo a temperatura ambiente anziché in frigorifero e cottura a 180 °C per circa 30 minuti anziché 170 °C per circa 15 minuti.",
+      "origin": "Italia — Friuli-Venezia Giulia",
+      "originalTimes": {
+        "cook": "30 min circa",
+        "prep": "40 min",
+        "rest": "1 h circa a temperatura ambiente",
+        "total": "Totale parziale calcolato: circa 2 h 10 min (40 min preparazione, circa 1 h riposo, circa 30 min cottura); raffreddamento non quantificato."
+      },
+      "originalTitle": "Esse di Raveo",
+      "originalYield": "4 persone; numero di biscotti non dichiarato",
+      "photo": null,
+      "prep": "40 min",
+      "publisher": "Casa Pappagallo",
+      "rest": "1 h circa a temperatura ambiente",
+      "reviewedRecordSha256": "bbbb8622729fa6c4ba7fd5a524c7f4822bb93b7e6d144bb0c6b1c6c76ed68a18",
+      "serves": "4 persone; numero di biscotti non dichiarato",
+      "source": "https://www.casapappagallo.it/ricette/esse-di-raveo",
+      "sourceOriginalId": "SRC-69a9f2a8619833ac",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-69a9f2a8619833ac-R1",
+      "steps": [
+        "Montare le due uova e il tuorlo con lo zucchero fino a ottenere una massa molto chiara.",
+        "Unire il burro già sciolto e completamente raffreddato; amalgamare fino a rendere la massa liscia e uniforme.",
+        "Aggiungere vaniglia e sale, poi incorporare a cucchiaiate la farina setacciata insieme al lievito. L'impasto deve risultare una frolla morbida.",
+        "Lasciare riposare l'impasto per circa un'ora a temperatura ambiente.",
+        "Lavorarlo per qualche minuto, dividerlo in pezzi e formare cordoncini di circa 2 cm di diametro e 10 cm di lunghezza.",
+        "Curvare i cordoncini a S, disporli sulla teglia foderata e allargarli premendo con le mani fino allo spessore di 3–4 mm.",
+        "Cuocere a 180 °C per circa 30 minuti o fino a doratura.",
+        "Servire freddi, come indicato nella scheda della fonte."
+      ],
+      "temperature": "180 °C; modalità forno non dichiarata"
     }
   ]
 }
