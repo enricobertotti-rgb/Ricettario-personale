@@ -46116,6 +46116,55 @@
         "Servire caldi, eventualmente spolverizzati di zucchero a velo."
       ],
       "temperature": "Acqua tiepida; piastra bollente; temperatura numerica non dichiarata."
+    },
+    {
+      "author": "Maria Bonaccorso",
+      "baseRecordSha256": "5f992638ca9024348bda4b550fc9a8f781a3fb002d73c055531f312f28ac6f9c",
+      "categories": [
+        "Biscotti e piccola pasticceria",
+        "Dolci regionali"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "60–80 min per la versione secca: 10 + 20–30 + 30–40 min; la testata indica 40 min",
+      "description": "Biscotti siciliani lievitati all’anice o finocchio, a chiocciola, con asciugatura finale in forno.",
+      "id": "SRC-418b9cf1ef1af129",
+      "ingredients": [
+        "500 g farina 00 oppure 250 g integrale + 250 g tipo 2",
+        "125 g burro o strutto",
+        "80 g zucchero",
+        "1 bustina lievito secco oppure 25 g lievito fresco",
+        "1 presa sale",
+        "2 cucchiai semi anice o finocchio",
+        "circa 200 ml acqua tiepida"
+      ],
+      "name": "Biscotti secchi di San Martino — Maria Bonaccorso",
+      "notes": "L’autrice indica acqua tiepida da aggiungere progressivamente secondo l’assorbimento della farina, fino a ottenere un impasto modellabile. Burro e strutto, anice e finocchio sono alternative dichiarate. Per la versione secca il procedimento indica tre passaggi di forno, per 60–80 minuti complessivi, mentre la testata riporta 40 minuti; le durate restano distinte. La fonte indica che i biscotti mantengono la croccantezza per più settimane in un sacchetto alimentare; non specifica il tempo di raffreddamento.",
+      "origin": "Sicilia, Italia",
+      "originalTimes": {
+        "cook": "60–80 min per la versione secca: 10 + 20–30 + 30–40 min; la testata indica 40 min",
+        "prep": "15 min (testata della fonte)",
+        "rest": "3 h complessive di lievitazione nella testata; due lievitazioni fino al raddoppio, non quantificate singolarmente",
+        "total": "3 h 55 min dichiarate in testata; per la versione secca, somma parziale stimata 4 h 15–4 h 35 min utilizzando le 3 h di lievitazione e i 15 min di preparazione della testata, senza contare due volte la cottura. Raffreddamento non quantificato."
+      },
+      "originalTitle": "Biscotti di San Martino (secchi): ricetta siciliana",
+      "originalYield": "17 biscotti (dato scheda)",
+      "photo": null,
+      "prep": "15 min (testata della fonte)",
+      "publisher": "Il Cuore in Pentola",
+      "rest": "3 h complessive di lievitazione nella testata; due lievitazioni fino al raddoppio, non quantificate singolarmente",
+      "reviewedRecordSha256": "e7b99a9505b43da0164366d571b64bc51567d9a536206a119d075706d359ff97",
+      "serves": "17 biscotti (dato scheda)",
+      "source": "https://www.ilcuoreinpentola.it/ricette/ricette-delle-feste/biscotti-di-san-martino/",
+      "sourceOriginalId": "SRC-418b9cf1ef1af129",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-418b9cf1ef1af129-R1",
+      "steps": [
+        "Nel robot amalgamare farina setacciata, zucchero, grasso, sale e semi fino a sbriciolare il grasso. Riattivare il lievito in due cucchiai d'acqua, unirlo; versare acqua tiepida fino a impasto morbido.",
+        "Lavorare sul piano, arrotondare, coprire e far raddoppiare al caldo.",
+        "Riprendere l'impasto, formare pezzi da 50 g e cordoni lunghi circa 10 cm; avvolgere a spirale, ripiegare la coda sotto e premere leggermente.",
+        "Distribuire sulla teglia lasciando spazio, attendere il raddoppio.",
+        "Forno ventilato preriscaldato: 200 °C 10 min, poi 180 °C 20–30 min. Per la versione secca, ulteriore passaggio a 150 °C per circa 30–40 min."
+      ],
+      "temperature": "Forno ventilato: 200 °C, 180 °C e seconda infornata a 150 °C"
     }
   ]
 }
