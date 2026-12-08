@@ -46457,7 +46457,7 @@
         "5 g sale"
       ],
       "name": "Biscotti secchi di San Martino — Cucchiaio d’Argento",
-      "notes": "La fonte indica impasto a mano o planetaria, cannella facoltativa e consumo tradizionale con vino. Strutto per ungere e acqua per saldare citati nel metodo, senza quantità aggiuntive distinte. La misura del cordoncino è espressa come diametro nella fonte; conservare l’indicazione e chiarire in curatela. Conservazione non dichiarata. La fonte usa il termine «diametro» per i cordoncini di 14–15 cm: misura ambigua riportata senza reinterpretarla. La testata indica 24 porzioni; non è accertato che corrispondano a 24 biscotti da 60 g. Distinta dalle altre formulazioni di San Martino per dosi, doppia lievitazione e doppia cottura.",
+      "notes": "La fonte indica impasto a mano o planetaria, cannella facoltativa e consumo tradizionale con vino. Strutto per ungere e acqua per saldare citati nel metodo, senza quantità aggiuntive distinte. Conservazione non dichiarata. La fonte usa il termine «diametro» per i cordoncini di 14–15 cm: misura ambigua riportata senza reinterpretarla. La testata indica 24 porzioni; non è accertato che corrispondano a 24 biscotti da 60 g. Distinta dalle altre formulazioni di San Martino per dosi, doppia lievitazione e doppia cottura.",
       "origin": "Sicilia, tradizione dell’11 novembre secondo la fonte.",
       "originalTimes": {
         "cook": "20 minuti a 180 °C + circa 40 minuti a 150 °C = circa 60 minuti; coerente con intestazione.",
@@ -46469,13 +46469,18 @@
       "originalYield": "24 porzioni secondo intestazione, pezzatura circa 60 g nel procedimento; numero effettivo di biscotti non dichiarato. Se intese come 24 pezzi, le due indicazioni non sono compatibili con la massa nominale.",
       "photo": null,
       "prep": "30 minuti dichiarati in intestazione; perimetro del lavoro attivo non ulteriormente specificato.",
+      "publicationUpdate": {
+        "baseAppSha256": "fd61ec9037df2d1f5f6e82d970e2c37bef550383f9089d81a5c6ce8ee1b1246f",
+        "previousAppSha256": "fd61ec9037df2d1f5f6e82d970e2c37bef550383f9089d81a5c6ce8ee1b1246f",
+        "reviewedDigest": "09a3bf656afc4cdff0a2aefbd26b5c28b508fe6a409d10d58efe3b588de955c7"
+      },
       "publisher": "Il Cucchiaio d’Argento",
       "rest": "Prima lievitazione 2 ore; seconda 1–1,5 ore; asciugatura finale nel forno spento senza durata dichiarata.",
-      "reviewedRecordSha256": "bdfecf4532880b52a2f395fe44dbb12d3e37c6de8133bc62c9c7a12a690ca010",
+      "reviewedRecordSha256": "09a3bf656afc4cdff0a2aefbd26b5c28b508fe6a409d10d58efe3b588de955c7",
       "serves": "24 porzioni secondo intestazione, pezzatura circa 60 g nel procedimento; numero effettivo di biscotti non dichiarato. Se intese come 24 pezzi, le due indicazioni non sono compatibili con la massa nominale.",
       "source": "https://www.cucchiaio.it/ricetta/biscotti-di-san-martino/",
       "sourceOriginalId": "SRC-32ec4c8fb6ebf766",
-      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-32ec4c8fb6ebf766-R1",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-32ec4c8fb6ebf766-R2",
       "steps": [
         "Riunire in una ciotola farina, lievito, zucchero, strutto morbido, cannella facoltativa, sale e anice. Incorporare gradualmente l’acqua e impastare fino a ottenere una massa morbida ma sostenuta.",
         "Arrotondare l’impasto, trasferirlo in una ciotola, ungere la superficie con strutto, coprire e far lievitare per 2 ore in luogo asciutto senza correnti.",
@@ -47220,6 +47225,172 @@
         "Lasciare lievitare 45 minuti; cuocere in forno preriscaldato a 200 °C per circa 30 minuti."
       ],
       "temperature": "200 °C forno preriscaldato; modalità non dichiarata."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "06da4eb2c6273bf76c6c07b4d331aa8f505e0957d2c3b182c265882932d5d646",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "35 min",
+      "description": "Panini dolci pasquali con rosmarino, uvetta e olio, con doppia lievitazione e incisione a croce.",
+      "id": "SRC-19c00abe978174f3",
+      "ingredients": [
+        "25 g rosmarino",
+        "120 g uvetta",
+        "25 g lievito fresco",
+        "1 cucchiaio zucchero",
+        "1 pizzico sale (lista; mezzo cucchiaio nel procedimento)",
+        "310 ml acqua tiepida",
+        "500 g farina",
+        "60 ml olio di oliva",
+        "Acqua per ammollo ed eventuali correzioni di consistenza (non quantificata)"
+      ],
+      "name": "Pan di ramerino fiorentino con rosmarino fresco nell'impasto",
+      "notes": "Visit Tuscany indica un pizzico di sale nella lista degli ingredienti e mezzo cucchiaio nel procedimento: le due quantità non coincidono. Resa, tipo di farina e quantità d’acqua per l’ammollo non dichiarati. Conservazione: non dichiarata.",
+      "origin": "Italia — Toscana, Firenze",
+      "originalTimes": {
+        "cook": "35 min",
+        "cool": "Non dichiarato",
+        "prep": "Riepilogo fonte 3 h; impasto attivo circa 15 min, altre preparazioni non quantificate",
+        "rest": "90 min fino al raddoppio",
+        "rise": "30 min seconda lievitazione",
+        "total": "170 min di fasi consecutive quantificate (15+90+30+35); altre preparazioni e raffreddamento non quantificati. Riepilogo fonte 3 h preparazione e 35 min forno, senza duplicare i riposi."
+      },
+      "originalTitle": "La ricetta del Pan di Ramerino",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Riepilogo fonte 3 h; impasto attivo circa 15 min, altre preparazioni non quantificate",
+      "publisher": "Visit Tuscany",
+      "rest": "90 min fino al raddoppio; 30 min seconda lievitazione; Non dichiarato",
+      "reviewedRecordSha256": "7336f3c08f3f8263fec81517d4ae19b4a80577acb72c04ca24836f470bfeacf1",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittuscany.com/it/ricette/la-ricetta-del-pan-di-ramerino/",
+      "sourceOriginalId": "SRC-19c00abe978174f3",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-19c00abe978174f3-R1",
+      "steps": [
+        "Separare gli aghi del rosmarino dai gambi e ammollare l'uvetta in acqua.",
+        "Stemperare il lievito con acqua e un pizzico di zucchero.",
+        "Riunire farina, miscela di lievito, gran parte del rosmarino e dell'olio, uvetta, sale e zucchero. La fonte indica mezzo cucchiaio di sale nel metodo, diversamente dal pizzico della lista.",
+        "Impastare circa 15 minuti fino a ottenere una massa liscia e compatta; correggere se occorre con un poco di acqua o farina.",
+        "Coprire nella ciotola e far lievitare 90 minuti o fino al raddoppio.",
+        "Porzionare sul piano infarinato, arrotondare e distribuire sulla superficie il rosmarino e l'olio rimanenti.",
+        "Disporre distanziati su teglia infarinata, incidere a croce, coprire e far lievitare altri 30 minuti al caldo; preriscaldare il forno nel frattempo.",
+        "Cuocere a 200 °C per circa 35 minuti, finché sommità e fondo sono dorati."
+      ],
+      "temperature": "200 °C forno preriscaldato; modalità non dichiarata."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "bdbbcd7d8357d43afa8a6626bcfd09de41512ae6d5f1e18cc4ea85c9b841fe8e",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "Circa 60 min",
+      "description": "Pane dolce lievitato lucchese, morbido, aromatizzato con semi di anice e uva zibibbo.",
+      "id": "SRC-d6f3101328cc4da0",
+      "ingredients": [
+        "500 g farina",
+        "150 g zucchero",
+        "50 g burro",
+        "20 g lievito di birra",
+        "2 uova (1 impasto, 1 finitura)",
+        "1 bicchiere latte",
+        "50 g uva zibibbo secca",
+        "2 cucchiaini semi di anice",
+        "1 pizzico sale",
+        "Acqua tiepida non quantificata (dal metodo)"
+      ],
+      "name": "Buccellato di Lucca con uvetta e semi di anice",
+      "notes": "La fonte prescrive forno caldo per circa un’ora senza indicare temperatura numerica o modalità di cottura. Non sono specificati il volume del bicchiere, la ripartizione dello zucchero per la spennellatura, la quantità del liquore facoltativo e la resa. Varianti della fonte: filone o ciambella; uvetta eventualmente reidratata con liquore. Conservazione: non dichiarata.",
+      "origin": "Italia — Toscana, Lucca",
+      "originalTimes": {
+        "cook": "Circa 60 min",
+        "cool": "Non dichiarato",
+        "prep": "Non dichiarata",
+        "rest": "Prima lievitazione circa 60 min",
+        "rise": "Seconda lievitazione circa 60 min",
+        "total": "Circa 180 min di fasi consecutive quantificate; preparazione e raffreddamento non inclusi."
+      },
+      "originalTitle": "La ricetta del Buccellato di Lucca",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Non dichiarata",
+      "publisher": "Visit Tuscany",
+      "rest": "Prima lievitazione circa 60 min; Seconda lievitazione circa 60 min; Non dichiarato",
+      "reviewedRecordSha256": "b9f99f31eab0870e37d5dfc54d86fd243849fed089d9bb06c8085b55a1b735d1",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittuscany.com/it/ricette/la-ricetta-del-buccellato-di-lucca/",
+      "sourceOriginalId": "SRC-d6f3101328cc4da0",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-d6f3101328cc4da0-R1",
+      "steps": [
+        "Amalgamare farina, zucchero, burro, lievito, sale e un uovo. Regolare la morbidezza con latte e un poco d'acqua tiepida.",
+        "Incorporare progressivamente uvetta (eventualmente reidratata con liquore) e anice; formare una palla morbida e lievitare circa un'ora.",
+        "Modellare filoni o ciambelle, incidere leggermente la sommità e attendere un'altra ora.",
+        "Pennellare con una miscela di zucchero e uovo; cuocere in forno caldo per circa un'ora."
+      ],
+      "temperature": "Forno caldo; valore numerico e modalità non dichiarati."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "082c939996e2ce2e10b4a07ec2d10fa09cc8bfe895112a4d1dabf22d7f92fbbc",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "40–50 min",
+      "description": "Pane dolce autunnale arricchito con noci, uvetta, strutto e pepe, con maturazione notturna.",
+      "id": "SRC-51fb732a2c502f42",
+      "ingredients": [
+        "1100 g farina ricca di glutine",
+        "660 g acqua",
+        "11 g lievito di birra fresco",
+        "200 g zucchero",
+        "100 g strutto",
+        "40 g olio extravergine di oliva",
+        "17 g sale",
+        "6,5 g pepe",
+        "60 g uvetta",
+        "490 g noci sgusciate",
+        "1 rametto di rosmarino",
+        "1 tuorlo per spennellare (dal metodo)",
+        "Acqua per ammollo e olio per contenitore (non quantificati)"
+      ],
+      "name": "Pan co' Santi senese con noci, uvetta e pepe",
+      "notes": "La fonte dichiara circa 3 pagnotte da 500 g, ma i soli ingredienti pesati ammontano a 2.684,5 g prima della cottura; la resa effettiva non è specificata. Il cucchiaio d’olio per le noci e l’olio per il recipiente non sono ripartiti esplicitamente. La durata della seconda lievitazione non è indicata: attendere il raddoppio. Variante della fonte: sostituire una piccola parte dell’acqua con pari volume di vino rosso. Conservazione: non dichiarata.",
+      "origin": "Italia — Toscana, Siena",
+      "originalTimes": {
+        "cook": "40–50 min",
+        "cool": "Breve raffreddamento in forno, durata non dichiarata",
+        "prep": "Non quantificata; ammollo pochi minuti e rosolatura non cronometrata",
+        "rest": "60 min ambiente + una notte in frigorifero",
+        "rise": "Seconda lievitazione fino al raddoppio, durata non dichiarata",
+        "total": "100–110 min di fasi consecutive quantificate + una notte e lievitazione finale non quantificate; non è il tempo totale."
+      },
+      "originalTitle": "La ricetta del Pan co' Santi",
+      "originalYield": "Circa 3 pagnotte da 500 g, secondo fonte; resa da verificare rispetto alla massa degli ingredienti.",
+      "photo": null,
+      "prep": "Non quantificata; ammollo pochi minuti e rosolatura non cronometrata",
+      "publisher": "Visit Tuscany",
+      "rest": "60 min ambiente + una notte in frigorifero; Seconda lievitazione fino al raddoppio, durata non dichiarata; Breve raffreddamento in forno, durata non dichiarata",
+      "reviewedRecordSha256": "440814f21765f85cac49be4b8f6b9f7739d95954d6597aa594f95bba226fdb81",
+      "serves": "Circa 3 pagnotte da 500 g, secondo fonte; resa da verificare rispetto alla massa degli ingredienti.",
+      "source": "https://www.visittuscany.com/it/ricette/the-recipe-for-pan-co-santi/",
+      "sourceOriginalId": "SRC-51fb732a2c502f42",
+      "sourceReviewRevision": "CUR-ROLES04-20261208-SRC-51fb732a2c502f42-R1",
+      "steps": [
+        "Reidratare brevemente l'uvetta in acqua; scolarla e asciugarla.",
+        "Rosolare le noci con un cucchiaio d'olio e il rosmarino in padella antiaderente. Farle freddare e rimuovere il rametto.",
+        "Lavorare gli ingredienti dell'impasto, incorporando noci e uvetta alla fine.",
+        "Lasciare la massa, diventata tenace, a temperatura ambiente per un'ora.",
+        "Trasferire in un recipiente unto, coprire con un telo e refrigerare per tutta la notte.",
+        "Al mattino, dopo il raddoppio, formare pagnotte di circa 500 g e lasciarle lievitare di nuovo fino al raddoppio.",
+        "Pennellare con tuorlo; cuocere a 180 °C per circa 40–50 minuti, verificando con uno stecchino asciutto.",
+        "Lasciare intiepidire un poco nel forno prima di estrarre."
+      ],
+      "temperature": "180 °C, modalità forno non dichiarata."
     }
   ]
 }
