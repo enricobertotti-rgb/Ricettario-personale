@@ -47769,6 +47769,173 @@
         "Distribuire zucchero vanigliato e i fiori restanti in superficie; cuocere in forno caldo a 190 °C per 30 minuti."
       ],
       "temperature": "190 °C; modalità non dichiarata."
+    },
+    {
+      "author": "nightfairy",
+      "baseRecordSha256": "abc525939608bbf21e235eeebdb2d7307b00b7e7a1762e143230d36110c2bba3",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "10–12 min",
+      "description": "Biscotti ovali di frolla, versione casalinga esplicitamente non identificata con la formula segreta di Parona.",
+      "id": "SRC-75ec51c259a830e5",
+      "ingredients": [
+        "250 g farina",
+        "2 tuorli",
+        "75 g burro",
+        "50 g zucchero a velo"
+      ],
+      "name": "Offelle di Parona — variante casalinga di nightfairy",
+      "notes": "L'autrice qualifica la ricetta come variante casalinga, non formula originale segreta. Conservazione non dichiarata; nessuna indicazione di preriscaldamento o consistenza finale nel testo.",
+      "origin": "Italia — Lombardia, Lomellina (Parona)",
+      "originalTimes": {
+        "cook": "10–12 min",
+        "cool": "Non dichiarato",
+        "prep": "Non dichiarato",
+        "rest": "30 min in frigorifero",
+        "total": "40–42 min di riposo e cottura, oltre lavoro attivo e raffreddamento non quantificati."
+      },
+      "originalTitle": "Offelle",
+      "originalYield": "4 persone; numero biscotti non dichiarato.",
+      "photo": null,
+      "prep": "Non dichiarato",
+      "publisher": "Cookaround — ricette utenti",
+      "rest": "30 min in frigorifero; Non dichiarato",
+      "reviewedRecordSha256": "1b94c4f0a5bdcf1c2e3257352ef53bd8d561d92fde1cd4d84bd0c7eb1b477388",
+      "serves": "4 persone; numero biscotti non dichiarato.",
+      "source": "https://ricette-utenti.cookaround.com/offelle.html",
+      "sourceOriginalId": "SRC-75ec51c259a830e5",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-75ec51c259a830e5-R1",
+      "steps": [
+        "Disporre la farina a fontana e amalgamare al centro zucchero e burro morbido.",
+        "Incorporare i tuorli e lavorare rapidamente la pasta.",
+        "Avvolgere e refrigerare per 30 minuti.",
+        "Stendere a 5 mm e ritagliare i biscotti.",
+        "Cuocere a 180 °C per 10–12 minuti."
+      ],
+      "temperature": "180 °C; modalità forno non dichiarata."
+    },
+    {
+      "author": "Sonia Peronaci",
+      "baseRecordSha256": "1441dbb95a8b45840b3fa3eb6101488634121fdbaccb6bd6a1f432e6b1da4126",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "60 min, eventuale prolungamento 5 min",
+      "description": "Torta di uva fragola con montata di uova e farine di frumento e mais; versione d'autrice con lievito chimico.",
+      "id": "SRC-5470ef475eba02e9",
+      "ingredients": [
+        "500 g uva fragola sgranata",
+        "200 g farina 00",
+        "150 g farina di mais fioretto",
+        "4 uova medie a temperatura ambiente",
+        "180 g zucchero semolato",
+        "100 g olio di semi di girasole (alternativa: 120 g burro fuso)",
+        "Scorza di 1 limone",
+        "8 g lievito in polvere per dolci",
+        "1 pizzico di sale",
+        "Olio di girasole q.b. per stampo",
+        "Farina 00 q.b. per stampo",
+        "Zucchero a velo q.b."
+      ],
+      "name": "Torta bertolina cremasca all'uva fragola — Sonia Peronaci",
+      "notes": "L'autrice dichiara che questa è una propria variante con lievito chimico. Alternative indicate: burro fuso 120 g al posto dell'olio, sola farina 00, uva nera da tavola, senza lievito con montata più prolungata. Variante lodigiana a pasta di pane distinta, non fusa. Conservare secondo fonte in frigo chiusa per 2–3 giorni o congelare porzionata fino a 2 mesi; riportare a temperatura di servizio per circa 30 min. Il dossier della fonte indica anche la cottura in friggitrice ad aria: mezza dose in stampo da 18 cm a 160 °C per circa 40 minuti, controllando da 35 minuti.",
+      "origin": "Italia — Lombardia, Crema",
+      "originalTimes": {
+        "cook": "60 min, eventuale prolungamento 5 min",
+        "cool": "Intiepidire nello stampo e raffreddare completamente; durata non dichiarata",
+        "prep": "30 min dichiarati, montata 10–12 min inclusa",
+        "total": "90 min dichiarati preparazione+cottura, raffreddamento escluso; eventuale cottura aggiuntiva."
+      },
+      "originalTitle": "Torta Bertolina",
+      "originalYield": "8 persone; stampo apribile da 24 cm.",
+      "photo": null,
+      "prep": "30 min dichiarati, montata 10–12 min inclusa",
+      "publisher": "SoniaPeronaci.it",
+      "rest": "Intiepidire nello stampo e raffreddare completamente; durata non dichiarata",
+      "reviewedRecordSha256": "8d5d9d209422a11bf0df8053b4f6442ddb028d2e7f720578d93f493ff203938c",
+      "serves": "8 persone; stampo apribile da 24 cm.",
+      "source": "https://www.soniaperonaci.it/torta-bertolina/",
+      "sourceOriginalId": "SRC-5470ef475eba02e9",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-5470ef475eba02e9-R1",
+      "steps": [
+        "Lavare gli acini e asciugarli accuratamente; mantenere i semi.",
+        "Ungere e infarinare i lati dello stampo apribile da 24 cm, rivestendo il fondo con carta da forno.",
+        "Profumare l'olio con la scorza gialla del limone.",
+        "Montare uova e zucchero 10–12 minuti fino a ottenere volume triplicato e massa chiara che forma un nastro.",
+        "Emulsionare l'olio con due cucchiaiate della montata; reincorporare delicatamente nella massa.",
+        "Setacciare farine, lievito e sale, incorporare in tre riprese con spatola senza smontare.",
+        "Distribuire circa due terzi dell'uva nella massa; trasferire nello stampo e distribuire gli acini residui in superficie.",
+        "Cuocere nel ripiano basso del forno statico preriscaldato a 170 °C per 60 minuti, senza aprire nei primi 30; se necessario schermare con alluminio verso 45 minuti.",
+        "Verificare con stecchino lontano dagli acini: deve risultare asciutto. Eventualmente prolungare di 5 minuti e ricontrollare.",
+        "Intiepidire nello stampo, aprire il cerchio e completare il raffreddamento su gratella; finire con zucchero a velo."
+      ],
+      "temperature": "170 °C, forno statico preriscaldato; ripiano basso."
+    },
+    {
+      "author": "Non dichiarato dalla fonte; ricetta De.Co. del Comune di Breno",
+      "baseRecordSha256": "ece6f9c8f3dc8e1f428bf6c69d04bb2d716f040e0bf097452287d8810859415c",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "20–25 min",
+      "description": "Focaccia dolce pasquale camuna a impasti successivi.",
+      "id": "SRC-e36e66ec5b95600d",
+      "ingredients": [
+        "Lievitino: 130 g lievito di birra",
+        "Lievitino: 200 g farina bianca",
+        "Lievitino: latte q.b.",
+        "Primo impasto: 400 g zucchero",
+        "Primo impasto: 280 g burro",
+        "Primo impasto: 5 uova intere",
+        "Primo impasto: 4 tuorli",
+        "Primo impasto: 900 g farina bianca",
+        "Primo impasto: 1 pizzico di vanillina",
+        "Primo impasto: sale q.b.",
+        "Secondo impasto: 400 g zucchero",
+        "Secondo impasto: 280 g burro",
+        "Secondo impasto: 5 uova intere",
+        "Secondo impasto: 4 tuorli",
+        "Secondo impasto: 1 pizzico di vanillina",
+        "Secondo impasto: sale q.b.",
+        "Secondo impasto: 30 g lievito di birra",
+        "Secondo impasto: farina bianca q.b.",
+        "Finitura: zucchero a velo q.b. (dal procedimento)"
+      ],
+      "name": "Spongada di Breno — formulazione De.Co.",
+      "notes": "Dosi del latte e della farina finale q.b. secondo fonte; tempi del raddoppio e lievitazione intermedia non precisati. Conservazione non dichiarata. La formula è quella De.Co. riportata da VisitBreno; non un'unica ricetta familiare universale.",
+      "origin": "Italia — Lombardia, Breno (Valle Camonica)",
+      "originalTimes": {
+        "cook": "20–25 min",
+        "cool": "Non dichiarato",
+        "prep": "Almeno 60 min per l'ultima lavorazione; altre lavorazioni non quantificate",
+        "rest": "Almeno 60 min al freddo",
+        "rise": "Almeno 30–40 min + 180 min + alcune ore non quantificate + quasi raddoppio non quantificato",
+        "total": "Almeno 350 min (5 h 50 min) di fasi consecutive quantificate: 30 + 180 + 60 + 60 + 20 min; 350–365 min considerando gli intervalli indicati alle soglie minime. Altre lavorazioni, lievitazioni e raffreddamento non quantificati."
+      },
+      "originalTitle": "La Spongada",
+      "originalYield": "Pezzi da 150 g; numero totale non dichiarato.",
+      "photo": null,
+      "prep": "Almeno 60 min per l'ultima lavorazione; altre lavorazioni non quantificate",
+      "publisher": "VisitBreno",
+      "rest": "Almeno 30–40 min + 180 min + alcune ore non quantificate + quasi raddoppio non quantificato; Almeno 60 min al freddo; Non dichiarato",
+      "reviewedRecordSha256": "fc26d0c88755d894ddaeb726a3787782f4481f396aa50adec2a2b364e0573274",
+      "serves": "Pezzi da 150 g; numero totale non dichiarato.",
+      "source": "https://www.visitbreno.it/cucina",
+      "sourceOriginalId": "SRC-e36e66ec5b95600d",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-e36e66ec5b95600d-R1",
+      "steps": [
+        "Impastare lievito, farina e latte fino a una massa consistente; far fermentare al caldo almeno 30–40 minuti.",
+        "Lavorare gli ingredienti del primo impasto, incorporare il lievitino e lasciare al caldo almeno 3 ore.",
+        "Amalgamare uova, zucchero, burro, lievito, sale e vanillina del secondo impasto; incorporare la massa lievitata e farina sufficiente per un impasto tenero. Lavorare almeno 1 ora.",
+        "Trasferire in un recipiente non metallico e lasciare lievitare per alcune ore, senza durata precisa.",
+        "Porzionare a 150 g, arrotondare sulle assi di legno; tenere al caldo fino a quasi raddoppio, poi al freddo almeno 1 ora.",
+        "Incidere profondamente il centro di ciascun pezzo e cuocere a 180 °C per circa 20–25 minuti a sportello chiuso; finire con zucchero a velo."
+      ],
+      "temperature": "180 °C; forno, modalità non dichiarata. Lievitazioni al caldo e riposo al freddo senza valori numerici."
     }
   ]
 }
