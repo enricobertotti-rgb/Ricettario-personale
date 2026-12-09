@@ -47391,6 +47391,215 @@
         "Lasciare intiepidire un poco nel forno prima di estrarre."
       ],
       "temperature": "180 °C, modalità forno non dichiarata."
+    },
+    {
+      "author": "Stella Lulli (ricetta della nonna)",
+      "baseRecordSha256": "41eb4b92907051ae63ef0a88d964f521ae2a0cb3356f36d410ccc9b1fbca8b9a",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "30 min prima cottura; seconda tostatura non quantificata",
+      "description": "Biscotti a doppia cottura con nocciole, olio extravergine e latte.",
+      "id": "SRC-4b7387cfab4a18c4",
+      "ingredients": [
+        "900 g farina 0",
+        "6 uova",
+        "300 g zucchero",
+        "200 g nocciole sgusciate",
+        "180 g olio extravergine d'oliva",
+        "200 ml latte intero (oppure bevanda vegetale)",
+        "Scorza grattugiata di 1 limone",
+        "1 bustina vanillina",
+        "16 g lievito in polvere per dolci",
+        "1 cucchiaio liquore Strega (facoltativo)"
+      ],
+      "name": "Tozzetti viterbesi alle nocciole, ricetta di famiglia di Stella Lulli",
+      "notes": "Stella Lulli indica il latte delattosato o una bevanda vegetale come alternative e il liquore Strega come facoltativo. La tostatura iniziale non ha temperatura dichiarata; la seconda cottura non ha durata né spessore di taglio indicati: dorare entrambi i lati come da fonte. Numero di pezzi non dichiarato. L'autrice indica fino a 20 giorni in buste o scatole chiuse dopo il raffreddamento; condizioni non ulteriormente specificate.",
+      "origin": "Italia — Lazio, Viterbo e Tuscia",
+      "originalTimes": {
+        "cook": "30 min prima cottura; seconda tostatura non quantificata",
+        "cool": "Due raffreddamenti e intiepidimento non quantificati",
+        "prep": "40 min da riepilogo; tostatura iniziale 10 min, inclusione non specificata",
+        "total": "70 min da riepilogo; 40 min di fasi termiche esplicitamente quantificate (10+30) non sommati nuovamente ai 70; seconda cottura e raffreddamenti non quantificati."
+      },
+      "originalTitle": "Tozzetti alle nocciole",
+      "originalYield": "Filoni 250–300 g; numero e resa finale non dichiarati.",
+      "photo": null,
+      "prep": "40 min da riepilogo; tostatura iniziale 10 min, inclusione non specificata",
+      "publisher": "Il Ricettario: Timo e Lavanda",
+      "rest": "Due raffreddamenti e intiepidimento non quantificati",
+      "reviewedRecordSha256": "3694af4faa5ef36e39c4a6e3ed19ba4d7194e8ee1153fc8c32d1de28a2447674",
+      "serves": "Filoni 250–300 g; numero e resa finale non dichiarati.",
+      "source": "https://blog.giallozafferano.it/ilricettariotimoelavanda/ricetta-tozzetti-alle-nocciole/",
+      "sourceOriginalId": "SRC-4b7387cfab4a18c4",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-4b7387cfab4a18c4-R1",
+      "steps": [
+        "Tosta le nocciole in forno caldo per circa 10 minuti e lasciale raffreddare.",
+        "In una ciotola amalgama uova, zucchero, latte, aromi e liquore se utilizzato; incorpora l'olio con la frusta.",
+        "Incorpora farina e lievito con la spatola; aggiungi le nocciole tritate grossolanamente e lavora a mano fino a una pasta morbida che non si attacchi.",
+        "Forma filoni da 250–300 g, disponili su carta da forno e cuoci in forno statico preriscaldato a 180 °C per circa 30 minuti.",
+        "Lascia intiepidire, affetta e rimetti in forno statico a 180 °C per dorare entrambi i lati.",
+        "Fai raffreddare completamente prima di riporre in contenitori chiusi."
+      ],
+      "temperature": "180 °C statico per filoni e seconda cottura; temperatura tostatura nocciole non specificata."
+    },
+    {
+      "author": "Cookaround (autore individuale non dichiarato)",
+      "baseRecordSha256": "8cd76430a1a9ca771c9e4d3c486957f3fdaa07208968d940ec152b0e9d77f475",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "10 min",
+      "description": "Frollini speziati allungati, formati con sac à poche.",
+      "id": "SRC-c62cbdba3842afea",
+      "ingredients": [
+        "250 g farina",
+        "185 g burro",
+        "100 g zucchero",
+        "2 tuorli",
+        "1 cucchiaio da tè cannella",
+        "1 pizzico chiodi di garofano macinati",
+        "1 pizzico macis macinato",
+        "1 pizzico coriandolo in polvere",
+        "1 pizzico noce moscata",
+        "1 pizzico pepe bianco",
+        "1 cucchiaio da tè burro aggiuntivo",
+        "1 cucchiaio da tavola farina aggiuntiva"
+      ],
+      "name": "Bicciolani di Vercelli alle spezie",
+      "notes": "Cookaround elenca anche 1 cucchiaino di burro e 1 cucchiaio di farina aggiuntivi, senza indicarne l'uso nel metodo: le dosi restano riportate come dichiarate. La temperatura del riposo di 6 ore e la conservazione non sono specificate.",
+      "origin": "Italia — Piemonte, Vercelli",
+      "originalTimes": {
+        "cook": "10 min",
+        "cool": "Non dichiarato",
+        "prep": "20 min da riepilogo",
+        "rest": "6 ore circa, temperatura del riposo non dichiarata",
+        "total": "390 min (6 h 30 min) di fasi quantificate; raffreddamento non dichiarato."
+      },
+      "originalTitle": "Bicciolani di Vercelli",
+      "originalYield": "4 persone, numero biscotti non dichiarato.",
+      "photo": null,
+      "prep": "20 min da riepilogo",
+      "publisher": "Cookaround",
+      "rest": "6 ore circa, temperatura del riposo non dichiarata; Non dichiarato",
+      "reviewedRecordSha256": "b13c7066dee3c9e3c5a794a46b0e368b6dab14cccc240f18fd64a703f90855b5",
+      "safety_notes": "La fonte gastronomica non indica la temperatura del riposo. Per precauzione, mantenere l'impasto con tuorli crudi coperto in frigorifero (circa 4 °C o meno) durante il riposo di 6 ore; non lasciarlo a temperatura ambiente per l'intero periodo. Raccomandazione editoriale basata sulle indicazioni FDA per gli alimenti deperibili e le uova (https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety); non è un'istruzione dichiarata da Cookaround.",
+      "serves": "4 persone, numero biscotti non dichiarato.",
+      "source": "https://www.cookaround.com/ricetta/bicciolani-di-vercelli.html",
+      "sourceOriginalId": "SRC-c62cbdba3842afea",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-c62cbdba3842afea-R1",
+      "steps": [
+        "Distribuire le spezie e lo zucchero nella farina, quindi lavorare rapidamente con il burro ammorbidito e i tuorli.",
+        "Coprire l'impasto in una ciotola; riposare circa 6 ore.",
+        "Trasferire in una sacca da pasticceria e formare strisce di circa 10 cm sulla teglia, lasciando spazio fra loro.",
+        "Cuocere a 180 °C per 10 minuti."
+      ],
+      "temperature": "180 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Regione Piemonte — Agriqualità (autore individuale non dichiarato)",
+      "baseRecordSha256": "219d427029f2dec3ef4b51911bb97cbf7e05bd23e215ea1d335c8046ed680a3b",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Circa 20 min, inclusi nei 90 min dichiarati",
+      "description": "Pasticceria secca friabile con tuorli sodi, farina e fecola, nella ricetta regionale con riposo notturno.",
+      "id": "SRC-c9b75ca37a3e7d59",
+      "ingredients": [
+        "500 g burro",
+        "350 g farina di frumento",
+        "350 g fecola di patate",
+        "7 tuorli sodi",
+        "5 g vaniglia",
+        "250 g zucchero a velo",
+        "Zucchero a velo per finitura (quantità e ripartizione non dichiarate)"
+      ],
+      "name": "Margheritine di Stresa con tuorli sodi e riposo notturno",
+      "notes": "Piemonte Agriqualità presenta nella stessa pagina un profilo PAT con limone, riposo minimo di 30 minuti e cottura a 180 °C per 15 minuti; il blocco Ricetta con dosi non include il limone e prevede riposo notturno e cottura a 180–190 °C per circa 20 minuti. Qui si conserva il blocco quantificato. La fonte riferisce una conservazione di circa due mesi senza precisare contenitore o condizioni; non è una garanzia indipendente. Quantità dello zucchero di finitura, modalità del forno e durata del raffreddamento non dichiarate.",
+      "origin": "Italia — Piemonte, Stresa",
+      "originalTimes": {
+        "cook": "Circa 20 min, inclusi nei 90 min dichiarati",
+        "cool": "Non quantificato",
+        "prep": "Non separata; riepilogo preparazione e cottura 90 min",
+        "rest": "Una notte in frigorifero (durata numerica non dichiarata)",
+        "total": "90 min dichiarati per preparazione e cottura, più riposo notturno; non sommare nuovamente i 20 min."
+      },
+      "originalTitle": "Margheritine di Stresa",
+      "originalYield": "Circa 100 pezzi.",
+      "photo": null,
+      "prep": "Non separata; riepilogo preparazione e cottura 90 min",
+      "publisher": "Piemonte Agriqualità",
+      "rest": "Una notte in frigorifero (durata numerica non dichiarata); Non quantificato",
+      "reviewedRecordSha256": "ce2919a2615519672835490ade9b072a3e662f7eaca3956011e22e5e2942cde6",
+      "serves": "Circa 100 pezzi.",
+      "source": "https://www.piemonteagri.it/qualita/it/prodotti/paste-e-dolci/313-margheritine-di-stresa",
+      "sourceOriginalId": "SRC-c9b75ca37a3e7d59",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-c9b75ca37a3e7d59-R1",
+      "steps": [
+        "Lavorare burro, zucchero a velo e vaniglia in una terrina fino a uniformità.",
+        "Passare al setaccio i tuorli già rassodati e incorporarli; aggiungere farina e fecola.",
+        "Amalgamare e refrigerare per una notte per consolidare l'impasto.",
+        "Il giorno seguente stendere, ricavare piccoli pezzi circolari con uno stampo, sistemarli su carta da forno e imprimere una conca centrale.",
+        "Infornare a 180–190 °C per circa 20 minuti; fare raffreddare, quindi cospargere di zucchero a velo."
+      ],
+      "temperature": "180–190 °C; modalità forno non dichiarata."
+    },
+    {
+      "author": "Gabriella ai fornelli, ricetta attribuita all'amica Ale",
+      "baseRecordSha256": "0603e027181289a1e0bfca57e40979f4deba68e99dd477eb360e1c3b86948525",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "30 min circa",
+      "description": "Ciambelle lievitate senza uova, con mosto, olio d'oliva e semi di anice.",
+      "id": "SRC-d9c01078667575e0",
+      "ingredients": [
+        "Lievitino: 80 g acqua",
+        "Lievitino: 10 g lievito di birra fresco",
+        "Lievitino: 80 g farina 0",
+        "Impasto: 500 g farina 0",
+        "Impasto: 250 g mosto d'uva",
+        "Impasto: tutto il lievitino",
+        "Impasto: 100 g zucchero",
+        "Impasto: 2 cucchiai semi di anice",
+        "Impasto: 80 g olio di oliva",
+        "Impasto: 1 pizzico sale",
+        "Finitura: zucchero a velo (quantità non dichiarata)"
+      ],
+      "name": "Ciambelle marchigiane al mosto d'uva con lievitino e anice",
+      "notes": "Gabriella ai fornelli, su ricetta attribuita ad Ale, utilizza mosto di uva fragola; Ale propone anche di affettare e tostare le ciambelle per ricavare biscotti da inzuppo, senza indicare tempi di tostatura. Il riepilogo di 2 ore di riposo non è ripartito fra le lievitazioni. Temperatura del mosto e quantità di zucchero a velo non specificate. Conservazione non dichiarata.",
+      "origin": "Italia — Marche",
+      "originalTimes": {
+        "cook": "30 min circa",
+        "cool": "Non dichiarato",
+        "prep": "30 min da riepilogo",
+        "rise": "30 min lievitino; due raddoppi successivi non cronometrati; riepilogo riposo 2 h",
+        "total": "180 min secondo riepilogo (30 + 120 + 30); non aggiungere separatamente i 30 min del lievitino senza prova che siano esclusi. Raffreddamento non quantificato."
+      },
+      "originalTitle": "Ciambelle al mosto di uva – ricetta tipica marchigiana",
+      "originalYield": "12 porzioni dichiarate; numero esatto di pezzi non esplicitato.",
+      "photo": null,
+      "prep": "30 min da riepilogo",
+      "publisher": "Gabriella ai fornelli",
+      "rest": "30 min lievitino; due raddoppi successivi non cronometrati; riepilogo riposo 2 h; Non dichiarato",
+      "reviewedRecordSha256": "7c771f9ddb93bb7d37169c87480a79d48c4191937f920d158fdf02e57c7675a4",
+      "serves": "12 porzioni dichiarate; numero esatto di pezzi non esplicitato.",
+      "source": "https://blog.giallozafferano.it/gabriellaaifornelli/ciambelle-al-mosto-di-uva-ricetta-tipica-marchigiana/",
+      "sourceOriginalId": "SRC-d9c01078667575e0",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-d9c01078667575e0-R1",
+      "steps": [
+        "Stempera il lievito nell'acqua e incorpora gli 80 g di farina fino a una crema; lascia nel forno spento con la luce accesa per circa 30 minuti, fino al raddoppio.",
+        "Riunisci in ciotola farina dell'impasto, lievitino, zucchero, anice, olio, sale e mosto scaldato; lavora fino a formare una massa.",
+        "Copri il panetto con pellicola e lascia nel forno spento con luce accesa fino al raddoppio.",
+        "Rovescia delicatamente la massa sul piano, porziona e forma le ciambelle; attendi un ulteriore raddoppio.",
+        "Cuoci in forno statico preriscaldato a 180 °C per circa 30 minuti, fino a doratura.",
+        "Fai raffreddare e termina con zucchero a velo."
+      ],
+      "temperature": "180 °C forno statico; mosto scaldato senza temperatura specificata."
     }
   ]
 }
