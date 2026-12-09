@@ -47600,6 +47600,175 @@
         "Fai raffreddare e termina con zucchero a velo."
       ],
       "temperature": "180 °C forno statico; mosto scaldato senza temperatura specificata."
+    },
+    {
+      "author": "Trattoria Porteri (ricetta); Enrico Saravalle (servizio citato)",
+      "baseRecordSha256": "8eaf24031a00c6b49ffd75ed267c4e26a77072e0e5561fd6381a8fa1351929ac",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "40–50 min nel procedimento; riepilogo 70 min",
+      "description": "Ciambella natalizia soffice con tre impasti progressivi.",
+      "id": "SRC-54e8f09f00c31d8e",
+      "ingredients": [
+        "Primo impasto: 140 g farina",
+        "Primo impasto: 50 g zucchero",
+        "Primo impasto: 70 g burro",
+        "Primo impasto: 40 g lievito di birra",
+        "Primo impasto: 1 uovo",
+        "Primo impasto: poca acqua fredda (dal procedimento)",
+        "Secondo impasto: 260 g farina",
+        "Secondo impasto: 50 g zucchero",
+        "Secondo impasto: 50 g burro, più burro per gli stampi",
+        "Secondo impasto: 3 uova",
+        "Terzo impasto: 500 g farina",
+        "Terzo impasto: 100 g zucchero",
+        "Terzo impasto: 50 g zucchero a velo",
+        "Terzo impasto: semi di 2 baccelli di vaniglia",
+        "Terzo impasto: 6 uova",
+        "Terzo impasto: 7 g sale"
+      ],
+      "name": "Bossolà bresciano a tre impasti — Trattoria Porteri",
+      "notes": "Visit Brescia riporta 20 minuti di preparazione e 70 minuti di cottura nel riepilogo, ma 25 minuti di impastamento espliciti, 5 ore e 40 minuti di lievitazioni e 40–50 minuti di cottura nel procedimento. Il totale parziale segue le fasi consecutive, senza sommare di nuovo il riepilogo. Acqua, burro per gli stampi, temperatura precisa delle lievitazioni e conservazione non quantificati. Zucchero a velo e zabaione caldo facoltativi per servire, come indicato dalla fonte.",
+      "origin": "Italia — Lombardia, Brescia",
+      "originalTimes": {
+        "cook": "40–50 min nel procedimento; riepilogo 70 min",
+        "cool": "Non dichiarato",
+        "prep": "25 min espliciti di impastamento (15+10), oltre fasi non quantificate; riepilogo fonte 20 min",
+        "rise": "1 h + 3 h + 1 h + 40 min = 340 min",
+        "total": "405–415 min (6 h 45–55 min) di fasi consecutive quantificate; ulteriori lavorazioni e raffreddamento non quantificati."
+      },
+      "originalTitle": "Bossolà",
+      "originalYield": "20 persone, 2 stampi da 24 cm.",
+      "photo": null,
+      "prep": "25 min espliciti di impastamento (15+10), oltre fasi non quantificate; riepilogo fonte 20 min",
+      "publisher": "Visit Brescia / Sale&Pepe",
+      "rest": "1 h + 3 h + 1 h + 40 min = 340 min; Non dichiarato",
+      "reviewedRecordSha256": "c8c5dd90a33685b4feab81eb3d83eb2950213a9c38d7eb84113480cb6974d653",
+      "serves": "20 persone, 2 stampi da 24 cm.",
+      "source": "https://www.visitbrescia.it/attivita/ricette-bresciane-natale/",
+      "sourceOriginalId": "SRC-54e8f09f00c31d8e",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-54e8f09f00c31d8e-R1",
+      "steps": [
+        "Sciogliere il lievito in poca acqua fredda. Lavorare in planetaria con farina, burro ammorbidito, uovo e zucchero del primo impasto, fino a ottenere massa asciutta ed elastica.",
+        "Coprire e lasciare in luogo tiepido per 1 ora.",
+        "Preparare il secondo impasto con i relativi ingredienti, unirlo al primo e impastare 15 minuti a velocità media; completare a mano per alcuni minuti.",
+        "Coprire e lievitare al tiepido per 3 ore.",
+        "Impastare gli ingredienti del terzo impasto con quelli precedenti per 10 minuti con gancio. Battere energicamente la massa sul piano.",
+        "Trasferire in teglia e attendere un'altra ora.",
+        "Imburrare due stampi di 24 cm, distribuire l'impasto e attendere 40 minuti.",
+        "Cuocere a 190 °C per 40–50 minuti, lasciare riposare. Eventualmente servire con zucchero a velo e zabaione caldo."
+      ],
+      "temperature": "190 °C; modalità forno non dichiarata."
+    },
+    {
+      "author": "Cristina Gambarini",
+      "baseRecordSha256": "040b979079659365fc13dd4f5e54d8abe58f8d468d35bf77e8391db7cfa63ba3",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "30 min",
+      "description": "Dolcetti ovali di biscotti secchi, cacao, frutta secca, spezie e albumi.",
+      "id": "SRC-647a6bcd49ae6f1e",
+      "ingredients": [
+        "250 g biscotti vari sbriciolati",
+        "100 g farina",
+        "130 g zucchero",
+        "1 cucchiaino lievito vanigliato",
+        "1 cucchiaio cacao amaro",
+        "50 g mandorle pelate e tritate",
+        "50 g fichi secchi tritati",
+        "100 g uvetta ammollata e strizzata",
+        "3 albumi non montati",
+        "Cannella (dose non dichiarata)",
+        "Noce moscata (dose non dichiarata)",
+        "Vino bianco dolce o secco q.b."
+      ],
+      "name": "Pan dei morti lombardo con biscotti e fichi — Cristina Gambarini",
+      "notes": "La Cucina Italiana indica vino bianco dolce o secco e non quantifica cannella e noce moscata. Resa, preparazione, ammollo e raffreddamento non quantificati. L'autrice consiglia di gustarli dopo due giorni, senza indicare condizioni di conservazione.",
+      "origin": "Italia — Lombardia",
+      "originalTimes": {
+        "cook": "30 min",
+        "cool": "Non quantificato",
+        "prep": "Non dichiarato; ammollo uvetta non quantificato",
+        "total": "30 min parziali di fasi quantificate."
+      },
+      "originalTitle": "Pan dei morti: la ricetta della tradizione lombarda",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Non dichiarato; ammollo uvetta non quantificato",
+      "publisher": "La Cucina Italiana",
+      "rest": "Non quantificato",
+      "reviewedRecordSha256": "1789717591fcfbb46ecd7d2a823c0941499eb7c8b06678d047e4df1c9009e48c",
+      "serves": "Non dichiarata.",
+      "source": "https://www.lacucinaitaliana.it/tutorial/i-consigli/come-preparare-il-pan-dei-morti-ricetta/",
+      "sourceOriginalId": "SRC-647a6bcd49ae6f1e",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-647a6bcd49ae6f1e-R1",
+      "steps": [
+        "Mescolare gli ingredienti in una ciotola fino a formare una massa morbida e uniforme.",
+        "Porzionare il composto e sagomare pezzi ovali e appiattiti.",
+        "Sistemare sulla placca rivestita con carta forno; infornare a 190 °C, forno già caldo, per 30 minuti.",
+        "Sfornare e far raffreddare."
+      ],
+      "temperature": "190 °C; forno preriscaldato, modalità non dichiarata."
+    },
+    {
+      "author": "Regione Lombardia (autore individuale non dichiarato)",
+      "baseRecordSha256": "4dfa943b889332f4c1355b2ac6e87a5bfd04b967bbf9ebf3299855fc279dd28d",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "30 min",
+      "description": "Pagnottelle dolci al mais e sambuco.",
+      "id": "SRC-814a48fb640dd8d6",
+      "ingredients": [
+        "200 g farina gialla fine",
+        "100 g farina gialla grossa",
+        "150 g farina bianca",
+        "150 g burro",
+        "100 g zucchero",
+        "15 g lievito di birra",
+        "3 uova",
+        "Latte q.b.",
+        "3 cucchiaini fiori di sambuco",
+        "Zucchero vanigliato q.b.",
+        "Olio q.b.",
+        "Sale q.b."
+      ],
+      "name": "Pan de Mej lombardo al sambuco — Regione Lombardia",
+      "notes": "Regione Lombardia dichiara 120 minuti nel riepilogo; lievitazione e cottura quantificate sommano 90 minuti. Lavorazione e raffreddamento non quantificati. I tre cucchiaini di fiori di sambuco si ripartiscono fra impasto e superficie senza quantità separate nella fonte. Conservazione non dichiarata.",
+      "origin": "Italia — Lombardia",
+      "originalTimes": {
+        "cook": "30 min",
+        "cool": "Non dichiarato",
+        "prep": "Non quantificato",
+        "rise": "60 min",
+        "total": "90 min parziali di fasi quantificate; fonte dichiara 120 min di esecuzione."
+      },
+      "originalTitle": "Pan de Mej",
+      "originalYield": "6 persone; numero pezzi non dichiarato.",
+      "photo": null,
+      "prep": "Non quantificato",
+      "publisher": "BuonaLombardia — Regione Lombardia",
+      "rest": "60 min; Non dichiarato",
+      "reviewedRecordSha256": "8fea37b1e2762723775dcb81f20514965f1b5dbf5b48a9768c9af478531c0b18",
+      "safety_notes": "Utilizzare esclusivamente fiori di sambuco correttamente identificati e destinati all'uso alimentare; non usare piante raccolte di identità incerta.",
+      "serves": "6 persone; numero pezzi non dichiarato.",
+      "source": "https://www.buonalombardia.regione.lombardia.it/wps/portal/site/buonalombardia/DettaglioRedazionale/ricette/dolci-e-prodotti-da-forno/pan-de-mej",
+      "sourceOriginalId": "SRC-814a48fb640dd8d6",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-814a48fb640dd8d6-R1",
+      "steps": [
+        "Miscelare e setacciare le tre farine.",
+        "Incorporare una parte dei fiori di sambuco, sale, zucchero, uova e burro fuso.",
+        "Sciogliere il lievito in poco latte tiepido e incorporarlo; impastare, aggiungendo latte se occorre.",
+        "Formare una palla, coprire in zuppiera e far lievitare al tiepido per un'ora.",
+        "Ungere e infarinare la placca; ricavare pagnottelle basse di circa 10 cm e collocarle distanziate.",
+        "Distribuire zucchero vanigliato e i fiori restanti in superficie; cuocere in forno caldo a 190 °C per 30 minuti."
+      ],
+      "temperature": "190 °C; modalità non dichiarata."
     }
   ]
 }
