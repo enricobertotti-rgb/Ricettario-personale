@@ -48156,6 +48156,179 @@
         "Sbriciolare i ritagli sulla superficie e sui lati, completare con zucchero a velo."
       ],
       "temperature": "Pan di Spagna: 180 °C statico; crema: ebollizione liquidi, poi 3 min di cottura senza temperatura numerica."
+    },
+    {
+      "author": "Luca Pappagallo",
+      "baseRecordSha256": "98fb472e7cab1d6d8acb3a8067413fae98ded34c658cc4181cefd98436c16777",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "40 minuti complessivi dichiarati; glassa scura sobbolle alcuni minuti, senza durata precisa; non sommare di nuovo.",
+      "description": "Bocconcini di pasta al rum fritti nello strutto, riuniti in una montagnola con due glasse separate.",
+      "id": "SRC-90d5381d4b124411",
+      "ingredients": [
+        "Impasto: 1 kg farina (tipo non specificato)",
+        "Impasto: 4 cucchiai strutto",
+        "Impasto: 12 tuorli",
+        "Impasto: 6 cucchiai rum",
+        "Glassa al limone: 4 limoni",
+        "Glassa al limone: 400 g zucchero a velo",
+        "Glassa al limone: 6 albumi",
+        "Glassa al limone: 2 cucchiaini vermut",
+        "Glassa al limone: essenza di limone q.b.",
+        "Glassa al cacao: 400 g zucchero a velo",
+        "Glassa al cacao: 400 g cacao amaro",
+        "Glassa al cacao: 200 g burro",
+        "Glassa al cacao: 1 pizzico vaniglia",
+        "Glassa al cacao: 300 ml acqua",
+        "Frittura: 500 g strutto"
+      ],
+      "name": "Pignolata messinese bicolore al limone e cacao — Luca Pappagallo",
+      "notes": "La scheda indica servizio caldo; conserva la glassa bianca a base di albumi non sottoposta a cottura nel metodo originale. Conservazione e data di pubblicazione non dichiarate.",
+      "origin": "Italia — Sicilia, Messina.",
+      "originalTimes": {
+        "cook": "40 minuti complessivi dichiarati; glassa scura sobbolle alcuni minuti, senza durata precisa; non sommare di nuovo.",
+        "prep": "60 minuti dichiarati.",
+        "rest": "0 minuti dichiarati; asciugatura/raffreddamento non quantificati.",
+        "total": "100 minuti, somma delle durate dichiarate 60+40+0; durata effettiva di eventuale raffreddamento non dichiarata."
+      },
+      "originalTitle": "Pignolata messinese",
+      "originalYield": "4 persone dichiarate; pezzi non dichiarati.",
+      "photo": null,
+      "prep": "60 minuti dichiarati.",
+      "publisher": "Casa Pappagallo",
+      "rest": "0 minuti dichiarati; asciugatura/raffreddamento non quantificati.",
+      "reviewedRecordSha256": "f8fba6fe2a14ea1e8ac5aa6c0dd8c22c7226146238901451743f09a8de19d2f6",
+      "safety_notes": "La glassa bianca della fonte contiene albumi non cotti. Per ridurre il rischio da Salmonella, impiegare albumi pastorizzati idonei alle preparazioni senza cottura, mantenendo la quantità prevista. Conservare il dolce con la glassa deperibile in frigorifero e limitare la permanenza a temperatura ambiente. Non è un'indicazione di conservazione della ricetta originale.",
+      "serves": "4 persone dichiarate; pezzi non dichiarati.",
+      "source": "https://www.casapappagallo.it/ricette/pignolata-messinese",
+      "sourceOriginalId": "SRC-90d5381d4b124411",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-90d5381d4b124411-R1",
+      "steps": [
+        "Disporre la farina sul piano a fontana, aggiungere al centro tuorli, rum e strutto; incorporare gradualmente la farina.",
+        "Impastare energicamente fino a consistenza uniforme e soda; ricavare cilindri spessi circa un dito e dividerli in segmenti da 2 cm.",
+        "Scaldare lo strutto in un tegame alto. Friggere a piccoli lotti a calore moderato, mescolando fino a doratura e cottura interna.",
+        "Prelevare con una schiumarola e far sgocciolare su carta assorbente; ripetere per tutto l'impasto.",
+        "Setacciare lo zucchero a velo della glassa bianca; montare gli albumi a neve ferma con fruste elettriche.",
+        "Incorporare continuando a montare zucchero a velo, vermut, succo dei limoni ed essenza, fino a glassa bianca e morbida.",
+        "Per la glassa scura amalgamare zucchero a velo, burro ammorbidito, vaniglia e cacao, aggiungendo gradualmente l'acqua fredda fino alla densità desiderata.",
+        "Trasferire in un pentolino e far fremere alcuni minuti a fiamma minima.",
+        "Dividere i bocconcini in due quantità uguali; amalgamare la prima con la glassa bianca, distribuendola negli interstizi.",
+        "Condire separatamente la seconda metà con la glassa scura ancora tiepida.",
+        "Accostare le due porzioni senza mescolarle su un vassoio rettangolare; con mani bagnate modellare un unico rilievo bicolore e servire."
+      ],
+      "temperature": "Frittura a calore moderato, valore numerico non dichiarato. Glassa scura a fiamma minima; uso tiepido. Forno non applicabile."
+    },
+    {
+      "author": "Renata Briano",
+      "baseRecordSha256": "84acaa3d209e758bbe4a735783a2faedd4431e4274fae573227ef3ac5ee680b5",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "30 min circa in forno; rassodamento uova 8 min in fase preparatoria",
+      "description": "Cestini pasquali di frolla con uovo nel guscio e decorazioni di zucchero; la versione documentata è utilizzata dall'autrice come segnaposto.",
+      "id": "SRC-13677e75a393025e",
+      "ingredients": [
+        "Frolla: 500 g farina 00",
+        "Frolla: 200 g burro",
+        "Frolla: 200 g zucchero",
+        "Frolla: 1 uovo",
+        "Frolla: acqua q.b.",
+        "Frolla: mezza bustina lievito in polvere per dolci",
+        "Decorazione: 5 uova a guscio bianco",
+        "Decorazione: codette colorate q.b.",
+        "Decorazione: coloranti alimentari, quantità non dichiarata",
+        "Decorazione: olio q.b.",
+        "Decorazione: latte q.b.",
+        "Decorazione: 2 cucchiai aceto"
+      ],
+      "name": "Cavagnetti liguri di Pasqua di frolla — Renata Briano",
+      "notes": "L’autrice usa i cestini come segnaposto; per il consumo propone uova non colorate o colorate con ingredienti naturali. Tempi di colorazione, raffreddamento e conservazione non dichiarati.",
+      "origin": "Italia — Liguria",
+      "originalTimes": {
+        "cook": "30 min circa in forno; rassodamento uova 8 min in fase preparatoria",
+        "prep": "30 min (riepilogo fonte; 8 min di rassodamento delle uova nel procedimento, non sommati per sovrapposizione non chiarita)",
+        "rest": "30 min in frigorifero",
+        "total": "90 min dalle tre fasi del riepilogo; eventuale colorazione e raffreddamento non quantificati separatamente."
+      },
+      "originalTitle": "Cavagnetti liguri di Pasqua",
+      "originalYield": "5 pezzi.",
+      "photo": null,
+      "prep": "30 min (riepilogo fonte; 8 min di rassodamento delle uova nel procedimento, non sommati per sovrapposizione non chiarita)",
+      "publisher": "La nostra politica in cucina — GialloZafferano",
+      "rest": "30 min in frigorifero",
+      "reviewedRecordSha256": "dcf27c485cf0479bf5d6dd0aba66aff4d92ffe71487de9c51df004c5e4d6f174",
+      "safety_notes": "Raccomandazione di sicurezza distinta dalla fonte: usare soltanto coloranti alimentari idonei al contatto con le uova. Per il consumo refrigerare le uova cotte e i cestini che le contengono entro due ore; non consumare le uova lasciate esposte a temperatura ambiente oltre tale limite. Indicazioni generali sugli alimenti deperibili: https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety.",
+      "serves": "5 pezzi.",
+      "source": "https://blog.giallozafferano.it/renatabriano/cavagnetti-liguri-pasquali/",
+      "sourceOriginalId": "SRC-13677e75a393025e",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-13677e75a393025e-R1",
+      "steps": [
+        "Cuocere le cinque uova da decorazione per 8 minuti in acqua bollente con l'aceto; trasferirle nei bicchieri con colorante alimentare e acqua di cottura sufficiente a coprirle. Lasciare assorbire il colore, asciugare e lucidare il guscio con olio.",
+        "Riunire farina, lievito, uovo della frolla, zucchero e burro a cubetti. Lavorare con le mani, usando poca acqua se necessaria, fino a una pasta soda.",
+        "Avvolgere e lasciare in frigorifero 30 minuti.",
+        "Stendere la frolla tra due fogli di carta forno, poco sotto 1 cm di spessore; ricavare cinque dischi di circa 10 cm.",
+        "Mettere un uovo sodo al centro di ogni disco; utilizzare i ritagli per formare strisce intrecciate intorno all'uovo e due manici incrociati. Passare il latte con il pennello e aggiungere le codette.",
+        "Cuocere in forno statico a 180 °C per circa 30 minuti, fino a doratura."
+      ],
+      "temperature": "180 °C, forno statico; uova in acqua bollente."
+    },
+    {
+      "author": "A Tavola con Tea (firma del blog)",
+      "baseRecordSha256": "96c77fefeae577c99d135fec434d72baeb6f9376ebf168132ddffb69f3cd5361",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "20 min circa",
+      "description": "Piccoli dolci di frolla chiusa con ripieno di confettura.",
+      "id": "SRC-146aaa01bb7a9877",
+      "ingredients": [
+        "350 g farina 00",
+        "180 g burro a temperatura ambiente",
+        "150 g zucchero",
+        "3 tuorli",
+        "1 cucchiaio fecola di patate",
+        "3 g lievito in polvere per dolci",
+        "1 cucchiaino scorza di limone grattugiata",
+        "1 pizzico sale",
+        "Confettura q.b. (circa mezzo cucchiaio per pezzo; albicocca nella variante preferita dall'autrice)",
+        "Zucchero a velo q.b.",
+        "1 cucchiaio latte, solo se l'impasto risulta troppo duro (facoltativo, dal metodo)",
+        "Farina q.b. per il piano (dal metodo)"
+      ],
+      "name": "Gobeletti liguri di Rapallo — A Tavola con Tea",
+      "notes": "La fonte distingue confettura di cotogne tradizionale e albicocca preferita; altra confettura ammessa. In stampo muffin normale i pezzi sono più grandi e la cottura può durare di più, senza tempo dichiarato. Conservazione indicata dalla fonte: 4–5 giorni in scatola di latta, al fresco e all'asciutto.",
+      "origin": "Italia — Liguria, Rapallo",
+      "originalTimes": {
+        "cook": "20 min circa",
+        "cool": "Raffreddamento completo non quantificato",
+        "prep": "20 min (fonte)",
+        "rest": "30 min in frigorifero",
+        "total": "70 min quantificati, più raffreddamento non quantificato."
+      },
+      "originalTitle": "Gobeletti liguri: la ricetta originale dei dolcetti di Rapallo",
+      "originalYield": "12 pezzi.",
+      "photo": null,
+      "prep": "20 min (fonte)",
+      "publisher": "A Tavola con Tea — GialloZafferano",
+      "rest": "30 min in frigorifero",
+      "reviewedRecordSha256": "ee0cd53d72b121aacbcfa96651278438785ea5f22ac82b515606c3918eb2269e",
+      "serves": "12 pezzi.",
+      "source": "https://blog.giallozafferano.it/atavolacontea/ricetta-gobeletti-dolci-liguri-di-pasta-frolla/",
+      "sourceOriginalId": "SRC-146aaa01bb7a9877",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-146aaa01bb7a9877-R1",
+      "steps": [
+        "Con le fruste sbattere tuorli, zucchero e sale finché la massa diventa aerata e chiara; lavorarvi poi il burro ammorbidito e la scorza.",
+        "Incorporare le polveri setacciate con una spatola, poi a mano senza lavorare troppo; ammorbidire con il latte facoltativo solo se necessario.",
+        "Compattare la frolla, coprirla e refrigerarla per 30 minuti. Tirarla sul piano infarinato a 3–4 mm.",
+        "Tagliare dischi da 8 cm per le basi e da 5 cm per le chiusure, oppure rivestire fondo e lati degli stampi mini-muffin con porzioni di impasto.",
+        "Distribuire circa mezzo cucchiaio di confettura al centro, coprire con la frolla e unire accuratamente i bordi.",
+        "Cuocere nel forno ventilato già caldo a 170 °C per circa 20 minuti, fino a leggera doratura. Raffreddare nello stampo prima di estrarre; servire con zucchero a velo."
+      ],
+      "temperature": "170 °C, forno ventilato preriscaldato."
     }
   ]
 }
