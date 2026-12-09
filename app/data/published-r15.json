@@ -48607,6 +48607,65 @@
         "Amalgamare ricotta e zucchero a velo, aggiungere cannella e cioccolato tritato. Tagliare i biscotti, eventuale bagna Passito/Moscato, farcire e ricomporre. Attendere almeno 30 min prima del consumo."
       ],
       "temperature": "Forno statico preriscaldato 180 °C; temperatura precisa delle lievitazioni e dell’attesa non dichiarata dalla fonte."
+    },
+    {
+      "author": "Regione Lombardia (autore individuale non dichiarato)",
+      "baseRecordSha256": "8c7e37d39d37c90f46b2fe22511fc4e9162adf79c97e20e5eaadf94f5fa637e5",
+      "categories": [
+        "Torte e dolci da forno",
+        "Dolci regionali"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "15 + 15 min",
+      "description": "Torta di pane raffermo con amaretti, frutta fresca e cioccolato.",
+      "id": "SRC-bac6c63080829629",
+      "ingredients": [
+        "500 g pane raffermo",
+        "1/2 l latte intero",
+        "2 uova",
+        "3 amaretti",
+        "1 mela",
+        "1 pera",
+        "20 g pinoli",
+        "50 g uvetta",
+        "1 bicchiere liquore amaretto",
+        "30 g burro",
+        "1 cucchiaio farina bianca",
+        "50 g cioccolato amaro in scaglie",
+        "Zucchero (dose non dichiarata)"
+      ],
+      "name": "Torta paesana brianzola con mela e pera — Regione Lombardia",
+      "notes": "La Regione Lombardia non quantifica lo zucchero né lo ripartisce tra impasto e superficie. La misura del liquore è espressa in bicchieri; non viene convertita in grammi. Questa versione brianzola con mela, pera e amaretti è distinta da altre formulazioni di torta paesana. La fonte non dichiara modalità del forno né durata di conservazione.",
+      "origin": "Italia — Lombardia, Brianza",
+      "originalTimes": {
+        "cook": "15 + 15 min",
+        "cool": "Non quantificato",
+        "prep": "Non quantificato",
+        "rest": "Pane circa 120 min; ammollo uvetta non quantificato (non sommato)",
+        "total": "150 min parziali (ammollo pane e cottura)."
+      },
+      "originalTitle": "Torta paesana",
+      "originalYield": "6 porzioni.",
+      "photo": null,
+      "prep": "Non quantificato",
+      "publisher": "BuonaLombardia — Regione Lombardia",
+      "rest": "Pane circa 120 min; ammollo uvetta non quantificato (non sommato)",
+      "reviewedRecordSha256": "a4d439bb55a68c56b6e00f8a54e803184b0a1a380ae64551b581bf7cda8add8d",
+      "safety_notes": "Indicazione del Curatore distinta dalla fonte: per l'ammollo di circa due ore conservare pane e latte in frigorifero (sotto 5 °C); refrigerare prontamente gli avanzi del dolce con latte e uova. Riferimento generale EFSA per gli alimenti deperibili: https://www.efsa.europa.eu/it/safe2eat/proper-food-handling. Nessuna durata specifica di conservazione attestata.",
+      "serves": "6 porzioni.",
+      "source": "https://www.buonalombardia.regione.lombardia.it/wps/portal/site/buonalombardia/DettaglioRedazionale/ricette/dolci-e-prodotti-da-forno/torta-paesana",
+      "sourceOriginalId": "SRC-bac6c63080829629",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-bac6c63080829629-R1",
+      "steps": [
+        "Affettare il pane e lasciarlo nel latte in una zuppiera per circa due ore.",
+        "Amalgamare con un cucchiaio il pane ammorbidito.",
+        "Unire uova, uvetta già ammollata in acqua tiepida, pinoli, mela e pera affettate, zucchero, amaretti sbriciolati e liquore.",
+        "Mescolare e trasferire in una tortiera unta con burro e infarinata.",
+        "Completare la superficie con zucchero, scaglie di cioccolato e fiocchetti di burro.",
+        "Infornare a 200 °C per 15 minuti; proseguire a 150 °C per altri 15 minuti.",
+        "Servire tiepida o a temperatura ambiente."
+      ],
+      "temperature": "200 °C poi 150 °C; modalità non dichiarata."
     }
   ]
 }
