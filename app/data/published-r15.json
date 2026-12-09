@@ -49044,6 +49044,53 @@
         "Spennellare con latte, cospargere di zucchero e cuocere in forno a 160 °C per circa 30 minuti."
       ],
       "temperature": "160 °C forno, modalità non dichiarata; acqua tiepida"
+    },
+    {
+      "author": "Alberto Zambanini, Panificio Zambanini",
+      "baseRecordSha256": "efe1aefbe391b8c43f0a616078b9f61ce1383628c87c67f1770e3168e3d81689",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "30 min",
+      "description": "Dolce da forno friabile con farine di frumento e mais, noci del Bleggio e grappa.",
+      "id": "SRC-9e8562838924c45a",
+      "ingredients": [
+        "400 g farina tipo 2 del Lomaso",
+        "200 g farina di granturco integrale",
+        "1 uovo",
+        "200 g zucchero",
+        "150 g noci del Bleggio",
+        "200 g burro trentino (lettura editoriale del refuso «200r gr»)",
+        "15 g lievito per dolci",
+        "Scorza di limone grattugiata q.b.",
+        "Poca grappa trentina",
+        "Burro per ungere la teglia (dal procedimento, dose non dichiarata)"
+      ],
+      "name": "Dolce del Banale — Alberto Zambanini",
+      "notes": "Nella ricetta di Alberto Zambanini la dose del burro è stampata «200r gr»: si interpreta il carattere r come refuso, mantenendo il numero 200 e l'unità grammi espliciti. La lettura non è confermata direttamente dall'autore. La consistenza sabbiosa è coerente con altre torte friabili (sbrisolona e fregoloti), le cui dosi non sono state trasferite. La fonte suggerisce la composta di ribes e zenzero come accompagnamento. Resa, misura della teglia e conservazione non dichiarate.",
+      "origin": "Italia — Trentino, Banale",
+      "originalTimes": {
+        "cook": "30 min",
+        "prep": "Non quantificata",
+        "total": "30 min parziali, oltre lavorazione e raffreddamento non quantificati"
+      },
+      "originalTitle": "Dolce del Banale in attesa del Natale",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada del Vino — Tastetrentino",
+      "reviewedRecordSha256": "c29a49f56c93cce2d52956abc3f948469196942f24d7db7166a979e67ab27ac9",
+      "serves": "Non dichiarata",
+      "source": "https://www.tastetrentino.it/ricette/dolce-del-banale-in-attesa-del-natale",
+      "sourceOriginalId": "SRC-9e8562838924c45a",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-9e8562838924c45a-R1",
+      "steps": [
+        "Sminuzzare le noci; ridurre il burro a pezzi e lavorarlo con entrambe le farine a mano o in planetaria fino alla consistenza sabbiosa.",
+        "Unire zucchero, lievito, noci, scorza di limone, uovo e grappa e amalgamare senza compattare eccessivamente.",
+        "Distribuire il composto in grossi grumi nella teglia imburrata e cuocere in forno a 200 °C per 30 minuti."
+      ],
+      "temperature": "200 °C, modalità forno non dichiarata"
     }
   ]
 }
