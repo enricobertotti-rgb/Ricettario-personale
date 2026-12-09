@@ -48934,6 +48934,116 @@
         "Raffreddare e farcire a scelta con crema al cioccolato o marmellata."
       ],
       "temperature": "Forno 180 °C, modalità non dichiarata"
+    },
+    {
+      "author": "Cose Buone da Paolo (Cavalese)",
+      "baseRecordSha256": "565cabbc9f4323e63718e7450aa8f3671109b2cbd2226ba6771ac0bdf9cd5e0a",
+      "categories": [
+        "Biscotti e piccola pasticceria",
+        "Dolci fritti"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Frittura non quantificata",
+      "description": "Ravioli dolci di Carnevale con sfoglia al vino e ripieno di fichi secchi, amaretti e frutta secca, fritti nello strutto.",
+      "id": "SRC-96a0f75d7e7d775d",
+      "ingredients": [
+        "Impasto: 1 kg farina",
+        "Impasto: 2 bicchieri vino bianco fermo trentino",
+        "Impasto: 100 g zucchero",
+        "Impasto: 100 g burro",
+        "Impasto: 2 uova",
+        "Impasto: 1 bicchierino grappa trentina",
+        "Impasto: sale q.b.",
+        "Impasto: vaniglia q.b.",
+        "Ripieno: 3 cucchiai confettura di fichi",
+        "Ripieno: 200 g amaretti",
+        "Ripieno: 700 g fichi secchi",
+        "Ripieno: 100 g uvetta",
+        "Ripieno: 100 g pinoli",
+        "Ripieno: 250 ml rum",
+        "Frittura: strutto (quantità non dichiarata)",
+        "Finitura: zucchero a velo q.b."
+      ],
+      "name": "Cròfeni della Val di Fiemme — Cose Buone da Paolo (Cavalese)",
+      "notes": "La fonte cita altre farciture e aromatizzazioni (arancia candita, cacao, cannella e rum; confettura di albicocche oppure cioccolato), senza formulazioni o dosi complete. Non sono presentate come ricette autonome. Resa, preparazione preliminare di fichi e uvetta, temperatura e durata di frittura e conservazione non dichiarate.",
+      "origin": "Italia — Trentino, Val di Fiemme",
+      "originalTimes": {
+        "cook": "Frittura non quantificata",
+        "cool": "Non quantificato",
+        "prep": "Non quantificata",
+        "rest": "Almeno 2 h, preferibilmente 24 h (alternative)",
+        "total": "Almeno 120 min parziali (oppure riposo 24 h), oltre lavorazione, frittura e raffreddamento"
+      },
+      "originalTitle": "Cròfeni della Val di Fiemme",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada dei Formaggi — Tastetrentino",
+      "rest": "Almeno 2 h, preferibilmente 24 h (alternative)",
+      "reviewedRecordSha256": "117074ef06c1ee4756951a3f95eb91f0126266737c26478df30549adbfbe37ad",
+      "safety_notes": "Durante il riposo di 2 ore o di 24 ore conservare coperto in frigorifero l'impasto contenente uova. La fonte non precisa le condizioni di riposo.",
+      "serves": "Non dichiarata",
+      "source": "https://www.tastetrentino.it/ricette/crofeni-della-val-di-fiemme",
+      "sourceOriginalId": "SRC-96a0f75d7e7d775d",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-96a0f75d7e7d775d-R1",
+      "steps": [
+        "Lavorare insieme gli ingredienti della pasta fino a massa liscia e uniforme; far riposare almeno 2 ore, preferibilmente 24 ore per aumentarne l'elasticità.",
+        "Mescolare in una ciotola gli ingredienti del ripieno.",
+        "Dividere e stendere la pasta a circa 3 mm, ritagliare quadrati con coltello o rotella.",
+        "Distribuire la farcia e richiudere i quadrati lungo la diagonale, a raviolo.",
+        "Friggere nello strutto; lasciare raffreddare, poi spolverare di zucchero a velo."
+      ],
+      "temperature": "Temperatura frittura non dichiarata"
+    },
+    {
+      "author": "Luciana Tomas — Agritur Dalaip dei Pape, Val Canali",
+      "baseRecordSha256": "aa084cc0cb0e276420a3846137ebd26778f2c0922abb132cbd06cb17e1d50303",
+      "categories": [
+        "Colazione e lievitati dolci",
+        "Lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "Circa 30 min",
+      "description": "Panini dolci di farina di frumento e mais Spin, con uova, strutto e lievito di birra.",
+      "id": "SRC-632122cc0ea2f64c",
+      "ingredients": [
+        "600 g farina 00",
+        "250 g farina gialla di mais Spin",
+        "150 g zucchero (ripartizione non dichiarata)",
+        "2 uova",
+        "50 g strutto",
+        "40 g lievito di birra",
+        "Succo di mezzo limone",
+        "Latte (dose non dichiarata)",
+        "Sale (dose non dichiarata)",
+        "½ dl acqua tiepida per il lievito (dal metodo)"
+      ],
+      "name": "Pan de sorc dolce — Luciana Tomas",
+      "notes": "La fonte indica 150 g di zucchero complessivi, impiegati per il lievito e la finitura, senza specificarne la ripartizione. Latte e sale non quantificati; non precisa ulteriormente la tipologia del lievito di birra, la consistenza finale o la conservazione.",
+      "origin": "Italia — Trentino, Val Canali",
+      "originalTimes": {
+        "cook": "Circa 30 min",
+        "prep": "Non quantificata",
+        "rise": "Circa 120 min",
+        "total": "Circa 150 min parziali, oltre preparazione"
+      },
+      "originalTitle": "Pan de sorc dolce",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada dei Formaggi — Tastetrentino",
+      "rest": "Circa 120 min",
+      "reviewedRecordSha256": "539d923fa46d74e2d0e9f118327c17a49918de58c89f9c355a8858af7321a6a3",
+      "serves": "4 persone",
+      "source": "https://www.tastetrentino.it/ricette/pan-de-sorc-dolce",
+      "sourceOriginalId": "SRC-632122cc0ea2f64c",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-632122cc0ea2f64c-R1",
+      "steps": [
+        "Lavorare le farine con uova, strutto, succo di limone e sale; aggiungere il lievito sciolto nel mezzo decilitro di acqua tiepida con zucchero.",
+        "Formare piccoli pani e lasciar lievitare circa due ore.",
+        "Spennellare con latte, cospargere di zucchero e cuocere in forno a 160 °C per circa 30 minuti."
+      ],
+      "temperature": "160 °C forno, modalità non dichiarata; acqua tiepida"
     }
   ]
 }
