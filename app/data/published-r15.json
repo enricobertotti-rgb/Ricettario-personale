@@ -48666,6 +48666,53 @@
         "Servire tiepida o a temperatura ambiente."
       ],
       "temperature": "200 °C poi 150 °C; modalità non dichiarata."
+    },
+    {
+      "author": "Strada dei Formaggi (autore individuale non dichiarato)",
+      "baseRecordSha256": "d5912e8f7c4936cf64aca7180aca1c5361997bfb4c84b560d640b18ec21c4c40",
+      "categories": [
+        "Biscotti e piccola pasticceria",
+        "Dolci fritti"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Non quantificata",
+      "description": "Frittelle trentine a spirale, servite calde con confettura di mirtilli rossi.",
+      "id": "SRC-353ef1e9244822bb",
+      "ingredients": [
+        "80 g farina",
+        "80 g burro fuso",
+        "¼ l latte trentino",
+        "2 cucchiai grappa trentina",
+        "3 uova",
+        "Sale (dose non dichiarata)",
+        "Olio per friggere (dose non dichiarata)",
+        "Zucchero a velo per servire (dal procedimento, dose non dichiarata)",
+        "Confettura di mirtilli rossi per servire (dal procedimento, dose non dichiarata)"
+      ],
+      "name": "Strauli o Fortaie — Strada dei Formaggi",
+      "notes": "La fonte riporta i nomi Strauli, stràboli, fortaie e strauben e l'uso festivo e nuziale. Conservazione non dichiarata.",
+      "origin": "Italia — Trentino",
+      "originalTimes": {
+        "cook": "Non quantificata",
+        "prep": "Non quantificata",
+        "total": "Non quantificabile dalla fonte"
+      },
+      "originalTitle": "Strauli o Fortaie",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada dei Formaggi — Tastetrentino",
+      "reviewedRecordSha256": "239b2466fa2e6f2f42da92aa74e830f0e94d950be655fa5f835df5c362fda329",
+      "serves": "4 persone",
+      "source": "https://www.tastetrentino.it/ricette/strauli-o-fortaie",
+      "sourceOriginalId": "SRC-353ef1e9244822bb",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-353ef1e9244822bb-R1",
+      "steps": [
+        "Amalgamare farina, burro già fuso, latte, grappa, uova e sale fino a ottenere una massa uniforme.",
+        "Versare la pastella nell'olio caldo attraverso un imbuto, disegnando una spirale dal centro verso il bordo.",
+        "Friggere fino alla doratura, scolare su carta assorbente e servire subito con zucchero a velo e confettura di mirtilli rossi."
+      ],
+      "temperature": "Olio caldo; temperatura numerica non dichiarata"
     }
   ]
 }
