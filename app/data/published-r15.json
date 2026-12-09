@@ -48329,6 +48329,106 @@
         "Cuocere nel forno ventilato già caldo a 170 °C per circa 20 minuti, fino a leggera doratura. Raffreddare nello stampo prima di estrarre; servire con zucchero a velo."
       ],
       "temperature": "170 °C, forno ventilato preriscaldato."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "7b895615531c8d76369e979406c97e8dfe813a16f05b8b8cbde4206a15dbc00c",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "15–20 min",
+      "description": "Ciambella dolce lievitata, ottenuta intrecciando due filoni.",
+      "id": "SRC-0089ada08425b749",
+      "ingredients": [
+        "1 kg farina di frumento",
+        "250 g zucchero",
+        "200 g burro",
+        "3 tuorli",
+        "450 g latte",
+        "Scorza di limone grattugiata (dose non dichiarata)",
+        "100 g lievito di birra",
+        "10 g sale",
+        "Poca acqua tiepida per sciogliere il lievito (dal metodo)",
+        "1 uovo per spennellare (dal metodo)"
+      ],
+      "name": "Brezdèl trentino intrecciato — Strada della Mela",
+      "notes": "La fonte indica la conservazione in luogo asciutto per 2–3 giorni. La scorza di limone è elencata tra gli ingredienti senza dose né momento di aggiunta; come indicazione del Curatore, può essere incorporata durante l'impasto. La fonte non precisa la quantità d'acqua per sciogliere il lievito.",
+      "origin": "Italia — Trentino",
+      "originalTimes": {
+        "cook": "15–20 min",
+        "prep": "Non quantificata; seconda lavorazione di qualche minuto",
+        "rise": "60 min circa + 45 min a 26 °C",
+        "total": "120–125 min parziali, oltre lavorazione e raffreddamento non quantificati"
+      },
+      "originalTitle": "Brezdèl",
+      "originalYield": "Una ciambella secondo il metodo; porzioni non dichiarate",
+      "photo": null,
+      "prep": "Non quantificata; seconda lavorazione di qualche minuto",
+      "publisher": "Strada della Mela — Tastetrentino",
+      "rest": "60 min circa + 45 min a 26 °C",
+      "reviewedRecordSha256": "399eb1cadc44c43326d1bc6a0c420f02760d3f60bbc49e026268282f61f28938",
+      "serves": "Una ciambella secondo il metodo; porzioni non dichiarate",
+      "source": "https://www.tastetrentino.it/ricette/brezdel",
+      "sourceOriginalId": "SRC-0089ada08425b749",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-0089ada08425b749-R1",
+      "steps": [
+        "Sciogliere il lievito nell'acqua tiepida. Impastarlo con la farina, quindi incorporare sale, burro ammorbidito in pezzi, tuorli, zucchero e latte tiepido.",
+        "Lavorare fino a ottenere una pasta soffice ma compatta. Coprirla con un panno sul piano e farla lievitare circa 60 minuti a 26 °C.",
+        "Riprendere brevemente l'impasto, dividerlo in due e formare a mano due filoni. Intrecciarli e congiungere le estremità a ciambella.",
+        "Lasciar lievitare altri 45 minuti a 26 °C. Pennellare con uovo sbattuto e cuocere a 220 °C per 15–20 minuti, fino a colore ambrato."
+      ],
+      "temperature": "26 °C lievitazione; 220 °C forno, modalità non dichiarata"
+    },
+    {
+      "author": "Carmen Rigotti, con Nicola De Paul",
+      "baseRecordSha256": "2e03dbdb9a801069f74c85ddbe74c66ecf3e8c8da434940afccd952d3312b27f",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Non quantificata",
+      "description": "Ravioloni dolci fritti, ripieni di mirtilli; versione d'autore con vino bianco nell'impasto.",
+      "id": "SRC-59c3ff71a954723d",
+      "ingredients": [
+        "200 g farina",
+        "40 g zucchero",
+        "35 g burro",
+        "1 bustina lievito per dolci",
+        "1 uovo",
+        "½ dl vino bianco",
+        "100 g zucchero a velo",
+        "3 g sale",
+        "200 g confettura di mirtillo per ripieno",
+        "Olio per friggere (dose non dichiarata)"
+      ],
+      "name": "Grafòns con confettura di mirtillo — Carmen Rigotti",
+      "notes": "La fonte presenta questa come rivisitazione della tradizione: forma e ripieno conservati, impasto senza patata lessa e grappa, con vino bianco al posto di acqua e latte.",
+      "origin": "Italia — Trentino, Passo San Pellegrino",
+      "originalTimes": {
+        "cook": "Non quantificata",
+        "prep": "Non quantificata",
+        "rest": "60 min",
+        "total": "60 min parziali, oltre preparazione e frittura"
+      },
+      "originalTitle": "Grafòns con confettura",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada dei Formaggi — Tastetrentino",
+      "rest": "60 min",
+      "reviewedRecordSha256": "9a20d6b818a1fa0f2ac8a3d437675dfebdc012cc4c3731e8fee9c5a67290d7c4",
+      "serves": "4 persone",
+      "source": "https://www.tastetrentino.it/ricette/grafons-con-confettura",
+      "sourceOriginalId": "SRC-59c3ff71a954723d",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-59c3ff71a954723d-R1",
+      "steps": [
+        "Lavorare insieme farina, zucchero, burro, uovo, vino, sale e lievito. Coprire la pasta con un telo e farla riposare un'ora.",
+        "Stendere finemente la pasta, ricavare rettangoli, distribuire la confettura e richiudere a forma di grandi ravioli.",
+        "Friggere nell'olio e far sgocciolare su carta assorbente.",
+        "Completare con zucchero a velo e portare in tavola ancora caldi."
+      ],
+      "temperature": "Temperatura dell'olio non dichiarata"
     }
   ]
 }
