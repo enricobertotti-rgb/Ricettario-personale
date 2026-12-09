@@ -48713,6 +48713,227 @@
         "Friggere fino alla doratura, scolare su carta assorbente e servire subito con zucchero a velo e confettura di mirtilli rossi."
       ],
       "temperature": "Olio caldo; temperatura numerica non dichiarata"
+    },
+    {
+      "author": "Pasticceria Bertelli di Trento",
+      "baseRecordSha256": "dc4af6be7612475fd9d840929c1a9dde036012e586475429138b491ec2b7a8a5",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "25 min in forno; riscaldamento e fusione non quantificati",
+      "description": "Piccoli dolci di meringa scaldata, mandorle e spezie, accoppiati con cioccolato.",
+      "id": "SRC-ec79fab9482e7c82",
+      "ingredients": [
+        "100 g mandorle pelate",
+        "125 g albumi",
+        "300 g zucchero",
+        "50 g farina 00",
+        "1 cucchiaio cannella",
+        "1 cucchiaino vanillina",
+        "1 cucchiaio semi di coriandolo",
+        "Cioccolato da copertura q.b."
+      ],
+      "name": "Basini di Trento — Pasticceria Bertelli di Trento",
+      "notes": "Conservazione non dichiarata. 40 °C è la temperatura della fase tecnica, non prova di pastorizzazione.",
+      "origin": "Italia — Trentino, Trento",
+      "originalTimes": {
+        "cook": "25 min in forno; riscaldamento e fusione non quantificati",
+        "cool": "Fino a raffreddamento, non quantificato",
+        "prep": "Non quantificata",
+        "total": "25 min parziali, oltre lavorazione e raffreddamento"
+      },
+      "originalTitle": "Basini di Trento",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada del Vino — Tastetrentino",
+      "reviewedRecordSha256": "16d958f877ebc89b7a0ea9526039bded27cf34ad5636ea9b89fdf79ee52f805e",
+      "serves": "Non dichiarata",
+      "source": "https://www.tastetrentino.it/ricette/basini-di-trento",
+      "sourceOriginalId": "SRC-ec79fab9482e7c82",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-ec79fab9482e7c82-R1",
+      "steps": [
+        "Macinare finemente mandorle e coriandolo.",
+        "Mescolare albumi e zucchero sul fuoco in un recipiente a fondo sferico, fino a 40 °C; evitare che aderiscano al fondo. Montare fino al raffreddamento.",
+        "Incorporare con movimenti dal basso le mandorle e il coriandolo macinati, la farina setacciata e gli aromi.",
+        "Dosare con sac à poche e bocchetta liscia da 10 mm su teglie unte e infarinate oppure con carta forno; cuocere 25 minuti a 170 °C.",
+        "Raffreddare, fondere il cioccolato a bagnomaria e utilizzarlo per accoppiare i pezzi."
+      ],
+      "temperature": "Albumi e zucchero 40 °C; forno 170 °C, modalità non dichiarata"
+    },
+    {
+      "author": "Strada dei Formaggi (autore individuale non dichiarato)",
+      "baseRecordSha256": "ac49bf5d71649b1fa732cb616e35b8d5b5f5761bbf36466fa48a24bffcff9ffa",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "10 min",
+      "description": "Dischi di frolla al burro profumati con zafferano e fiori di zafferano della Val di Fiemme.",
+      "id": "SRC-bcac023da8c96aac",
+      "ingredients": [
+        "500 g farina 00",
+        "300 g burro a temperatura ambiente",
+        "200 g uova intere",
+        "100 g zucchero a velo",
+        "1 pizzico sale",
+        "Fiori di zafferano della Val di Fiemme (Az. Agr. Elio Barbugli) q.b.",
+        "Zafferano della Val di Fiemme (Az. Agr. Elio Barbugli) q.b."
+      ],
+      "name": "Frollini con zafferano della Val di Fiemme — Strada dei Formaggi",
+      "notes": "Conservazione in scatola ben chiusa, durata non dichiarata. L'azienda è citata come produttrice dello zafferano, non come autrice.",
+      "origin": "Italia — Trentino, Val di Fiemme",
+      "originalTimes": {
+        "cook": "10 min",
+        "cool": "Non quantificato",
+        "prep": "Non quantificata",
+        "rest": "Almeno 30 min in frigorifero",
+        "total": "Almeno 40 min parziali, oltre lavorazione e raffreddamento; preriscaldamento simultaneo non sommato"
+      },
+      "originalTitle": "Frollini con zafferano della Val di Fiemme",
+      "originalYield": "6 persone",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada dei Formaggi — Tastetrentino",
+      "rest": "Almeno 30 min in frigorifero",
+      "reviewedRecordSha256": "6df236cb02f63a5043d809364170bb7764975a6c2d6ee9ae98a62fa616f79728",
+      "serves": "6 persone",
+      "source": "https://www.tastetrentino.it/ricette/frollini-con-zafferano-della-val-di-fiemme",
+      "sourceOriginalId": "SRC-bcac023da8c96aac",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-bcac023da8c96aac-R1",
+      "steps": [
+        "Lavorare il burro ammorbidito con lo zucchero a velo fino a crema liscia; aggiungere gradualmente le uova, incorporando bene ogni aggiunta.",
+        "Unire poco per volta farina, sale, fiori di zafferano sminuzzati e zafferano; la massa risulta liscia, molto morbida e friabile.",
+        "Raccogliere a palla, coprire e refrigerare almeno mezz'ora; contemporaneamente preriscaldare il forno a 180 °C e predisporre la placca con carta forno.",
+        "Stendere delicatamente a circa 1 cm di spessore, ricavare dischi e disporli sulla placca.",
+        "Cuocere 10 minuti; togliere dal forno quando iniziano a dorarsi, raffreddare e riporre in scatola chiusa."
+      ],
+      "temperature": "Forno preriscaldato 180 °C, modalità non dichiarata"
+    },
+    {
+      "author": "Elisa Costantini — La Gubana della Nonna",
+      "baseRecordSha256": "09b2cfd8a45033897a51f0643a0d75939431dffba128e495353592b617804c21",
+      "categories": [
+        "Biscotti e piccola pasticceria",
+        "Dolci regionali",
+        "Pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "mandorle circa 5 min; frittura circa 8–10 min",
+      "description": "Ravioli dolci fritti di frolla, ripieni di uvetta, frutta secca, amaretti e aromi; distinti dagli strucchi lessi di patate.",
+      "id": "SRC-0b88cc4166703094",
+      "ingredients": [
+        "Impasto: 100 g burro morbido",
+        "Impasto: 200 g zucchero",
+        "Impasto: 1 pizzico di sale",
+        "Impasto: 3 uova",
+        "Impasto: scorza grattugiata di 1 limone",
+        "Impasto: 50 g latte",
+        "Impasto: 500 g farina bianca di frumento",
+        "Impasto: 1 bustina di lievito per dolci",
+        "Chiusura: 1 albume",
+        "Frittura: olio di arachidi, quantità non dichiarata",
+        "Ripieno: 500 g uvetta sultanina",
+        "Ripieno: 125 g vino bianco",
+        "Ripieno: 500 g zucchero, di cui 250 g per caramellare le mandorle",
+        "Ripieno: 100 g mandorle non pelate",
+        "Ripieno: 500 g noci pulite",
+        "Ripieno: 200 g amaretti",
+        "Ripieno: 2 cucchiai di rum",
+        "Ripieno: 1 fialetta aroma mandorla",
+        "Ripieno: 1 bustina aroma vaniglia",
+        "Ripieno: scorza grattugiata di 1 limone",
+        "Ripieno: scorza grattugiata di 1 arancia",
+        "Ripieno: 50 g pinoli",
+        "Ripieno: 50 g burro"
+      ],
+      "name": "Strucchi fritti di frolla delle Valli del Natisone — Elisa Costantini",
+      "notes": "L'autrice indica aromi nel ripieno ma non precisa il momento individuale del rum e delle scorze: sono mantenuti nel gruppo senza inventare ordine. La fonte non indica peso del lievito, quantità di olio, durata totale, resa, spessore numerico, temperatura dell'ammollo dell'uvetta o conservazione. Suggerisce facoltativamente uno stampo per ravioli e una padella da frittura con cestello. Variante distinta dagli strucchi lessi di patate: frolla fritta e ripieno specifico. Origine e uso festivo attribuiti a PromoTurismoFVG. Ricetta in inglese riformulata in italiano.",
+      "origin": "Italia — Friuli-Venezia Giulia",
+      "originalTimes": {
+        "cook": "mandorle circa 5 min; frittura circa 8–10 min",
+        "prep": "non dichiarato complessivamente",
+        "rest": "uvetta nel vino un paio di giorni; frolla 1 h in frigorifero",
+        "total": "Un paio di giorni di ammollo; inoltre 73–75 min di fasi quantificate (caramellatura 5 min, riposo 60 min, frittura 8–10 min), oltre lavorazione e raffreddamento non quantificati."
+      },
+      "originalTitle": "Strucchi",
+      "originalYield": "non dichiarata",
+      "photo": null,
+      "prep": "non dichiarato complessivamente",
+      "publisher": "PromoTurismoFVG",
+      "rest": "uvetta nel vino un paio di giorni; frolla 1 h in frigorifero",
+      "reviewedRecordSha256": "85dd6ced24c14d1454c4a91cbb421e08f5931ec44d5f61625b4604c10a13f703",
+      "safety_notes": "Per l'ammollo dell'uvetta di più giorni, mantenere il recipiente coperto in frigorifero. La fonte non specifica la temperatura.",
+      "serves": "non dichiarata",
+      "source": "https://www.turismofvg.it/en/food-and-wine/at-carnevale-any-sweet-will-do",
+      "sourceOriginalId": "SRC-0b88cc4166703094",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-0b88cc4166703094-R1",
+      "steps": [
+        "Un paio di giorni prima mettere l'uvetta nel vino bianco. La fonte non precisa la temperatura di ammollo.",
+        "Sciogliere in casseruola 250 g dello zucchero del ripieno; aggiungere le mandorle non pelate e lasciarle caramellare per circa 5 minuti.",
+        "Distribuire il caramello con le mandorle su carta forno, attendere il completo raffreddamento e spezzettarlo.",
+        "Tritare insieme noci, amaretti e mandorle caramellate. Trasferire in una ciotola capiente.",
+        "Unire lo zucchero rimanente del ripieno, l'uvetta ammollata, gli aromi elencati e i pinoli dorati nel burro. Mescolare, coprire con pellicola e tenere da parte.",
+        "Dividere il ripieno in piccole palline e conservarle per la farcitura.",
+        "Per la frolla montare il burro morbido con zucchero e sale; aggiungere le uova, la scorza di limone e il latte, infine farina e lievito setacciati.",
+        "Lavorare fino a ottenere una pasta liscia, darle forma di panetto rettangolare, avvolgerla e lasciarla in frigorifero per un'ora.",
+        "Stendere la pasta fredda con il mattarello in una sfoglia rettangolare sottile.",
+        "Distribuire le palline in file su metà della sfoglia, spennellare l'altra metà con albume e ripiegarla sul ripieno.",
+        "Ricavare gli strucchi con una rotella e sigillare i bordi.",
+        "Friggere in olio di arachidi a 180 °C per circa 8–10 minuti, girando spesso ed evitando una doratura eccessiva."
+      ],
+      "temperature": "olio a 180 °C; altre temperature non dichiarate"
+    },
+    {
+      "author": "Ristorante Il Caminetto…naturalmente",
+      "baseRecordSha256": "4171e86eb92035bada7a5725ed71fb7e7d20ad1ddca25ef110dd6236f0594578",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "7–8 min",
+      "description": "Biscotti di recupero della polenta cotta, con farina di riso e farcitura a scelta.",
+      "id": "SRC-e91a7c8d3ceb5c37",
+      "ingredients": [
+        "350 g polenta già cotta",
+        "2 uova",
+        "400 g farina di riso",
+        "200 g burro morbido",
+        "200 g zucchero a velo",
+        "1 stecca di vaniglia",
+        "1 bicchierino rum",
+        "Crema spalmabile al cioccolato oppure marmellata per farcire (dose non dichiarata)"
+      ],
+      "name": "Baci di polenta — Ristorante Il Caminetto…naturalmente",
+      "notes": "La fonte propone il riuso della polenta avanzata. Condizioni di conservazione della polenta e dei biscotti non dichiarate; distinta da eventuale nota di sicurezza editoriale.",
+      "origin": "Italia — Trentino, Primiero",
+      "originalTimes": {
+        "cook": "7–8 min",
+        "cool": "Non quantificato",
+        "prep": "Non quantificata",
+        "rest": "Almeno 120 min in frigo",
+        "total": "Almeno 127–128 min parziali, oltre lavorazione e raffreddamento"
+      },
+      "originalTitle": "Baci di polenta",
+      "originalYield": "Non dichiarata",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada dei Formaggi — Tastetrentino",
+      "rest": "Almeno 120 min in frigo",
+      "reviewedRecordSha256": "83058362de0fa8b7ddabbd58b6209d3cb7345dd4695f61431ea07c433f07e469",
+      "safety_notes": "Utilizzare soltanto polenta avanzata raffreddata rapidamente e conservata in frigorifero; non utilizzare avanzi rimasti a temperatura ambiente per tempi prolungati.",
+      "serves": "Non dichiarata",
+      "source": "https://www.tastetrentino.it/ricette/baci-di-polenta",
+      "sourceOriginalId": "SRC-e91a7c8d3ceb5c37",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-e91a7c8d3ceb5c37-R1",
+      "steps": [
+        "Frullare la polenta cotta con uova, rum e vaniglia.",
+        "Incorporare burro ammorbidito, zucchero a velo e farina di riso; refrigerare l'impasto morbido almeno 2 ore.",
+        "Formare palline, appiattirle leggermente e cuocere a 180 °C per 7–8 minuti.",
+        "Raffreddare e farcire a scelta con crema al cioccolato o marmellata."
+      ],
+      "temperature": "Forno 180 °C, modalità non dichiarata"
     }
   ]
 }
