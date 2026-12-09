@@ -47936,6 +47936,115 @@
         "Incidere profondamente il centro di ciascun pezzo e cuocere a 180 °C per circa 20–25 minuti a sportello chiuso; finire con zucchero a velo."
       ],
       "temperature": "180 °C; forno, modalità non dichiarata. Lievitazioni al caldo e riposo al freddo senza valori numerici."
+    },
+    {
+      "author": "Autore individuale non dichiarato (Sale&Pepe)",
+      "baseRecordSha256": "8209601fbbb1026208cdb0864009fabd53b52e2634606fbfecf5066a5ca3741c",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "60 min",
+      "description": "Pane dolce di segale, farina integrale e farina bianca, arricchito con cacao, uvetta, frutta secca e arancia candita.",
+      "id": "SRC-353bfb1e4b1d16bd",
+      "ingredients": [
+        "100 g farina di segale",
+        "100 g farina integrale",
+        "100 g burro",
+        "1 uovo",
+        "100 g zucchero",
+        "12 g lievito di birra",
+        "75 g farina 00",
+        "20 g noci tritate",
+        "50 g uvetta",
+        "20 g granella di mandorle",
+        "Sale q.b. (un pizzico nel procedimento)",
+        "2 cucchiai cacao amaro",
+        "10 g arancia candita",
+        "200 ml latte (2 dl nella fonte)"
+      ],
+      "name": "Flantze valdostana al cacao e frutta secca — Sale&Pepe",
+      "notes": "Sale&Pepe dichiara 30 minuti di preparazione e 60 minuti di cottura. Nel procedimento figurano anche 30 e 45 minuti di lievitazione: le due attese e il forno sommano 135 minuti; 165 minuti se la preparazione dichiarata è interamente aggiuntiva. Resa, durata del raffreddamento, temperatura precisa di lievitazione e conservazione non dichiarate.",
+      "origin": "Italia — Valle d'Aosta",
+      "originalTimes": {
+        "cook": "60 min",
+        "cool": "Non dichiarato",
+        "prep": "30 min dichiarati in testata",
+        "rise": "30 + 45 min",
+        "total": "135 min di lievitazioni e forno; 165 min se i 30 min di preparazione sono interamente aggiuntivi. Testata 90 min."
+      },
+      "originalTitle": "Flantze",
+      "originalYield": "Numero di porzioni non dichiarato nel testo consultato.",
+      "photo": null,
+      "prep": "30 min dichiarati in testata",
+      "publisher": "Sale&Pepe",
+      "rest": "30 + 45 min; Non dichiarato",
+      "reviewedRecordSha256": "a787aea92a452f1dc5633132d38a5e71847b7ec1772c8cba59e2645946b13c39",
+      "serves": "Numero di porzioni non dichiarato nel testo consultato.",
+      "source": "https://www.salepepe.it/ricette/dolci-dessert/torte-crostate/torte/flantze/",
+      "sourceOriginalId": "SRC-353bfb1e4b1d16bd",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-353bfb1e4b1d16bd-R1",
+      "steps": [
+        "Intiepidire il latte e sciogliervi il lievito. Setacciare le tre farine, aggiungere latte con lievito e burro fuso, quindi impastare fino a ottenere una massa compatta.",
+        "Formare un pane, coprire con un panno umido e far lievitare 30 minuti vicino a una fonte di calore.",
+        "Unire zucchero, uovo, mandorle, noci, uvetta, canditi, cacao e sale. Amalgamare e attendere altri 45 minuti al riparo.",
+        "Adagiare sulla leccarda rivestita e cuocere in forno già caldo a 180 °C per 60 minuti."
+      ],
+      "temperature": "180 °C, forno già caldo; modalità non dichiarata."
+    },
+    {
+      "author": "Fulvio Marino (raccolta da Giada Bellegotti)",
+      "baseRecordSha256": "44b23ba00bdb040efb8116fc092939e2d4b9b3e20a9cd81ee67737da0afb1af8",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "40 min circa",
+      "description": "Pane festivo di segale e frumento con castagne, frutta secca e cioccolato, variante dichiarata dal panificatore.",
+      "id": "SRC-4d3d5c2a825cbdf6",
+      "ingredients": [
+        "600 g farina di grano tenero tipo 2",
+        "400 g farina integrale di segale",
+        "100 g castagne lessate",
+        "100 g fichi secchi",
+        "50 g gherigli di noce",
+        "40 g uvetta",
+        "40 g cioccolato fondente",
+        "25 g lievito di birra",
+        "20 g sale",
+        "500 g acqua per l'impasto (indicata nel procedimento)",
+        "Acqua per l'ammollo dell'uvetta, quantità non dichiarata"
+      ],
+      "name": "Micóoula della Valle d'Aosta al cioccolato — Fulvio Marino",
+      "notes": "Fulvio Marino presenta il cioccolato come propria variante della micóoula; non è una formulazione tradizionale unica. I passaggi duplicati della pagina sono riuniti una sola volta. Le due lievitazioni e il forno sommano circa 4 ore e 40 minuti; la fonte riporta 6 ore complessive (2 ore oltre le 4 di lievitazione). L'ammollo dell'uvetta avviene in parallelo all'impasto. Conservazione e raffreddamento non quantificati.",
+      "origin": "Italia — Valle d'Aosta, Hône e Valle di Champorcher",
+      "originalTimes": {
+        "cook": "40 min circa",
+        "cool": "Non dichiarato",
+        "prep": "Non separato nel riepilogo; la fonte dichiara 2 ore oltre 4 ore di lievitazione.",
+        "rest": "Ammollo dell'uvetta in parallelo all'impasto, durata non dichiarata.",
+        "rise": "2 ore + 2 ore a temperatura ambiente",
+        "total": "4 h 40 min di lievitazioni e forno; riepilogo fonte 6 h complessive (2 h + 4 h)."
+      },
+      "originalTitle": "Micóoula della Valle d'Aosta",
+      "originalYield": "4 pagnotte",
+      "photo": null,
+      "prep": "Non separato nel riepilogo; la fonte dichiara 2 ore oltre 4 ore di lievitazione.",
+      "publisher": "La Cucina Italiana",
+      "rest": "2 ore + 2 ore a temperatura ambiente; Ammollo dell'uvetta in parallelo all'impasto, durata non dichiarata.; Non dichiarato",
+      "reviewedRecordSha256": "04b5bf19f09d662f717b59618f65602de49b1a801c63b6e2a80c6a83c2a99ee0",
+      "serves": "4 pagnotte",
+      "source": "https://www.lacucinaitaliana.it/ricetta/micooula/",
+      "sourceOriginalId": "SRC-4d3d5c2a825cbdf6",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-4d3d5c2a825cbdf6-R1",
+      "steps": [
+        "Reidratare l'uvetta in acqua mentre si impasta.",
+        "Mescolare le due farine e il lievito sbriciolato; incorporare gradualmente i 500 g d'acqua, inizialmente con un cucchiaio, poi a mano. A impasto uniforme aggiungere il sale.",
+        "Scolare e strizzare l'uvetta; incorporarla con castagne, fichi, noci e cioccolato ridotti in pezzi, distribuendo gli ingredienti nella massa.",
+        "Coprire la ciotola con pellicola e attendere 2 ore a temperatura ambiente. Dividere in quattro porzioni, formare filoni e disporli distanziati su carta da forno; coprire con un telo e lievitare altre 2 ore.",
+        "Cuocere a 200 °C per circa 40 minuti."
+      ],
+      "temperature": "200 °C; modalità del forno non dichiarata."
     }
   ]
 }
