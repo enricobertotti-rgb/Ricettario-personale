@@ -48045,6 +48045,117 @@
         "Cuocere a 200 °C per circa 40 minuti."
       ],
       "temperature": "200 °C; modalità del forno non dichiarata."
+    },
+    {
+      "author": "Rosy Rinaldi",
+      "baseRecordSha256": "76a0df26c6debc86b4e8c6a0f87d280a7b186a4d18333e300cc6d21b4b1803ac",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "30 min",
+      "description": "Dolce ligure rustico all'olio extravergine, aromatizzato con limone e vino liquoroso.",
+      "id": "SRC-24b0888b630826a7",
+      "ingredients": [
+        "250 g farina tipo 1 o 2 (alternativa: tipo 00)",
+        "8 g lievito per dolci",
+        "60 g zucchero, più altro q.b. per la superficie",
+        "1 pizzico di sale",
+        "Scorza grattugiata di limone, dose non dichiarata",
+        "120 g olio extravergine di oliva",
+        "60 ml Marsala o Vermouth",
+        "Olio per ungere lo stampo, q.b. (procedimento)"
+      ],
+      "name": "Stroscia di Pietrabruna — Rosy Rinaldi",
+      "notes": "Olio regolato secondo assorbimento; farina 00 alternativa meno rustica. Conservazione e durata del raffreddamento non dichiarate.",
+      "origin": "Italia — Liguria, Pietrabruna",
+      "originalTimes": {
+        "cook": "30 min",
+        "cool": "Non quantificato",
+        "prep": "Non dichiarato",
+        "total": "Almeno 30 min; lavorazione e raffreddamento non quantificati."
+      },
+      "originalTitle": "Stroscia di Pietrabruna",
+      "originalYield": "Uno stampo 24–26 cm; porzioni non dichiarate.",
+      "photo": null,
+      "prep": "Non dichiarato",
+      "publisher": "Cucina Funzionale",
+      "rest": "Non quantificato",
+      "reviewedRecordSha256": "9a3c78dcdce608a5ab0abb42dd26025bb65289b0fde3e2f6defc0eda95047581",
+      "serves": "Uno stampo 24–26 cm; porzioni non dichiarate.",
+      "source": "https://www.cucinafunzionale.it/stroscia-di-pietrabruna/",
+      "sourceOriginalId": "SRC-24b0888b630826a7",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-24b0888b630826a7-R1",
+      "steps": [
+        "Riunire farina, lievito, zucchero, sale e scorza di limone.",
+        "Incorporare alternativamente olio delicato e liquore, regolando l'olio secondo l'assorbimento; lavorare fino a ottenere un panetto uniforme, morbido ed elastico.",
+        "Distribuire l'impasto a mano in uno stampo oliato di 24–26 cm e cospargere la superficie di zucchero.",
+        "Cuocere 30 minuti a 180 °C in forno statico; la farina meno raffinata dà una colorazione più intensa.",
+        "Attendere il raffreddamento prima di servire."
+      ],
+      "temperature": "180 °C, forno statico."
+    },
+    {
+      "author": "Carlo Cracco (ricetta); Redazione La Cucina Italiana (articolo)",
+      "baseRecordSha256": "941ac0d8e53baa436180dfaafe88cf074e1e2e2b0de16dadef664b9ca000a365",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Pan di Spagna circa 20 min; crema altri 3 min dopo ebollizione dei liquidi",
+      "description": "Versione d'autore della torta genovese, a base di pan di Spagna, maraschino, crema pasticciera e albicocca.",
+      "id": "SRC-4859a1d8a539f0e9",
+      "ingredients": [
+        "Pan di Spagna: 180 g uova",
+        "Pan di Spagna: 150 g zucchero",
+        "Pan di Spagna: 100 g farina 00",
+        "Pan di Spagna: 100 g fecola di patate",
+        "Pan di Spagna: 100 g tuorli",
+        "Pan di Spagna: 1 baccello di vaniglia",
+        "Pan di Spagna: 1 limone non trattato (scorza)",
+        "Bagna: 40 g maraschino",
+        "Finitura: 20 g gelatina di albicocca o confettura setacciata",
+        "Finitura: zucchero a velo q.b.",
+        "Crema: 200 g latte",
+        "Crema: 180 g tuorli",
+        "Crema: 150 g panna fresca",
+        "Crema: 120 g zucchero",
+        "Crema: 18 g farina",
+        "Crema: baccello di vaniglia, quantità non esplicitata"
+      ],
+      "name": "Torta sacripantina — rivisitazione di Carlo Cracco",
+      "notes": "Rivisitazione distinta dalla tradizionale crema al burro. L'introduzione cita due strati, il procedimento 3–4 dischi; mantenuto il procedimento. Durata di raffreddamento, quantità di vaniglia della crema e conservazione finale non dichiarate.",
+      "origin": "Italia — Liguria, Genova",
+      "originalTimes": {
+        "cook": "Pan di Spagna circa 20 min; crema altri 3 min dopo ebollizione dei liquidi",
+        "cool": "Crema in frigorifero, durata non dichiarata; raffreddamento pan di Spagna non esplicitato",
+        "prep": "Montata circa 15 min; altre lavorazioni non quantificate",
+        "total": "75 min dichiarati dalla fonte; circa 35 min di montata e cottura consecutive del pan di Spagna, più 3 min di cottura della crema dopo ebollizione dei liquidi (possibili lavorazioni parallele). Totale effettivo non determinabile: assemblaggio e raffreddamenti non quantificati."
+      },
+      "originalTitle": "Torta sacripantina",
+      "originalYield": "6 persone; stampo 20 cm.",
+      "photo": null,
+      "prep": "Montata circa 15 min; altre lavorazioni non quantificate",
+      "publisher": "La Cucina Italiana",
+      "rest": "Crema in frigorifero, durata non dichiarata; raffreddamento pan di Spagna non esplicitato",
+      "reviewedRecordSha256": "da2c5ad330b4b850151dd5355f9fb879c2ca7f23bf034831699568559cce5866",
+      "safety_notes": "La fonte prevede il raffreddamento della crema in frigorifero, senza indicare la conservazione del dolce finito. Raccomandazione editoriale: conservare la torta finita in frigorifero (circa 4 °C o meno), poiché contiene crema con uova e latticini; limitare la permanenza a temperatura ambiente. Indicazioni generali FDA per gli alimenti deperibili: https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety. Non è una durata di conservazione dichiarata dalla fonte.",
+      "serves": "6 persone; stampo 20 cm.",
+      "source": "https://www.lacucinaitaliana.it/ricetta/dolci-e-desserttorta-sacripantina/",
+      "sourceOriginalId": "SRC-4859a1d8a539f0e9",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-SRC-4859a1d8a539f0e9-R1",
+      "steps": [
+        "Montare uova intere, zucchero, semi di vaniglia e scorza di limone in planetaria per circa 15 minuti ad alta velocità, fino a una massa aerata.",
+        "Ridurre la velocità e incorporare separatamente i tuorli; unire con delicatezza farina e fecola dopo averle setacciate.",
+        "Versare nello stampo da 20 cm e cuocere in forno statico a 180 °C per circa 20 minuti.",
+        "Per la crema, scaldare fino a ebollizione latte, panna e vaniglia raschiata; a parte lavorare tuorli e zucchero, poi aggiungere la farina.",
+        "Filtrare i liquidi caldi fuori dal fuoco e amalgamare con il composto di tuorli.",
+        "Riportare sul fuoco per 3 minuti; trasferire in ciotola, proteggere a contatto e raffreddare in frigorifero.",
+        "Ricavare 3–4 dischi di pan di Spagna, regolarizzarne i bordi e irrorare con il maraschino.",
+        "Stratificare i dischi con la crema; sull'ultimo distribuire l'albicocca setacciata, quindi rivestire l'intero dolce con la crema rimasta.",
+        "Sbriciolare i ritagli sulla superficie e sui lati, completare con zucchero a velo."
+      ],
+      "temperature": "Pan di Spagna: 180 °C statico; crema: ebollizione liquidi, poi 3 min di cottura senza temperatura numerica."
     }
   ]
 }
