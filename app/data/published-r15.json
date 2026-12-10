@@ -49150,6 +49150,117 @@
         "Raffreddare su gratella; durante il raffreddamento scaldare 50 g zucchero e 50 ml acqua per 2–3 minuti fino a ottenere uno sciroppo viscoso. Spennellare quando il pane è freddo e servire a fette."
       ],
       "temperature": "180 °C statico; acqua nel forno all'inizio."
+    },
+    {
+      "author": "Cose Buone da Paolo – Paolo «Pasticcio», ricetta tradizionale di una signora di Cavalese",
+      "baseRecordSha256": "0e0d8fc890e17b295207582a5448848f1ed137ce4010a565e628f72ff6bd332d",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "25–30 min.",
+      "description": "Dolce natalizio di frutta secca macerata, con impasto morbido al burro, latte e uova.",
+      "id": "SRC-ee69c4a1ded1676b",
+      "ingredients": [
+        "75 g burro morbido",
+        "75 g zucchero",
+        "2 uova",
+        "200 ml latte (unità interpretata: vedi note)",
+        "250 g farina",
+        "75 g noci",
+        "50 g pinoli",
+        "50 g cedro candito",
+        "50 g mandorle tritate grossolanamente",
+        "125 g fichi",
+        "75 g uvetta",
+        "1 bustina di lievito per dolci (tipo interpretato; peso non dichiarato)",
+        "Vaniglia (dose non dichiarata)",
+        "Cannella (dose non dichiarata)",
+        "Rum q.b.",
+        "Poco sale, albume per spennellare, mandorle, noci, ciliegie e altra frutta candita per decorare a piacere (dal metodo)"
+      ],
+      "name": "Zelten di Cavalese al latte e rum — Cose Buone da Paolo",
+      "notes": "Visit Trentino riporta «latte 200» senza unità e «lievito una bustina» senza tipo o peso. La ripresa della stessa formulazione su Codice Italia indica 200 ml e una bustina di lievito per dolci; la diversa formula della Val di Sole conferma l'uso del latte misurato in ml e di lievito per dolci. L'unità e il tipo sono integrazioni editoriali plausibili, non una conferma dell'autore; nessuna grammatura della bustina è stata inventata. La fonte suggerisce Vino Santo come accompagnamento e non dichiara la conservazione del dolce.",
+      "origin": "Italia — Trentino, Cavalese",
+      "originalTimes": {
+        "cook": "25–30 min.",
+        "prep": "Non quantificata.",
+        "rest": "Una notte di macerazione, ore non dichiarate.",
+        "total": "Una notte + 25–30 min, totale parziale; preparazione e raffreddamento non quantificati."
+      },
+      "originalTitle": "Zelten",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Non quantificata.",
+      "publisher": "Visit Trentino",
+      "rest": "Una notte di macerazione, ore non dichiarate.",
+      "reviewedRecordSha256": "812bcea33bf65cf50c3bf63b590aa79c6ef8dedae332acae58cd3c43223b56ab",
+      "safety_notes": "Durante la macerazione notturna, tenere il composto di latte, frutta e rum coperto in frigorifero (circa 4 °C), non a temperatura ambiente. Il rum non sostituisce la refrigerazione.",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittrentino.info/it/gusto/gusto-rurale/ricette-cucina-trentina/zelten_md_99415739",
+      "sourceOriginalId": "SRC-ee69c4a1ded1676b",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-ee69c4a1ded1676b-R1",
+      "steps": [
+        "Macerare la frutta secca con zucchero, latte e rum per tutta la notte.",
+        "Unire uova, burro ammorbidito o fuso, poco sale, farina, aromi e lievito fino a ottenere un composto morbido.",
+        "Versare in uno stampo unto, spennellare con albume e decorare con mandorle, noci, ciliegie e altri canditi a piacere.",
+        "Cuocere a 175 °C per 25–30 min."
+      ],
+      "temperature": "Forno 175 °C, modalità non dichiarata."
+    },
+    {
+      "author": "Accademia Italiana della Cucina, Delegazione di Bologna (formulazione attribuita dalla fonte)",
+      "baseRecordSha256": "aec662713a5cec506a7517549ed712ddb57ceac4b3d2848e7b02c78151e49afe",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "40 minuti.",
+      "description": "Dolce natalizio bolognese con frutta candita, mandorle, miele e cioccolato, con maturazione consigliata prima del consumo.",
+      "id": "SRC-ffe953a6979b4d76",
+      "ingredients": [
+        "350 g farina",
+        "300 g miele",
+        "125 g frutta candita intera (scorze di arancia e cedro, ciliegie rosse e verdi, pere rosse, fichi, albicocche)",
+        "250 g frutta cotta a marmellata o mostarda",
+        "200 g mandorle sgusciate con la buccia",
+        "50 g pinoli sgusciati",
+        "50 g cacao in polvere",
+        "500 g cioccolato fondente a pezzi",
+        "1 g cannella",
+        "15 g carbonato di ammoniaca",
+        "75 g sciroppo di vino oppure Marsala",
+        "15 g burro"
+      ],
+      "name": "Certosino bolognese (panspeziale) al miele, mostarda e cioccolato",
+      "notes": "La pagina di Bologna Welcome attribuisce la ricetta alla Delegazione di Bologna dell'Accademia Italiana della Cucina, con deposito notarile del 21 novembre 2001; l'atto non è stato consultato. Bologna Welcome e Quadreria ASP Bologna elencano 500 g di fondente ma ne omettono l'aggiunta nel metodo. Due diverse formulazioni de La Cucina Italiana incorporano il fondente spezzettato nell'impasto; si propone lo stesso passaggio come integrazione editoriale, mantenendo i 500 g dichiarati dalla fonte, non i 50 o 80 g delle altre ricette. Non è conferma della formulazione notarile. La quota di miele per la finitura e di mandorle da caramellare, la tecnica di caramellatura e le condizioni di conservazione non sono specificate. Conservate le alternative mostarda/marmellata e sciroppo/Marsala.",
+      "origin": "Bologna, Emilia-Romagna, secondo la fonte.",
+      "originalTimes": {
+        "cook": "40 minuti.",
+        "prep": "Non quantificata separatamente.",
+        "rest": "3–4 ore in luogo tiepido; raffreddamento non quantificato; maturazione consigliata di circa 10 giorni.",
+        "total": "TEMPI06: 3 ore e 40 minuti–4 ore e 40 minuti per riposo e cottura, più preparazione e raffreddamento non quantificati; circa 10 giorni di maturazione consigliati, non inclusi nel tempo parziale."
+      },
+      "originalTitle": "Certosino di Bologna",
+      "originalYield": "12 persone.",
+      "photo": null,
+      "prep": "Non quantificata separatamente.",
+      "publisher": "Bologna Welcome",
+      "rest": "3–4 ore in luogo tiepido; raffreddamento non quantificato; maturazione consigliata di circa 10 giorni.",
+      "reviewedRecordSha256": "24121b03891824a4b20ad0973793b4861e0c0ccf876490eeb32194748b437198",
+      "safety_notes": "Usare esclusivamente carbonato di ammonio per uso alimentare e completare la cottura; lasciare raffreddare completamente il dolce. Non consumarlo se permane un marcato odore di ammoniaca; la fonte non specifica condizioni di conservazione o durata massima della maturazione.",
+      "serves": "12 persone.",
+      "source": "https://www.bolognawelcome.com/it/altro/ricette-e-prodotti-tipici/certosino-di-bologna",
+      "sourceOriginalId": "SRC-ffe953a6979b4d76",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-ffe953a6979b4d76-R1",
+      "steps": [
+        "Dividere i canditi a metà; ridurre una metà a dadini e unirla al miele riscaldato in casseruola.",
+        "Sistemare la farina a fontana e unirvi mandorle, pinoli, cacao, marmellata o mostarda, cannella, carbonato di ammoniaca per uso alimentare, sciroppo di vino o Marsala e miele con i canditi. Incorporare anche il cioccolato fondente a pezzi (integrazione editoriale motivata nelle note), quindi impastare.",
+        "Modellare a ciambella, trasferire in una teglia imburrata e lasciare in luogo tiepido per 3–4 ore.",
+        "Prima della cottura decorare con i canditi rimanenti e le mandorle caramellate; cuocere 40 minuti a calore moderato. Non è specificata la ripartizione delle mandorle né come caramellarle.",
+        "A dolce cotto e raffreddato, spennellare con miele riscaldato. La fonte raccomanda di attendere circa dieci giorni prima di consumarlo; dopo la maturazione, indica di avvolgerlo in alluminio o carta pergamena per conservarlo più a lungo."
+      ],
+      "temperature": "Calore moderato; temperatura numerica e modalità forno non dichiarate."
     }
   ]
 }
