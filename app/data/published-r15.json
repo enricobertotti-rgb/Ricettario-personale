@@ -49382,6 +49382,59 @@
         "Completare con zucchero a velo e servire."
       ],
       "temperature": "170 °C; modalità forno non dichiarata."
+    },
+    {
+      "author": "Cose Buone da Paolo",
+      "baseRecordSha256": "4ab71fecca71ee2abf94132fb274b474d9cf237de05f3d2b24e3e8b4636bae1a",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "35–40 min",
+      "cool": "Raffreddamento non quantificato",
+      "description": "Torta di mandorle e pangrattato, farcita con confettura di mirtillo rosso e bagnata con grappa.",
+      "id": "SRC-8e7d952709b3b6b9",
+      "ingredients": [
+        "200 g zucchero",
+        "100 g mandorle",
+        "150 g pangrattato",
+        "6 uova",
+        "50 g burro fuso",
+        "Lievito per dolci (tipo interpretato editorialmente; dose originale non dichiarata)",
+        "Vaniglia (dose non dichiarata)",
+        "Grappa q.b.",
+        "Confettura di mirtillo rosso q.b.",
+        "Zucchero a velo (dal metodo; dose non dichiarata)",
+        "Grasso per ungere lo stampo (dal metodo; non specificato)"
+      ],
+      "name": "Torta dei frati 'mbriaghi — Cose Buone da Paolo",
+      "notes": "La fonte non specifica tipo e dose del lievito né quantità della vaniglia. La lettura come lievito per dolci è plausibile per una torta a impasto morbido cotta direttamente: si confronti la torta trentina di grano saraceno e mirtilli (https://blog.giallozafferano.it/ricettetrentino/torta-trentina-al-grano-saraceno-e-mirtillo-rosso/) e la formulazione con mandorle e uova di Renato Ramus (https://www.tgtourism.tv/2024/11/torta-mirtillo-ricetta-130995), che invece non elenca lievito chimico. Sono ricette differenti; nessuna quantità è stata trasferita. La fonte primaria descrive esplicitamente grappa e confettura dopo cottura; non specifica eventuali quote nell'impasto, pertanto qui si seguono soltanto gli impieghi esplicitamente descritti. Conservazione non dichiarata.",
+      "origin": "Italia — Trentino",
+      "originalTimes": {
+        "cook": "35–40 min",
+        "cool": "Raffreddamento non quantificato",
+        "prep": "Non quantificata",
+        "total": "35–40 min parziali, oltre preparazione, raffreddamento e farcitura"
+      },
+      "originalTitle": "Torta dei frati 'mbriaghi",
+      "originalYield": "Stampo da 22 cm; porzioni non dichiarate",
+      "photo": null,
+      "prep": "Non quantificata",
+      "publisher": "Strada dei Formaggi — Tastetrentino",
+      "reviewedRecordSha256": "ec9fb55c812f26df9bb129764ba66e75454aefb2318590e35303db9726c23ce0",
+      "safety_notes": "La grappa è aggiunta dopo la cottura e l'alcol non viene eliminato: non servire a bambini, persone in gravidanza o a chi deve evitare l'alcol. Raffreddare prima della farcitura; conservare coperta in frigorifero e consumare in tempi brevi.",
+      "serves": "Stampo da 22 cm; porzioni non dichiarate",
+      "source": "https://www.tastetrentino.it/ricette/torta-dei-frati-mbriaghi",
+      "sourceOriginalId": "SRC-8e7d952709b3b6b9",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-8e7d952709b3b6b9-R1",
+      "steps": [
+        "Macinare finemente le mandorle. Mescolarle con pangrattato, zucchero, uova, burro fuso, vaniglia e lievito fino a ottenere un composto molto morbido. La fonte non precisa l'ordine; l'impiego di lievito per dolci è una lettura editoriale, seguendo il dosaggio del prodotto per la formulazione, senza attribuire una quantità all'autore.",
+        "Versare nello stampo unto da 22 cm e cuocere a 180 °C per 35–40 minuti.",
+        "Dopo il raffreddamento dividere la torta orizzontalmente. Bagnare generosamente con grappa entrambe le superfici interne e distribuire confettura sulla metà inferiore.",
+        "Ricomporre la torta. Spolverizzare con zucchero a velo lasciando libero un disco centrale da ricoprire con altra confettura."
+      ],
+      "temperature": "180 °C, modalità forno non dichiarata",
+      "total": "35–40 min parziali, oltre preparazione, raffreddamento e farcitura"
     }
   ]
 }
