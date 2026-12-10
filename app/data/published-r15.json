@@ -49625,6 +49625,65 @@
       ],
       "temperature": "180 °C; poi forno spento ancora caldo, temperatura residua non dichiarata.",
       "total": "90 min di fasi consecutive esplicite (30+20+40); non sommare ripieno/glassa paralleli. Tempo completo non determinabile."
+    },
+    {
+      "author": "Davide Civitiello",
+      "baseRecordSha256": "6b5276fa77dec86ffa9eb01f9afcf7288a1cbcc850cbe760ae306e2fbc2cde6f",
+      "categories": [
+        "Pizze e lievitati salati"
+      ],
+      "category": "Pizze e lievitati salati",
+      "cook": "30 min complessivi dichiarati per il lotto; due passaggi di 2–3 min per pezzo.",
+      "description": "Pane allungato di Gragnano, in versione casalinga con prosciutto cotto arrosto e provola affumicata.",
+      "id": "GZ-04570",
+      "ingredients": [
+        "Farina 0 forte: 1 kg",
+        "Acqua a temperatura ambiente: 700 g",
+        "Olio extravergine di oliva: 25 g",
+        "Sale fino: 25 g",
+        "Lievito di birra secco: 3 g",
+        "Farcitura — prosciutto cotto arrosto: q.b.",
+        "Provola affumicata: q.b.",
+        "Parmigiano Reggiano DOP: q.b.",
+        "Olio extravergine di oliva: q.b.",
+        "Pepe nero: q.b."
+      ],
+      "name": "Panuozzo napoletano",
+      "notes": "La fonte tedesca indica circa 230 g per panetto; la versione italiana della stessa ricetta e dello stesso autore indica circa 280 g. Con gli ingredienti dichiarati, la massa teorica prima di eventuali perdite è 1.753 g (circa 292 g per 6 pezzi); nessuno dei due pesi indicativi coincide esattamente. Per conservare le dosi e la resa, dividere la massa effettiva in sei parti uguali, senza scartare impasto. La versione italiana specifica farina W 280. L'autore suggerisce di consumare subito il pane farcito; il pane non farcito può essere conservato per un giorno o congelato dopo il primo passaggio in forno e completo raffreddamento.",
+      "origin": "Italia — Gragnano, Campania.",
+      "originalTimes": {
+        "cook": "30 min complessivi dichiarati per il lotto; due passaggi di 2–3 min per pezzo.",
+        "prep": "60 min dichiarati; impastamento 15–20 min già compreso.",
+        "rest": "Riposo iniziale 15–40 min; lievitazione 6–8 h; preriscaldamento nell'ultima ora, non da sommare.",
+        "total": "Indicazione della fonte: circa 9 h 30 min (60 min preparazione + 30 min cottura + circa 8 h riposo/lievitazione). Intervallo calcolato con riposi espliciti e tempi complessivi dichiarati: 7 h 45 min – 10 h 10 min, se le fasi sono consecutive; non sommare di nuovo impastamento, cotture individuali o preriscaldamento."
+      },
+      "originalTitle": "Neapolitanisches Panuozzo",
+      "originalYield": "6 pezzi",
+      "photo": null,
+      "prep": "60 min dichiarati; impastamento 15–20 min già compreso.",
+      "publicationUpdate": {
+        "baseAppSha256": "3637cd2845cf70187396de2f22b37cc9e7836bdea609a633b8011e2323e6574d",
+        "previousAppSha256": "3637cd2845cf70187396de2f22b37cc9e7836bdea609a633b8011e2323e6574d",
+        "reviewedDigest": "5cad536b694c51719d536dfead66934c1c9c4a03b8b0e7bb33aebd4370c1caad"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Riposo iniziale 15–40 min; lievitazione 6–8 h; preriscaldamento nell'ultima ora, non da sommare.",
+      "reviewedRecordSha256": "5cad536b694c51719d536dfead66934c1c9c4a03b8b0e7bb33aebd4370c1caad",
+      "safety_notes": "Per prosciutto e formaggi rispettare la refrigerazione indicata in etichetta; farcire e consumare subito. Refrigerare rapidamente eventuali avanzi farciti e riscaldarli adeguatamente. Non usare contenitori o teglie non idonei a temperature elevate. Contiene glutine e latte.",
+      "serves": "6 pezzi",
+      "source": "https://www.giallozafferano.de/rezepte/Neapolitanisches-Panuozzo.html",
+      "sourceOriginalId": "GZ-04570",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-GZ-04570-R1",
+      "steps": [
+        "Mescolare farina e lievito; aggiungere l'acqua gradualmente, impastando, poi incorporare il sale.",
+        "Versare l'olio per ultimo e lavorare sul banco con pieghe slap and fold fino a ottenere una massa liscia; lavorazione complessiva indicativa 15–20 minuti.",
+        "Coprire e far riposare 15–40 minuti a temperatura ambiente. Dividere in sei parti uguali (vedere nota sulla pezzatura) e arrotondarle ripiegando i lembi verso il centro.",
+        "Far lievitare i panetti coperti per 6–8 ore a 18–24 °C fino al raddoppio. Durante l'ultima ora preriscaldare il forno con pietra refrattaria o teglia resistente.",
+        "Allungare ogni panetto infarinato fino a un rettangolo di circa 30 × 10 cm, assottigliando i bordi. Cuocere a 250 °C per 2–3 minuti.",
+        "Aprire orizzontalmente il pane gonfio, aggiungere prosciutto, provola, Parmigiano, pepe e olio; richiudere e infornare ancora 2–3 minuti, fino a formaggio fuso e crosta croccante."
+      ],
+      "temperature": "Lievitazione 18–24 °C; forno 250 °C.",
+      "total": "Indicazione della fonte: circa 9 h 30 min (60 min preparazione + 30 min cottura + circa 8 h riposo/lievitazione). Intervallo calcolato con riposi espliciti e tempi complessivi dichiarati: 7 h 45 min – 10 h 10 min, se le fasi sono consecutive; non sommare di nuovo impastamento, cotture individuali o preriscaldamento."
     }
   ]
 }
