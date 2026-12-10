@@ -49091,6 +49091,65 @@
         "Distribuire il composto in grossi grumi nella teglia imburrata e cuocere in forno a 200 °C per 30 minuti."
       ],
       "temperature": "200 °C, modalità forno non dichiarata"
+    },
+    {
+      "author": "Laura Gioia",
+      "baseRecordSha256": "5a63077dac7567e5177608b81314da362156fe98700f50bf365741e1d0f0f96d",
+      "categories": [
+        "Lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "20 + 30 min circa; testata 55 min; sciroppo 2–3 min durante raffreddamento",
+      "description": "Lievitato di Cogne con uvetta al rum, impasto a burro e olio, incisione a spirale e finitura allo sciroppo.",
+      "id": "SRC-f9c06475f41be812",
+      "ingredients": [
+        "500 g farina 00",
+        "150 ml latte",
+        "150 g zucchero semolato per l'impasto",
+        "120 g uvetta",
+        "100 g uova (circa 2)",
+        "60 ml rum",
+        "30 g burro fuso",
+        "30 ml olio di semi",
+        "4 g lievito di birra disidratato",
+        "Sale q.b.",
+        "Scorza grattugiata di limone, quantità non dichiarata nel procedimento",
+        "50 g zucchero semolato per lo sciroppo",
+        "50 ml acqua per lo sciroppo"
+      ],
+      "name": "Mécoulin di Cogne con uvetta al rum e sciroppo — Laura Gioia",
+      "notes": "Cookist elenca 150 g di zucchero nell'impasto ma non ne descrive l'aggiunta. L'inserimento nelle polveri all'inizio è una scelta editoriale, coerente con altre formulazioni di Mécoulin (Piatto Tipico e IFS Food); nessuna dose è stata presa da queste fonti. I 50 g per lo sciroppo rimangono separati. La scorza di limone è citata nel metodo senza quantità. La fonte suggerisce ammollo breve di 30 minuti, sostituzione del rum con brandy, maraschino o succo d'arancia e aggiunte facoltative di canditi, cioccolato, vaniglia o cannella; non sono formulazioni complete. Per il pane senza farcitura indica conservazione 3–4 giorni a temperatura ambiente sotto campana o in sacchetto alimentare.",
+      "origin": "Italia — Valle d'Aosta, Cogne",
+      "originalTimes": {
+        "cook": "20 + 30 min circa; testata 55 min; sciroppo 2–3 min durante raffreddamento",
+        "cool": "Durata non dichiarata",
+        "prep": "40 min dichiarati in testata",
+        "rest": "Ammollo 2 h (alternativa 30 min); riposo pasta 10 min",
+        "rise": "3 ore a temperatura ambiente",
+        "total": "Circa 6 h parziali (ammollo 120 + riposo 10 + lievitazione 180 + forno 50 min); con ammollo breve 4 h 30 min. Lavorazione e raffreddamento non sommati perché non quantificabili come intervalli indipendenti; sciroppo durante raffreddamento. Testata: 40 min preparazione, 55 min cottura, riposo '5' senza unità."
+      },
+      "originalTitle": "Mecoulin",
+      "originalYield": "6–8 persone",
+      "photo": null,
+      "prep": "40 min dichiarati in testata",
+      "publisher": "Cookist",
+      "rest": "Ammollo 2 h (alternativa 30 min); riposo pasta 10 min; 3 ore a temperatura ambiente",
+      "reviewedRecordSha256": "0ce2aafb988c82d6c0f4342fbef84bde501320cf115d54a3f351f606baee009d",
+      "serves": "6–8 persone",
+      "source": "https://www.cookist.it/mecoulin/",
+      "sourceOriginalId": "SRC-f9c06475f41be812",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-f9c06475f41be812-R1",
+      "steps": [
+        "Ammollare l'uvetta nel rum per circa 2 ore (oppure 30 minuti secondo l'autrice). Setacciare la farina nella planetaria e mescolarla al lievito secco. Aggiungere qui i 150 g di zucchero dell'impasto: integrazione editoriale motivata nelle note, non passaggio esplicitato dalla fonte.",
+        "Sbattere a parte uova, latte, olio e burro fuso tiepido. Versare metà liquidi sulle polveri.",
+        "Avviare il gancio a bassa velocità e incorporare gradualmente il resto dei liquidi; quando l'impasto è liscio ed elastico coprirlo e farlo riposare 10 minuti.",
+        "Unire l'uvetta scolata, strizzata e asciugata, la scorza di limone e il sale; amalgamare al minimo, formare una palla e lievitare coperta per 3 ore a temperatura ambiente, fino al raddoppio.",
+        "Allargare la pasta in un rettangolo; piegare i due lembi verso il centro, ruotare di 90 gradi e ripetere le pieghe. Formare una pagnotta.",
+        "Sistemare su carta da forno e praticare un'incisione a spirale di circa 2 cm con una lama liscia.",
+        "Cuocere a 180 °C statico con un recipiente d'acqua nel forno per i primi 20 minuti; rimuoverlo e continuare per circa 30 minuti. Se necessario, proteggere la superficie con alluminio negli ultimi 15 minuti.",
+        "Raffreddare su gratella; durante il raffreddamento scaldare 50 g zucchero e 50 ml acqua per 2–3 minuti fino a ottenere uno sciroppo viscoso. Spennellare quando il pane è freddo e servire a fette."
+      ],
+      "temperature": "180 °C statico; acqua nel forno all'inizio."
     }
   ]
 }
