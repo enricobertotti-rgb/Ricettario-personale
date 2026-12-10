@@ -49435,6 +49435,70 @@
       ],
       "temperature": "180 °C, modalità forno non dichiarata",
       "total": "35–40 min parziali, oltre preparazione, raffreddamento e farcitura"
+    },
+    {
+      "author": "Consorzio Pasticceri Il Sospiro di Bisceglie",
+      "baseRecordSha256": "638fb4c8d674656af584f093f1c0c2487c94a3965e220ae7934af69c0a09341f",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "35–40 min formato grande; 25–30 min formato piccolo",
+      "description": "Cupole di impasto montato, farcite con crema pasticcera e rivestite di giulebbe.",
+      "id": "SRC-59edfe8dcd2b7e4c",
+      "ingredients": [
+        "Impasto — 200 g farina bianca 00",
+        "Impasto — 600 g uova di gallina tipo A",
+        "Impasto — 100 g zucchero semolato",
+        "Impasto — 10 g succo di limone",
+        "Crema — 700 g latte intero",
+        "Crema — 65 g tuorli",
+        "Crema — 230 g zucchero",
+        "Crema — 80 g farina di grano tenero 00",
+        "Crema — 5 g vaniglia",
+        "Crema — buccia di limone, dose non indicata",
+        "Giulebbe — 500 g zucchero bianco (saccarosio)",
+        "Giulebbe — 10/15 g succo di limone (notazione della fonte)",
+        "Giulebbe — 150 g acqua",
+        "Giulebbe — 5/6 g albume (notazione della fonte; usare albume pastorizzato)",
+        "Giulebbe — 100 g glucosio",
+        "Giulebbe — scorza di limone, quantità non dichiarata (dal procedimento)"
+      ],
+      "name": "Sospiro di Bisceglie — ricetta del Consorzio dei pasticceri",
+      "notes": "La ricetta del Consorzio pubblicata dal Comune elenca le dosi della crema senza descriverne il procedimento. La tecnica di preparazione è un'integrazione editoriale sulla base delle formulazioni comparabili dell'Istituto Alberghiero di Molfetta (https://www.alberghieromolfetta.edu.it/calendario-del-gusto-2023-la-ricetta-di-ottobre/) e del Consorzio Pasticceri Biscegliesi (https://consorziopasticceri.wordpress.com/); nessuna quantità è stata trasferita. Il glucosio è presente nell'elenco italiano e nel metodo inglese della medesima pagina. La scorza del giulebbe è citata nel metodo senza quantità. Le notazioni 10/15 e 5/6 sono conservate come nella fonte (intervalli indicativi). Le rese nominali sono riportate come dichiarate, anche se la somma delle dosi non coincide esattamente; i due formati appartengono alla medesima formulazione. La fonte indica prodotto fresco, massimo tre giorni a +4 °C.",
+      "origin": "Puglia, Bisceglie (BT), attribuzione della fonte",
+      "originalTimes": {
+        "cook": "35–40 min formato grande; 25–30 min formato piccolo",
+        "prep": "non dichiarato",
+        "rest": "raffreddamento dopo forno e durante preparazione del giulebbe, durata non dichiarata",
+        "total": "25–30 min (formato piccolo) oppure 35–40 min (formato grande), parziali: non comprendono lavorazione, cottura della crema e del giulebbe, raffreddamenti e farcitura, non quantificati."
+      },
+      "originalTitle": "Il Sospiro",
+      "originalYield": "Fonte: impasto riferito a 1 kg; circa 15 sospiri classici e 70 sospiretti; resa di crema indicata 1200 g e di giulebbe 600 g. Non correggere le rese nominali rispetto alle dosi elencate.",
+      "photo": null,
+      "prep": "non dichiarato",
+      "publisher": "Comune di Bisceglie",
+      "rest": "raffreddamento dopo forno e durante preparazione del giulebbe, durata non dichiarata",
+      "reviewedRecordSha256": "84f3f813ca4b2312b91af8ce335956a90b9603c7e27761c82fc7d5f68b802827",
+      "safety_notes": "Per la glassa usare albume pastorizzato: la temperatura dello sciroppo non garantisce la pastorizzazione dell'albume dopo la miscelazione. Raffreddare rapidamente la crema cotta, mantenere crema e dolci farciti in frigorifero a 4 °C o meno e rispettare il limite di tre giorni indicato dalla fonte solo se la catena del freddo è mantenuta. Evitare contaminazioni crociate. Attenzione allo sciroppo caldo.",
+      "serves": "Fonte: impasto riferito a 1 kg; circa 15 sospiri classici e 70 sospiretti; resa di crema indicata 1200 g e di giulebbe 600 g. Non correggere le rese nominali rispetto alle dosi elencate.",
+      "source": "https://www.comune.bisceglie.bt.it/vivere-il-comune/conoscere-il-territorio/il-sospiro/",
+      "sourceOriginalId": "SRC-59edfe8dcd2b7e4c",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-59edfe8dcd2b7e4c-R1",
+      "steps": [
+        "Separare tuorli e albumi. Lavorare i tuorli con 90 g dello zucchero fino a ottenere una massa aerata; incorporare la farina setacciata.",
+        "Montare gli albumi con i 10 g di zucchero rimasti e il succo di limone versato gradualmente, fino a una neve stabile e uniforme.",
+        "Riunire le due masse mescolando con delicatezza.",
+        "Con sac à poche a bocchetta liscia distribuire l'impasto sulle teglie rivestite di carta forno. Premere inizialmente verso il basso, poi diminuire la pressione risalendo per ottenere una cupola appuntita.",
+        "Cuocere a 180 °C, valvola dell'aria aperta: circa 35–40 minuti per i grandi, 25–30 per i piccoli. Sfornare e raffreddare.",
+        "Preparare la crema con le dosi elencate: scaldare il latte con vaniglia e scorza di limone. Mescolare tuorli, zucchero e farina; incorporare gradualmente il latte caldo, riportare sul fuoco e mescolare fino a ebollizione e addensamento. Trasferire in un recipiente pulito, raffreddare rapidamente e conservare in frigorifero. Questa tecnica integra il metodo non esplicitato dalla fonte primaria.",
+        "Tagliare la parte inferiore dei pezzi freddi e farcire con la crema pasticcera fredda.",
+        "Scaldare acqua, zucchero, glucosio e scorza di limone fino a circa 116 °C, allo stadio del filo continuo. Il glucosio è esplicitato nella versione inglese della stessa pagina.",
+        "Trasferire lo sciroppo in una ciotola ampia per accelerare il raffreddamento; incorporare il succo di limone e l'albume pastorizzato montato a neve.",
+        "Far scendere la temperatura a 40–50 °C, controllando la viscosità; se serve diluire con altra acqua. Porre i dolci sulla griglia, glassare con colino o sac à poche e lasciar colare l'eccesso."
+      ],
+      "temperature": "Forno 180 °C, valvola dell’aria aperta; modalità statica/ventilata non precisata. Giulebbe circa 116 °C, poi 40–50 °C.",
+      "total": "25–30 min (formato piccolo) oppure 35–40 min (formato grande), parziali: non comprendono lavorazione, cottura della crema e del giulebbe, raffreddamenti e farcitura, non quantificati."
     }
   ]
 }
