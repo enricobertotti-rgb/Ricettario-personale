@@ -49261,6 +49261,127 @@
         "A dolce cotto e raffreddato, spennellare con miele riscaldato. La fonte raccomanda di attendere circa dieci giorni prima di consumarlo; dopo la maturazione, indica di avvolgerlo in alluminio o carta pergamena per conservarlo più a lungo."
       ],
       "temperature": "Calore moderato; temperatura numerica e modalità forno non dichiarate."
+    },
+    {
+      "author": "Camera di Commercio di Pisa",
+      "baseRecordSha256": "a365859e921a293cefe5d3e37591fc19a5e9fb0cd0a7c20b1632c59667b14453",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "90 min forno; cottura del riso non quantificata",
+      "cool": "Raffreddamento del riso non quantificato",
+      "description": "Crostata con ripieno di riso, cacao, cioccolato, canditi, pinoli e spezie, caratterizzata dai becchi di pasta sul bordo.",
+      "id": "SRC-5bbb8411e3b7553a",
+      "ingredients": [
+        "Ripieno: 200 g riso",
+        "Ripieno: 200 g cioccolato fondente",
+        "Ripieno: 100 g pinoli",
+        "Ripieno: 100 g cacao",
+        "Ripieno: 150 g uvetta nera",
+        "Ripieno: 100 g frutta candita",
+        "Ripieno: 100 g zucchero vanigliato",
+        "Ripieno: 200 g zucchero",
+        "Ripieno: 3 uova",
+        "Ripieno: noce moscata (dose non dichiarata)",
+        "Ripieno: 1 bicchiere liquore Strega",
+        "Ripieno: rum q.b.",
+        "Ripieno: cannella q.b.",
+        "Ripieno: acqua e sale per cottura riso (non quantificati)",
+        "Pasta: 4 uova",
+        "Pasta: 250 g zucchero",
+        "Pasta: 100 g burro",
+        "Pasta: 100 g zucchero vanigliato",
+        "Pasta: 5 g lievito per dolci",
+        "Pasta: farina bianca comune q.b. fino a consistenza (da metodo)",
+        "Pasta: scorza grattugiata di 1 limone non trattato"
+      ],
+      "name": "Torta co' bischeri pisana di riso e cioccolato",
+      "notes": "Farina da aggiungere a consistenza, peso non indicato; distribuzione uova intere/tuorli nel metodo della pasta ambigua. Non dichiarati volume bicchiere, dimensioni stampo, tempi riso/raffreddamento e modalità forno. Fonte inglese attribuisce la ricetta a Sapori e Tradizioni della Provincia di Pisa (2011); data web non indicata. Conservazione: Non dichiarata. Varianti: Non dichiarate nella fonte. Il metodo inglese di Visit Tuscany è ambiguo sulle uova; la ricetta comparabile di Terre di Pisa (https://www.terredipisa.it/ricetta/torta-coi-bischeri/) esplicita la separazione degli albumi e dei tuorli. Si adotta questa lettura per le quattro uova della pasta, senza aggiungere altre uova né trasferire le dosi della ricetta comparativa.",
+      "origin": "Italia — Toscana, Pontasserchio e area pisana",
+      "originalTimes": {
+        "cook": "90 min forno; cottura del riso non quantificata",
+        "cool": "Raffreddamento del riso non quantificato",
+        "prep": "Non dichiarata",
+        "rest": "Non dichiarato",
+        "total": "90 min di forno come totale parziale; cottura riso, assemblaggio e raffreddamenti esclusi."
+      },
+      "originalTitle": "Torta co' bischeri: the pilgrim cake",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Non dichiarata",
+      "publisher": "Visit Tuscany",
+      "rest": "Non dichiarato",
+      "reviewedRecordSha256": "d230982a1fe9c89fd22b03347715b63d07f2bec28bbb2e0cb6d831c3856d29dd",
+      "safety_notes": "Raffreddare rapidamente il riso cotto, non lasciarlo a temperatura ambiente a lungo e refrigerarlo se la preparazione non prosegue subito. Cuocere completamente la torta con il ripieno di uova.",
+      "serves": "Non dichiarata.",
+      "source": "https://www.visittuscany.com/en/recipes/torta-co-bischeri-tuscan-pilgrim-cake/",
+      "sourceOriginalId": "SRC-5bbb8411e3b7553a",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-5bbb8411e3b7553a-R1",
+      "steps": [
+        "Lessare il riso in acqua salata aromatizzata con poca cannella.",
+        "Scolare e incorporare subito fondente e cacao, mescolando per scioglierli; lasciare raffreddare.",
+        "Sbattere le uova del ripieno e unirle al riso, aggiungendo pinoli, uvetta, canditi, zuccheri, noce moscata e liquori.",
+        "Per la pasta separare albumi e tuorli delle quattro uova. Lavorare gli albumi con gli zuccheri e incorporare i tuorli, il burro fuso a bagnomaria, il lievito e la scorza (interpretazione editoriale motivata nelle note).",
+        "Aggiungere farina fino alla consistenza lavorabile e impastare.",
+        "Stendere sottilmente e foderare lo stampo; versare e livellare il ripieno.",
+        "Ricavare i becchi a piramide incidendo e modellando la pasta lungo il bordo con un coltello.",
+        "Cuocere a 180 °C per circa 90 minuti."
+      ],
+      "temperature": "180 °C, modalità non dichiarata."
+    },
+    {
+      "author": "Ylenia e Giorgio Raimondi, panificio Araba Fenice (formulazione trasmessa dal forno Forghieri); articolo di Carlo Gibertini",
+      "baseRecordSha256": "b8ad485566562e96b6da6be9cfc807876b3e05679c04c940f22443d99bdc0f34",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Circa 30–40 minuti.",
+      "description": "Dolce da forno modenese dalla forma ovale, friabile, profumato con Sassolino e limone, guarnito con granella di zucchero.",
+      "id": "SRC-e8fb9b6ee20ee7f0",
+      "ingredients": [
+        "1 kg farina tipo 1",
+        "450 g zucchero",
+        "450 g burro morbido",
+        "5 uova",
+        "Lievito per dolci (dose non dichiarata)",
+        "Sassolino, liquore all’anice, q.b.",
+        "Scorza di limone q.b.",
+        "Granella di zucchero q.b.",
+        "Zucchero a velo q.b.",
+        "Uovo per spennellare (quantità e frazionamento non specificati nel procedimento)"
+      ],
+      "name": "Bensone modenese senza ripieno — panificio Araba Fenice di Formigine",
+      "notes": "La fonte riferisce anche l’esistenza di infornate farcite con prugne o amarene acidule, senza dosi né procedimento separato; questa formulazione è senza ripieno. La fonte dichiara conservazione in frigorifero anche superiore a un mese: indicazione originale riportata come tale, non verificata sotto il profilo della sicurezza; non presentarla come raccomandazione certificata. Dose e momento di aggiunta del lievito e quantità dell’uovo per spennellare da chiarire. Le ricette comparabili Visit Castelvetro (https://www.visitcastelvetro.it/enogastronomia/ricette-della-tradizione/bensone/) e Visit Modena (https://www.visitmodena.it/it/scopri-modena/eccellenze-gastronomiche/ricette-del-territorio/bensone) impiegano lievito per dolci con la farina, in formulazioni differenti. Per questa ricetta resta ignota la dose originale: seguire le istruzioni del proprio lievito, senza attribuire una grammatura al panificio.",
+      "origin": "Modena, Emilia-Romagna; formulazione del panificio Araba Fenice di Formigine secondo l’intervista.",
+      "originalTimes": {
+        "cook": "Circa 30–40 minuti.",
+        "prep": "Lavorazione attiva non quantificata.",
+        "rest": "Riposo e lievitazione non prescritti; raffreddamento non quantificato.",
+        "total": "TEMPI06: 30–40 minuti di cottura, unico intervallo quantificato; totale esatto N.D."
+      },
+      "originalTitle": "Il bensone, il dolce modenese che si inzuppa nel Lambrusco",
+      "originalYield": "Pezzature crude di 400–450 g; numero di pezzi e porzioni non dichiarati.",
+      "photo": null,
+      "prep": "Lavorazione attiva non quantificata.",
+      "publisher": "La Cucina Italiana",
+      "rest": "Riposo e lievitazione non prescritti; raffreddamento non quantificato.",
+      "reviewedRecordSha256": "1d40cfc9f65aaacbe31a61d0f51b509f49e5f23a9055bc1f836c21708d5ed983",
+      "safety_notes": "Lasciare raffreddare completamente, conservare in contenitore pulito e chiuso; la durata superiore a un mese riferita nell'intervista non costituisce una durata di sicurezza validata. Non consumare in presenza di alterazioni o muffe.",
+      "serves": "Pezzature crude di 400–450 g; numero di pezzi e porzioni non dichiarati.",
+      "source": "https://www.lacucinaitaliana.it/gallery/bensone-dolce-modenese-ricetta/",
+      "sourceOriginalId": "SRC-e8fb9b6ee20ee7f0",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-e8fb9b6ee20ee7f0-R1",
+      "steps": [
+        "Amalgamare burro ammorbidito, zucchero, Sassolino e scorza di limone. Unire le uova, quindi la farina con il lievito per dolci (indicazione editoriale: seguire la dose riportata sulla confezione per 1 kg di farina; la fonte non specifica il peso).",
+        "Lavorare fino a ottenere una massa molto morbida e trasferirla su una spianatoia leggermente infarinata.",
+        "Dividere in porzioni da 400–450 g ciascuna e modellarle a mano in filoncini ovali.",
+        "Spennellare la superficie con uovo, incidere obliquamente (la fonte ricorda il taglio centrale tradizionale) e distribuire la granella di zucchero. La quantità di uovo di finitura non è dichiarata; usarne quanto basta, senza sottrarre arbitrariamente uova all'impasto.",
+        "Cuocere a 170 °C per circa 30–40 minuti.",
+        "Completare con zucchero a velo e servire."
+      ],
+      "temperature": "170 °C; modalità forno non dichiarata."
     }
   ]
 }
