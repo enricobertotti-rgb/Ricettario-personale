@@ -49809,6 +49809,62 @@
       "temperature": "Lievitazione 26–27 °C; forno 180–190 °C, ultimi 5 min «v.a.» (sigla non sciolta dalla fonte).",
       "total": "Una notte + 5 h 15 min–6 h 18 min di fasi consecutive quantificate; lavoro attivo e raffreddamento non quantificati. Riepilogo fonte 6 h, non coincide necessariamente con durata trascorsa.",
       "variants": "La fonte cita il lievito madre come facoltativo nel metodo e una monoporzione con crema pasticcera, senza fornire formule autonome; non sono proposte come ricette complete separate."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "baseRecordSha256": "d61edfd418c7495512715945f39ddd754bfe28c19d3388eafdefeb5544b98479",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "Lessatura castagne non quantificata; forno circa 20–30 minuti secondo RadioEmiliaRomagna (stessa formulazione).",
+      "description": "Dolcetti quadrati al forno, con sfoglia dolce e farcia di castagne, mostarda, saba e rum.",
+      "id": "SRC-04e20969a529b6c5",
+      "ingredients": [
+        "Ripieno — 1 kg castagne",
+        "Ripieno — 300 g farina di castagne",
+        "Ripieno — 250 g marmellata mostarda",
+        "Ripieno — scorza di limone grattugiata, dose non indicata",
+        "Ripieno — saba q.b.",
+        "Ripieno — 1 bicchierino di rum",
+        "Sfoglia — 1 kg farina",
+        "Sfoglia — 250 g zucchero",
+        "Sfoglia — 100 g burro",
+        "Sfoglia — lievito per 1 kg di farina, tipo e peso non dichiarati",
+        "Sfoglia — 4 uova"
+      ],
+      "name": "Sabadoni di Massa Lombarda con castagne, mostarda e saba",
+      "notes": "La stessa lista di ingredienti è documentata anche in RadioEmiliaRomagna, Lo Sabadone, a cura di Marina Leonardi, 29/02/2012. Le due fonti non precisano come impastare la sfoglia né la temperatura. Il lievito per dolci, nella dose prevista sulla confezione per 1 kg di farina, è un'indicazione editoriale. La quantità di uova e burro rispetto alla farina può dare una massa asciutta: incorporare la farina gradualmente, senza modificare le dosi dichiarate; se non si riesce a ottenere una pasta stendibile, la prima formulazione dello stesso articolo di RadioEmiliaRomagna usa acqua aggiunta poco per volta. Si tratta di una possibile correzione tecnica q.b., non di un ingrediente attestato nella formula qui conservata; non è stata collaudata in cucina. Una diversa ricetta (Primo Chef) usa più burro e indica 180 °C: riferimento orientativo, senza trasferire ingredienti o grammature. Resa e conservazione non dichiarate.",
+      "origin": "Massa Lombarda, Ravenna, Emilia-Romagna, secondo la fonte istituzionale.",
+      "originalTimes": {
+        "cook": "Lessatura castagne non quantificata; forno circa 20–30 minuti secondo RadioEmiliaRomagna (stessa formulazione).",
+        "prep": "Durata attiva non dichiarata.",
+        "rest": "Riposo, lievitazione e raffreddamento non quantificati.",
+        "total": "20–30 minuti parziali di forno (fonte comparativa); lessatura, lavoro attivo, eventuale riposo e raffreddamento non quantificati."
+      },
+      "originalTitle": "I SABADONI",
+      "originalYield": "Non dichiarata.",
+      "photo": null,
+      "prep": "Durata attiva non dichiarata.",
+      "publisher": "Bassa Romagna Mia — Unione dei Comuni della Bassa Romagna",
+      "rest": "Riposo, lievitazione e raffreddamento non quantificati.",
+      "reviewedRecordSha256": "64bfb8fe5de3c35034233a84a4c3b3e61582f081dc88d3d964517bee74c63a23",
+      "safety_notes": "Contiene glutine, uova e latte. Cuocere completamente la sfoglia; non assaggiare l'impasto crudo. Raffreddare prima di riporre; se conservati con ripieno umido, tenere in frigorifero in contenitore pulito e chiuso. Durata di conservazione non attestata; contiene rum.",
+      "serves": "Non dichiarata.",
+      "source": "https://www.bassaromagnamia.it/poitofintrests/i-sabadoni/",
+      "sourceOriginalId": "SRC-04e20969a529b6c5",
+      "sourceReviewRevision": "CUR-ROLES04-20261210-SRC-04e20969a529b6c5-R1",
+      "steps": [
+        "Lessare le castagne in acqua e frullarle fino a ottenere una purea.",
+        "Unire farina di castagne, mostarda, scorza di limone, saba e rum alla purea e amalgamare fino a ottenere una farcia che si possa porzionare.",
+        "Per la sfoglia: mescolare farina e lievito, lavorare uova, zucchero e burro morbido, quindi incorporare progressivamente la farina fino a formare un impasto omogeneo e stendibile. Questa sequenza è un'indicazione editoriale: la fonte elenca gli ingredienti ma non descrive l'impasto. Vedere la nota sulla consistenza.",
+        "Stendere la pasta sottile e tagliarla in quadrati.",
+        "Distribuire una piccola porzione di farcia al centro di ogni quadrato; richiudere e sigillare i bordi.",
+        "Cuocere in forno preriscaldato fino a doratura; come riferimento, RadioEmiliaRomagna indica circa 20–30 minuti per la stessa formulazione. La fonte principale non indica temperatura o durata."
+      ],
+      "temperature": "Forno preriscaldato; temperatura non dichiarata dalle due fonti della stessa formula. 180 °C è un riferimento orientativo da una diversa formulazione, non un dato originale.",
+      "total": "20–30 minuti parziali di forno (fonte comparativa); lessatura, lavoro attivo, eventuale riposo e raffreddamento non quantificati.",
+      "variants": "RadioEmiliaRomagna indica, per la stessa formulazione, di servire i dolci ricoperti di saba dopo la cottura. La fonte principale non descrive questo passaggio: è una finitura alternativa attribuita, non obbligatoria. La prima formulazione dello stesso articolo è diversa e non viene fusa con questa."
     }
   ]
 }
