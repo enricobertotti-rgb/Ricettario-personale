@@ -44,6 +44,7 @@ jobs:
     if: >-
       github.repository == 'enricobertotti-rgb/Ricettario-personale' &&
       github.ref == 'refs/heads/main' &&
+      (github.event_name != 'push' || github.event.head_commit.message != 'audit(sapore): verify dispatcher candidate 20261211-01 R28') &&
       (github.event_name != 'workflow_dispatch' || inputs.mode != 'finalize' ||
        (inputs.qa_run_id != '' && inputs.public_commit != ''))
     runs-on: ubuntu-24.04
@@ -167,3 +168,58 @@ jobs:
         run: |
           echo "R28 runner outcome: $RUNNER_OUTCOME" >> "$GITHUB_STEP_SUMMARY"
           echo "R28 audit stage: $RUNNER_FAILURE_STAGE" >> "$GITHUB_STEP_SUMMARY"
+
+  # One explicitly requested, read-only candidate audit. Not a writer.
+  candidate-audit:
+    if: >-
+      github.repository == 'enricobertotti-rgb/Ricettario-personale' &&
+      github.ref == 'refs/heads/main' && github.event_name == 'push' &&
+      github.event.head_commit.message == 'audit(sapore): verify dispatcher candidate 20261211-01 R28' &&
+      github.run_attempt == '1'
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Checkout pinned candidate for read-only audit
+        uses: actions/checkout@v4
+        with:
+          repository: enricobertotti-rgb/Sapore-Archivio-Privato
+          ref: 3ab8c9a3aef595995519a310478e6aafc6467dab
+          token: ${{ secrets.SAPORE_PRIVATE_WRITER_TOKEN }}
+          path: candidate
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit exact candidate without writer credentials
+        working-directory: candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          expected=3ab8c9a3aef595995519a310478e6aafc6467dab
+          actual="$(git rev-parse HEAD)"
+          [[ "$actual" == "$expected" ]]
+          printf 'Candidate audit checkout: %s\n' "$actual"
+          if git config --local --name-only --get-regexp '^http\..*\.extraheader$' >/dev/null 2>&1; then
+            echo '::error::Checkout credentials still present'
+            exit 1
+          fi
+          git remote remove origin
+          safe_home="$(mktemp -d "$RUNNER_TEMP/sapore-audit-home.XXXXXX")"
+          trap 'rm -rf -- "$safe_home"' EXIT
+          log="$safe_home/audit.log"
+          result="$safe_home/result.txt"
+          if env -i PATH="$PATH" HOME="$safe_home" LANG=C.UTF-8 GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0 PYTHONPATH=. PYTHONDONTWRITEBYTECODE=1 SAPORE_R28_ENABLED=false GITHUB_OUTPUT="$result" python -m tools.sapore_runner --mode audit >"$log" 2>&1 && grep -qx 'outcome=audited' "$result"; then
+            echo 'Candidate audit outcome: audited'
+          else
+            stage="$(sed -n 's/^failure_stage=//p' "$result" 2>/dev/null | head -n 1 || true)"
+            case "$stage" in
+              audit-canonical|audit-ledger|regression-suite|regression-suite-r13|regression-suite-r14|regression-suite-r15|regression-suite-r18|regression-suite-r21|regression-suite-r22|regression-suite-r26|regression-suite-r30|regression-suite-spec26|regression-suite-transport|regression-suite-photo_index|regression-suite-operations) ;;
+              *) stage=consolidated-runner ;;
+            esac
+            echo "::error::Candidate audit failed at $stage"
+            exit 1
+          fi
