@@ -50140,6 +50140,94 @@
       ],
       "temperature": "Forno ventilato 180 °C.",
       "variants": null
+    },
+    {
+      "author": "PJ Hamel",
+      "baseRecordSha256": "5b189f7c77f8bc59da31879bacdd6afbcfdc6a27e54f6054ba02ff817d7fe510",
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "13–15 min",
+      "description": "Biscotti australiani croccanti.",
+      "id": "SRC-c6c448e521260d1e",
+      "ingredients": [
+        "89 g fiocchi d’avena",
+        "160 g farina comune",
+        "149 g zucchero",
+        "1/8 cucchiaino sale",
+        "64 g cocco zuccherato oppure 40 g non zuccherato",
+        "113 g burro",
+        "43 g golden syrup oppure sciroppo di mais scuro",
+        "1 cucchiaino bicarbonato",
+        "28 g acqua bollente"
+      ],
+      "name": "Biscotti Anzac con avena e cocco",
+      "notes": "Dalla fonte: biscotti australiani associati alla storia dei soldati ANZAC durante la prima guerra mondiale; il racconto delle spedizioni postali è riportato come tradizione, non come fatto verificato. Se si usa burro non salato, la fonte consiglia 1/4 cucchiaino abbondante di sale. Conservazione: circa una settimana ben avvolti a temperatura ambiente.",
+      "origin": "",
+      "originalPhotoStatus": "URL rilevato; apertura del lettore fallita, non verificata",
+      "originalTimes": "Preparazione 10 min; forno 13–15 min; totale dichiarato 23 min. Raffreddamento non quantificato.",
+      "originalYield": "Circa 48 biscotti da 2 1/4 pollici.",
+      "photo": null,
+      "photoDisplayPolicy": "link_only_no_embedding_without_license",
+      "prep": "10 min",
+      "publicationUpdate": {
+        "baseAppSha256": "46d14dd293d47c07441e7a03aacf5c896ff7cb18a6191d54446f6298d1da2b22",
+        "previousAppSha256": "46d14dd293d47c07441e7a03aacf5c896ff7cb18a6191d54446f6298d1da2b22",
+        "reviewedDigest": "a3fa38f3f27a9ff1732cf052b674d015e8b25eae5c492c00c9a019d4216bd105"
+      },
+      "rest": "Raffreddamento non quantificato.",
+      "reviewedRecordSha256": "a3fa38f3f27a9ff1732cf052b674d015e8b25eae5c492c00c9a019d4216bd105",
+      "serves": "Circa 48 biscotti da 2 1/4 pollici.",
+      "source": "https://www.kingarthurbaking.com/recipes/anzac-biscuits-recipe",
+      "sourceOriginalId": "SRC-c6c448e521260d1e",
+      "sourceReviewRevision": "CUR-20261117-FONTE-R3",
+      "steps": [
+        "Scaldare il forno; ungere o rivestire due teglie. Mescolare avena, farina, zucchero, sale e cocco.",
+        "Fondere burro e sciroppo fino al bollore. In una ciotola media sciogliere il bicarbonato nell’acqua; unire il burro caldo, lasciando spazio alla schiuma.",
+        "Incorporare ai secchi; distribuire cucchiaini d’impasto distanti almeno 1½ pollici.",
+        "Cuocere 13–15 minuti, fino a colore bruno intenso e consistenza croccante. Raffreddare sulla teglia."
+      ],
+      "temperature": "350 °F (circa 177 °C, conversione)."
+    },
+    {
+      "author": "Marisa Malomo",
+      "baseRecordSha256": "ba971a4c8b47d437fbb395a3d71ff02bdd7a65bedbc6577c947eaf10ce7bf21d",
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "15 min",
+      "description": "Dolcetti brasiliani morbidi con copertura croccante.",
+      "id": "SRC-3d07829fc6fd6cc8",
+      "ingredients": [
+        "400 g latte condensato",
+        "10 g burro",
+        "150 g cioccolato fondente",
+        "Codette di cioccolato q.b.",
+        "Burro q.b. per pentola e mani"
+      ],
+      "name": "Brigadeiro brasiliani al cioccolato",
+      "notes": "Dolce della tradizione brasiliana, spesso servito ai compleanni. La lista ingredienti fornisce 10 g di burro, mentre un passaggio della fonte parla di due cucchiaini: conservati 10 g senza equivalenze inventate. Tempo di raffreddamento non quantificato.",
+      "origin": "",
+      "originalPhotoStatus": "Aperta e verificata dal lettore",
+      "originalTimes": "Preparazione 25 min; cottura 15 min; raffreddamento aggiuntivo non quantificato.",
+      "originalYield": "Circa 20 dolcetti.",
+      "photo": null,
+      "photoDisplayPolicy": "link_only_no_embedding_without_license",
+      "prep": "25 min",
+      "publicationUpdate": {
+        "baseAppSha256": "9f26a8487238d16da0ab21eb1d774f384cbc0056341956511d2a46802b69a106",
+        "previousAppSha256": "9f26a8487238d16da0ab21eb1d774f384cbc0056341956511d2a46802b69a106",
+        "reviewedDigest": "d89cf50285b485595a55a23cf08d99fd33506e37185fe04458197c86b90a4e8c"
+      },
+      "rest": "raffreddamento aggiuntivo non quantificato.",
+      "reviewedRecordSha256": "d89cf50285b485595a55a23cf08d99fd33506e37185fe04458197c86b90a4e8c",
+      "serves": "Circa 20 dolcetti.",
+      "source": "https://www.giallozafferano.com/recipes/brigadeiro.html",
+      "sourceOriginalId": "SRC-3d07829fc6fd6cc8",
+      "sourceReviewRevision": "CUR-20261117-FONTE-R3",
+      "steps": [
+        "Ungere una pentola alta. Scaldare a fuoco medio il latte condensato e sciogliervi il burro mescolando.",
+        "Aggiungere il cioccolato tritato. Cuocere circa 15 minuti, mescolando: il composto deve essere cremoso, compatto e staccarsi dal fondo.",
+        "Trasferire in ciotola e raffreddare a temperatura ambiente. Con mani leggermente imburrate formare palline da circa un cucchiaio.",
+        "Rotolare nelle codette e disporre nei pirottini."
+      ],
+      "temperature": "Fuoco medio; temperatura numerica non indicata."
     }
   ]
 }
