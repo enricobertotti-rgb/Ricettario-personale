@@ -102,7 +102,7 @@ function saporeRenderIndexResults(){
  el('clearSearch').hidden=!filter;
  const status=el('searchStatus');
  if(!active&&!scoped){target.innerHTML='';status.textContent='';return;}
- if(!recipeSearchCache)recipeSearchCache=saporeVisibleRecipes().map(recipeSearchIndex);
+ if(active&&!recipeSearchCache)recipeSearchCache=saporeVisibleRecipes().map(recipeSearchIndex);
  const matches=active?recipeSearch(recipeSearchCache,filter).filter(x=>saporeScope(x.r)):saporeVisibleRecipes().filter(saporeScope).sort((a,b)=>a.name.localeCompare(b.name,'it')).map(r=>({r}));
  const rows=[...new Map(matches.map(row=>[row.r.id,row])).values()];
  status.textContent=rows.length+' '+(rows.length===1?'ricetta':'ricette')+(scoped?' nella selezione':' in tutto il ricettario');
