@@ -49865,6 +49865,114 @@
       "temperature": "Forno preriscaldato; temperatura non dichiarata dalle due fonti della stessa formula. 180 °C è un riferimento orientativo da una diversa formulazione, non un dato originale.",
       "total": "20–30 minuti parziali di forno (fonte comparativa); lessatura, lavoro attivo, eventuale riposo e raffreddamento non quantificati.",
       "variants": "RadioEmiliaRomagna indica, per la stessa formulazione, di servire i dolci ricoperti di saba dopo la cottura. La fonte principale non descrive questo passaggio: è una finitura alternativa attribuita, non obbligatoria. La prima formulazione dello stesso articolo è diversa e non viene fusa con questa."
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "categories": [
+        "Secondi di pesce"
+      ],
+      "category": "Secondi di pesce",
+      "cook": "10 min circa",
+      "description": "Rotolini di pesce spada farciti con pane, pinoli e uvetta, profumati con lime e zenzero.",
+      "id": "GZ-00038",
+      "ingredients": [
+        "Pesce spada a fette 840 g",
+        "succo di lime 35 ml",
+        "zenzero fresco 10 g",
+        "pinoli 30 g",
+        "mollica di pane 115 g",
+        "uvetta 30 g",
+        "alloro 15 foglie",
+        "olio extravergine d'oliva 40 ml",
+        "sale e pepe secondo indicazioni del procedimento (dosi non specificate)."
+      ],
+      "name": "Involtini di spada a beccafico con lime e zenzero",
+      "notes": "La fonte elenca 40 ml di olio, ma ne ripartisce esplicitamente solo 30 (20 ml nella farcia, 10 ml nella teglia). Si conserva il totale originale e si segnala che l'impiego dei restanti 10 ml non è specificato; non si inventa una fase aggiuntiva. La fonte indica conservazione in frigo in contenitore chiuso per 1–2 giorni.",
+      "origin": "Ricetta ispirata alle sarde a beccafico siciliane, secondo GialloZafferano.",
+      "originalTimes": {
+        "cook": "10 min circa",
+        "prep": "30 min (fonte; include preparazione e ammollo avviato durante le altre operazioni).",
+        "rest": "Ammollo uvetta almeno 10 min, compreso nella preparazione; intiepidimento non quantificato.",
+        "total": "40 min indicativi (30+10), escluso intiepidimento non quantificato."
+      },
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "30 min (fonte; include preparazione e ammollo avviato durante le altre operazioni).",
+      "publicationUpdate": {
+        "baseAppSha256": "a810f2eac62129eef38b10b322101054a8085138fdd09d5bd57cc93baad42a62",
+        "previousAppSha256": "a810f2eac62129eef38b10b322101054a8085138fdd09d5bd57cc93baad42a62",
+        "reviewedDigest": "55120eb51d6f409e306ff3995c3cd3b0a61f8fa4387fa17ec2d3262d89c5ff62"
+      },
+      "rest": "Ammollo uvetta almeno 10 min, compreso nella preparazione; intiepidimento non quantificato.",
+      "reviewedRecordSha256": "55120eb51d6f409e306ff3995c3cd3b0a61f8fa4387fa17ec2d3262d89c5ff62",
+      "safety_notes": "Contiene pesce e glutine; verificare allergia ai pinoli. Mantenere il pesce refrigerato fino all'uso e cuocere completamente; il tempo indicato dipende dallo spessore. Refrigerare prontamente gli avanzi. Il pesce spada è ricco di mercurio: particolare cautela per gravidanza e bambini.",
+      "serves": "4 persone",
+      "source": "https://ricette.giallozafferano.it/Involtini-di-spada-a-beccafico-con-lime-e-zenzero.html",
+      "steps": [
+        "Ammollare l'uvetta lavata in 25 ml di succo di lime per almeno 10 minuti; scolarla conservando il succo.",
+        "Tritare la mollica di pane e unirvi uvetta, pinoli, zenzero grattugiato, sale e pepe. Mescolare con il liquido d'ammollo e 20 ml dell'olio previsto.",
+        "Preparare fette di spada di 4–5 mm, eliminare la pelle e salarle; distribuire uno o due cucchiaini di farcia su ciascuna, arrotolare e fermare con stecchini.",
+        "Ungere la pirofila con 10 ml di olio; sistemare i rotolini con la chiusura in basso, distribuire la farcia avanzata e intercalare l'alloro.",
+        "Bagnare con i rimanenti 10 ml di lime, quindi cuocere in forno statico preriscaldato a 180 °C per circa 10 minuti. Lasciare intiepidire leggermente."
+      ],
+      "temperature": "Forno statico 180 °C.",
+      "variants": null
+    },
+    {
+      "author": "Non dichiarato dalla fonte",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "20 min statico per teglia oppure 10 min ventilato per teglia.",
+      "description": "Piccoli lievitati dolci con yogurt greco, formati a cornetto o nastrina.",
+      "id": "GZ-03342",
+      "ingredients": [
+        "Farina Manitoba 280 g",
+        "Farina 00 260 g",
+        "Yogurt greco 250 g",
+        "Latte intero 120 g",
+        "Burro morbido 60 g",
+        "Zucchero semolato 60 g",
+        "Zucchero di canna 30 g (finitura delle nastrine)",
+        "Vaniglia 1 baccello",
+        "Lievito di birra secco 6 g",
+        "Sale fino 8 g",
+        "Latte intero q.b. per spennellare"
+      ],
+      "name": "Brioches allo yogurt senza uova",
+      "notes": "La fonte italiana precisa 6 g di lievito secco (oppure 18 g fresco). Dichiara circa 27 pezzi, 16 triangoli e 11 quadrati; la descrizione di tre strisce da 10 cm e quadrati da 8 cm non determina un taglio univoco. Conservare la resa dichiarata senza inventare misure o pezzature: formare le nastrine ripartendo la seconda metà. La fonte indica 1–2 giorni in sacchetto per alimenti.",
+      "origin": "Non dichiarata come specifica origine regionale dalla fonte italiana.",
+      "originalTimes": {
+        "cook": "20 min statico per teglia oppure 10 min ventilato per teglia.",
+        "prep": "60 min dichiarati dalla fonte.",
+        "rest": "Almeno 2 h prima lievitazione, 10–12 h in frigo, 2–3 h rinvenimento; 10 min di rilassamento per ciascuna metà, la seconda può sovrapporsi alla cottura della prima.",
+        "total": "Almeno 15 h 30 min quantificate (60 min attivi + 2 h + 10 h + 2 h + 10 min + 20 min per una teglia); per due teglie consecutive aggiungere il secondo tempo di cottura; tempi ulteriori e raffreddamento non quantificati."
+      },
+      "originalYield": "Circa 27 pezzi (16 cornetti e 11 nastrine secondo la resa complessiva indicata).",
+      "photo": null,
+      "prep": "60 min dichiarati dalla fonte.",
+      "publicationUpdate": {
+        "baseAppSha256": "501b61b53d18a1911fc4c4ad7a34ad0323c9156215082b7e918d404f83b15bda",
+        "previousAppSha256": "501b61b53d18a1911fc4c4ad7a34ad0323c9156215082b7e918d404f83b15bda",
+        "reviewedDigest": "601c4fd320a354f6dbd7b92306aa5db111e3784290d31298f92c9aac5363d6e8"
+      },
+      "rest": "Almeno 2 h prima lievitazione, 10–12 h in frigo, 2–3 h rinvenimento; 10 min di rilassamento per ciascuna metà, la seconda può sovrapporsi alla cottura della prima.",
+      "reviewedRecordSha256": "601c4fd320a354f6dbd7b92306aa5db111e3784290d31298f92c9aac5363d6e8",
+      "safety_notes": "Contiene glutine e latte. Conservare l'impasto coperto in frigorifero durante la maturazione; cuocere completamente e far raffreddare prima di confezionare.",
+      "serves": "Circa 27 pezzi (16 cornetti e 11 nastrine secondo la resa complessiva indicata).",
+      "source": "https://www.giallozafferano.com/recipes/yogurt-brioches-without-eggs.html",
+      "steps": [
+        "Setacciare le farine e mescolarle al lievito secco. Con il gancio della planetaria incorporare zucchero semolato, latte a temperatura ambiente a filo, yogurt, semi di vaniglia e infine sale.",
+        "Quando l'impasto si stacca dalla ciotola, incorporare gradualmente il burro morbido; lavorare fino a ottenere una massa liscia e incordata.",
+        "Arrotondare e far raddoppiare, coperto, a 28–30 °C per almeno 2 ore. Stendere a rettangolo, ripiegare i lati e arrotondare ancora; coprire e far maturare in frigorifero 10–12 ore o tutta la notte.",
+        "Lasciare rinvenire 2–3 ore fuori dal frigorifero, quindi dividere in due metà. Stendere la prima a 40×28 cm e far rilassare almeno 10 minuti; ricavare 16 triangoli con base di 9 cm e arrotolare dalla base alla punta.",
+        "Spennellare i cornetti con latte e cuocere in forno statico a 180 °C per circa 20 minuti (alternativa ventilata 160 °C per 10 minuti).",
+        "Stendere la seconda metà a 30×30 cm, far rilassare 10 minuti e suddividere in strisce e quadrati; pizzicare al centro, incidere le estremità e torcere a nastrina. La resa dichiarata è 11 nastrine; vedere nota sulle misure.",
+        "Spennellare le nastrine con latte, cospargere con lo zucchero di canna e cuocere con la stessa modalità. Far raffreddare."
+      ],
+      "temperature": "Lievitazione 28–30 °C; forno statico 180 °C o ventilato 160 °C.",
+      "variants": "Forma a cornetto o a nastrina; lievito fresco 18 g in alternativa ai 6 g secchi, come da fonte."
     }
   ]
 }
