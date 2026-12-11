@@ -239,6 +239,29 @@ function assertOriginal(env, exceptions = []) {
 
   // Keep these independent so one failed regression does not hide the others.
   const additional = [
+    ['distinct identities with matching culinary fields require a bound review', async () => {
+      const first = independent;
+      const second = { ...first, id: 'VARIANT-2', name: 'Regional variant',
+        description: 'Original serving detail', source: 'https://example.invalid/variant-2' };
+      const decision = { decision: 'distinct_variant', reviewedDigest: second.reviewedRecordSha256,
+        reason: 'Source documents a distinct serving form.', comparedAppIds: [first.id] };
+      for (const proof of [null, { ...decision, comparedAppIds: [] }, { ...decision, reviewedDigest: '0'.repeat(64) }]) {
+        const env = await start({ feed: [first, { ...second, publicationPreflight: proof }] });
+        assert.ok(find(env, first.id));
+        assert.equal(find(env, second.id), undefined);
+        assert.equal(env.sandbox.window.__saporeCatalogLoad.status, 'partial');
+      }
+      const env = await start({ feed: [first, { ...second, publicationPreflight: decision }] });
+      assert.ok(find(env, first.id));
+      assert.equal(find(env, second.id).description, second.description);
+      assert.equal(env.sandbox.window.__saporeCatalogLoad.status, 'loaded');
+    }],
+    ['repeated feed ID leaves its baseline intact and independent recipes available', async () => {
+      const env = await start({ feed: [inlineUpdate, { ...inlineUpdate, name: 'Ambiguous' }, independent] });
+      assertOriginal(env);
+      assert.ok(find(env, independent.id));
+      assert.equal(env.sandbox.window.__saporeCatalogLoad.status, 'partial');
+    }],
     ['metadata-only update with a wrong immutable baseline remains a visible conflict', async () => {
       const reviewed = 'e'.repeat(64);
       for (const baseline of [original[0], editorial[0]]) {

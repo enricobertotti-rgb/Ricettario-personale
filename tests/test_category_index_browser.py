@@ -16,7 +16,8 @@ url = f'http://127.0.0.1:{server.server_port}/app/'
 report = []
 try:
  with sync_playwright() as p:
-  browser = p.chromium.launch(channel='chrome', headless=True, args=['--no-sandbox'])
+  launch = {'executable_path': os.environ['SAPORE_BROWSER_EXECUTABLE']} if os.environ.get('SAPORE_BROWSER_EXECUTABLE') else {'channel': 'chrome'}
+  browser = p.chromium.launch(**launch, headless=True, args=['--no-sandbox'])
   for width, height in [(1440, 900), (390, 844), (768, 1024)]:
    page = browser.new_page(viewport={'width': width, 'height': height})
    errors = []

@@ -188,9 +188,24 @@ async function loadPublishedRecipesR15(){
     if(data.schema!=='sapore.app.published.v1'||!Array.isArray(data.recipes))throw new Error('Invalid publication manifest');
     const normUrl=value=>{try{const u=new URL(value);if(!/^https?:$/.test(u.protocol))return '';return u.hostname.toLowerCase().replace(/^www\./,'')+decodeURIComponent(u.pathname).toLowerCase().replace(/\/$/,'')}catch(_){return ''}};
     const ids=new Map(RECIPES.map(r=>[r.id,r]));
-    const fingerprints=new Map(RECIPES.map(r=>[publicationFingerprint(r),r.id]));
-    const sourceIds=new Map();
-    for(const r of RECIPES){const u=normUrl(r.source);if(u)sourceIds.set(u,[...(sourceIds.get(u)||[]),r.id]);}
+    const fingerprints = new Map(), sourceIds = new Map();
+    function indexRecord(row, add) {
+      for (const [index, key] of [[fingerprints, publicationFingerprint(row)], [sourceIds, normUrl(row.source)]]) {
+        if (!key) continue;
+        if (add) {
+          if (!index.has(key)) index.set(key, new Set());
+          index.get(key).add(row.id);
+        } else {
+          index.get(key)?.delete(row.id);
+        }
+      }
+    }
+    for (const row of RECIPES) indexRecord(row, true);
+    const seenIds = new Set(), repeatedIds = new Set();
+    for (const row of data.recipes) {
+      if (seenIds.has(row?.id)) repeatedIds.add(row?.id);
+      seenIds.add(row?.id);
+    }
     const accepted=[],updates=[],skipped=[];
     for(const r of data.recipes){
       const reject=(reason,existingId)=>skipped.push({id:r?.id||null,reason,existingId:existingId||null});
@@ -200,6 +215,14 @@ async function loadPublishedRecipesR15(){
          !/^[a-f0-9]{64}$/.test(r.reviewedRecordSha256||'')||r.photo!=null){reject('invalid_record');continue;}
       const url=normUrl(r.source),fp=publicationFingerprint(r);
       if(!url){reject('invalid_source');continue;}
+      if (repeatedIds.has(r.id)) {reject('duplicate_feed_id', r.id);continue;}
+      const relatedContent = [...(fingerprints.get(fp) || [])].filter(id => id !== r.id);
+      const decision = r.publicationPreflight;
+      function reviewedVariant(matches) {
+        return decision?.decision === 'distinct_variant' && decision.reviewedDigest === r.reviewedRecordSha256 &&
+          typeof decision.reason === 'string' && decision.reason.trim() && Array.isArray(decision.comparedAppIds) &&
+          matches.every(id => decision.comparedAppIds.includes(id));
+      }
       const proof=r.publicationUpdate;
       if(proof&&(!/^[a-f0-9]{64}$/.test(proof.baseAppSha256||'')||!/^[a-f0-9]{64}$/.test(proof.previousAppSha256||'')||proof.reviewedDigest!==r.reviewedRecordSha256)){reject('invalid_update_proof');continue;}
       // Until R4.1 is validated, an absent update ID might depend on that
@@ -218,20 +241,20 @@ async function loadPublishedRecipesR15(){
           proof.baseAppSha256===previous.publicationUpdate.baseAppSha256&&proof.previousAppSha256===baselineHash;
         const directBaseline=(immutable||!previous.publicationUpdate)&&proof?.baseAppSha256===baselineHash;
         if(proof?.reviewedDigest===r.reviewedRecordSha256&&(directBaseline||nativeSuccessor)){
-          if(fingerprints.has(fp)&&fingerprints.get(fp)!==r.id){reject('exact_content_duplicate',fingerprints.get(fp));continue;}
-          updates.push(r);ids.set(r.id,r);fingerprints.delete(publicationFingerprint(previous));fingerprints.set(fp,r.id);
-          const oldUrl=normUrl(previous.source);sourceIds.set(oldUrl,(sourceIds.get(oldUrl)||[]).filter(id=>id!==r.id));
-          sourceIds.set(url,[...(sourceIds.get(url)||[]),r.id]);continue;
+          if (relatedContent.length && !reviewedVariant(relatedContent)) {reject('content_needs_review',relatedContent[0]);continue;}
+          updates.push(r);
+          ids.set(r.id,r);
+          indexRecord(previous,false);
+          indexRecord(r,true);
+          continue;
         }
         reject('id_conflict',r.id);continue;
       }
-      if(fingerprints.has(fp)){reject('exact_content_duplicate',fingerprints.get(fp));continue;}
-      // An URL match is a review signal, never proof that two recipes are identical.
-      const matches=sourceIds.get(url)||[];
-      const decision=r.publicationPreflight;
-      if(matches.length&&!(decision?.decision==='distinct_variant'&&decision.reviewedDigest===r.reviewedRecordSha256&&
-          decision.reason&&matches.every(id=>decision.comparedAppIds?.includes(id)))){reject('same_source_needs_review',matches[0]);continue;}
-      accepted.push(r);ids.set(r.id,r);fingerprints.set(fp,r.id);sourceIds.set(url,[...matches,r.id]);
+      const matches = [...relatedContent, ...(sourceIds.get(url) || [])];
+      if (matches.length && !reviewedVariant(matches)) {reject('identity_needs_review',matches[0]);continue;}
+      accepted.push(r);
+      ids.set(r.id,r);
+      indexRecord(r,true);
     }
     for(const r of updates){const index=RECIPES.findIndex(old=>old.id===r.id);if(index>=0)RECIPES[index]=r;}
     RECIPES.push(...accepted);

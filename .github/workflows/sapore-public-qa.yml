@@ -97,6 +97,10 @@ jobs:
         env:
           SAPORE_DISPLAY_TEST_OUT: recipe-display-qa-artifacts
         run: python tests/test_recipe_display_browser.py
+      - name: Verify catalog recovery and country navigation
+        run: |
+          SAPORE_CHROMIUM="$(command -v google-chrome)" python tests/test_catalog_loading_browser.py
+          python tests/test_category_index_browser.py
       - name: Test live desktop and mobile
         run: python tools/sapore_pages_smoke_r16.py
       - name: Verify recovered photographs and recipe bindings

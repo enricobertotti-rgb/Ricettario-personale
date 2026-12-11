@@ -31,6 +31,12 @@ def check(value, name):
         raise AssertionError(name)
 
 
+def require_complete_catalog(page):
+    page.wait_for_function("window.__saporeCatalogReady !== undefined", timeout=20000)
+    state = page.evaluate("window.__saporeCatalogReady")
+    check(state["status"] == "loaded", "incomplete catalog: " + state["status"])
+
+
 def check_cold_recipe_links(browser, record, label, width, height, mobile):
     """A new incognito context per URL proves the initial asynchronous load.
 
@@ -57,7 +63,7 @@ def check_cold_recipe_links(browser, record, label, width, height, mobile):
                 response = cold_page.goto(URL + "#recipe=" + value,
                                           wait_until="domcontentloaded", timeout=60000)
                 check(response is not None and response.status == 200, "cold deep link HTTP failure")
-                cold_page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'", timeout=20000)
+                require_complete_catalog(cold_page)
                 cold_page.wait_for_function(
                     "title => document.getElementById('recipeTitle')?.textContent === title",
                     arg=target["title"], timeout=20000,
@@ -112,7 +118,7 @@ def run_mode(browser, label, width, height, mobile=False):
         record["http"] = response.status
         check(response.status == 200, "HTTP status not 200")
         page.wait_for_selector("#indexToggle", timeout=20000)
-        page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'", timeout=20000)
+        require_complete_catalog(page)
         check("Sapore" in page.title(), "wrong document title")
 
         # Audit every loaded recipe, not only the release canary and screenshots.
@@ -265,12 +271,12 @@ def run_mode(browser, label, width, height, mobile=False):
         check(record["pantry"], "pantry results panel absent")
         for target in (TARGET.get("recipes", [TARGET]) if TARGET else []):
             page.goto(URL + "#recipe=" + target["source_id"], wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'", timeout=20000)
+            require_complete_catalog(page)
             page.wait_for_selector("#recipeTitle", timeout=20000)
             check(page.locator("#recipeTitle").inner_text() == target["title"], "published recipe title missing: " + target["source_id"])
             if quote(target["source_id"], safe="") != target["source_id"]:
                 page.goto(URL + "#recipe=" + quote(target["source_id"], safe=""), wait_until="domcontentloaded", timeout=60000)
-                page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'", timeout=20000)
+                require_complete_catalog(page)
                 page.wait_for_selector("#recipeTitle", timeout=20000)
                 check(page.locator("#recipeTitle").inner_text() == target["title"], "encoded recipe deep link missing")
             actual = page.evaluate("id=>RECIPES.filter(r=>r.id===id)", target["source_id"])

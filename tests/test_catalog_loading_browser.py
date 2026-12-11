@@ -132,7 +132,10 @@ def run():
                 context, page, faults, calls, errors = fresh(browser, width, height, url, r41=True)
                 partial = catalog(page)
                 assert calls[R15] == 1
-                assert len(partial) == len(healthy) - len(EDITORIAL)
+                # R15 revisions of native IDs also wait until R4.1 rules out a missing baseline.
+                independent_ids = {row["id"] for row in PUBLISHED if not row.get("publicationUpdate")}
+                assert set(partial) == set(INLINE_BY_ID) | independent_ids
+                assert all(partial[rid] == healthy[rid] for rid in partial)
                 assert page.locator("#saporeCatalogStatus").is_visible()
                 assert page.locator("#saporeCatalogStatus").evaluate("node => node.parentElement.id") == "app"
                 page.screenshot(path=str(OUT / f"catalog-partial-{width}.png"))
