@@ -50228,6 +50228,164 @@
         "Rotolare nelle codette e disporre nei pirottini."
       ],
       "temperature": "Fuoco medio; temperatura numerica non indicata."
+    },
+    {
+      "author": "LuCake",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "100 min dichiarati; zucca 60–70 min e brownie 40–45 min, totale cotture 100–115 min.",
+      "description": "Brownies variegati con una crema di zucca e formaggio spalmabile.",
+      "id": "GZ-02551",
+      "ingredients": [
+        "Per il brownie: cioccolato fondente 55% 225 g",
+        "Burro 110 g",
+        "Farina 00 100 g",
+        "Zucchero 80 g",
+        "Zucchero di canna 80 g",
+        "Uova grandi 2",
+        "Lievito per dolci 4 g",
+        "Zenzero, cannella e noce moscata q.b.",
+        "Sale 1 pizzico",
+        "Per la purea e la crema: zucca pulita 600 g",
+        "Formaggio spalmabile 120 g",
+        "Uovo grande 1",
+        "Zucchero 40 g",
+        "Zenzero, cannella e noce moscata q.b."
+      ],
+      "name": "Brownies zucca e cioccolato",
+      "notes": "La fonte GZ attribuita a LuCake indica circa 250 g di purea, ma usa 125 g nella base e 160 g nella crema: servono 285 g. Il peso di purea è variabile con la perdita d'acqua; verificare di averne 285 g prima di dividere, senza diluire. Sul sito dell'autore (https://www.lucake.it/brownies-zucca-e-cioccolato/) sono invece indicati 125+125 g e 110 g di formaggio, con cotture differenti: è una formulazione distinta, non una correzione silenziosa della versione GZ. Le spezie sono elencate anche per il brownie ma la sequenza inglese non esplicita quando aggiungerle; l'autore le incorpora con farina e lievito.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "100 min dichiarati; zucca 60–70 min e brownie 40–45 min, totale cotture 100–115 min.",
+        "prep": "30 min dichiarati dalla fonte GZ.",
+        "rest": "Raffreddamenti della zucca, cioccolato e dolce non quantificati.",
+        "total": "130 min dichiarati; somma prep e cotture 130–145 min se consecutive, oltre raffreddamenti non quantificati."
+      },
+      "originalYield": "9 porzioni / stampo 20 × 20 cm",
+      "photo": null,
+      "prep": "30 min dichiarati dalla fonte GZ.",
+      "publicationUpdate": {
+        "baseAppSha256": "d8bae47b8c26068ff8ded80f4ebdebdb4fed28bcb3ee5d73e5decbad6b9e97bc",
+        "previousAppSha256": "d8bae47b8c26068ff8ded80f4ebdebdb4fed28bcb3ee5d73e5decbad6b9e97bc",
+        "reviewedDigest": "1838a50020dcaa5350ed9a945845d674a589afd3cbc4fb005240b1eebc2ac704"
+      },
+      "rest": "Raffreddamenti della zucca, cioccolato e dolce non quantificati.",
+      "reviewedRecordSha256": "1838a50020dcaa5350ed9a945845d674a589afd3cbc4fb005240b1eebc2ac704",
+      "safety_notes": "Contiene glutine, latte e uova. La fonte GZ indica conservazione in frigorifero per 2 giorni in contenitore chiuso.",
+      "serves": "9 porzioni / stampo 20 × 20 cm",
+      "source": "https://www.giallozafferano.com/recipes/pumpkin-and-chocolate-brownies.html",
+      "steps": [
+        "Affettare la zucca pulita, cuocerla in forno statico a circa 175 °C per 60–70 minuti, lasciarla raffreddare e frullarla. Pesare la purea: per le dosi operative pubblicate occorrono 285 g complessivi (vedi nota).",
+        "Fondere a bagnomaria il cioccolato con il burro; intiepidire, aggiungere gli zuccheri, le uova, il sale e 125 g di purea.",
+        "Incorporare farina e lievito setacciati; tenere da parte 40 g di impasto, versare il resto nello stampo foderato.",
+        "Amalgamare formaggio, 160 g di purea, zucchero, spezie e uovo; distribuire sulla base.",
+        "Con l'impasto riservato creare un disegno variegato sulla superficie. Cuocere a circa 175 °C per 40–45 minuti nel ripiano inferiore; raffreddare prima del taglio."
+      ],
+      "temperature": "Forno statico circa 175 °C (350 °F nella versione inglese).",
+      "variants": null
+    },
+    {
+      "author": null,
+      "categories": [
+        "Uova e secondi vegetariani"
+      ],
+      "category": "Uova e secondi vegetariani",
+      "cook": "55 min dichiarati; padella 5+2+5 min e forno 55 min, totale delle cotture quantificate circa 67 min.",
+      "description": "Frittata al forno con ravanelli, carote e asparagi.",
+      "id": "GZ-01939",
+      "ingredients": [
+        "Ravanelli 360 g",
+        "Carote 250 g",
+        "Asparagi 500 g",
+        "Uova 8",
+        "Grana Padano DOP 60 g",
+        "Olio extravergine d’oliva 40 g",
+        "Timo q.b.",
+        "Sale fino q.b.",
+        "Pepe nero q.b.",
+        "Scalogno q.b. (presente nel procedimento della fonte, quantità non dichiarata)"
+      ],
+      "name": "Frittata ai ravanelli",
+      "notes": "La fonte italiana elenca 60 g di Grana e prevede lo scalogno nel procedimento senza quantificarlo nella lista ingredienti. L'indicazione q.b. è editoriale; si conserva il dosaggio italiano del formaggio. I ravanelli entrano crudi e cuociono in forno, come chiarito dalla redazione della fonte il 20 luglio 2022.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "55 min dichiarati; padella 5+2+5 min e forno 55 min, totale delle cotture quantificate circa 67 min.",
+        "prep": "30 min dichiarati dalla fonte.",
+        "rest": "Intiepidimento delle verdure e della frittata non quantificato.",
+        "total": "85 min dichiarati (30+55); lavorazione e cotture sommate 97 min se non sovrapposte, esclusi raffreddamenti. Il dato di preparazione può comprendere la padella."
+      },
+      "originalYield": "6 persone / teglia 24 cm",
+      "photo": null,
+      "prep": "30 min dichiarati dalla fonte.",
+      "publicationUpdate": {
+        "baseAppSha256": "04024c10b06076b2cb78fa91dbfb191205beb3ca00dd16084f39d7a35de4891f",
+        "previousAppSha256": "04024c10b06076b2cb78fa91dbfb191205beb3ca00dd16084f39d7a35de4891f",
+        "reviewedDigest": "128ef1da4b3833bba1e402ce6aa57968e1089b5cc5821e256a54182218f36aeb"
+      },
+      "rest": "Intiepidimento delle verdure e della frittata non quantificato.",
+      "reviewedRecordSha256": "128ef1da4b3833bba1e402ce6aa57968e1089b5cc5821e256a54182218f36aeb",
+      "safety_notes": "Contiene uova e latte. Conservare in frigorifero prontamente; la fonte indica fino a due giorni.",
+      "serves": "6 persone / teglia 24 cm",
+      "source": "https://ricette.giallozafferano.it/Frittata-ai-ravanelli.html",
+      "steps": [
+        "Mondare le verdure; affettare sottilmente i ravanelli e tagliare carote e gambi di asparagi a rondelle, riservando le punte.",
+        "Far appassire lo scalogno tritato in poco olio a fiamma bassa per circa 5 minuti; aggiungere le carote per 2 minuti, poi asparagi e timo per circa 5 minuti. Salare, pepare e intiepidire.",
+        "Sbattere le uova con sale, pepe e Grana grattugiato; incorporare le verdure cotte e i ravanelli crudi.",
+        "Distribuire in una teglia da 24 cm con carta forno, disporre le punte degli asparagi sulla superficie e cuocere a 180 °C per 55 minuti.",
+        "Servire tiepida."
+      ],
+      "temperature": "Forno 180 °C.",
+      "variants": null
+    },
+    {
+      "author": null,
+      "categories": [
+        "Gelati, sorbetti e granite"
+      ],
+      "category": "Gelati, sorbetti e granite",
+      "cook": "5 min dichiarati per la stracciatella.",
+      "description": "Gelato di latte, panna e vaniglia con scaglie di cioccolato fondente.",
+      "id": "GZ-02748",
+      "ingredients": [
+        "Latte intero 600 ml",
+        "Cioccolato fondente 100 g",
+        "Panna fresca liquida 250 g",
+        "Zucchero 250 g",
+        "Bacca di vaniglia 1"
+      ],
+      "name": "Gelato alla stracciatella",
+      "notes": "La pagina della stracciatella rinvia alla ricetta ufficiale del gelato alla vaniglia (https://www.giallozafferano.com/recipes/Vanilla-Ice-Cream.html) per la tecnica, non per sostituire le dosi specifiche. Si mantiene il latte in ml. La resa di circa 1 kg è indicativa, non verificata con una pesatura.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "5 min dichiarati per la stracciatella.",
+        "prep": "40 min dichiarati (comprendono la mantecatura di circa 30 min).",
+        "rest": "Almeno 2 ore in frigorifero e 3 ore in freezer, oltre raffreddamento iniziale non quantificato.",
+        "total": "Almeno 5 ore e 45 min sommando preparazione, cottura e riposi dichiarati; oltre raffreddamento non quantificato."
+      },
+      "originalYield": "Circa 1 kg dichiarato",
+      "photo": null,
+      "prep": "40 min dichiarati (comprendono la mantecatura di circa 30 min).",
+      "publicationUpdate": {
+        "baseAppSha256": "6a9415bf56cbc2dbbfc9a5b3748bef389625aeec86f0b14a552c686a4fea9db6",
+        "previousAppSha256": "6a9415bf56cbc2dbbfc9a5b3748bef389625aeec86f0b14a552c686a4fea9db6",
+        "reviewedDigest": "d8521ad34da431f1dec7ef155be7a543103260de6136e38533e1521f1461b8b5"
+      },
+      "rest": "Almeno 2 ore in frigorifero e 3 ore in freezer, oltre raffreddamento iniziale non quantificato.",
+      "reviewedRecordSha256": "d8521ad34da431f1dec7ef155be7a543103260de6136e38533e1521f1461b8b5",
+      "safety_notes": "Contiene latte; raffreddare rapidamente la miscela, usare attrezzatura pulita e mantenere congelato. La fonte indica fino a una settimana in contenitore ermetico in freezer.",
+      "serves": "Circa 1 kg dichiarato",
+      "source": "https://www.giallozafferano.com/recipes/Stracciatella-Ice-Cream.html",
+      "steps": [
+        "Aprire la vaniglia e raschiare i semi. Unire latte, panna, zucchero, semi e baccello in un pentolino.",
+        "Scaldare mescolando per sciogliere lo zucchero e avvicinarsi al bollore, poi togliere il baccello. Far raffreddare rapidamente e refrigerare per almeno 2 ore, come indicato nella scheda della stracciatella.",
+        "Mantecare nella gelatiera per circa 30 minuti o fino a consistenza cremosa, secondo la tecnica della base alla vaniglia richiamata dalla fonte.",
+        "Tritare finemente il cioccolato; aggiungerlo nell'ultimo minuto di mantecatura.",
+        "Trasferire in un contenitore chiuso e riporre in freezer per almeno 3 ore."
+      ],
+      "temperature": "Miscela prossima al bollore, poi raffreddamento e congelamento; nessuna temperatura numerica dichiarata.",
+      "variants": null
     }
   ]
 }
