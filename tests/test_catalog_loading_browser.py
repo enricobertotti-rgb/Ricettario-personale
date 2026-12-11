@@ -211,10 +211,15 @@ def run():
                 context, page, faults, calls, errors = fresh(
                     browser, width, height, url, hash_id=EDITORIAL_ID,
                     held_r15=held, wait=False)
-                page.wait_for_function("window.__saporeEditorialImport?.status === 'loaded' && window.__saporeCatalogLoad?.status === 'loading'")
+                # R4.1 can finish before Playwright has intercepted the R15 request.
+                page.expose_function("testR15IsHeld", lambda: bool(held))
+                page.wait_for_function("""async () =>
+                    window.__saporeEditorialImport?.status === 'loaded' &&
+                    window.__saporeCatalogLoad?.status === 'loading' && await window.testR15IsHeld()
+                """)
                 inline_editorial_ids = {row["id"] for row in INLINE + EDITORIAL}
                 target = next(row["id"] for row in PUBLISHED if row["id"] not in inline_editorial_ids)
-                assert held, "the R15 HTTP response is held by the test"
+                assert len(held) == 1, "exactly one R15 request is held by the test"
                 page.evaluate("""id => new Promise(resolve => {
                     window.addEventListener('hashchange', () => resolve(), {once:true});
                     window.location.hash = '#recipe=' + id;
