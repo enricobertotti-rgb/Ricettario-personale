@@ -49973,6 +49973,173 @@
       ],
       "temperature": "Lievitazione 28–30 °C; forno statico 180 °C o ventilato 160 °C.",
       "variants": "Forma a cornetto o a nastrina; lievito fresco 18 g in alternativa ai 6 g secchi, come da fonte."
+    },
+    {
+      "author": "Non dichiarato nella scheda sorgente",
+      "categories": [
+        "Pizze e lievitati salati"
+      ],
+      "category": "Pizze e lievitati salati",
+      "cook": "40 min complessivi dichiarati; circa 11 min per unità (8+3).",
+      "description": "Pizza romana bianca ad alta idratazione, con autolisi, pieghe e lunga maturazione in frigorifero.",
+      "id": "GZ-02465",
+      "ingredients": [
+        "Farina tipo 0 1 kg (W 350)",
+        "Acqua fredda 750 g",
+        "Sale fino 20 g",
+        "Lievito di birra fresco 6 g",
+        "Per condire: olio extravergine d'oliva q.b."
+      ],
+      "name": "Pizza bianca romana",
+      "notes": "GialloZafferano dichiara quattro pizze nella resa, ma descrive sei panetti da circa 280 g. La massa teorica dell'impasto, senza condimento, è 1.776 g; sei panetti da 280 g danno 1.680 g. La differenza di 96 g non è spiegata dalla fonte. Si conservano ingredienti, resa dichiarata e procedimento, senza correggere arbitrariamente le dosi. I 40 minuti di cottura dichiarati non coincidono con gli 11 minuti per singola pizza.",
+      "origin": "Ricetta romana, secondo GialloZafferano.",
+      "originalTimes": {
+        "cook": "40 min complessivi dichiarati; circa 11 min per unità (8+3).",
+        "prep": "30 min dichiarati dalla fonte; durata delle singole operazioni attive non separata.",
+        "rest": "Autolisi 30 min, riposo 10 min, intervalli tra tre serie di pieghe 5–10 min, lievitazione 60 min, frigorifero 24 h, ultima lievitazione circa 90 min.",
+        "total": "Riposi consecutivi quantificati almeno 27 h 20 min (due intervalli da 5 min); più lavoro attivo e cottura. Totale complessivo non univoco."
+      },
+      "originalYield": "4 pizze secondo lista ingredienti; 6 porzioni nel procedimento",
+      "photo": null,
+      "prep": "30 min dichiarati dalla fonte; durata delle singole operazioni attive non separata.",
+      "publicationUpdate": {
+        "baseAppSha256": "41ed7a29cde08648f655d910a1a64b0ef3312a146f84d92b78edfccfa543e8f7",
+        "previousAppSha256": "41ed7a29cde08648f655d910a1a64b0ef3312a146f84d92b78edfccfa543e8f7",
+        "reviewedDigest": "ddd25f833281eb229f8403efa8b08dd30b8a3fda80edf628d361be657fe16697"
+      },
+      "rest": "Autolisi 30 min, riposo 10 min, intervalli tra tre serie di pieghe 5–10 min, lievitazione 60 min, frigorifero 24 h, ultima lievitazione circa 90 min.",
+      "reviewedRecordSha256": "ddd25f833281eb229f8403efa8b08dd30b8a3fda80edf628d361be657fe16697",
+      "safety_notes": "Contiene glutine. Conservare l'impasto in frigorifero nella fase di maturazione; maneggiare con cautela teglia e griglia molto calde.",
+      "serves": "4 pizze secondo lista ingredienti; 6 porzioni nel procedimento",
+      "source": "https://www.giallozafferano.es/recetas/pizza-blanca-romana.html",
+      "steps": [
+        "Mescolare la farina con 650 g di acqua fredda fino a idratarla; coprire e lasciare in autolisi per 30 minuti.",
+        "Aggiungere il lievito sbriciolato, poi l'acqua restante poco per volta e il sale. Lavorare fino a ottenere un impasto molto idratato senza aggiungere farina.",
+        "Eseguire pieghe di rinforzo sul piano, riposare 10 minuti e ripetere tre serie di pieghe in ciotola, distanziate di 5–10 minuti.",
+        "Stendere delicatamente in un velo, ripiegare e formare una palla. Lasciare lievitare un'ora a temperatura ambiente e poi 24 ore in frigorifero.",
+        "Suddividere, come da procedimento della fonte, in sei panetti da circa 280 g; ripiegare e lasciare raddoppiare per circa 90 minuti in contenitori oliati.",
+        "Stendere le porzioni con olio, imprimendo le dita per ottenere la forma allungata. Salare in superficie se desiderato.",
+        "Cuocere su una teglia preriscaldata alla massima temperatura del forno: circa 8 minuti in modalità statica, poi 3 minuti sulla griglia in modalità ventilata."
+      ],
+      "temperature": "Forno alla massima temperatura, prima statico poi ventilato; valore numerico non specificato nella scheda.",
+      "variants": null
+    },
+    {
+      "author": "Non dichiarato nella scheda sorgente",
+      "categories": [
+        "Piatti unici e cucine del mondo"
+      ],
+      "category": "Piatti unici e cucine del mondo",
+      "cook": "30 min dichiarati; fasi quantificate per una padellata: 10 + 4–5 + 10 = 24–25 min.",
+      "description": "Ravioli di pasta sottile ripieni di tofu e verdure, rosolati sul fondo e cotti coperti con acqua.",
+      "id": "GZ-03848",
+      "ingredients": [
+        "Pasta (circa 40 gyoza): farina 00 200 g",
+        "Acqua calda 90 g",
+        "Sale q.b.",
+        "Ripieno: tofu 100 g",
+        "Cavolo 100 g",
+        "Funghi Pleurotus medi 2",
+        "Funghi shiitake piccoli 3",
+        "Carote medie 2",
+        "Cipollotto piccolo 1",
+        "Aglio 2 spicchi",
+        "Zenzero fresco 60 g",
+        "Salsa di soia 40 g",
+        "Olio di sesamo 10 g",
+        "Salsa sriracha 6 g",
+        "Olio di girasole q.b.",
+        "Cottura: acqua 200 g",
+        "Olio di sesamo 10 g",
+        "Olio di girasole q.b.",
+        "Salsa: salsa di soia 50 g",
+        "Aceto di riso 50 g"
+      ],
+      "name": "Gyoza vegetariani",
+      "notes": "La fonte indica circa 40 gyoza per 8 persone e porzioni di pasta da 15 g, ma 200 g di farina e 90 g di acqua danno circa 290 g di impasto, ossia 7,25 g teorici per 40 pezzi, prima del sale. Le indicazioni non coincidono: non modificare le dosi per far quadrare la resa; considerare lo spessore e il diametro riportati dalla fonte. La fonte ammette il congelamento dei gyoza da crudi.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "30 min dichiarati; fasi quantificate per una padellata: 10 + 4–5 + 10 = 24–25 min.",
+        "prep": "90 min dichiarati dalla fonte.",
+        "rest": "Riposo della pasta e raffreddamento del ripieno non quantificati.",
+        "total": "120 min indicativi dichiarati (90+30); riposi non separatamente quantificati, eventuali più padellate non conteggiate a parte."
+      },
+      "originalYield": "circa 40 gyoza / 8 persone",
+      "photo": null,
+      "prep": "90 min dichiarati dalla fonte.",
+      "publicationUpdate": {
+        "baseAppSha256": "f50c758be0580ffd0eb5863269d0685d44c7654cfcb1c9273c4a1477088465c1",
+        "previousAppSha256": "f50c758be0580ffd0eb5863269d0685d44c7654cfcb1c9273c4a1477088465c1",
+        "reviewedDigest": "e8296c19b4d2965953c53435315cc32e11738c91ed8bbf5bcc0b2d6a18dca1dd"
+      },
+      "rest": "Riposo della pasta e raffreddamento del ripieno non quantificati.",
+      "reviewedRecordSha256": "e8296c19b4d2965953c53435315cc32e11738c91ed8bbf5bcc0b2d6a18dca1dd",
+      "safety_notes": "Contiene glutine, soia e sesamo. Raffreddare il ripieno prontamente, mantenere refrigerato fino all'uso e cuocere completamente; congelare da crudi in condizioni igieniche, senza ricongelare un prodotto scongelato non cotto.",
+      "serves": "circa 40 gyoza / 8 persone",
+      "source": "https://www.giallozafferano.com/recipes/vegetarian-gyoza.html",
+      "steps": [
+        "Impastare farina, sale e acqua calda fino a ottenere una pasta liscia; avvolgerla e lasciarla riposare.",
+        "Pulire e tritare cavolo, carote, funghi, cipollotto, aglio, tofu e zenzero.",
+        "Saltare il trito in poco olio di girasole per circa 10 minuti; fuori dal fuoco aggiungere salsa di soia, olio di sesamo e sriracha. Lasciare raffreddare.",
+        "Formare porzioni di ripieno di circa 10 g. La fonte indica porzioni di pasta di 15 g; stenderle a circa 1 mm e ricavare dischi di circa 8 cm. Farcire, ripiegare a mezzaluna e sigillare con le pieghe.",
+        "Rosolare il fondo dei gyoza in padella oliata per 4–5 minuti, versare l'acqua, coprire e cuocere circa 10 minuti.",
+        "Scoprire, completare con olio di sesamo e servire con salsa di soia mescolata ad aceto di riso."
+      ],
+      "temperature": null,
+      "variants": null
+    },
+    {
+      "author": "Sebastian Fitarau",
+      "categories": [
+        "Uova e secondi vegetariani"
+      ],
+      "category": "Uova e secondi vegetariani",
+      "cook": "30 min dichiarati; fasi consecutive quantificate 3+8+20=31 min, più asciugatura del ripieno non quantificata.",
+      "description": "Foglie di verza farcite con ceci, tahina, verdure e olive, cotte al forno.",
+      "id": "GZ-00045",
+      "ingredients": [
+        "Verza grande 1",
+        "ceci precotti sgocciolati 460 g",
+        "carote 2",
+        "cipolla rossa 1",
+        "olive taggiasche 80 g",
+        "tahina 3 cucchiai",
+        "aglio 1 spicchio",
+        "olio EVO q.b.",
+        "sale fino q.b.",
+        "pepe nero q.b."
+      ],
+      "name": "Involtini di verza vegetariani",
+      "notes": "La fonte attribuita a Sebastian Fitarau elenca la cipolla rossa e indica di tritarla, ma non esplicita il momento in cui aggiungerla. La precedente scheda suggeriva di rosolarla insieme alle carote: si tratta di un'integrazione editoriale ragionevole, non di un passaggio esplicito della fonte. La somma delle tre cotture quantificate è 31 minuti rispetto ai 30 dichiarati.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "30 min dichiarati; fasi consecutive quantificate 3+8+20=31 min, più asciugatura del ripieno non quantificata.",
+        "prep": "20 min dichiarati dalla fonte.",
+        "rest": "Raffreddamento delle foglie non quantificato.",
+        "total": "50 min indicativi dichiarati (20+30); somma preparazione e fasi quantificate 51 min, senza aggiungere fasi non misurate."
+      },
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "20 min dichiarati dalla fonte.",
+      "publicationUpdate": {
+        "baseAppSha256": "c2929a43805c968b0d87c6200013bf47a9d4358187e2cb45057341ff2e51d6ab",
+        "previousAppSha256": "c2929a43805c968b0d87c6200013bf47a9d4358187e2cb45057341ff2e51d6ab",
+        "reviewedDigest": "850d6842bd614b1b06738a571a50ceafca2e6575a7d977ddd7ed09bb16a2bdd3"
+      },
+      "rest": "Raffreddamento delle foglie non quantificato.",
+      "reviewedRecordSha256": "850d6842bd614b1b06738a571a50ceafca2e6575a7d977ddd7ed09bb16a2bdd3",
+      "safety_notes": "Contiene sesamo (tahina); verificare allergeni dei prodotti confezionati. Refrigerare prontamente gli avanzi.",
+      "serves": "4 persone",
+      "source": "https://www.giallozafferano.com/recipes/vegetarian-cabbage-rolls.html",
+      "steps": [
+        "Staccare dieci foglie grandi di verza, sbollentarle per 3 minuti in acqua salata e lasciarle raffreddare.",
+        "Tritare la cipolla e tagliare le carote a julienne. Rosolare le carote con olio e aglio, aggiungere poca acqua e cuocere circa 8 minuti. Per la cipolla si veda la nota.",
+        "Frullare metà dei ceci con tahina, sale e pepe.",
+        "Rimuovere l'aglio e unire alle verdure la crema di ceci, i ceci interi e le olive, facendo asciugare il ripieno.",
+        "Farcire le foglie, ripiegare i lati e arrotolare. Disporre in una teglia unta, condire con olio, sale e pepe e cuocere in forno ventilato a 180 °C per circa 20 minuti."
+      ],
+      "temperature": "Forno ventilato 180 °C.",
+      "variants": null
     }
   ]
 }
