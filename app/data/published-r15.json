@@ -50564,6 +50564,109 @@
       ],
       "temperature": "Fuoco medio-basso; temperatura numerica non dichiarata.",
       "variants": null
+    },
+    {
+      "author": null,
+      "categories": [
+        "Pizze e lievitati salati"
+      ],
+      "category": "Pizze e lievitati salati",
+      "cook": null,
+      "description": "Impasto lievitato per pizza, a base di farine Manitoba e 00.",
+      "id": "GZ-02449",
+      "ingredients": [
+        "Farina Manitoba 200 g (1 cup nella fonte)",
+        "Farina 00 300 g (3 cups nella fonte)",
+        "Acqua a temperatura ambiente 300 ml (1 cup nella fonte)",
+        "Sale fino 10 g (2 cucchiaini)",
+        "Lievito di birra fresco 4 g (1 cucchiaino; alternativa secco 1,5, unità in grammi dal contesto e dall'archivio)",
+        "Olio per ungere i contenitori q.b."
+      ],
+      "name": "Pasta per la pizza",
+      "notes": "La fonte attribuisce a ciascuno dei tre panetti circa 250 g, mentre la formula base pesa circa 814 g prima delle perdite: ripartire uniformemente l'impasto ottenuto senza cambiare le dosi. Le misure in cup della traduzione sono riportate come dichiarate; privilegiare le quantità metriche in caso di divergenza. I tempi dipendono dalla temperatura e dal raddoppio effettivo. Stessa fonte e formulazione dell'ID GZ-02396: la scheda storica esplicita pieghe e riposo finale. Conservati entrambi gli ID e gli originali, senza fusione o variante implicita.",
+      "origin": null,
+      "originalTimes": {
+        "cook": null,
+        "prep": "30 min dichiarati",
+        "rest": "10 min iniziali, circa 6 h di lievitazione, 30 min finali",
+        "total": "Circa 7 h 10 min se le fasi sono consecutive; cottura esclusa."
+      },
+      "originalYield": "3 pizze",
+      "photo": null,
+      "prep": "30 min dichiarati",
+      "publicationUpdate": {
+        "baseAppSha256": "00f64e8196bbf95255399b1a72c6f73c570e8176f31fc8e73dc5203071c79455",
+        "previousAppSha256": "00f64e8196bbf95255399b1a72c6f73c570e8176f31fc8e73dc5203071c79455",
+        "reviewedDigest": "4cc6d31eea9a6328979dfd5128466329c27333a9c466569484fe74b55df72cf9"
+      },
+      "rest": "10 min iniziali, circa 6 h di lievitazione, 30 min finali",
+      "reviewedRecordSha256": "4cc6d31eea9a6328979dfd5128466329c27333a9c466569484fe74b55df72cf9",
+      "safety_notes": "Contiene glutine.",
+      "serves": "3 pizze",
+      "source": "https://www.giallozafferano.com/recipes/Pizza-dough.html",
+      "steps": [
+        "Unire le farine, il lievito e una parte dell'acqua, idealmente a 25 °C. Incorporare gradualmente il resto; aggiungere il sale dopo circa metà dell'acqua.",
+        "Lavorare fino a ottenere un impasto liscio e omogeneo; coprire e far riposare circa 10 minuti.",
+        "Ripiegare i quattro lembi verso il centro, arrotondare e far lievitare al tiepido fino al raddoppio, indicativamente 6 ore.",
+        "Dividere in tre panetti, ripetere le pieghe e arrotondare. Far riposare in contenitori unti e coperti altri 30 minuti prima della stesura."
+      ],
+      "temperature": "Acqua circa 25 °C; lievitazione 25–30 °C indicativa.",
+      "variants": "La fonte ammette l'aggiunta facoltativa di 35 g di olio EVO all'impasto."
+    },
+    {
+      "author": null,
+      "categories": [
+        "Piatti unici e cucine del mondo"
+      ],
+      "category": "Piatti unici e cucine del mondo",
+      "cook": "20 min dichiarati; metodo: cipolla 5 min, salsa 15 min, seconda salsa 7–8 min, forno 20 min statico o 10–15 min ventilato; pollo senza durata esatta.",
+      "description": "Tortillas di mais farcite con pollo, peperoncini e salsa di pomodoro, gratinate con cheddar e panna acida.",
+      "id": "GZ-03844",
+      "ingredients": [
+        "Tortillas di mais 12",
+        "Petto di pollo 700 g",
+        "Passata di pomodoro 800 g",
+        "Peperoncini verdi dolci 3",
+        "Peperoncino fresco piccante 1",
+        "Cheddar 200 g",
+        "Panna acida 200 g",
+        "Prezzemolo 1 rametto",
+        "Sale, pepe e olio EVO q.b.",
+        "Cipolla q.b. (dose non indicata dalla fonte)"
+      ],
+      "name": "Enchiladas",
+      "notes": "La cipolla compare nel procedimento ma manca dall'elenco ingredienti: q.b. è una nota editoriale, non una quantità attestata. Le ripartizioni della passata e della panna acida sono quelle della fonte, con arrotondamento metrico delle misure tradotte.",
+      "origin": "Messico",
+      "originalTimes": {
+        "cook": "20 min dichiarati; metodo: cipolla 5 min, salsa 15 min, seconda salsa 7–8 min, forno 20 min statico o 10–15 min ventilato; pollo senza durata esatta.",
+        "prep": "20 min dichiarati",
+        "rest": null,
+        "total": "40 min dichiarati dalla fonte; le fasi del metodo possono richiedere più tempo e sovrapporsi."
+      },
+      "originalYield": "12 enchiladas / 6 persone",
+      "photo": null,
+      "prep": "20 min dichiarati",
+      "publicationUpdate": {
+        "baseAppSha256": "31bef91d9c233d4367f269eba6feac4c441bbcc5d6bdb5080e6d1ec13b728a6a",
+        "previousAppSha256": "31bef91d9c233d4367f269eba6feac4c441bbcc5d6bdb5080e6d1ec13b728a6a",
+        "reviewedDigest": "91e1ad9ae359edc3a3adb44bb79348d93d68b4a33254f290b4a667fe9bfc6364"
+      },
+      "rest": null,
+      "reviewedRecordSha256": "91e1ad9ae359edc3a3adb44bb79348d93d68b4a33254f290b4a667fe9bfc6364",
+      "safety_notes": "Cuocere completamente il pollo. Contiene latte; controllare le tortillas e gli altri ingredienti in caso di necessità di escludere il glutine. Refrigerare prontamente gli avanzi; la fonte indica al massimo un paio di giorni.",
+      "serves": "12 enchiladas / 6 persone",
+      "source": "https://www.giallozafferano.com/recipes/enchiladas.html",
+      "steps": [
+        "Grattugiare il cheddar, affettare i peperoncini e tritare prezzemolo e cipolla.",
+        "Tagliare il pollo a strisce, rosolarlo in poco olio fino a cottura e ridurlo a cubetti.",
+        "Nella stessa padella appassire la cipolla 5 minuti, unire i peperoncini e 500 g di passata; salare, pepare e cuocere a fuoco basso circa 15 minuti.",
+        "Unire circa 125 g di panna acida, il pollo, il prezzemolo e il cheddar, conservando qualche cucchiaio di formaggio per la superficie.",
+        "Cuocere a parte i 300 g di passata rimasti con poco olio per 7–8 minuti, salare.",
+        "Farcire e arrotolare le tortillas, sistemarle in pirofila unta con la chiusura verso il basso. Distribuire salsa, panna acida e cheddar rimasti.",
+        "Cuocere in forno statico a 180 °C per circa 20 minuti oppure ventilato a 160 °C per 10–15 minuti. Lasciare intiepidire."
+      ],
+      "temperature": "Forno statico 180 °C o ventilato 160 °C.",
+      "variants": null
     }
   ]
 }
