@@ -51020,6 +51020,115 @@
       ],
       "temperature": null,
       "variants": "La fonte suggerisce scorza di limone facoltativa, peperoncino privato dei semi o Parmigiano al posto del crumble."
+    },
+    {
+      "author": "Non indicato dalla fonte",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "60 min",
+      "description": "Plumcake alle banane mature, burro e cannella, adatto alla colazione.",
+      "id": "GZ-02532",
+      "ingredients": [
+        "Polpa di banane mature: 450 g (circa 4 banane)",
+        "Farina 00: 200 g",
+        "Burro morbido: 120 g",
+        "Zucchero: 120 g",
+        "Uova: 110 g (2 medie)",
+        "Lievito per dolci: 6 g",
+        "Cannella in polvere: 1/2 cucchiaino",
+        "Sale fino: 1 pizzico",
+        "Succo di 1/2 limone",
+        "Burro e farina 00 per lo stampo: q.b."
+      ],
+      "name": "Banana bread",
+      "notes": "La versione inglese e quella italiana della stessa ricetta riportano dosi equivalenti. Il procedimento è stato precisato sulla base della fonte: lievito e sale si incorporano prima della purea, la farina alla fine; lo stampo è di circa 23 × 8 cm. Si tratta della stessa formulazione del Banana Bread presentata anche con il titolo italiano esteso, non di una variante autonoma. La fonte inglese indica fino a due giorni di conservazione a temperatura ambiente, coperto, e consente il congelamento dopo completo raffreddamento.",
+      "origin": "Stati Uniti — dolce di tradizione americana.",
+      "originalTimes": {
+        "cook": "60 min",
+        "prep": "20 min dichiarati",
+        "rest": "Raffreddamento nello stampo non quantificato.",
+        "total": "80 min parziali (20 preparazione + 60 cottura); raffreddamento da aggiungere."
+      },
+      "originalTitle": "banana bread",
+      "originalYield": "6 persone",
+      "photo": null,
+      "prep": "20 min dichiarati",
+      "publicationUpdate": {
+        "baseAppSha256": "42852db2168b80e41142643ec4e7177c3296423396eba750e5d521191e85be96",
+        "previousAppSha256": "42852db2168b80e41142643ec4e7177c3296423396eba750e5d521191e85be96",
+        "reviewedDigest": "e71e30604a2480fd83dc006f8af3ae3d6825ebc0273453b0fde652d1f55e3a3d"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Raffreddamento nello stampo non quantificato.",
+      "reviewedRecordSha256": "e71e30604a2480fd83dc006f8af3ae3d6825ebc0273453b0fde652d1f55e3a3d",
+      "safety_notes": "Non assaggiare l'impasto crudo; cuocere completamente e lasciare raffreddare prima di conservare. Contiene uova, latte (burro) e glutine.",
+      "serves": "6 persone",
+      "source": "https://www.giallozafferano.com/recipes/banana-bread.html",
+      "steps": [
+        "Ridurre le banane sbucciate in purea con una forchetta dopo averle bagnate con il limone.",
+        "Montare burro morbido e zucchero; aggiungere le uova separatamente, facendo assorbire ciascuna prima della successiva.",
+        "Con le fruste unire lievito e sale, quindi incorporare le banane con una spatola.",
+        "Aggiungere cannella e farina setacciata; amalgamare brevemente fino a eliminare i grumi.",
+        "Distribuire nello stampo da plumcake da 22,5 × 8,5 cm preparato con burro e farina; livellare e incidere longitudinalmente con una lama unta di burro fuso.",
+        "Infornare in modalità statica a 180 °C per circa 60 minuti. Verificare con uno stecchino e lasciare raffreddare nello stampo prima di estrarre e tagliare il dolce."
+      ],
+      "temperature": "180 °C, forno statico (350 °F nella versione inglese, valore arrotondato)."
+    },
+    {
+      "author": "Cooker Girl",
+      "categories": [
+        "Antipasti e aperitivi"
+      ],
+      "category": "Antipasti e aperitivi",
+      "cook": "20 min",
+      "description": "Polpette fritte di ceci secchi ammollati, cipolla, prezzemolo e cumino.",
+      "id": "GZ-00030",
+      "ingredients": [
+        "500 g ceci secchi",
+        "1 cipolla",
+        "1 spicchio aglio",
+        "1 mazzetto prezzemolo",
+        "1 pizzico cumino",
+        "1 pizzico sale fino",
+        "1 pizzico pepe nero",
+        "1 l olio di arachidi per friggere"
+      ],
+      "name": "Falafel",
+      "notes": [
+        "L'edizione italiana indica circa 170 °C per la frittura e una cipolla piccola; la fonte originale EN indica 1 cipolla e temperature in °F.",
+        "La fonte propone coriandolo fresco in alternativa al prezzemolo e altre spezie facoltative. I ceci precotti sono una preparazione distinta. Consumare appena preparati secondo l'autrice.",
+        "GZ-00030, GZ-01917 e GZ-00033 documentano la stessa formula con omissioni minori nei legacy e versioni linguistiche collegate: conservati ID e originali; nessuna nuova variante o fusione."
+      ],
+      "origin": "Medio Oriente (tradizione citata dalla fonte; paese non dichiarato)",
+      "originalTimes": {
+        "cook": "20 min",
+        "prep": "30 min",
+        "rest": "Ammollo almeno 12 ore; composto almeno 1 ora in frigorifero"
+      },
+      "originalTitle": "Chickpea Falafel",
+      "originalYield": "Circa 50 falafel",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "50caddaf2b1c6a081221cb80a5dccd0d5d1d794e9cb5862caa12749e1b4d36e7",
+        "previousAppSha256": "50caddaf2b1c6a081221cb80a5dccd0d5d1d794e9cb5862caa12749e1b4d36e7",
+        "reviewedDigest": "ffab4411f3f918dc42649efb7240720900dab99b8c93d87634695dfc4299cc0b"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Ammollo almeno 12 ore; composto almeno 1 ora in frigorifero",
+      "reviewedRecordSha256": "ffab4411f3f918dc42649efb7240720900dab99b8c93d87634695dfc4299cc0b",
+      "serves": "Circa 50 falafel",
+      "source": "https://www.giallozafferano.com/recipes/Chickpea-Falafel.html",
+      "steps": [
+        "Ammollare i ceci in acqua fredda per almeno 12 ore. Scolarli, risciacquarli e asciugarli accuratamente; se necessario, asciugarli ancora 10 minuti nel forno ventilato preriscaldato a 210 °F come riportato dalla fonte EN.",
+        "Tritare i ceci reidratati crudi con cipolla a pezzi, aglio schiacciato, cumino, sale e pepe.",
+        "Tritare separatamente il prezzemolo, incorporarlo e frullare ancora brevemente. Pressare il composto in un recipiente, coprirlo e lasciarlo in frigorifero almeno un'ora.",
+        "Formare circa 50 polpette ben compatte, leggermente appiattite; disporle su carta forno.",
+        "Scaldare l'olio a 340 °F secondo la fonte EN. Friggere poche polpette alla volta fino a doratura, scolarle su carta assorbente e servire calde."
+      ],
+      "temperature": "Frittura 340 °F nella fonte EN; asciugatura facoltativa 210 °F"
     }
   ]
 }
