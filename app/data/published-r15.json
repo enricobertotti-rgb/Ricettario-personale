@@ -51129,6 +51129,161 @@
         "Scaldare l'olio a 340 °F secondo la fonte EN. Friggere poche polpette alla volta fino a doratura, scolarle su carta assorbente e servire calde."
       ],
       "temperature": "Frittura 340 °F nella fonte EN; asciugatura facoltativa 210 °F"
+    },
+    {
+      "author": null,
+      "categories": [
+        "Gelati, sorbetti e granite"
+      ],
+      "category": "Gelati, sorbetti e granite",
+      "cook": "10 min",
+      "description": "Gelato allo yogurt senza uova, con base di latte, panna, glucosio e farina di semi di carrube.",
+      "id": "GZ-02749",
+      "ingredients": [
+        "Yogurt 500 ml",
+        "Panna fresca liquida 125 ml",
+        "Latte intero 125 ml",
+        "Zucchero 120 g",
+        "Glucosio 10 g",
+        "Farina di semi di carrube 5 g"
+      ],
+      "name": "Gelato allo yogurt",
+      "notes": "Entrambe le versioni riportano correttamente il freezer per il rassodamento ma indicano una settimana in frigorifero nella sezione conservazione. Il dato è conservato come citazione fattuale della fonte, non come indicazione operativa; seguire la nota di sicurezza. La fonte suggerisce frutta fresca o cioccolato e consente di omettere la farina di semi di carrube se non reperibile. Resa dichiarata 700 g, da non dedurre aritmeticamente dalle quantità in grammi e millilitri.",
+      "origin": "Non indicata dalla fonte",
+      "originalTimes": {
+        "cook": "10 min",
+        "prep": "40 min",
+        "rest": "Almeno 2 h in frigorifero per la base; almeno 3–4 h in freezer dopo la mantecatura."
+      },
+      "originalTitle": "Yogurt Ice Cream",
+      "originalYield": "700 g di gelato (resa dichiarata dalla fonte, non misurata)",
+      "photo": null,
+      "prep": "40 min",
+      "publicationUpdate": {
+        "baseAppSha256": "3dddc84a47abf27b700f337c33aae34f65bfb96744b7fc4e12853934b60b800d",
+        "previousAppSha256": "3dddc84a47abf27b700f337c33aae34f65bfb96744b7fc4e12853934b60b800d",
+        "reviewedDigest": "15501dc927e4dcb30e953a233ea84252a3923fe82f9be752cb058218c6e66955"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Almeno 2 h in frigorifero per la base; almeno 3–4 h in freezer dopo la mantecatura.",
+      "reviewedRecordSha256": "15501dc927e4dcb30e953a233ea84252a3923fe82f9be752cb058218c6e66955",
+      "safety_notes": "Raffreddare rapidamente la base e mantenerla a 4 °C o meno prima della mantecatura. Conservare il prodotto finito in contenitore chiuso a circa -18 °C. Non adottare la durata di una settimana in frigorifero: non è verificata come indicazione di sicurezza per il gelato finito. FDA: https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely",
+      "serves": "700 g di gelato (resa dichiarata dalla fonte, non misurata)",
+      "source": "https://www.giallozafferano.com/recipes/Yogurt-Ice-Cream.html",
+      "steps": [
+        "Mescolare latte, panna, zucchero, glucosio e farina di semi di carrube in una casseruola.",
+        "Portare il composto a 80–85 °C e raffreddarlo prontamente con un bagno di acqua e ghiaccio.",
+        "Coprire e lasciare la base in frigorifero per almeno due ore.",
+        "Incorporare lo yogurt freddo alla base raffreddata; lavorare in gelatiera per almeno 30 minuti, fino a densità cremosa.",
+        "Riporre il gelato in un recipiente con coperchio e lasciare in congelatore almeno 3–4 ore."
+      ],
+      "temperature": "Base 80–85 °C; raffreddamento rapido."
+    },
+    {
+      "author": null,
+      "categories": [
+        "Gelati, sorbetti e granite"
+      ],
+      "category": "Gelati, sorbetti e granite",
+      "cook": "Non prevista",
+      "description": "Gelato alla frutta con pesche gialle, latte e panna.",
+      "id": "GZ-02746",
+      "ingredients": [
+        "Pesche gialle 500 g",
+        "Zucchero 130 g",
+        "Latte intero 70 g",
+        "Panna fresca liquida 120 g",
+        "Decorazione: pesca gialla 1"
+      ],
+      "name": "Gelato alla pesca",
+      "notes": "La fonte EN abbina erroneamente 2,5 lb a 500 g: la fonte IT conferma 500 g. La testata indica due ore di congelatore, il passaggio finale dice frigorifero; servizio e conservazione indicano freezer. Per rassodare mantenendo la consistenza del gelato si raccomanda il freezer. La fonte IT dichiara circa 600 g (resa non misurata) e massimo una settimana in contenitore chiuso nel congelatore. Opzionale scorza di limone o lime prima della mantecatura.",
+      "origin": "Non indicata dalla fonte",
+      "originalTimes": {
+        "cook": "Non prevista",
+        "prep": "45 min",
+        "rest": "Circa 2 ore dopo la mantecatura; freezer secondo la testata della fonte."
+      },
+      "originalTitle": "Peach Ice Cream",
+      "originalYield": "4 persone; circa 600 g dichiarati dalla fonte italiana",
+      "photo": null,
+      "prep": "45 min",
+      "publicationUpdate": {
+        "baseAppSha256": "aa7b5130b07a5016c9c6404723da0dd75899032e5aa77e63ca66d1512f44ba8e",
+        "previousAppSha256": "aa7b5130b07a5016c9c6404723da0dd75899032e5aa77e63ca66d1512f44ba8e",
+        "reviewedDigest": "e22fe3992cd382ce55e99875bf52a47e1ba169bd900e09e80ed768ac3a560d5e"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Circa 2 ore dopo la mantecatura; freezer secondo la testata della fonte.",
+      "reviewedRecordSha256": "e22fe3992cd382ce55e99875bf52a47e1ba169bd900e09e80ed768ac3a560d5e",
+      "safety_notes": "Usare ingredienti freschi e latticini pastorizzati; conservare il gelato in recipiente chiuso nel congelatore a circa -18 °C, non lasciarlo a lungo a temperatura ambiente. FDA: https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely",
+      "serves": "4 persone; circa 600 g dichiarati dalla fonte italiana",
+      "source": "https://www.giallozafferano.com/recipes/Peach-Ice-Cream.html",
+      "steps": [
+        "Lavare le pesche, togliere buccia e noccioli e ridurre la polpa a pezzi.",
+        "Unire alla frutta zucchero, panna e latte; frullare sino a ottenere una base uniforme. Se necessario passarla al setaccio.",
+        "Mantecare in gelatiera per circa 30 minuti, seguendo le istruzioni della macchina. Senza gelatiera usare un recipiente da freezer e rimescolare ogni mezz'ora fino alla consistenza desiderata.",
+        "Trasferire in un recipiente largo e poco profondo, coperto, e far rassodare al freddo per circa 2 ore (vedi nota sulla discordanza della fonte).",
+        "Togliere dal congelatore circa 10 minuti prima di servire e guarnire con la pesca fresca."
+      ],
+      "temperature": "Rassodamento in freezer secondo nota editoriale; nessuna temperatura di processo numerica dichiarata."
+    },
+    {
+      "author": "Sebastian Fitarau",
+      "categories": [
+        "Secondi di carne"
+      ],
+      "category": "Secondi di carne",
+      "cook": "20 min",
+      "description": "Alette di pollo marinate alla paprika, impanate con panko e servite con salsa di yogurt e senape.",
+      "id": "GZ-01119",
+      "ingredients": [
+        "Alette di pollo 1 kg",
+        "Marinatura: paprika dolce 2 cucchiaini",
+        "Marinatura: succo di limone 1 (unità non indicata nella scheda scritta; vedi nota)",
+        "Marinatura: sale e pepe q.b.",
+        "Pastella: uova 2",
+        "Pastella: farina 00 4 cucchiai",
+        "Pastella: sale e pepe q.b.",
+        "Panatura: panko 150 g",
+        "Panatura: pangrattato 150 g",
+        "Frittura: olio di arachide 1 l",
+        "Salsa: yogurt bianco naturale 160 g",
+        "Salsa: senape 2 cucchiai",
+        "Salsa: succo di limone 2 cucchiai",
+        "Salsa: miele millefiori 1 cucchiaio",
+        "Salsa: erba cipollina, sale e pepe q.b."
+      ],
+      "name": "Ali di pollo fritte",
+      "notes": "La scheda italiana e quella inglese riportano 1 per il succo di limone della marinatura senza unità. Il dossier storico CUR-R30-20261126-15H-GZ-01119-BR-v1 attribuisce alla descrizione del video https://www.youtube.com/watch?v=UdyDidbtkKA il chiarimento: succo di un limone (video non riaccessibile oggi). La quantità è regolabile al gusto. La versione EN attribuisce la ricetta a Sebastian Fitarau. La fonte suggerisce consumo immediato e, per gli avanzi, un giorno in frigo con riscaldamento in forno; riporta anche il curry come possibile alternativa alla paprika.",
+      "origin": "Non indicata dalla fonte",
+      "originalTimes": {
+        "cook": "20 min",
+        "prep": "30 min",
+        "rest": "30 min in frigorifero"
+      },
+      "originalTitle": "Ali di pollo fritte",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "e2ed32fc8c42916df53dd2efd8643a3f0bc4dc26cf3f7cadd85ac5fe78debabf",
+        "previousAppSha256": "e2ed32fc8c42916df53dd2efd8643a3f0bc4dc26cf3f7cadd85ac5fe78debabf",
+        "reviewedDigest": "8b33fd4af0efcc17e0039051e40dc656ce88de768b12cae55fb57785896f711f"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "30 min in frigorifero",
+      "reviewedRecordSha256": "8b33fd4af0efcc17e0039051e40dc656ce88de768b12cae55fb57785896f711f",
+      "safety_notes": "La fonte suggerisce di sciacquare il pollo crudo; CDC raccomanda di evitarlo per non disperdere microrganismi. Tenere separati carne cruda, utensili e salsa; marinare in frigorifero e non riusare i residui di marinatura o panatura. USDA: almeno 74 °C al cuore, misurati senza toccare l'osso. Fonti: https://www.cdc.gov/food-safety/foods/chicken.html ; https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures ; https://ask.fsis.usda.gov/article/What-is-the-safe-way-to-marinate-poultry",
+      "serves": "4 persone",
+      "source": "https://ricette.giallozafferano.it/Ali-di-pollo-fritte.html",
+      "steps": [
+        "Rifilare le estremità delle alette, eliminare eventuali piume e tamponare la carne. Condire con limone, paprika, sale e pepe; coprire e far insaporire per 30 minuti in frigorifero.",
+        "Con una frusta lavorare uova, farina, sale e pepe; preparare a parte il miscuglio di panko e pangrattato.",
+        "Rivestire ogni aletta prima con la pastella, poi con la panatura.",
+        "Mescolare separatamente gli ingredienti della salsa e tenerla al fresco.",
+        "Portare l'olio a 180 °C e friggere in piccoli lotti. Controllare che la carne sia cotta al cuore, far sgocciolare e accompagnare con la salsa."
+      ],
+      "temperature": "Olio 180 °C; temperatura al cuore raccomandata 74 °C."
     }
   ]
 }
