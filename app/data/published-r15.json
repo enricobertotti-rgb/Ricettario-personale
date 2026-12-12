@@ -50667,6 +50667,186 @@
       ],
       "temperature": "Forno statico 180 °C o ventilato 160 °C.",
       "variants": null
+    },
+    {
+      "author": null,
+      "categories": [
+        "Bevande e cocktail"
+      ],
+      "category": "Bevande e cocktail",
+      "cook": "0 min",
+      "description": "Cocktail freddo al pomodoro e peperone, ispirato al gazpacho.",
+      "id": "GZ-00983",
+      "ingredients": [
+        "Pomodorini datterini 500 g",
+        "Peperone rosso mondato 120 g",
+        "Vodka 120 g",
+        "Succo di limone 2 (unità non dichiarata)",
+        "Olio EVO 70 g",
+        "Tabasco 1 cucchiaino",
+        "Sale e pepe q.b.",
+        "Decorazione: datterini rossi 2",
+        "Pomodorini gialli 2",
+        "Ciuffi di sedano 4",
+        "Pepe q.b.",
+        "Ghiaccio q.b. (dal procedimento)"
+      ],
+      "name": "Bloody Mary gazpacho",
+      "notes": "La fonte italiana indica 2 per il succo di limone senza unità; anche le edizioni confrontate nel dossier non la precisano. Per il gusto aggiungerlo gradualmente (nota editoriale), senza interpretare il numero come limoni, cucchiai o grammi. Il limone non è un metodo di conservazione.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "0 min",
+        "prep": "30 min",
+        "rest": "Circa 1 h in frigorifero",
+        "total": null
+      },
+      "originalYield": "4 bicchieri",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "df6cad55dd2f230621af17cf0a23fcf8259c71dbd750b6418b13be56a9548016",
+        "previousAppSha256": "df6cad55dd2f230621af17cf0a23fcf8259c71dbd750b6418b13be56a9548016",
+        "reviewedDigest": "8961798db8a2b913aeb250a069a5f14cd40837d478349e22975b0bd6e89bd5e3"
+      },
+      "rest": "Circa 1 h in frigorifero",
+      "reviewedRecordSha256": "8961798db8a2b913aeb250a069a5f14cd40837d478349e22975b0bd6e89bd5e3",
+      "safety_notes": "Contiene alcol e sedano; servire subito. Conservare refrigerata la base non assemblata.",
+      "serves": "4 bicchieri",
+      "source": "https://ricette.giallozafferano.it/Bloody-Mary-gazpacho.html",
+      "steps": [
+        "Lavare e tagliare pomodori e peperone; condire con limone, olio, Tabasco, sale e pepe.",
+        "Coprire e lasciare in frigorifero circa un'ora. Frullare e filtrare al colino.",
+        "Riempire quattro bicchieri per due terzi con ghiaccio, aggiungere la crema e 30 g di vodka a ciascuno; mescolare.",
+        "Guarnire con sedano, pomodorini bicolore e pepe, quindi servire subito."
+      ],
+      "temperature": "Marinatura refrigerata; servizio freddo.",
+      "variants": "Versione senza vodka oppure con poca acqua tonica, come indicato dalla fonte."
+    },
+    {
+      "author": "Sebastian Fitarau",
+      "categories": [
+        "Secondi di pesce"
+      ],
+      "category": "Secondi di pesce",
+      "cook": "15 min",
+      "description": "Frittura di pesce e ortaggi con salsa ai capperi.",
+      "id": "GZ-01589",
+      "ingredients": [
+        "Pesce: filetti di merluzzo 300 g (merluza nell'elenco ES)",
+        "Gamberi argentini 12",
+        "Calamari da pulire 300 g",
+        "Farina 00 q.b.",
+        "Semola q.b.",
+        "Sale e pepe q.b.",
+        "Verdure: zucchine 2",
+        "Carote 2",
+        "Peperone rosso 1",
+        "Farina 00 320 g",
+        "Acqua frizzante fredda 360 g",
+        "Olio di arachidi per friggere q.b.",
+        "Salsa: maionese 100 g",
+        "Capperi sott'aceto 1 cucchiaio",
+        "Prezzemolo 1 cucchiaio",
+        "Succo di limone 1 (unità non dichiarata)",
+        "Sale e pepe q.b."
+      ],
+      "name": "Fritto misto di pesce e verdure",
+      "notes": "La versione ES riporta merluza nella lista e bacalao nel procedimento; la primaria italiana specifica merluzzo. Si conserva l'URL ES e si esplicita la differenza, senza cambiare la dose. Entrambe indicano 1 di succo di limone senza unità: regolare a gusto (nota editoriale), senza attribuire una quantità nuova alla fonte.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "15 min",
+        "prep": "30 min",
+        "rest": null,
+        "total": null
+      },
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "62581122f3d1a57bc48443f908bef164d7fa98082da7f617c6650e9af8e8b852",
+        "previousAppSha256": "62581122f3d1a57bc48443f908bef164d7fa98082da7f617c6650e9af8e8b852",
+        "reviewedDigest": "85492580557eddeae220c68e5513d99e086249d146561290cf4c7c5680ba8b31"
+      },
+      "rest": null,
+      "reviewedRecordSha256": "85492580557eddeae220c68e5513d99e086249d146561290cf4c7c5680ba8b31",
+      "safety_notes": "Tenere salsa e pesce al fresco prima della preparazione, cuocere il pesce completamente. Allergeni: pesce, crostacei, molluschi, glutine, uova, arachidi; verificare la maionese.",
+      "serves": "4 persone",
+      "source": "https://www.giallozafferano.es/recetas/frito-mixto-de-pescado-y-verduras.html",
+      "steps": [
+        "Preparare la salsa mescolando maionese, capperi tritati, prezzemolo e succo di limone; regolare sale e pepe e tenere in frigorifero.",
+        "Lavare e tagliare peperone, carote e zucchine in bastoncini regolari.",
+        "Mescolare 320 g di farina e 360 g di acqua frizzante fredda fino a ottenere una pastella liscia, da conservare al fresco.",
+        "Pulire gamberi e calamari, tagliare il pesce in pezzi; mescolare farina e semola in parti uguali per la panatura.",
+        "Passare il pesce nelle farine e friggere pochi pezzi per volta in olio a circa 180 °C; scolare quando dorati.",
+        "Immergere i bastoncini di verdura nella pastella, friggerli fino a doratura e scolarli.",
+        "Servire il fritto misto con la salsa ai capperi."
+      ],
+      "temperature": "Olio circa 180 °C.",
+      "variants": "La fonte suggerisce broccoli, cavolfiore o melanzane secondo stagione."
+    },
+    {
+      "author": null,
+      "categories": [
+        "Pizze e lievitati salati"
+      ],
+      "category": "Pizze e lievitati salati",
+      "cook": "20 min statico oppure 10 min ventilato",
+      "description": "Panini siciliani lievitati, ripieni di ragù di carne e piselli.",
+      "id": "GZ-04702",
+      "ingredients": [
+        "Impasto: farina 00 500 g",
+        "Zucchero 50 g",
+        "Sale fino 10 g",
+        "Acqua a temperatura ambiente 235 g",
+        "Lievito di birra secco 5 g",
+        "Strutto 50 g",
+        "Ripieno: manzo macinato 200 g",
+        "Salsiccia 200 g",
+        "Carote 45 g",
+        "Cipolle bianche 45 g",
+        "Concentrato di pomodoro 145 g",
+        "Vino bianco 50 g",
+        "Pisellini 150 g",
+        "Acqua 100 g",
+        "Alloro 3 foglie",
+        "Olio EVO 30 g",
+        "Sale e pepe q.b.",
+        "Finitura: uovo 1",
+        "Semi di sesamo q.b."
+      ],
+      "name": "Ravazzate siciliane",
+      "notes": "Il sedano compare nel procedimento originale ma non nell'elenco dosato: se utilizzato nel soffritto, regolarlo a gusto (nota editoriale). I 30 g di olio del ripieno non sono ripartiti nel metodo; usarli per il soffritto è una indicazione editoriale. La resa dichiarata di 13 pezzi da circa 65 g è coerente con la massa teorica dell'impasto di 850 g.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "20 min statico oppure 10 min ventilato",
+        "prep": "2 h 30 min dichiarati",
+        "rest": "4 h + 1 h lievitazione; raffreddamento del ragù",
+        "total": null
+      },
+      "originalYield": "13 pezzi",
+      "photo": null,
+      "prep": "2 h 30 min dichiarati",
+      "publicationUpdate": {
+        "baseAppSha256": "df587e60d83b0a7f681eda89ba978284bdac2128178e6c8fcdbd7fcc56cf4ad8",
+        "previousAppSha256": "df587e60d83b0a7f681eda89ba978284bdac2128178e6c8fcdbd7fcc56cf4ad8",
+        "reviewedDigest": "ce9dcb16cc1ea1745be8d1893488d018d76d9d2dc03427a6efa622013ea1cc33"
+      },
+      "rest": "4 h + 1 h lievitazione; raffreddamento del ragù",
+      "reviewedRecordSha256": "ce9dcb16cc1ea1745be8d1893488d018d76d9d2dc03427a6efa622013ea1cc33",
+      "safety_notes": "Raffreddare rapidamente il ragù in contenitori poco profondi e refrigerarlo prima della farcitura; cuocere completamente il ripieno. Allergeni: glutine, uova, sesamo; sedano se utilizzato.",
+      "serves": "13 pezzi",
+      "source": "https://ricette.giallozafferano.it/Ravazzate-siciliane.html",
+      "steps": [
+        "Lavorare farina, zucchero e lievito; versare l'acqua poco per volta, aggiungere il sale e infine incorporare lo strutto fino a ottenere una massa elastica.",
+        "Formare una palla e far lievitare coperta per circa quattro ore a 28–30 °C.",
+        "Preparare il ragù: rosolare cipolla, carota e, secondo il metodo della fonte, sedano; unire macinato e salsiccia, sfumare col vino e aggiungere concentrato diluito, alloro, sale e pepe.",
+        "Cuocere coperto per circa 30 minuti; aggiungere i piselli e proseguire per altri 10 minuti. Eliminare l'alloro e raffreddare completamente il ripieno.",
+        "Dividere l'impasto in 13 pezzi da circa 65 g, formare palline e farle lievitare ancora un'ora; appiattirle in dischi.",
+        "Farcire ogni disco con ragù freddo, chiudere accuratamente e adagiare sulla teglia con la chiusura in basso.",
+        "Spennellare con uovo e sesamo. Cuocere a 200 °C statico per circa 20 minuti oppure 180 °C ventilato per circa 10 minuti; lasciare intiepidire."
+      ],
+      "temperature": "Lievitazione 28–30 °C; forno statico 200 °C, oppure ventilato 180 °C.",
+      "variants": null
     }
   ]
 }
