@@ -50386,6 +50386,184 @@
       ],
       "temperature": "Miscela prossima al bollore, poi raffreddamento e congelamento; nessuna temperatura numerica dichiarata.",
       "variants": null
+    },
+    {
+      "author": null,
+      "categories": [
+        "Primi piatti, pasta e gnocchi"
+      ],
+      "category": "Primi piatti, pasta e gnocchi",
+      "cook": "30 min dichiarati; spinaci 5 min, besciamella 5–6 min, sbollentatura circa 1 min per rettangolo, forno 15+5 min.",
+      "description": "Cannelloni di pasta fresca con ripieno di spinaci e ricotta e gratinatura alla besciamella.",
+      "id": "GZ-00096",
+      "ingredients": [
+        "Pasta: farina 00 100 g",
+        "Uovo medio 1 (55 g)",
+        "Ripieno: spinaci 250 g",
+        "Ricotta vaccina 150 g",
+        "Uovo medio 1",
+        "Aglio 1 spicchio",
+        "Olio EVO q.b.",
+        "Grana Padano 50 g",
+        "Noce moscata 1 pizzico",
+        "Sale e pepe q.b.",
+        "Besciamella: latte intero 500 g",
+        "Farina 00 37 g",
+        "Burro 50 g",
+        "Sale 1 pizzico",
+        "Noce moscata q.b.",
+        "Pepe 1 pizzico",
+        "Gratinatura: Grana Padano q.b."
+      ],
+      "name": "Cannelloni ricotta e spinaci",
+      "notes": "La fonte indica 8 pezzi e circa 100 g di farcia per pezzo; le quantità del ripieno non consentono 800 g (spinaci, ricotta e Grana sommano 450 g prima di aggiungere uovo e aromi, con perdita d'acqua in cottura). Si conservano dosi e resa dichiarate; la ripartizione uniforme del ripieno realmente ottenuto è un'indicazione editoriale, non una nuova quantità attestata. Il tempo di riposo è riportato separatamente.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "30 min dichiarati; spinaci 5 min, besciamella 5–6 min, sbollentatura circa 1 min per rettangolo, forno 15+5 min.",
+        "prep": "1 h 20 min dichiarati",
+        "rest": "Circa 1 ora per la pasta, durante la quale si può preparare il ripieno.",
+        "total": "1 h 50 min dichiarati più il riposo indicato di circa 1 ora; alcune fasi possono sovrapporsi."
+      },
+      "originalYield": "8 cannelloni",
+      "photo": null,
+      "prep": "1 h 20 min dichiarati",
+      "publicationUpdate": {
+        "baseAppSha256": "6415adff4e8876e3a14c9d798381479b25360823d8bf4df110d22bbab2858c02",
+        "previousAppSha256": "6415adff4e8876e3a14c9d798381479b25360823d8bf4df110d22bbab2858c02",
+        "reviewedDigest": "4e241a9bf65e825c12d680658c65e206923077781b5d1b938fc324b826e3343e"
+      },
+      "rest": "Circa 1 ora per la pasta, durante la quale si può preparare il ripieno.",
+      "reviewedRecordSha256": "4e241a9bf65e825c12d680658c65e206923077781b5d1b938fc324b826e3343e",
+      "safety_notes": "Contiene glutine, uova e latte. Conservare il ripieno in frigorifero; refrigerare prontamente gli avanzi, la fonte indica 1–2 giorni.",
+      "serves": "8 cannelloni",
+      "source": "https://www.giallozafferano.com/recipes/Spinach-and-ricotta-cannelloni.html",
+      "steps": [
+        "Lavorare farina e uovo fino a ottenere una pasta elastica; coprire e far riposare circa un'ora.",
+        "Insaporire l'olio con l'aglio, toglierlo e cuocere gli spinaci lavati e salati per circa 5 minuti; raffreddare e tritare.",
+        "Preparare la besciamella con burro, farina e latte caldo; cuocere 5–6 minuti e insaporire con sale, pepe e noce moscata.",
+        "Amalgamare spinaci, ricotta, il secondo uovo, Grana e aromi; refrigerare il composto in una sac-à-poche.",
+        "Stendere la pasta a circa 2 mm, ricavare rettangoli di 9 × 14 cm; sbollentare singolarmente per circa un minuto e scolare su un telo.",
+        "Ripartire il ripieno disponibile sugli otto rettangoli, arrotolare, disporre su besciamella e coprire con salsa e Grana.",
+        "Cuocere in forno statico a 200 °C per 15 minuti e gratinare a 230 °C per circa 5 minuti."
+      ],
+      "temperature": "Forno statico 200 °C, gratinatura 230 °C.",
+      "variants": null
+    },
+    {
+      "author": null,
+      "categories": [
+        "Piatti unici e cucine del mondo"
+      ],
+      "category": "Piatti unici e cucine del mondo",
+      "cook": "2 h 20 min dichiarate; verdure 10 min, chili 60+40 min, tortillas 40 s per lato ciascuna; rosolature non quantificate.",
+      "description": "Tortillas di farina ripiene di chili di manzo, formaggio, mais e avocado.",
+      "id": "GZ-03837",
+      "ingredients": [
+        "Tortillas: farina 00 350 g",
+        "Acqua tiepida 190 g",
+        "Strutto 30 g",
+        "Lievito istantaneo per preparazioni salate 6 g",
+        "Sale 6 g",
+        "Chili: manzo macinato 450 g",
+        "Fagioli neri precotti 400 g (peso non scolato)",
+        "Peperone rosso 150 g",
+        "Passata 250 g",
+        "Brodo di carne 500 g",
+        "Cipolla rossa 150 g",
+        "Aglio 1 spicchio",
+        "Peperoncino fresco 1",
+        "Coriandolo macinato 1 cucchiaino",
+        "Cumino 1 cucchiaino",
+        "Zucchero di canna 1 cucchiaino",
+        "Olio EVO, sale e pepe q.b.",
+        "Farcitura: Edamer 150 g",
+        "Mais 160 g",
+        "Avocado 1",
+        "Lime 1",
+        "Sale q.b."
+      ],
+      "name": "Burrito",
+      "notes": "La fonte elenca 150 g di Edamer ma indica circa 30 g per tortilla (120 g complessivi): conservare la dose totale e considerare indicativa la porzione del metodo. Lime e sale sono elencati per la farcitura senza un passaggio dettagliato; il condimento dell'avocado riprende la formulazione archiviata. La fonte propone olio di semi in pari dose in alternativa allo strutto.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "2 h 20 min dichiarate; verdure 10 min, chili 60+40 min, tortillas 40 s per lato ciascuna; rosolature non quantificate.",
+        "prep": "60 min dichiarati",
+        "rest": "30 min impasto, durante cottura chili; intiepidimento non quantificato.",
+        "total": "3 h 20 min dichiarate, più eventuale preparazione del brodo; riposo impasto in parallelo."
+      },
+      "originalYield": "4 burrito (tortillas da 27 cm)",
+      "photo": null,
+      "prep": "60 min dichiarati",
+      "publicationUpdate": {
+        "baseAppSha256": "511d2038dd8c174c6d78b7485533bafdbf4b01bfd3d3ba0c17826837a1b9c901",
+        "previousAppSha256": "511d2038dd8c174c6d78b7485533bafdbf4b01bfd3d3ba0c17826837a1b9c901",
+        "reviewedDigest": "8cde81fa3c58795b84ac2836447c9e823ae4ca69de1ecbd1d761848ca380dbc6"
+      },
+      "rest": "30 min impasto, durante cottura chili; intiepidimento non quantificato.",
+      "reviewedRecordSha256": "8cde81fa3c58795b84ac2836447c9e823ae4ca69de1ecbd1d761848ca380dbc6",
+      "safety_notes": "Contiene glutine e latte. Cuocere completamente il macinato; refrigerare prontamente il chili, la fonte indica 2 giorni o congelamento.",
+      "serves": "4 burrito (tortillas da 27 cm)",
+      "source": "https://ricette.giallozafferano.it/Burrito.html",
+      "steps": [
+        "Rosolare il manzo in poco olio, salare e pepare, sfumare con parte del brodo e tenere da parte.",
+        "Nella stessa casseruola cuocere peperone, cipolla, aglio e peperoncino con spezie e zucchero; aggiungere poco brodo, cuocere 10 minuti, poi unire carne, passata e brodo residuo.",
+        "Cuocere coperto a fuoco medio-basso 60 minuti; unire fagioli e liquido, proseguire 40 minuti.",
+        "Durante la cottura del chili impastare farina, strutto, lievito, sale e acqua tiepida; riposare 30 minuti e stendere quattro dischi sottili di circa 27 cm.",
+        "Cuocere le tortillas su piastra calda circa 40 secondi per lato e conservarle coperte.",
+        "Distribuire chili intiepidito, Edamer, mais e avocado condito con lime e sale secondo la formulazione archiviata; ripiegare i lati e arrotolare. Dorare in padella da tutti i lati, iniziando dalla chiusura."
+      ],
+      "temperature": "Fuoco medio-basso per il chili, piastra ben calda per tortillas; nessuna temperatura numerica dichiarata.",
+      "variants": null
+    },
+    {
+      "author": null,
+      "categories": [
+        "Uova e secondi vegetariani"
+      ],
+      "category": "Uova e secondi vegetariani",
+      "cook": "20 min dichiarati per la padella; sbollentatura 10 min, padella 15+5 min.",
+      "description": "Frittata in padella con cimette di cavolfiore, Parmigiano e scorza di limone.",
+      "id": "GZ-01948",
+      "ingredients": [
+        "Uova 6",
+        "Cavolfiore 630 g (da pulire)",
+        "Parmigiano Reggiano DOP 100 g",
+        "Scorza di limone 2 (unità non dichiarata dalla fonte)",
+        "Olio EVO q.b.",
+        "Sale fino q.b."
+      ],
+      "name": "Frittata di cavolfiore",
+      "notes": "L'edizione spagnola riporta il numero 2 per la scorza senza specificare unità; la dose originale resta testuale. Trattandosi di aromatizzazione, il Curatore suggerisce di regolare secondo gusto senza attribuire una quantità nuova alla fonte. La redazione indica anche 430 g di cavolfiore già cotto come alternativa.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "20 min dichiarati per la padella; sbollentatura 10 min, padella 15+5 min.",
+        "prep": "10 min dichiarati",
+        "rest": "Raffreddamento in acqua e ghiaccio, non quantificato.",
+        "total": "30 min dichiarati; cotture quantificate 30 min, oltre eventuali fasi non sovrapposte."
+      },
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "10 min dichiarati",
+      "publicationUpdate": {
+        "baseAppSha256": "8d80fe371312a9606b8c9719aa1498ec92432a13b76b3a31b44abff41a6d2433",
+        "previousAppSha256": "8d80fe371312a9606b8c9719aa1498ec92432a13b76b3a31b44abff41a6d2433",
+        "reviewedDigest": "2e4aa1219b60fafdb26080117af14fb1d6f483cac5d4f6b759e48578c9f6262a"
+      },
+      "rest": "Raffreddamento in acqua e ghiaccio, non quantificato.",
+      "reviewedRecordSha256": "2e4aa1219b60fafdb26080117af14fb1d6f483cac5d4f6b759e48578c9f6262a",
+      "safety_notes": "Contiene uova e latte. Cuocere fino a rassodamento; refrigerare prontamente. La fonte indica 1–2 giorni.",
+      "serves": "4 persone",
+      "source": "https://www.giallozafferano.es/recetas/tortilla-de-coliflor.html",
+      "steps": [
+        "Separare le cimette, ottenendone circa 400 g; lavarle e sbollentarle in acqua salata per circa 10 minuti.",
+        "Scolare e raffreddare in acqua e ghiaccio; asciugare bene.",
+        "Sbattere le uova con il Parmigiano grattugiato e la scorza di limone (vedi nota).",
+        "Scaldare poco olio, disporre le cimette sul fondo e versare le uova.",
+        "Cuocere a fuoco medio-basso circa 15 minuti, favorendo la discesa della parte liquida.",
+        "Girare con un piatto e cuocere altri 5 minuti."
+      ],
+      "temperature": "Fuoco medio-basso; temperatura numerica non dichiarata.",
+      "variants": null
     }
   ]
 }
