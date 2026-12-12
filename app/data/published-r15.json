@@ -50847,6 +50847,179 @@
       ],
       "temperature": "Lievitazione 28–30 °C; forno statico 200 °C, oppure ventilato 180 °C.",
       "variants": null
+    },
+    {
+      "author": null,
+      "categories": [
+        "Pizze e lievitati salati"
+      ],
+      "category": "Pizze e lievitati salati",
+      "cook": "15 min",
+      "description": "Involucri di pasta per pizza farciti con salame piccante, formaggi, olive, pomodori secchi e basilico.",
+      "id": "GZ-02326",
+      "ingredients": [
+        "Impasto per pizza pronto 400 g",
+        "Salame piccante 40 g",
+        "Pomodori secchi sott’olio 40 (unità non indicata nella fonte)",
+        "Caciocavallo 100 g",
+        "Ricotta vaccina 120 g",
+        "Olive nere denocciolate 60 g",
+        "Basilico 1 mazzetto",
+        "Olio extravergine di oliva 4 cucchiai"
+      ],
+      "name": "Cartocci di pizza",
+      "notes": "La fonte spagnola e quella italiana indicano 40 per i pomodori secchi sgocciolati senza specificare l'unità. Nota editoriale: dosare al gusto, distribuendo il ripieno fra i quattro cartocci senza eccedere la capacità dell'impasto; non si attribuisce alla fonte un'unità ipotetica.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "15 min",
+        "prep": "20 min",
+        "rest": null,
+        "total": null
+      },
+      "originalYield": "4 cartocci",
+      "photo": null,
+      "prep": "20 min",
+      "publicationUpdate": {
+        "baseAppSha256": "c63c03553a429b15201f187732ddf328801a8e9570a036908d7c31b66f46a8be",
+        "previousAppSha256": "c63c03553a429b15201f187732ddf328801a8e9570a036908d7c31b66f46a8be",
+        "reviewedDigest": "2728128aaa64edb327a1ea1078e4774272e6eb682028a756b191e762f241d406"
+      },
+      "rest": null,
+      "reviewedRecordSha256": "2728128aaa64edb327a1ea1078e4774272e6eb682028a756b191e762f241d406",
+      "safety_notes": "Usare spago alimentare e rimuoverlo prima del consumo. Allergeni: glutine, latte.",
+      "serves": "4 cartocci",
+      "source": "https://www.giallozafferano.es/recetas/cartocci-de-pizza.html",
+      "steps": [
+        "Tagliare a pezzetti il salame e i pomodori secchi sgocciolati, tritare le olive e grattugiare il caciocavallo.",
+        "Dividere l’impasto in quattro porzioni da 100 g e stendere ciascuna a uno spessore di circa 6–7 mm.",
+        "Disporre al centro salame, olive, pomodori secchi, ricotta sbriciolata, basilico spezzettato e caciocavallo; aggiungere un filo d’olio.",
+        "Sollevare e riunire i lembi dell’impasto a formare un cartoccio, fissandoli con spago alimentare.",
+        "Disporre i quattro cartocci in una pirofila oliata, ungere leggermente la superficie e cuocere in forno statico preriscaldato a 230 °C per circa 15 minuti. Servire caldi."
+      ],
+      "temperature": "Forno statico 230 °C.",
+      "variants": "Farcitura variabile secondo gusto e stagione; la fonte suggerisce tuorlo o panna per dorare la superficie."
+    },
+    {
+      "author": null,
+      "categories": [
+        "Piatti unici e cucine del mondo"
+      ],
+      "category": "Piatti unici e cucine del mondo",
+      "cook": "2 h 50 min",
+      "description": "Focaccine di mais bianco precotto farcite con manzo sfilacciato, guacamole e formaggio, ispirate alla cucina venezuelana.",
+      "id": "GZ-03917",
+      "ingredients": [
+        "Arepas: farina di mais bianco precotta 320 g",
+        "Acqua 400 g",
+        "Olio di semi di mais 1 cucchiaio",
+        "Sale fino 1 cucchiaino",
+        "Carne: punta di petto di manzo 1.350 g",
+        "Cipolle 350 g",
+        "Peperoni rossi 350 g",
+        "Aglio 1 spicchio",
+        "Acqua 500 g",
+        "Rum 40 g",
+        "Olio EVO 2 cucchiai",
+        "Paprika affumicata 1 cucchiaio",
+        "Cumino 1 cucchiaio",
+        "Sale fino 1 cucchiaio",
+        "Pepe nero 1 cucchiaio",
+        "Guacamole: avocado 2",
+        "Succo di 1 lime",
+        "Olio EVO 1 cucchiaio",
+        "Sale q.b.",
+        "Finitura: Edamer 120 g",
+        "Prezzemolo q.b."
+      ],
+      "name": "Arepas ripiene di carne",
+      "notes": "La fonte indica marinatura a temperatura ambiente per almeno 2 ore: si conserva la durata, ma per sicurezza si raccomanda il frigorifero. L'olio per la padella compare nel metodo come un paio di cucchiai, oltre a quello dell'impasto.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "2 h 50 min",
+        "prep": "60 min",
+        "rest": "Marinatura almeno 2 h",
+        "total": null
+      },
+      "originalYield": "8 arepas",
+      "photo": null,
+      "prep": "60 min",
+      "publicationUpdate": {
+        "baseAppSha256": "4f19bb5eba1bd717d86c7335d2c8468b2e90c48bdf672fea3f7880e774410182",
+        "previousAppSha256": "4f19bb5eba1bd717d86c7335d2c8468b2e90c48bdf672fea3f7880e774410182",
+        "reviewedDigest": "5d99d6a18f774d3f774d2bd4156560504d203fd19d0c07b2b0572c084eef67b7"
+      },
+      "rest": "Marinatura almeno 2 h",
+      "reviewedRecordSha256": "5d99d6a18f774d3f774d2bd4156560504d203fd19d0c07b2b0572c084eef67b7",
+      "safety_notes": "Marinare sempre in frigorifero, non a temperatura ambiente (USDA FSIS: https://ask.fsis.usda.gov/article/How-long-can-meat-and-poultry-be-marinated; FDA: https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety). Cuocere completamente la carne e refrigerare tempestivamente gli avanzi. Allergene: latte.",
+      "serves": "8 arepas",
+      "source": "https://ricette.giallozafferano.it/Arepas-ripiene-di-carne.html",
+      "steps": [
+        "Condire il manzo con sale, paprika, cumino e pepe e lasciarlo marinare per almeno due ore in frigorifero (nota di sicurezza).",
+        "Rosolare la carne in casseruola per circa 10 minuti; tenerla da parte. Stufare cipolle, peperoni e aglio nel fondo per circa 5 minuti; sfumare con il rum e rimettere la carne.",
+        "Aggiungere 500 g di acqua, coprire e cuocere a calore medio per circa due ore e mezza; sfilacciare il manzo, eliminando ossa e grasso in eccesso, e unire il fondo con le verdure.",
+        "Sciogliere il sale nell'acqua con l'olio, incorporare la farina precotta e far riposare 3 minuti. Dividere in otto porzioni di circa 90 g, formando dischi spessi 1,5 cm.",
+        "Cuocere i dischi in padella a fiamma media con poco olio di semi (il metodo della fonte indica un paio di cucchiai), circa 4 minuti su un lato e 3 sull'altro. Schiacciare gli avocado con lime, olio e sale.",
+        "Aprire le arepas e farcirle con carne, guacamole, Edamer grattugiato e prezzemolo; servire calde."
+      ],
+      "temperature": null,
+      "variants": "La fonte propone anche uova o fagioli come possibili aggiunte o sostituzioni nel ripieno."
+    },
+    {
+      "author": null,
+      "categories": [
+        "Primi piatti, pasta e gnocchi"
+      ],
+      "category": "Primi piatti, pasta e gnocchi",
+      "cook": "15 min",
+      "description": "Pasta lunga con alici fresche, pesto di finocchietto e briciole croccanti di pane e pistacchi.",
+      "id": "GZ-00082",
+      "ingredients": [
+        "Linguine 320 g",
+        "Alici pulite 120 g",
+        "Cipollotti rossi 100 g",
+        "Peperoncino fresco rosso 30 g",
+        "Aglio 1 spicchio",
+        "Olio EVO 10 g",
+        "Pesto: finocchietto selvatico 50 g",
+        "Mandorle pelate 30 g",
+        "Parmigiano 40 g",
+        "Olio EVO 100 g",
+        "Sale e pepe q.b.",
+        "Crumble: mollica di pane casereccio 60 g",
+        "Pistacchi tostati salati 20 g",
+        "Olio EVO 10 (unità non indicata)"
+      ],
+      "name": "Bavette con alici al pesto di finocchietto",
+      "notes": "L'olio del crumble è indicato come 10 senza unità. Nota editoriale: aggiungerne gradualmente quanto basta per inumidire le briciole; non si attribuisce alla fonte un'unità non dichiarata. I 100 g di cipollotto sono il peso indicato tra gli ingredienti; il metodo precisa circa 60 g mondati.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "15 min",
+        "prep": "15 min",
+        "rest": null,
+        "total": null
+      },
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "15 min",
+      "publicationUpdate": {
+        "baseAppSha256": "9e4e3e20120223df25dd78d975822a2b6094398014c08ca27cd72c18781166db",
+        "previousAppSha256": "9e4e3e20120223df25dd78d975822a2b6094398014c08ca27cd72c18781166db",
+        "reviewedDigest": "eb5237737440b586152511168cfca6ed038ef2d5ab84ca9e6e6089ce238230ed"
+      },
+      "rest": null,
+      "reviewedRecordSha256": "eb5237737440b586152511168cfca6ed038ef2d5ab84ca9e6e6089ce238230ed",
+      "safety_notes": "Cuocere le alici e mantenere il pesce crudo refrigerato fino all'uso. Allergeni: glutine, pesce, latte, frutta a guscio.",
+      "serves": "4 persone",
+      "source": "https://ricette.giallozafferano.it/Bavette-con-alici-al-pesto-di-finocchietto.html",
+      "steps": [
+        "Tritare grossolanamente pane e pistacchi con l'olio del crumble; tostare le briciole in una padella calda per un paio di minuti.",
+        "Frullare il finocchietto mondato con mandorle, Parmigiano, olio, sale e pepe fino a ottenere il pesto.",
+        "Pulire e tagliare sottilmente i cipollotti (circa 60 g netti), l'aglio e il peperoncino. Lessare le linguine in acqua salata.",
+        "Soffriggere gli aromi nell'olio per circa 5 minuti, aggiungere le alici e cuocere delicatamente altri 2 minuti a fuoco medio.",
+        "Unire la pasta al dente al condimento con il pesto e un po' d'acqua di cottura; servire con le briciole tostate."
+      ],
+      "temperature": null,
+      "variants": "La fonte suggerisce scorza di limone facoltativa, peperoncino privato dei semi o Parmigiano al posto del crumble."
     }
   ]
 }
