@@ -51538,6 +51538,136 @@
         "Distribuire la macedonia sul pane tostato e servire subito."
       ],
       "temperature": "Forno statico 180 °C."
+    },
+    {
+      "author": "Non indicato dalla fonte",
+      "baseRecordSha256": "223488e2397ef8cb090ba85efee0360d6dddf6526f217414ef4c18bcb55877af",
+      "categories": [
+        "Primi piatti, pasta e gnocchi"
+      ],
+      "category": "Primi piatti, pasta e gnocchi",
+      "cook": "15 min",
+      "description": "I cavatelli ai fiori di zucca cozze e zafferano sono un primo colorato e gustoso, che unisce la bontà del mare a quella dei frutti della terra!",
+      "id": "GZ-00108",
+      "ingredients": [
+        "CAVATELLI: farina 00 250 g",
+        "semola 250 g",
+        "acqua 260 ml",
+        "olio EVO 2 cucchiaiate.",
+        "SPOLVERO: semola q.b.",
+        "CONDIMENTO: fiori di zucca 200 g",
+        "cozze 2 kg",
+        "zafferano 1 bustina",
+        "aglio 1 spicchio",
+        "prezzemolo q.b.",
+        "olio EVO q.b.",
+        "sale e pepe q.b.",
+        "PASTELLA: acqua frizzante 150 ml",
+        "farina 00 50 g",
+        "bicarbonato 1/2 cucchiaino",
+        "sale q.b.",
+        "FARCIA FIORI: burrata 60 g",
+        "pomodori secchi sott'olio 4.",
+        "FRITTURA: olio di arachide 500 ml."
+      ],
+      "name": "Cavatelli ai fiori di zucca cozze e zafferano",
+      "notes": "La fonte elenca quattro pomodorini secchi Pachino sott'olio; la ripartizione tra i fiori non è esplicitata con precisione. Conservata la dose totale senza inventarne altre. La testata indica riposo in frigorifero, il procedimento 30 minuti fuori frigorifero: si mantiene il procedimento, segnalando la divergenza. La fonte suggerisce stracciatella in alternativa alla burrata e cottura al forno senza pastella; consumo immediato o massimo un giorno in frigo.",
+      "origin": "Cavatelli: tradizione molisana e dell'Italia meridionale; origine specifica del piatto non indicata.",
+      "originalTimes": {
+        "cook": "15 min",
+        "prep": "45 min",
+        "rest": "30 min per la pasta, secondo il metodo; pastella al fresco",
+        "total": "Non indicato dalla fonte; considerare anche riposo e raffreddamento."
+      },
+      "originalTitle": "Cavatelli ai fiori di zucca cozze e zafferano",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "45 min",
+      "publicationUpdate": {
+        "baseAppSha256": "8bd22e7381592f5709eaeb3c72b131b8a89cc7a2660fe6e91af6b1ff3f554722",
+        "previousAppSha256": "8bd22e7381592f5709eaeb3c72b131b8a89cc7a2660fe6e91af6b1ff3f554722",
+        "reviewedDigest": "558b65066600a1fdbd29b674c98a8d57841a7c039ded15d91d6bda8ffb4f9168"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "30 min per la pasta, secondo il metodo; pastella al fresco",
+      "reviewedRecordSha256": "558b65066600a1fdbd29b674c98a8d57841a7c039ded15d91d6bda8ffb4f9168",
+      "safety_notes": "Acquistare cozze da filiera controllata, eliminare quelle non aperte a fine cottura. Per cottura completa CDC raccomanda bollitura per altri 3–5 minuti dopo l'apertura o cottura a vapore per 4–9 minuti; applicare una cottura completa prima del condimento, non affidarsi alla sola apertura. Evitare contaminazione crociata. https://www.cdc.gov/vibrio/prevention/",
+      "serves": "4 persone",
+      "source": "https://www.giallozafferano.com/recipes/cavatelli-with-zucchini-flowers-mussels-and-saffron.html",
+      "sourceOriginalId": "GZ-00108",
+      "sourceReviewRevision": "CUR-20261213-21H-GZ-00108-R1",
+      "steps": [
+        "Impastare farina 00, semola, acqua e olio; lavorare fino a consistenza elastica e far riposare coperto per circa 30 minuti.",
+        "Pulire accuratamente le cozze; farle aprire in padella coperta con olio e aglio per circa 5 minuti. Sgusciarne la maggior parte e conservarne alcune intere per la presentazione.",
+        "Sciogliere lo zafferano in poco liquido di cottura delle cozze e unirlo al fondo; regolare sale, pepe e prezzemolo.",
+        "Tenere da parte 4 fiori di zucca grandi, farcirli con burrata e pomodori secchi e chiuderli delicatamente. Pulire e tagliare a striscioline gli altri fiori.",
+        "Mescolare farina, bicarbonato, acqua frizzante e sale per una pastella liscia; farla riposare al fresco.",
+        "Formare cordoncini di pasta, tagliarli a pezzetti e incavarli con le dita per ottenere i cavatelli. Cuocerli in acqua salata per circa 3–4 minuti.",
+        "Passare i fiori farciti nella pastella e friggerli nell'olio a circa 180 °C fino a doratura, poi scolarli.",
+        "Saltare i cavatelli con cozze e fondo allo zafferano per altri 2 minuti; aggiungere i fiori a striscioline e impiattare con un fiore fritto."
+      ],
+      "temperature": "Frittura circa 180 °C (scheda storica)."
+    },
+    {
+      "author": "Non indicato dalla fonte",
+      "baseRecordSha256": "0e28f054cb4d5277410546f488c26c16a48f67306816d38d719fb9b8a718e0f4",
+      "categories": [
+        "Dessert al cucchiaio e freddi"
+      ],
+      "category": "Dessert al cucchiaio e freddi",
+      "cook": "1 h 20 min",
+      "description": "Il budino di riso è un dessert cremoso e avvolgente, un dolce perfetto per coccolarsi con gusto. Facile da preparare e irresistibile a ogni cucchiaio!",
+      "id": "GZ-02560",
+      "ingredients": [
+        "FROLLA: farina 00 250 g",
+        "burro 150 g",
+        "zucchero 60 g",
+        "uovo 1",
+        "sale 1 pizzico. CREMA DI RISO: riso Originario 100 g",
+        "latte 500 g",
+        "zucchero 80 g",
+        "scorza d'arancia e limone q.b.",
+        "estratto di vaniglia 1 cucchiaino",
+        "sale 1 pizzico. CREMA PASTICCERA: latte 250 g",
+        "tuorli 2",
+        "zucchero 60 g",
+        "amido di mais 20 g",
+        "scorza di limone q.b. DECORAZIONE: zucchero a velo q.b."
+      ],
+      "name": "Budino di riso",
+      "notes": "La fonte elenca 80 g di zucchero nella crema di riso ma omette il momento di aggiunta nel procedimento: si conserva la dose e si suggerisce di scioglierla nel latte durante la cottura, come integrazione editoriale. La fonte dichiara conservazione 4–5 giorni in frigorifero; per prudenza seguire la nota di sicurezza. La fonte ammette stampini monouso e congelamento prima della cottura.",
+      "origin": "Non specificata dalla fonte.",
+      "originalTimes": {
+        "cook": "1 h 20 min",
+        "prep": "30 min",
+        "rest": "Frolla almeno 1 h in frigorifero; raffreddamento creme",
+        "total": "Non indicato dalla fonte; considerare anche riposo e raffreddamento."
+      },
+      "originalTitle": "Budino di riso",
+      "originalYield": "12 pezzi",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "e9709e4b1a70ea53db75f713407591b20adcaa259cf6be43c64c2793cd8f5d99",
+        "previousAppSha256": "e9709e4b1a70ea53db75f713407591b20adcaa259cf6be43c64c2793cd8f5d99",
+        "reviewedDigest": "35b81c8d73b0da36e9e47c9df7ce7aabdad7b7cd8884c65232e5e88b3cd15a93"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Frolla almeno 1 h in frigorifero; raffreddamento creme",
+      "reviewedRecordSha256": "35b81c8d73b0da36e9e47c9df7ce7aabdad7b7cd8884c65232e5e88b3cd15a93",
+      "safety_notes": "Raffreddare rapidamente riso e crema in contenitori bassi, refrigerare entro un'ora se possibile; consumare il dolce refrigerato entro 24 ore come scelta conservativa per il riso cotto. Cuocere completamente il ripieno e mantenere la catena del freddo. Riferimento FSA: https://www.food.gov.uk/safety-hygiene/cooking-your-food",
+      "serves": "12 pezzi",
+      "source": "https://www.giallozafferano.com/recipes/rice-pudding.html",
+      "sourceOriginalId": "GZ-02560",
+      "sourceReviewRevision": "CUR-20261213-21H-GZ-02560-R1",
+      "steps": [
+        "Lavorare farina, zucchero, sale, uovo e burro per una frolla omogenea; coprire e riposare in frigorifero almeno un'ora.",
+        "Cuocere il riso nel latte con vaniglia, scorze di agrumi, sale e gli 80 g di zucchero indicati nella lista (integrazione editoriale) per 25–30 minuti, finché il liquido è assorbito; eliminare le scorze e raffreddare rapidamente.",
+        "Mescolare tuorli, zucchero e amido, incorporare il latte e la scorza di limone; addensare a fuoco dolce, eliminare la scorza e raffreddare.",
+        "Unire crema pasticcera e riso. Stendere la frolla sottile e rivestire 12 stampini da muffin imburrati e infarinati; riempire con la crema di riso.",
+        "Cuocere in forno ventilato a circa 175 °C per 40 minuti, far raffreddare e spolverare con zucchero a velo."
+      ],
+      "temperature": "Forno ventilato circa 175 °C."
     }
   ]
 }
