@@ -51668,6 +51668,183 @@
         "Cuocere in forno ventilato a circa 175 °C per 40 minuti, far raffreddare e spolverare con zucchero a velo."
       ],
       "temperature": "Forno ventilato circa 175 °C."
+    },
+    {
+      "author": "Non indicato dalla fonte",
+      "baseRecordSha256": "851ce90c3f8d5856e5492d7369be5968d3c514222f659674b96639c3a6b66bf5",
+      "categories": [
+        "Bevande e cocktail"
+      ],
+      "category": "Bevande e cocktail",
+      "cook": "10 min",
+      "description": "Bevanda calda di vino rosso, agrumi e spezie, tipica dei mesi freddi.",
+      "id": "GZ-03835",
+      "ingredients": [
+        "Vino rosso corposo 1 l",
+        "zucchero 100 g",
+        "scorza di limone non trattato 1",
+        "scorza di arancia non trattata 1",
+        "stecche di cannella 2",
+        "chiodi di garofano 8",
+        "bacche di ginepro 5",
+        "anice stellato 1",
+        "noce moscata q.b."
+      ],
+      "name": "Vin brulé",
+      "notes": "La noce moscata è elencata dalla fonte ma omessa nel procedimento; conservarla q.b. e aggiungerla con le altre spezie è integrazione editoriale. La fonte originale prevede la flambatura del vino prima di filtrarlo; il procedimento domestico propone esplicitamente l'alternativa senza accensione, non una tecnica attribuita alla fonte. Varianti riportate dalla fonte: cardamomo, zenzero o pezzetti di mela. La fonte indica refrigerazione fino a 2–3 giorni e riscaldamento prima del servizio.",
+      "origin": "Tradizione invernale delle zone montane italiane e dell'Europa centrale.",
+      "originalTimes": {
+        "cook": "10 min",
+        "prep": "5 min",
+        "rest": "Non previsto dalla fonte",
+        "total": "Non indicato dalla fonte; considerare anche riposo e raffreddamento."
+      },
+      "originalTitle": "Vin brulé",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "prep": "5 min",
+      "publicationUpdate": {
+        "baseAppSha256": "e53b192f2e4dfea1b0b0a29b37b02780faaa4a4fdb095503535030405658dddb",
+        "previousAppSha256": "e53b192f2e4dfea1b0b0a29b37b02780faaa4a4fdb095503535030405658dddb",
+        "reviewedDigest": "f513d49ba2d6528b81697f9533fa73911eba42fa150c9d2eaf7dc6b7972bc72b"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Non previsto dalla fonte",
+      "reviewedRecordSha256": "f513d49ba2d6528b81697f9533fa73911eba42fa150c9d2eaf7dc6b7972bc72b",
+      "safety_notes": "Evitare di accendere il vino in casa: vapori e fiamme possono provocare ustioni e incendi. La bollitura breve e la flambatura non garantiscono l'eliminazione dell'alcol; non proporre la bevanda come analcolica o rimedio medico. Servire in ceramica o vetro temperato. Riferimento prevenzione incendi in cucina: https://www.london-fire.gov.uk/safety/the-home/cooking/",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.com/recipes/Mulled-wine.html",
+      "sourceOriginalId": "GZ-03835",
+      "sourceReviewRevision": "CUR-20261213-23H-GZ-03835-R1",
+      "steps": [
+        "Ricavare sottili strisce di scorza dagli agrumi evitando la parte bianca.",
+        "Mettere in una casseruola di acciaio zucchero, cannella, chiodi di garofano, ginepro, anice stellato e scorze; aggiungere noce moscata a piacere (integrazione editoriale).",
+        "Versare il vino, portare lentamente a bollore e lasciar sobbollire a fuoco basso per circa cinque minuti, mescolando fino a sciogliere lo zucchero.",
+        "Per la preparazione domestica spegnere il fuoco senza accendere i vapori alcolici, filtrare e servire caldo in tazze resistenti al calore. La fonte prevede una flambatura, descritta separatamente nella nota."
+      ],
+      "temperature": "Leggero bollore, a fuoco basso."
+    },
+    {
+      "author": "Gino Sorbillo",
+      "baseRecordSha256": "1d306baffa5b57f6fdd537bd99371aeac3c1e9653169a52e4bc8d6b950e82a3d",
+      "categories": [
+        "Pizze e lievitati salati"
+      ],
+      "category": "Pizze e lievitati salati",
+      "cook": "5 min",
+      "description": "Pizza fritta napoletana a mezzaluna, farcita con ricotta di bufala, mortadella, fiordilatte e basilico.",
+      "id": "GZ-02482",
+      "ingredients": [
+        "IMPASTO: acqua 250 g",
+        "farina 00 415 g",
+        "sale fino 15 g",
+        "lievito di birra fresco 3 g",
+        "RIPIENO: ricotta di bufala 350 g",
+        "acqua 70 g",
+        "fiordilatte 220 g",
+        "mortadella 120 g",
+        "pepe nero q.b.",
+        "basilico q.b.",
+        "FRITTURA: olio di arachide q.b."
+      ],
+      "name": "Pizza fritta con mortadella e fiordilatte",
+      "notes": "La formula dell'impasto pesa teoricamente 683 g prima delle perdite: circa 171 g per quattro panetti, compatibile con i circa 170 g della fonte. La fonte consiglia farina W 220–260 e indica come variante il salame napoletano al posto della mortadella; stessa base utilizzabile per montanare. Consumare appena fritta.",
+      "origin": "Napoli, Campania (tradizione della pizza fritta).",
+      "originalTimes": {
+        "cook": "5 min",
+        "prep": "40 min",
+        "rest": "10–15 min di puntata; 6–8 ore di lievitazione (circa 8 ore complessive dichiarate)",
+        "total": "Non indicato dalla fonte; considerare anche riposo e raffreddamento."
+      },
+      "originalTitle": "Pizza fritta con mortadella e fiordilatte",
+      "originalYield": "4 pezzi",
+      "photo": null,
+      "prep": "40 min",
+      "publicationUpdate": {
+        "baseAppSha256": "735db7e67bb76a5cdade19d3b0729b356e9652fce760fed5002f0a24a09f0802",
+        "previousAppSha256": "735db7e67bb76a5cdade19d3b0729b356e9652fce760fed5002f0a24a09f0802",
+        "reviewedDigest": "d6ce9f2777bb386a7cc390b6fa2ad9c074bd43b9887979b36ca3202ef4033f5b"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "10–15 min di puntata; 6–8 ore di lievitazione (circa 8 ore complessive dichiarate)",
+      "reviewedRecordSha256": "d6ce9f2777bb386a7cc390b6fa2ad9c074bd43b9887979b36ca3202ef4033f5b",
+      "safety_notes": "Per la frittura domestica preferire olio a 170–180 °C, misurato con termometro; non lasciarlo fumare, non sovraccaricare la pentola, evitare acqua e schizzi, sigillare bene le pizze e verificare la completa cottura dell'impasto. Non usare acqua su olio incendiato. Indicazione prudenziale distinta dai 200 °C della ricetta professionale; riferimento CREA, Linee guida per una sana alimentazione, p. 85: https://www.crea.gov.it/documents/59764/0/LINEE-GUIDA%20DEFINITIVO.pdf/28670db4-154c-0ecc-d187-1ee9db3b1c65?t=1576850671654#page=86",
+      "serves": "4 pezzi",
+      "source": "https://www.giallozafferano.de/rezepte/Frittierte-Pizza-mit-Mortadella-und-Fiordilatte.html",
+      "sourceOriginalId": "GZ-02482",
+      "sourceReviewRevision": "CUR-20261213-23H-GZ-02482-R1",
+      "steps": [
+        "Sciogliere il lievito nell'acqua fresca; incorporare gradualmente la farina mescolata con il sale, rispettando l'assorbimento.",
+        "Lavorare l'impasto sul banco con pieghe per 2–3 minuti, poi chiuderlo con circa dieci movimenti di piega. Coprire e far riposare 10–15 minuti.",
+        "Dividere in quattro panetti di circa 170 g, arrotondarli e chiuderli alla base; lasciarli lievitare coperti e distanziati per 6–8 ore in luogo fresco.",
+        "Tagliare mortadella e fiordilatte; stemperare la ricotta con i 70 g d'acqua.",
+        "Stendere ogni panetto, distribuire un quarto della ricotta e parte degli altri ingredienti del ripieno, lasciando circa 3 cm liberi al bordo. Chiudere a mezzaluna e sigillare senza fori.",
+        "Friggere nell'olio di arachide fino a doratura uniforme, girando con cautela; la fonte indica 200 °C, per uso domestico seguire la nota prudenziale sulla temperatura.",
+        "Scolare su carta assorbente e servire subito."
+      ],
+      "temperature": "Olio a 200 °C nella fonte; per frittura domestica 170–180 °C secondo nota di sicurezza."
+    },
+    {
+      "author": "Elisabetta Pennacchioni",
+      "baseRecordSha256": "09a341c41a13e0274b1cdea8a708715eb6489922142d33cf8974fbdc06b4d926",
+      "categories": [
+        "Dessert al cucchiaio e freddi"
+      ],
+      "category": "Dessert al cucchiaio e freddi",
+      "cook": "15 min",
+      "description": "Cheesecake fredda con crema di formaggi e confettura, base di biscotti e copertura gelatinata di fragole e ciliegie.",
+      "id": "GZ-02584",
+      "ingredients": [
+        "CREMA: formaggio fresco spalmabile 170 g",
+        "panna fresca liquida 200 ml",
+        "ricotta vaccina 250 g",
+        "confettura di mirtilli 6 cucchiai",
+        "zucchero 1 cucchiaio",
+        "gelatina in fogli 8 g",
+        "petali di rosa commestibili q.b.",
+        "BASE: biscotti secchi 300 g",
+        "burro 120 g",
+        "GELATINA DI FRUTTA: fragole 175 g",
+        "ciliegie 175 g",
+        "gelatina in fogli 5 g",
+        "zucchero 1 cucchiaio"
+      ],
+      "name": "Cheesecake al profumo di rose",
+      "notes": "La fonte attribuisce la ricetta a Elisabetta Pennacchioni e indica per la confettura di rose e mirtilli 200 g di petali, 400 g di acqua, una mela, succo di limone e 100 g di mirtilli tritati, senza metodo completo né dose di limone: dato riportato come variante della fonte, non come procedura di conserva. La fonte consente confettura pronta di mirtilli o more, anche lampone nella presentazione. Il cucchiaio di zucchero della crema figura negli ingredienti ma non nel metodo: incorporarlo ai formaggi è integrazione editoriale. Non è specificato il numero delle porzioni; conservato stampo 24 cm.",
+      "origin": "Variante d'autore della cheesecake fredda; luogo specifico non indicato.",
+      "originalTimes": {
+        "cook": "15 min",
+        "prep": "30 min",
+        "rest": "Circa 3 ore in frigorifero, oltre al raffreddamento iniziale della base",
+        "total": "Non indicato dalla fonte; considerare anche riposo e raffreddamento."
+      },
+      "originalTitle": "Cheesecake al profumo di rose",
+      "originalYield": "stampo da 24 cm (porzioni non indicate)",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "833bd2a843b3070e6f91e9d7e97dac3842fd60e1efca8b230ef09d21570685e8",
+        "previousAppSha256": "833bd2a843b3070e6f91e9d7e97dac3842fd60e1efca8b230ef09d21570685e8",
+        "reviewedDigest": "a2b35b0608b1bdda72b1add651534e4f2fd899a8f4e354b02d559311a063f130"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Circa 3 ore in frigorifero, oltre al raffreddamento iniziale della base",
+      "reviewedRecordSha256": "a2b35b0608b1bdda72b1add651534e4f2fd899a8f4e354b02d559311a063f130",
+      "safety_notes": "Usare esclusivamente petali di rose identificati come commestibili e prodotti per uso alimentare, non fiori da fiorista trattati con prodotti non destinati al consumo. Conservare il dolce refrigerato e non lasciare a temperatura ambiente a lungo. Riferimento: Colorado State University Extension, https://extension.colostate.edu/resource/edible-flowers/",
+      "serves": "stampo da 24 cm (porzioni non indicate)",
+      "source": "https://www.giallozafferano.es/recetas/cheesecake-al-aroma-de-rosas.html",
+      "sourceOriginalId": "GZ-02584",
+      "sourceReviewRevision": "CUR-20261213-23H-GZ-02584-R1",
+      "steps": [
+        "Tritare i biscotti, unirli al burro fuso e pressare la miscela in uno stampo da 24 cm rivestito; raffreddare circa 10 minuti.",
+        "Amalgamare ricotta, formaggio spalmabile e sei cucchiai di confettura di rose e mirtilli, oppure confettura pronta ammessa dalla fonte. Incorporare il cucchiaio di zucchero elencato nella crema (integrazione editoriale).",
+        "Sciogliere gli 8 g di gelatina ammollata in poca panna calda e incorporarla alla crema; unire la panna restante montata.",
+        "Versare sulla base, livellare e far rassodare in frigorifero circa due ore.",
+        "Frullare metà delle fragole e delle ciliegie denocciolate e tagliare il resto a pezzetti.",
+        "Scaldare la purea con il cucchiaio di zucchero previsto per la copertura; sciogliervi i 5 g di gelatina ammollata, unire la frutta a pezzi e lasciare intiepidire.",
+        "Versare sulla crema rassodata e refrigerare per circa un'ora. Per l'eventuale guarnizione usare soltanto petali commestibili."
+      ],
+      "temperature": "Panna e purea scaldate per sciogliere la gelatina; rassodamento in frigorifero."
     }
   ]
 }
