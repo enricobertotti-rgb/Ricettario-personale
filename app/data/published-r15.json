@@ -51284,6 +51284,66 @@
         "Portare l'olio a 180 °C e friggere in piccoli lotti. Controllare che la carne sia cotta al cuore, far sgocciolare e accompagnare con la salsa."
       ],
       "temperature": "Olio 180 °C; temperatura al cuore raccomandata 74 °C."
+    },
+    {
+      "author": "Francesco Munarini",
+      "baseRecordSha256": "b8f4f3adbf75b4b4ab06fa9952e18797cb3d7d1d33dcdb769d99b644821ba7d7",
+      "categories": [
+        "Secondi di pesce"
+      ],
+      "category": "Secondi di pesce",
+      "cook": "30 min",
+      "description": "Stoccafisso ammollato mantecato con olio di semi di girasole, ricetta tradizionale veneziana dello chef Francesco Munarini.",
+      "id": "GZ-01479",
+      "ingredients": [
+        "Stoccafisso già ammollato: 800 g",
+        "Olio di semi di girasole: 500 g",
+        "Alloro: 2 foglie",
+        "Sale fino: q.b.",
+        "Pepe nero: q.b.",
+        "Per guarnire — Prezzemolo fresco: q.b.",
+        "Per guarnire — Pepe nero: q.b."
+      ],
+      "name": "Baccalà mantecato",
+      "notes": [
+        "Ricetta attribuita dalla fonte a Francesco Munarini, chef della Osteria Do Spade di Venezia.",
+        "La variante di questa fonte usa stoccafisso già ammollato (non baccalà salato), olio di semi di girasole e alloro: non confondere con brandacujun, che contiene patate.",
+        "In alcune versioni domestiche la fonte suggerisce 150 ml di latte nell'acqua di cottura; è una possibilità separata e NON un ingrediente della ricetta principale.",
+        "Consumo preferibilmente immediato; la fonte ammette alternativamente un paio di giorni in frigorifero.",
+        "Questa è la medesima formulazione presentata dalla fonte come «Baccalà mantecato alla veneziana», non una variante autonoma. L'olio si aggiunge a filo regolando la quantità effettiva in base alla consistenza, come consigliato dalla fonte."
+      ],
+      "origin": "Italia — Venezia, Veneto; ricetta tradizionale dichiarata dalla fonte.",
+      "originalTimes": {
+        "cook": "30 min",
+        "prep": "30 min",
+        "rest": "Nessun riposo obbligatorio dichiarato dalla fonte",
+        "total": "Preparazione e cottura dichiarate: 30 + 30 min. Bollitura circa 30 min e mantecatura circa 10 min consecutive, già comprese nelle fasi dichiarate; non sommare nuovamente."
+      },
+      "originalTitle": "Bacalao a la crema a la veneciana",
+      "originalYield": "4 porzioni",
+      "photo": null,
+      "prep": "30 min",
+      "publicationUpdate": {
+        "baseAppSha256": "18fb79e10e391b024918f10872f7afb5296ca77943349c7455d5fe8e3c869462",
+        "previousAppSha256": "18fb79e10e391b024918f10872f7afb5296ca77943349c7455d5fe8e3c869462",
+        "reviewedDigest": "163924a3beae921c6c07534b398890d6e69c92939e39e53cada8f287964a9239"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Nessun riposo obbligatorio dichiarato dalla fonte",
+      "reviewedRecordSha256": "163924a3beae921c6c07534b398890d6e69c92939e39e53cada8f287964a9239",
+      "serves": "4 porzioni",
+      "source": "https://www.giallozafferano.es/recetas/Bacalao-a-la-crema-a-la-veneciana.html",
+      "sourceOriginalId": "GZ-01479",
+      "sourceReviewRevision": "CUR-ROLES04-20261209-GZ-01479-R1",
+      "steps": [
+        "Sciacquare più volte sotto acqua corrente fredda lo stoccafisso già ammollato, eliminare le spine e tagliare il pesce in grossi pezzi.",
+        "Trasferire lo stoccafisso in una casseruola alta insieme alle due foglie di alloro e coprire con acqua fredda.",
+        "Portare a ebollizione, schiumare quando necessario e proseguire per circa 30 minuti dal bollore, finché il pesce inizia a sfaldarsi.",
+        "Scolare il pesce, trasferirlo nella planetaria con frusta e avviare a velocità medio-bassa.",
+        "Versare lentamente a filo l'olio di semi di girasole, salare e pepare; aumentare la velocità e continuare a montare fino a ottenere una crema soffice, circa 10 minuti totali di lavorazione.",
+        "Con due cucchiai formare quenelle; servire sui crostini di pane tostato o di polenta, completando con prezzemolo tritato e pepe macinato."
+      ],
+      "temperature": "Bollitura del pesce; temperatura numerica non dichiarata."
     }
   ]
 }
