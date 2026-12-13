@@ -51344,6 +51344,200 @@
         "Con due cucchiai formare quenelle; servire sui crostini di pane tostato o di polenta, completando con prezzemolo tritato e pepe macinato."
       ],
       "temperature": "Bollitura del pesce; temperatura numerica non dichiarata."
+    },
+    {
+      "author": "Non indicato dalla fonte",
+      "baseRecordSha256": "9ebb59aea2ffabc09c60deba2cdb61031af660fb1af0f628b1cb22ac5c6fa294",
+      "categories": [
+        "Piatti unici e cucine del mondo"
+      ],
+      "category": "Piatti unici e cucine del mondo",
+      "cook": "50 min",
+      "description": "La paella vegetariana è un primo piatto, originario della cucina tradizionale spagnola, che celebra la ricchezza e la varietà delle verdure fresche",
+      "id": "GZ-03863",
+      "ingredients": [
+        "PAELLA: riso Arborio 250 g",
+        "peperone rosso 1",
+        "zucchine 130 g",
+        "piselli 80 g",
+        "carota 1",
+        "sedano 1 costa",
+        "cipolla bianca 1",
+        "passata di pomodoro 100 g",
+        "zafferano 1 bustina",
+        "paprika 1/2 cucchiaino",
+        "olio EVO q.b.",
+        "prezzemolo 1 ciuffo",
+        "sale q.b.",
+        "pepe q.b.",
+        "aglio in camicia 1 spicchio.",
+        "BRODO: sedano 1 costa",
+        "cipolla bianca 1",
+        "carota 1",
+        "acqua 1,5 l."
+      ],
+      "name": "Paella vegetariana",
+      "notes": "Le due coste di sedano sono distinte: una per il brodo e una per la paella. Aglio e paprika sono mantenuti nelle quantità dichiarate. Riso Arborio come nella fonte: variante vegetariana, non attestazione della ricetta tradizionale valenciana.",
+      "origin": "Ispirata alla cucina spagnola.",
+      "originalTimes": {
+        "cook": "50 min",
+        "prep": "20 min",
+        "rest": "Breve riposo non quantificato.",
+        "total": "70 min dichiarati, oltre il breve riposo non quantificato."
+      },
+      "originalTitle": "Paella vegetariana",
+      "originalYield": "3 persone",
+      "photo": null,
+      "prep": "20 min",
+      "publicationUpdate": {
+        "baseAppSha256": "333021c9545e07caf7def3e5c137d8f13d024a2c9b97444b64613fcbfcb1ce2c",
+        "previousAppSha256": "333021c9545e07caf7def3e5c137d8f13d024a2c9b97444b64613fcbfcb1ce2c",
+        "reviewedDigest": "8baae68b8a246c2882d05cf8484de8f992c838a532381ffb55891d488e28c4ea"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Breve riposo non quantificato.",
+      "reviewedRecordSha256": "8baae68b8a246c2882d05cf8484de8f992c838a532381ffb55891d488e28c4ea",
+      "safety_notes": "Per il riso cotto avanzato, raffreddare rapidamente (idealmente entro un'ora), refrigerare e consumare entro 24 ore; riscaldare una sola volta, fino a che sia ben caldo in ogni parte. Indicazioni Food Standards Agency: https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker.",
+      "serves": "3 persone",
+      "source": "https://www.giallozafferano.com/recipes/vegetable-paella.html",
+      "sourceOriginalId": "GZ-03863",
+      "sourceReviewRevision": "CUR-20261213-19H-GZ-03863-R1",
+      "steps": [
+        "Cuocere sedano, cipolla e carota in acqua per circa 30 minuti per ottenere un brodo vegetale.",
+        "Tritare cipolla, carota e sedano destinati alla paella; affettare peperone e zucchine.",
+        "Rosolare le verdure in una paellera con olio e aglio in camicia; salare e pepare, quindi eliminare l'aglio.",
+        "Aggiungere il riso, tostarlo un paio di minuti e coprirlo con brodo caldo. Unire zafferano sciolto in poco brodo, paprika e passata.",
+        "Aggiungere i piselli e cuocere 15–20 minuti senza mescolare ulteriormente, rabboccando di brodo se necessario.",
+        "Far riposare brevemente fuori dal fuoco e completare con olio a crudo e prezzemolo."
+      ],
+      "temperature": "Cottura sul fornello; temperatura numerica non indicata."
+    },
+    {
+      "author": "Non indicato dalla fonte",
+      "baseRecordSha256": "a7fd4af4862ab8f87d32534a20c72a818f2e9c679fbca172cf311703a6bf6672",
+      "categories": [
+        "Dessert al cucchiaio e freddi"
+      ],
+      "category": "Dessert al cucchiaio e freddi",
+      "cook": "30 min",
+      "description": "Il budino al cioccolato bianco è un delizioso dessert accompagnato da una gustosa salsa al cioccolato fondente",
+      "id": "GZ-02553",
+      "ingredients": [
+        "BUDINO: Latte intero 800 ml",
+        "Cioccolato bianco 160 g",
+        "Latte condensato 70 g",
+        "Tuorli 3",
+        "Gelatina in fogli 10 g.",
+        "SALSA: Cacao amaro 60 g",
+        "Panna fresca liquida 150 g",
+        "Acqua 140 g",
+        "Zucchero 200 g",
+        "Burro 10 g.",
+        "DECORAZIONE: Cioccolato fondente q.b."
+      ],
+      "name": "Budino al cioccolato bianco",
+      "notes": "La ricetta dichiara quattro stampi e tre tuorli; la resa volumetrica effettiva non è misurata. La fonte non indica una temperatura verificabile per il trattamento dei tuorli. Nessuna modifica delle quantità.",
+      "origin": "Non specificata dalla fonte.",
+      "originalTimes": {
+        "cook": "30 min",
+        "prep": "15 min",
+        "rest": "almeno 4 ore in frigorifero",
+        "total": "4 h 45 min minimi indicativi, oltre il raffreddamento non quantificato."
+      },
+      "originalTitle": "Budino al cioccolato bianco",
+      "originalYield": "4 stampi",
+      "photo": null,
+      "prep": "15 min",
+      "publicationUpdate": {
+        "baseAppSha256": "25647f6d58d573e70044064a9b26d09cbf84046177c1e88f608a395947a75685",
+        "previousAppSha256": "25647f6d58d573e70044064a9b26d09cbf84046177c1e88f608a395947a75685",
+        "reviewedDigest": "78fe790715154cd7f48db1e83d1e73912a6c83045988c7bf2640054b55b325dd"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "almeno 4 ore in frigorifero",
+      "reviewedRecordSha256": "78fe790715154cd7f48db1e83d1e73912a6c83045988c7bf2640054b55b325dd",
+      "safety_notes": "Usare tuorli pastorizzati se il trattamento termico non è verificato; con tuorli non pastorizzati misurare almeno 71 °C in tutta la miscela prima del raffreddamento. Raffreddare prontamente e refrigerare a non oltre 4 °C. Riferimento: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures.",
+      "serves": "4 stampi",
+      "source": "https://www.giallozafferano.com/recipes/white-chocolate-pudding.html",
+      "sourceOriginalId": "GZ-02553",
+      "sourceReviewRevision": "CUR-20261213-19H-GZ-02553-R1",
+      "steps": [
+        "Ammollare la gelatina in acqua fredda per almeno dieci minuti. Sbattere i tuorli con il latte condensato.",
+        "Scaldare il latte a fuoco dolce, aggiungere la miscela di tuorli, il cioccolato bianco e la gelatina ben strizzata; mescolare finché tutto si scioglie. Per la sicurezza, usare tuorli pastorizzati se la temperatura non viene verificata; altrimenti verificare almeno 71 °C in tutta la miscela prima del raffreddamento.",
+        "Versare in quattro stampi e lasciare rassodare in frigorifero per almeno quattro ore.",
+        "Per la salsa scaldare panna, acqua e zucchero; incorporare il cacao setacciato poco per volta e il burro. Cuocere mescolando fino a leggero addensamento, circa quindici minuti.",
+        "Raffreddare la salsa coperta a contatto. Sformare i budini con un breve passaggio dello stampo in acqua calda.",
+        "Servire sulla salsa al cacao, completando con scaglie di fondente."
+      ],
+      "temperature": "Fonte: fuoco dolce, temperatura non dichiarata. Nota di sicurezza separata: 71 °C per miscela con tuorli non pastorizzati."
+    },
+    {
+      "author": "Non indicato dalla fonte",
+      "baseRecordSha256": "7970e511b3fbf9860725e0490bcf72df05d9f34e98bafaf13fda454c2dc254f2",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "45 min",
+      "description": "La bruschetta di frutta è un fresco dessert preparato con pan brioches e frutta, ideale per la stagione primaverile ed estiva",
+      "id": "GZ-00013",
+      "ingredients": [
+        "Farina Manitoba: 350 g",
+        "Farina 00: 150 g",
+        "Burro: 150 g",
+        "Latte intero: 125 ml",
+        "Acqua: 50 ml",
+        "Zucchero per impasto: 20 g",
+        "Sale: 8 g",
+        "Lievito di birra secco: 4 g",
+        "Uova: 2",
+        "Tuorlo: 1",
+        "Prugne: 300 g",
+        "Fragole: 300 g",
+        "Mele: 200 g",
+        "Lamponi: 60 g",
+        "Zucchero per frutta: 30 g",
+        "Limone: 1 (succo e scorza)",
+        "Arancia: 1",
+        "Menta: q.b."
+      ],
+      "name": "Bruschetta di frutta",
+      "notes": "La fonte elenca due uova e un tuorlo ma non quantifica separatamente la spennellatura. La scheda storica interpreta le due uova nell'impasto e il tuorlo per la superficie: si conserva tale lettura, senza attribuirla come chiarimento esplicito all'autore. La fonte ammette 15 g di lievito fresco al posto di 4 g secco, frutta diversa e scorza d'arancia al posto del limone; panna montata o confettura facoltative.",
+      "origin": "Non specificata dalla fonte.",
+      "originalTimes": {
+        "cook": "45 min",
+        "prep": "1 h 15 min",
+        "rest": "80 min di lievitazione (30+50)",
+        "total": "3 h 20 min indicativi, escluso raffreddamento."
+      },
+      "originalTitle": "Bruschetta di frutta",
+      "originalYield": "20 bruschette",
+      "photo": null,
+      "prep": "1 h 15 min",
+      "publicationUpdate": {
+        "baseAppSha256": "90ce30b921e97620eb60975ebee2c6b4d1663bc5d6293c9cf9a30cfd84893760",
+        "previousAppSha256": "90ce30b921e97620eb60975ebee2c6b4d1663bc5d6293c9cf9a30cfd84893760",
+        "reviewedDigest": "b8dbc5b56212720ee0a8335b116e55ab3e74b1d1b5037fc51f8bd17a5749a8d0"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "80 min di lievitazione (30+50)",
+      "reviewedRecordSha256": "b8dbc5b56212720ee0a8335b116e55ab3e74b1d1b5037fc51f8bd17a5749a8d0",
+      "safety_notes": "Lavare la frutta, conservare la macedonia in frigorifero e assemblare al servizio. Cuocere completamente il pan brioche.",
+      "serves": "20 bruschette",
+      "source": "https://ricette.giallozafferano.it/Bruschetta-di-frutta.html",
+      "sourceOriginalId": "GZ-00013",
+      "sourceReviewRevision": "CUR-20261213-19H-GZ-00013-R1",
+      "steps": [
+        "Sciogliere il lievito nell’acqua tiepida; impastare con le due farine, uova, zucchero e latte per circa 15 minuti.",
+        "Incorporare il sale e il burro morbido poco alla volta, continuando a lavorare finché la pasta diventa elastica.",
+        "Coprire e lasciare lievitare 30 minuti in luogo tiepido.",
+        "Dividere in tre cordoni, intrecciarli e trasferirli in uno stampo da plumcake di circa 28 × 11 cm. Lasciare crescere altri 50 minuti circa.",
+        "Spennellare la superficie con il tuorlo e cuocere in forno a 180 °C per circa 40 minuti. Raffreddare il pan brioche.",
+        "Ridurre prugne, fragole, mele e arancia in piccoli pezzi; unire lamponi, zucchero, succo e scorza di limone e menta.",
+        "Tagliare il pan brioche a fette spesse circa 1,5 cm, dividerle in triangoli e tostarle su entrambi i lati.",
+        "Distribuire la macedonia sul pane tostato e servire subito."
+      ],
+      "temperature": "Forno statico 180 °C."
     }
   ]
 }
