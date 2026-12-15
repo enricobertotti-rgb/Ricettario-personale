@@ -51897,6 +51897,64 @@
         "Trasferire in uno stampo da plumcake imburrato e infarinato, praticare una lieve incisione centrale e cuocere in forno statico a 180 °C per circa 60 minuti; controllare con uno stecchino e lasciare raffreddare."
       ],
       "temperature": "180 °C, forno statico (350 °F nella versione inglese, valore arrotondato)."
+    },
+    {
+      "author": "Maria Bonaccorso",
+      "baseRecordSha256": "32afd516189b6f3bcaaa9c737dbb4e38b3abecfcacb8193f1037bff9e6be8a7a",
+      "categories": [
+        "Colazione e lievitati dolci"
+      ],
+      "category": "Colazione e lievitati dolci",
+      "cook": "20 min",
+      "description": "Brioche siciliane col tuppo con lievitino al latte",
+      "id": "SRC-9fb020c633f745f6",
+      "ingredients": [
+        "Lievitino: 100 g farina Manitoba",
+        "Lievitino: 100 ml latte intero",
+        "Lievitino: 1/2 cucchiaino lievito secco oppure 5 g lievito di birra fresco",
+        "Impasto: 400 g farina Manitoba",
+        "Impasto: 120 g zucchero",
+        "Impasto: 100 ml latte intero",
+        "Impasto: 2 uova a temperatura ambiente",
+        "Impasto: 60 g burro",
+        "Impasto: 8 g sale",
+        "Aromi: 1 cucchiaio miele",
+        "Aromi: 1 cucchiaio rum",
+        "Aromi: scorza grattugiata di 1 arancia",
+        "Finitura: 1 uovo e 1 cucchiaio latte",
+        "Farina per il piano: poca, quantità non dichiarata"
+      ],
+      "name": "Brioche siciliane col tuppo con lievitino al latte",
+      "notes": "La fonte indica 12 brioche e pezzi da 70 g, riservando 10 g per il tuppo, senza chiarire se i 10 g siano compresi nel peso o aggiuntivi. Conservare la pezzatura dichiarata; sono possibili 60+10 g oppure 70+10 g, senza attestare una resa pesata. Potrebbe avanzare impasto. Variante distinta da GZ-03340 con preimpasto in frigorifero. La fonte ammette il congelamento dopo raffreddamento.",
+      "origin": "Sicilia, Italia",
+      "originalTimes": {
+        "cook": "20 min",
+        "prep": "20 min dichiarati",
+        "rest": "Lievitino circa 90 min; prima crescita 3–4 h; seconda circa 2 h",
+        "total": "8 ore dichiarate; incordatura 10–15 min"
+      },
+      "originalTitle": "Brioche siciliane",
+      "originalYield": "12 brioche",
+      "photo": null,
+      "prep": "20 min dichiarati",
+      "publisher": "Il Cuore in Pentola",
+      "rest": "Lievitino circa 90 min; prima crescita 3–4 h; seconda circa 2 h",
+      "reviewedRecordSha256": "f0f7753119a4bd72df41cb5c5630191b990f855543977609748e9cdb22388d3c",
+      "safety_notes": "Usare ingredienti freschi, condizioni di fermentazione controllate, non assaggiare impasto crudo e cuocere completamente; non prolungare arbitrariamente i riposi a temperatura elevata. Contiene glutine, latte e uova.",
+      "serves": "12 brioche",
+      "source": "https://www.ilcuoreinpentola.it/ricette/ricette-siciliane/brioche-siciliane/",
+      "sourceOriginalId": "SRC-9fb020c633f745f6",
+      "sourceReviewRevision": "CUR-20261215-22H-SRC-9fb020c633f745f6-R1",
+      "steps": [
+        "Amalgamare farina, lievito e latte del lievitino a temperatura ambiente; coprire per circa 90 minuti, aspettando le bolle.",
+        "Con il gancio impastare farina setacciata, zucchero, latte e lievitino; aggiungere le due uova battute e gli aromi.",
+        "A massa compatta incorporare il burro morbido in piccoli pezzi, aspettando l'assorbimento di ciascuno; aggiungere il sale verso la fine. Incordare 10–15 minuti fino a impasto liscio che si separa dalla ciotola.",
+        "Coprire e far crescere al doppio (3–4 ore). Sul piano leggermente infarinato formare un filone; la fonte indica pezzi da 70 g e tuppi da 10 g. Arrotondare.",
+        "Disporre distanziate le basi in teglia, spennellare con uovo e latte; praticare un incavo profondo fino a metà, inserirvi il tuppo con una punta e spennellare anche questo. Lievitare al doppio, circa 2 ore.",
+        "Spennellare ancora e cuocere a 180 °C statico circa 20 minuti fino a doratura; raffreddare su gratella."
+      ],
+      "temperature": "180 °C statico",
+      "variants": "Lievito secco oppure fresco come indicato; congelamento dopo cottura e raffreddamento."
     }
   ]
 }
