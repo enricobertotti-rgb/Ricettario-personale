@@ -51043,7 +51043,7 @@
         "Burro e farina 00 per lo stampo: q.b."
       ],
       "name": "Banana bread",
-      "notes": "La versione inglese e quella italiana della stessa ricetta riportano dosi equivalenti. Il procedimento è stato precisato sulla base della fonte: lievito e sale si incorporano prima della purea, la farina alla fine; lo stampo è di circa 23 × 8 cm. Si tratta della stessa formulazione del Banana Bread presentata anche con il titolo italiano esteso, non di una variante autonoma. La fonte inglese indica fino a due giorni di conservazione a temperatura ambiente, coperto, e consente il congelamento dopo completo raffreddamento.",
+      "notes": "Le due schede archiviate GZ-02532 e GZ-02536 rimandano alla stessa fonte primaria e riportano dosi equivalenti. In questa scheda storica si incorpora la banana prima della farina, del lievito, della cannella e del sale; lo stampo è di circa 23 × 8 cm e l'incisione non è prescritta. L'altra scheda aggiunge lievito e sale prima della banana e prevede un'incisione centrale. Sono differenze documentate nelle schede archiviate, non due edizioni distinte attribuite alla fonte. La fonte inglese, nella verifica del 10 dicembre, indica fino a due giorni di conservazione a temperatura ambiente, coperto, e ammette il congelamento dopo raffreddamento.",
       "origin": "Stati Uniti — dolce di tradizione americana.",
       "originalTimes": {
         "cook": "60 min",
@@ -51057,22 +51057,21 @@
       "prep": "20 min dichiarati",
       "publicationUpdate": {
         "baseAppSha256": "42852db2168b80e41142643ec4e7177c3296423396eba750e5d521191e85be96",
-        "previousAppSha256": "42852db2168b80e41142643ec4e7177c3296423396eba750e5d521191e85be96",
-        "reviewedDigest": "e71e30604a2480fd83dc006f8af3ae3d6825ebc0273453b0fde652d1f55e3a3d"
+        "previousAppSha256": "5b7ae1d9b80560bb315fe7f9ab68fbe33d822616e3a5fbfab1b9b6bf95dc5597",
+        "reviewedDigest": "1bc3605692f31a96602da05167d9ccf72bdb3b4a2a643699852e1b852c22a801"
       },
       "publisher": "GialloZafferano",
       "rest": "Raffreddamento nello stampo non quantificato.",
-      "reviewedRecordSha256": "e71e30604a2480fd83dc006f8af3ae3d6825ebc0273453b0fde652d1f55e3a3d",
+      "reviewedRecordSha256": "1bc3605692f31a96602da05167d9ccf72bdb3b4a2a643699852e1b852c22a801",
       "safety_notes": "Non assaggiare l'impasto crudo; cuocere completamente e lasciare raffreddare prima di conservare. Contiene uova, latte (burro) e glutine.",
       "serves": "6 persone",
       "source": "https://www.giallozafferano.com/recipes/banana-bread.html",
       "steps": [
-        "Ridurre le banane sbucciate in purea con una forchetta dopo averle bagnate con il limone.",
-        "Montare burro morbido e zucchero; aggiungere le uova separatamente, facendo assorbire ciascuna prima della successiva.",
-        "Con le fruste unire lievito e sale, quindi incorporare le banane con una spatola.",
-        "Aggiungere cannella e farina setacciata; amalgamare brevemente fino a eliminare i grumi.",
-        "Distribuire nello stampo da plumcake da 22,5 × 8,5 cm preparato con burro e farina; livellare e incidere longitudinalmente con una lama unta di burro fuso.",
-        "Infornare in modalità statica a 180 °C per circa 60 minuti. Verificare con uno stecchino e lasciare raffreddare nello stampo prima di estrarre e tagliare il dolce."
+        "Tagliare le banane mature e schiacciarle con il succo di limone per ottenere una purea.",
+        "Lavorare il burro morbido con lo zucchero, incorporare le uova e poi la polpa di banana.",
+        "Unire la farina setacciata con il lievito, la cannella e il sale; amalgamare senza lavorare eccessivamente.",
+        "Versare nello stampo da plumcake imburrato e infarinato (circa 23 x 8 cm).",
+        "Cuocere in forno statico preriscaldato a circa 180 °C per circa 60 minuti; verificare la cottura con uno stecchino e lasciar raffreddare prima di sformare."
       ],
       "temperature": "180 °C, forno statico (350 °F nella versione inglese, valore arrotondato)."
     },
@@ -51845,6 +51844,59 @@
         "Versare sulla crema rassodata e refrigerare per circa un'ora. Per l'eventuale guarnizione usare soltanto petali commestibili."
       ],
       "temperature": "Panna e purea scaldate per sciogliere la gelatina; rassodamento in frigorifero."
+    },
+    {
+      "author": "Non indicato dalla fonte",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "60 min",
+      "description": "Plumcake alle banane mature, burro e cannella, adatto alla colazione.",
+      "id": "GZ-02536",
+      "ingredients": [
+        "Polpa di banane mature: 450 g (circa 4 banane)",
+        "Farina 00: 200 g",
+        "Burro morbido: 120 g",
+        "Zucchero: 120 g",
+        "Uova: 110 g (2 medie)",
+        "Lievito per dolci: 6 g",
+        "Cannella in polvere: 1/2 cucchiaino",
+        "Sale fino: 1 pizzico",
+        "Succo di 1/2 limone",
+        "Burro e farina 00 per lo stampo: q.b."
+      ],
+      "name": "Banana Bread ricetta originale americana",
+      "notes": "Le due schede archiviate GZ-02536 e GZ-02532 rimandano alla stessa fonte primaria e riportano dosi equivalenti. In questa scheda storica si aggiungono lievito e sale prima della banana e si pratica una lieve incisione centrale; l'altra scheda incorpora la banana prima della farina, del lievito, della cannella e del sale e non prescrive l'incisione. Sono differenze documentate nelle schede archiviate, non due edizioni distinte attribuite alla fonte. Nella verifica del 10 dicembre la fonte inglese indica fino a due giorni di conservazione a temperatura ambiente, coperto, e ammette il congelamento dopo raffreddamento.",
+      "origin": "Stati Uniti — dolce di tradizione americana.",
+      "originalTimes": {
+        "cook": "60 min",
+        "prep": "20 min dichiarati",
+        "rest": "Raffreddamento nello stampo non quantificato.",
+        "total": "80 min parziali (20 preparazione + 60 cottura); raffreddamento da aggiungere."
+      },
+      "originalTitle": "Banana Bread ricetta originale americana",
+      "originalYield": "6 persone",
+      "photo": null,
+      "prep": "20 min dichiarati",
+      "publicationUpdate": {
+        "baseAppSha256": "79807eab986fdd57e1ab96428eb03f153275813dfe79974b8828f98bb38760b5",
+        "previousAppSha256": "79807eab986fdd57e1ab96428eb03f153275813dfe79974b8828f98bb38760b5",
+        "reviewedDigest": "0d482f57e5d57ccb39c179903fc27896dd1362d78c01a35b68c34dd05a7fc2c2"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Raffreddamento nello stampo non quantificato.",
+      "reviewedRecordSha256": "0d482f57e5d57ccb39c179903fc27896dd1362d78c01a35b68c34dd05a7fc2c2",
+      "safety_notes": "Non assaggiare l'impasto crudo; cuocere completamente e lasciare raffreddare prima di conservare. Contiene uova, latte (burro) e glutine.",
+      "serves": "6 persone",
+      "source": "https://www.giallozafferano.com/recipes/banana-bread.html",
+      "steps": [
+        "Affettare le banane, bagnarle con il succo di limone e schiacciarle fino a ottenere una purea.",
+        "Lavorare burro morbido e zucchero; incorporare un uovo alla volta, poi lievito e sale.",
+        "Unire la purea di banana e la cannella, quindi la farina setacciata, mescolando solo finché l'impasto è uniforme.",
+        "Trasferire in uno stampo da plumcake imburrato e infarinato, praticare una lieve incisione centrale e cuocere in forno statico a 180 °C per circa 60 minuti; controllare con uno stecchino e lasciare raffreddare."
+      ],
+      "temperature": "180 °C, forno statico (350 °F nella versione inglese, valore arrotondato)."
     }
   ]
 }
