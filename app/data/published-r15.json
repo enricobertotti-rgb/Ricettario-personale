@@ -51955,6 +51955,127 @@
       ],
       "temperature": "180 °C statico",
       "variants": "Lievito secco oppure fresco come indicato; congelamento dopo cottura e raffreddamento."
+    },
+    {
+      "author": "Redazione GialloZafferano",
+      "baseRecordSha256": "dca7d5653d4146181eaba4c98748351d8dc42b9b0c659030315da2d645ee0d66",
+      "categories": [
+        "Torte e dolci da forno"
+      ],
+      "category": "Torte e dolci da forno",
+      "cook": "Riso 30 min; crema non quantificata; forno 60 min",
+      "description": "Torta di riso in frolla con crema pasticcera",
+      "id": "SRC-ec0b05a391a633cc",
+      "ingredients": [
+        "FROLLA: farina 00 150 g",
+        "FROLLA: farina di riso 150 g",
+        "FROLLA: zucchero di canna 120 g",
+        "FROLLA: burro freddo 120 g",
+        "FROLLA: sale 1 pizzico",
+        "FROLLA: scorza di limone ½",
+        "FROLLA: scorza d'arancia ½",
+        "FROLLA: uovo 55 g (1 medio)",
+        "RISO: Arborio 200 g",
+        "RISO: latte intero 670 g",
+        "RISO: vaniglia 1 baccello",
+        "RISO: scorza limone ½",
+        "RISO: scorza arancia ½",
+        "RISO: zucchero di canna 80 g",
+        "CREMA: tuorli 2",
+        "CREMA: latte intero 200 g",
+        "CREMA: zucchero di canna 30 g",
+        "CREMA: amido di mais 10 g",
+        "CREMA: sale 1 pizzico",
+        "CREMA: vaniglia 1 baccello",
+        "Zucchero a velo q.b."
+      ],
+      "name": "Torta di riso in frolla con crema pasticcera",
+      "notes": "Variante con guscio di frolla e crema pasticcera, distinta dalla torta degli addobbi. La fonte indica circa tre giorni a temperatura ambiente, indicazione non raccomandata per questo ripieno deperibile. Conservare in frigorifero e consumare prontamente; nessuna durata specifica del dolce è stata validata. La fonte propone canditi o uvetta facoltativi e congelamento dopo cottura.",
+      "origin": "Italia — regione specifica non dichiarata per questa variante",
+      "originalTimes": {
+        "cook": "Riso 30 min; crema non quantificata; forno 60 min",
+        "prep": "30 min dichiarati",
+        "rest": "Frolla 3 h; raffreddamento riso almeno 2 h (in frigorifero dopo raffreddamento rapido)",
+        "total": "Non dichiarato; fasi in parte sovrapposte."
+      },
+      "originalTitle": "Torta di riso",
+      "originalYield": "10 persone; stampo svasato base 20 cm, bordo 22 cm",
+      "photo": null,
+      "prep": "30 min dichiarati",
+      "publisher": "GialloZafferano",
+      "rest": "Frolla 3 h; raffreddamento riso almeno 2 h (in frigorifero dopo raffreddamento rapido)",
+      "reviewedRecordSha256": "1fd508637ddd62860144dd08a9c3363332a1e23c4cceb291a40643c7770e39b1",
+      "safety_notes": "Per il riso cotto raffreddare rapidamente, idealmente entro un'ora, in contenitori poco profondi e refrigerare a 0–5 °C; non lasciarlo per due ore sul piano. Tenere crema e ripieno al fresco se non usati subito. Raffreddare prontamente il dolce cotto e refrigerare; consumare tempestivamente. Non conservare tre giorni a temperatura ambiente. Indicazioni per il riso: https://www.foodstandards.gov.scot/consumer-advice/food-safety/food-safety-in-the-kitchen/food-storage. Contiene uova, latte e glutine.",
+      "serves": "10 persone; stampo svasato base 20 cm, bordo 22 cm",
+      "source": "https://ricette.giallozafferano.it/Torta-di-riso.html",
+      "sourceOriginalId": "SRC-ec0b05a391a633cc",
+      "sourceReviewRevision": "CUR-20261215-23H-SRC-ec0b05a391a633cc-R2",
+      "steps": [
+        "Lavorare con foglia burro freddo, zucchero, scorze e sale; aggiungere l'uovo, poi entrambe le farine. Compattare, avvolgere e refrigerare 3 h.",
+        "Portare a bollore il latte con vaniglia e scorze; unire riso e zucchero, cuocere 30 minuti e togliere gli aromi verso la fine. La fonte indica almeno 2 ore di raffreddamento senza precisare il luogo: per sicurezza distribuire il riso in uno strato sottile, raffreddarlo rapidamente e refrigerarlo entro circa 1 ora, completando il riposo in frigorifero.",
+        "Per la crema scaldare il latte con vaniglia; amalgamare tuorli, zucchero, sale e amido; incorporare a filo il latte caldo senza baccello, poi cuocere a fiamma moderata fino ad addensamento. Mescolare crema e riso.",
+        "Stendere la frolla a 5 mm, foderare fondo con disco e bordo con strisce di circa 4 cm. Riempire e livellare; coprire con altro disco di 5 mm, sigillare e forare con forchetta.",
+        "Cuocere 60 min in forno statico preriscaldato a 180 °C; raffreddare, sformare e spolverare."
+      ],
+      "temperature": "180 °C statico",
+      "variants": "Canditi o uvetta nel riso facoltativi; congelamento dopo cottura e raffreddamento, come da fonte."
+    },
+    {
+      "author": "Mary — succodimela",
+      "baseRecordSha256": "50267372eecd798ce71e259c7d6cf9ab366efcde0fbff631c08e37e96d721e4f",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "25–30 min",
+      "description": "Pardulas sarde con ricotta ovina e zafferano",
+      "id": "SRC-6fdf0d1d4cc03c42",
+      "ingredients": [
+        "PASTA VIOLADA: semola rimacinata 250 g",
+        "Acqua 100 g",
+        "Sale 1 pizzico",
+        "Zucchero 1 cucchiaino",
+        "Strutto 50 g",
+        "RIPIENO: ricotta di pecora sgocciolata 500 g",
+        "Zucchero 150 g",
+        "Semola rimacinata 130 g",
+        "Tuorli 2",
+        "Zafferano 1 bustina",
+        "Lievito mezza bustina",
+        "Scorza di 1 limone",
+        "Scorza di 1 arancia",
+        "Vanillina 1 bustina",
+        "FINITURA: tuorlo sbattuto (quantità non precisata) e un goccio di latte"
+      ],
+      "name": "Pardulas sarde con ricotta ovina e zafferano",
+      "notes": "Nel testo del metodo lo zucchero del ripieno è menzionato due volte, ma l'elenco indica 150 g una sola volta: usare una sola dose. La fonte non precisa numero di pizzichi, resa o quantità di tuorlo per finitura. La formatura a cestino è un chiarimento editoriale sulla tecnica tradizionale, non attribuito al video non visionato. Confronto: https://www.serramannasardegna.it/it/articles/110/le-pardulas-di-ricotta-prelibatezza-gastronomica.html; non trasferire le dosi dell'altra formula.",
+      "origin": "Italia — Sardegna",
+      "originalTimes": {
+        "cook": "25–30 min",
+        "prep": "Non dichiarata",
+        "rest": "Pasta 30 min",
+        "total": "Non dichiarato; 30 min di riposo e 25–30 min di cottura, più preparazione."
+      },
+      "originalTitle": "Pardulas",
+      "originalYield": "Numero pezzi non dichiarato; dischi 8 cm, spessore circa 2 mm",
+      "photo": null,
+      "prep": "Non dichiarata",
+      "publisher": "Succo di mela",
+      "rest": "Pasta 30 min",
+      "reviewedRecordSha256": "baf7593435c72c3884cab1daf84bf4ff765a58397635efcf97b8e079f573a03a",
+      "safety_notes": "Scolare e conservare la ricotta in frigorifero; cuocere completamente il ripieno, raffreddare rapidamente e refrigerare i dolci non consumati subito. Contiene glutine, latte e uova; strutto non vegetariano.",
+      "serves": "Numero pezzi non dichiarato; dischi 8 cm, spessore circa 2 mm",
+      "source": "https://blog.giallozafferano.it/succodimela/pardulas/",
+      "sourceOriginalId": "SRC-6fdf0d1d4cc03c42",
+      "sourceReviewRevision": "CUR-20261215-23H-SRC-6fdf0d1d4cc03c42-R2",
+      "steps": [
+        "Riunire gli ingredienti della pasta, mescolare e impastare sul piano fino a massa morbida che non attacca. Avvolgere e fare riposare 30 minuti.",
+        "Schiacciare la ricotta sgocciolata; incorporare zucchero, tuorli, zafferano, scorze e vanillina. Aggiungere semola e lievito e uniformare.",
+        "Stendere la pasta a circa 2 mm, ricavare dischi di 8 cm e sistemare su ciascuno una pallina di ripieno ricavata da circa un cucchiaio.",
+        "Alzare e pizzicare i bordi della sfoglia intorno al ripieno, formando un cestino aperto (chiarimento editoriale della forma tradizionale). Sistemare su carta da forno e pennellare con tuorlo e latte.",
+        "Cuocere in forno ventilato già a 170 °C per 25–30 minuti."
+      ],
+      "temperature": "170 °C ventilato preriscaldato"
     }
   ]
 }
