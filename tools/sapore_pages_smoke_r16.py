@@ -10,7 +10,7 @@ import sys
 import traceback
 from urllib.parse import quote
 from playwright.sync_api import sync_playwright
-from sapore_recipe_display_checks import assert_recipe_display
+from sapore_recipe_display_checks import assert_recipe_display, assert_preserve_notice
 
 URL = "https://enricobertotti-rgb.github.io/Ricettario-personale/app/"
 OUT = pathlib.Path("qa-artifacts")
@@ -298,6 +298,7 @@ def run_mode(browser, label, width, height, mobile=False):
             result = {"id":target["source_id"], "digest":target["reviewed_digest"], "ok":True}
             record.setdefault("published_recipes", []).append(result)
             record["published_recipe"] = result
+        record['public_safety_hold'] = assert_preserve_notice(page, URL)
         check_cold_recipe_links(browser, record, label, width, height, mobile)
         if TARGET and TARGET.get("absent_ids"):
             check(page.evaluate("ids=>ids.every(id=>!RECIPES.some(r=>r.id===id))", TARGET["absent_ids"]), "quarantined recipe remains in live catalog")

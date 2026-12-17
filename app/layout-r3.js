@@ -231,6 +231,7 @@ async function loadPublishedRecipesR15(){
       if(proof&&!ids.has(r.id)&&window.__saporeEditorialImport?.status!=='loaded'){reject('missing_baseline');continue;}
       if(ids.has(r.id)){
         const previous=ids.get(r.id);
+        if(previous.publicSafetyHold===true){reject('public_safety_hold',r.id);continue;}
         if(saporeCanonicalJson(previous)===saporeCanonicalJson(r)){reject('already_present',r.id);continue;}
         const immutable=typeof SAPORE_ORIGINAL_RECORDS!=='undefined'&&SAPORE_ORIGINAL_RECORDS.has(r.id)?SAPORE_ORIGINAL_RECORDS.get(r.id):saporeCatalogControl.reviewed.get(r.id);
         const baselineHash=await saporeRecordSha256(immutable||previous);

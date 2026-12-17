@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-from sapore_recipe_display_checks import assert_recipe_display
+from sapore_recipe_display_checks import assert_recipe_display, assert_preserve_notice
 
 OUT = Path(os.environ.get('SAPORE_DISPLAY_TEST_OUT', '/tmp/sapore-display-qa'))
 OUT.mkdir(parents=True, exist_ok=True)
@@ -82,9 +82,10 @@ try:
             assert_recipe_display(page, pinza_actual, pinza_expected)
             page.emulate_media(media='screen')
             assert page.evaluate('JSON.stringify(RECIPES)') == snapshot
+            notice = assert_preserve_notice(page, url)
             assert not errors, errors
             report.append({'viewport': [width, height], 'screen': screen, 'print': printed,
-                           'fixture_groups': len(fixtures), 'recipes_unchanged': True, 'ok': True})
+                           'safety_hold': notice, 'fixture_groups': len(fixtures), 'recipes_unchanged': True, 'ok': True})
             page.close()
         browser.close()
 finally:
