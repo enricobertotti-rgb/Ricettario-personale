@@ -52076,6 +52076,109 @@
         "Cuocere in forno ventilato già a 170 °C per 25–30 minuti."
       ],
       "temperature": "170 °C ventilato preriscaldato"
+    },
+    {
+      "author": null,
+      "baseRecordSha256": "cff7595bc38b012e884a590d57b10111ee3e24b630c214eb8bb3ee86778b293a",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": "50–60 min",
+      "description": "Confettura di lamponi per consumo immediato, con zucchero e succo di limone.",
+      "id": "GZ-03630",
+      "ingredients": [
+        "Lamponi 500 g",
+        "Zucchero 200 g",
+        "Succo di limone 20 g"
+      ],
+      "name": "Confettura di lamponi",
+      "notes": "La fonte propone anche una conserva in vasetti; l’originale resta archiviato. La presentazione qui è limitata al consumo immediato secondo il mandato nominativo, senza modificare la formula, la macerazione o la cottura. La prova del piattino valuta la consistenza, non la sicurezza della conserva.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "50–60 min",
+        "prep": "15 min",
+        "rest": "Macerazione almeno 4 h in frigorifero",
+        "total": null
+      },
+      "originalTitle": "Confettura di lamponi",
+      "originalYield": "Circa 14 oz di confettura (resa dichiarata dalla fonte; 20 porzioni)",
+      "photo": null,
+      "prep": "15 min",
+      "publicationUpdate": {
+        "baseAppSha256": "1d925ae0733a4140e6c3c67d12359adc6182042d2cc3c45c0b718e82418733f2",
+        "previousAppSha256": "1d925ae0733a4140e6c3c67d12359adc6182042d2cc3c45c0b718e82418733f2",
+        "reviewedDigest": "3bc6ef2888ce54c512a3c7789981b53aebd15975db26ceee5c437b37e22aca26"
+      },
+      "publisher": "GialloZafferano",
+      "rest": "Macerazione almeno 4 h in frigorifero",
+      "reviewedRecordSha256": "3bc6ef2888ce54c512a3c7789981b53aebd15975db26ceee5c437b37e22aca26",
+      "safety_notes": "Non è validata la stabilità a temperatura ambiente di questa formula a ridotto contenuto di zucchero; la quantità di limone non dimostra l’acidificazione sufficiente. Non usare il procedimento per conservare in dispensa, non fare affidamento sulla sola chiusura a caldo. Se non consumata subito, raffreddare rapidamente e refrigerare; non si attesta una durata di conservazione. Fonte: Istituto Superiore di Sanità https://www.epicentro.iss.it/botulismo/.",
+      "serves": "Circa 14 oz di confettura (resa dichiarata dalla fonte; 20 porzioni)",
+      "source": "https://www.giallozafferano.com/recipes/raspberry-jam.html",
+      "sourceOriginalId": "GZ-03630",
+      "sourceReviewRevision": "CUR-20261217-17H-LAMPONI-V1",
+      "steps": [
+        "Lavare i lamponi e lasciarli sgocciolare. Mescolarli con lo zucchero e il succo di limone filtrato.",
+        "Coprire e lasciare macerare in frigorifero almeno quattro ore, preferibilmente per una notte.",
+        "Trasferire in pentola e cuocere a fuoco medio per circa 50–60 minuti, mescolando periodicamente e schiumando quando necessario.",
+        "Verificare la consistenza su un piattino; se si desidera una confettura senza semi, passare al setaccio.",
+        "Adattamento cautelativo del Curatore: destinare al consumo immediato; se non consumata subito, raffreddare rapidamente in un recipiente pulito e refrigerare. Non invasare per conservazione a temperatura ambiente."
+      ],
+      "temperature": null,
+      "variants": "Passaggio al setaccio facoltativo per eliminare i semi."
+    },
+    {
+      "author": "Sal De Riso",
+      "baseRecordSha256": "2f37ca512df70bab82fb7559eb3a1344450f14992766582e44d3cf074abf93db",
+      "categories": [
+        "Dessert al cucchiaio e freddi"
+      ],
+      "category": "Dessert al cucchiaio e freddi",
+      "cook": "30 min",
+      "description": "Cupolette di pan di Spagna con creme al limone, bagna al limoncello e copertura di panna.",
+      "id": "SRC-8b01f117a5ef6682",
+      "ingredients": [
+        "Cupole: uova 100 g; tuorli 10 g; zucchero 60 g; farina 00 30 g; fecola di patate 30 g; vaniglia ¼ baccello; scorza di ½ limone",
+        "Panna aromatizzata: panna fresca 700 g; zucchero 70 g; scorza di 2 limoni",
+        "Bagna: acqua 35 g; zucchero 35 g; limoncello 70 g; scorza di 1 limone",
+        "Crema al limone: tuorli 70 g; zucchero 70 g; succo di limone 70 g; burro cremoso 70 g; vaniglia ½ baccello; scorza di 1 limone (vedi nota)",
+        "Crema pasticcera: latte intero 175 g; panna fresca 75 g; tuorli 90 g; zucchero 75 g; amido di mais 18 g; vaniglia 1 baccello; sale q.b.; scorza di 3 limoni",
+        "Farcitura: limoncello 50 g",
+        "Copertura: latte intero q.b.; panna e crema già preparate; scorza per decorare (quantità non precisata)"
+      ],
+      "name": "Delizie al limone di Sal De Riso",
+      "notes": "La fonte (Sal De Riso, GialloZafferano) indica una scorza intera nell’elenco della crema al limone e mezza scorza nel metodo: entrambe le indicazioni sono conservate. Le dosi di farcitura di 430 g e 280 g sono quelle dichiarate dalla fonte; la resa effettiva delle creme dopo cottura e travaso non è stata misurata e potrebbe essere inferiore. Non compensare con modifiche arbitrarie. Attribuzione: la fonte ricorda la creazione delle delizie da Carmine Marzuillo nel 1978.",
+      "origin": "Campania, Italia",
+      "originalTimes": {
+        "cook": "30 min",
+        "prep": "2 h",
+        "rest": "Infusione panna almeno 12 h; bagna almeno 1 h; freezer almeno 1 h; frigorifero almeno 6 h",
+        "total": null
+      },
+      "originalTitle": "Delizie al limone di Sal De Riso",
+      "originalYield": "5 delizie",
+      "photo": null,
+      "prep": "2 h",
+      "publisher": "GialloZafferano",
+      "rest": "Infusione panna almeno 12 h; bagna almeno 1 h; freezer almeno 1 h; frigorifero almeno 6 h",
+      "reviewedRecordSha256": "ba02173dc57ea39350432211c1f2efeef026d598fcf20691d23126a57f0fc521",
+      "safety_notes": "Raffreddare rapidamente le creme e mantenere il dolce refrigerato; evitare soste prolungate a temperatura ambiente. Contiene uova, latte, glutine e limoncello (alcol non evaporato nella bagna).",
+      "serves": "5 delizie",
+      "source": "https://ricette.giallozafferano.it/Delizie-al-limone.html",
+      "sourceOriginalId": "SRC-8b01f117a5ef6682",
+      "sourceReviewRevision": "CUR-20261217-17H-DELIZIE-V1",
+      "steps": [
+        "Aromatizzare la panna con zucchero e scorze prive di albedo, coprire e refrigerare a circa 4 °C per almeno 12 ore.",
+        "Montare uova e tuorli a 18–20 °C con zucchero, vaniglia e scorza per 10–11 minuti. Incorporare farina e fecola setacciate; versare in cinque stampi a semisfera da 8 cm leggermente unti, cuocere in forno statico a 170 °C per 28 minuti e raffreddare.",
+        "Sciogliere lo zucchero nell’acqua con la scorza senza bollire; fuori dal fuoco incorporare il limoncello. Lasciare in infusione almeno un’ora, filtrare e raffreddare.",
+        "Per la crema al limone scaldare succo e scorza (il metodo della fonte indica mezzo limone); temperare i tuorli mescolati con zucchero e vaniglia. Cuocere a 80 °C, togliere la scorza, incorporare ed emulsionare il burro quando la crema raggiunge 40 °C; coprire e refrigerare.",
+        "Per la pasticcera scaldare latte, panna, vaniglia e scorze. Mescolare amido, zucchero, sale e tuorli, temperare e cuocere a 85 °C. Eliminare gli aromi, trasferire in una teglia bassa, coprire a contatto e raffreddare rapidamente in freezer.",
+        "Filtrare e montare la panna aromatizzata. Mescolare 430 g di pasticcera, 50 g di limoncello, 280 g di crema al limone e infine 300 g di panna montata. Farcire le cupole dal fondo, sformare, bagnare e riporre in freezer per almeno un’ora.",
+        "Unire alla farcitura avanzata altri 300 g di panna montata e latte freddo q.b. fino a consistenza fluida. Immergere le cupole, eliminare l’eccesso, decorare con panna residua e scorze; refrigerare almeno sei ore prima del servizio."
+      ],
+      "temperature": "Forno statico 170 °C; crema limone 80 °C; burro a 40 °C; pasticcera 85 °C; infusione circa 4 °C",
+      "variants": "La fonte propone cottura ventilata alla stessa temperatura per qualche minuto in meno e riposo delle cupole farcite in freezer durante la notte."
     }
   ]
 }
