@@ -70,20 +70,19 @@ def prepare():
     if git('rev-parse', 'HEAD').decode().strip() != commit:
         raise ValueError('checkout does not match deployment')
     after = json.loads(Path(FEED).read_bytes())
-    # Technical/signal commits do not end a release. Retain the latest
-    # semantic feed delta along the deployed commit's first-parent ancestry.
-    # The checkout includes at most 32 ancestors; an incomplete search must
-    # fail closed instead of silently reducing coverage to one canary.
-    cursor = commit
-    for _ in range(32):
-        parent = git('rev-parse', '--verify', cursor + '^').decode().strip()
+    # Follow the deployed first-parent history. Signals leave the feed tree entry
+    # untouched. Formatting-only feed edits still need a semantic comparison.
+    revision = commit
+    while True:
+        cursor = git('log', '-1', '--first-parent', '--format=%H', revision, '--', FEED).decode().strip()
+        if not cursor:
+            raise ValueError('no verifiable release delta for deployed feed')
+        parent = git('rev-parse', '--verify', cursor + '^1').decode().strip()
         before = json.loads(git('show', parent + ':' + FEED))
         target = make_target(before, after)
         if target['recipes'] or target['absent_ids']:
             break
-        cursor = parent
-    else:
-        raise ValueError('release delta unavailable within bounded ancestry')
+        revision = parent
     target['scope'] = 'release-delta'
     target['release_commit'] = cursor
     target['release_parent'] = parent

@@ -74,9 +74,25 @@ class RecoveryTargetsTest(unittest.TestCase):
         self.release(); self.technical(1)
         Path('.git/shallow').write_text(self.git('rev-parse','HEAD^')+'\n')
         with self.assertRaises((ValueError, subprocess.CalledProcessError)): self.selected()
-    def test_bounded_history_fails_closed(self):
-        self.release()
-        for i in range(32): self.technical(i)
-        with self.assertRaises(ValueError): self.selected()
+    def test_long_signal_history_and_format_only_feed_change_preserve_release(self):
+        release = self.release()
+        Path(qa.FEED).write_text(json.dumps(self.feed, indent=2))
+        self.commit()
+        for i in range(40):
+            self.technical(i)
+        target = self.selected()
+        self.assertEqual(target['release_commit'], release)
+        self.assertEqual(target['release_parent'], self.base)
+        self.assertEqual([x['source_id'] for x in target['recipes']], ['first', 'second'])
+
+    def test_merge_uses_first_parent_release_delta(self):
+        main = self.git('branch', '--show-current')
+        self.git('checkout', '-qb', 'technical')
+        self.technical(1)
+        self.git('checkout', main)
+        release = self.release()
+        self.git('merge', '--no-ff', '-qm', 'merge technical', 'technical')
+        self.assertEqual(self.selected()['release_commit'], release)
+
 
 if __name__ == '__main__': unittest.main()
