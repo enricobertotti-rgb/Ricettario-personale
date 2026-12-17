@@ -36,20 +36,31 @@ try:
      assert actual==hashlib.sha256((ROOT/asset).read_bytes()).hexdigest(),asset
      report['asset_hashes'][asset]=actual
    coverage=page.evaluate('''() => {
-    const photos=window.SAPORE_RECOVERED_PHOTOS.photos;const ids=Object.keys(photos);const problems=[];
+    const photos=window.SAPORE_RECOVERED_PHOTOS.photos;const ids=Object.keys(photos);const problems=[];const heldPhotoIds=[];
     for(const id of ids){
      const r=RECIPES.find(r=>r.id===id);
      if(!r){problems.push([id,'missing recipe']);continue;}
      if(!saporeRecoveredPhoto(r)){problems.push([id,'source mismatch']);continue;}
      selected=r;category=r.category;pantry=false;story=false;categoryIndex=false;drawStage();
      const img=document.querySelector('.photo img.recoveredPhoto');
-     if(!img||img.getAttribute('src')!==photos[id].src||document.querySelector('.photo.noPhoto'))problems.push([id,'wrong rendered image']);
+     if(SAPORE_ORIGINAL_RECORDS.get(id)?.publicSafetyHold===true){
+      heldPhotoIds.push(id);
+      const hold=document.querySelector('article.r3Hold');
+      const notice=hold?.querySelector('#safetyHoldTitle');
+      if(!notice?.getClientRects().length || hold.querySelector('#recipeTitle')?.textContent!==r.name ||
+         hold.querySelector('img,.photo,.ing,.step,#preparationRows')){
+       problems.push([id,'protected card must show its notice without photo or method']);
+      }
+     }else if(!img||img.getAttribute('src')!==photos[id].src||document.querySelector('.photo.noPhoto')){
+      problems.push([id,'wrong rendered image']);
+     }
      if(document.documentElement.scrollWidth>innerWidth+2)problems.push([id,'overflow']);
      if(document.querySelector('.photo a,.photo figcaption'))problems.push([id,'unwanted photo caption or link']);
     }
-    return {recipes:RECIPES.length,ids:ids.length,problems};
+    return {recipes:RECIPES.length,ids:ids.length,heldPhotoIds,problems};
    }''')
    assert not coverage['problems'],coverage
+   assert 'GZ-03640' in coverage['heldPhotoIds'], 'missing protected photo binding'
    # Decoding verifies every unique bitmap; source URLs alone are insufficient.
    decoded={'passed':0,'failures':[]}
    if width==1440: decoded=page.evaluate('''async () => {
