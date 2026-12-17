@@ -68,10 +68,72 @@ try:
    page.locator('#indexToggle').click()
    assert page.locator('#indexCategories [data-macro]').count() == 10
    assert page.evaluate("!saporeCountry&&!saporeMacro&&!saporeCountryIndex")
+   # Walk every real branch and reconcile the visible IDs, including flat groups.
+   macro_cards = page.locator('#indexCategories [data-macro]').evaluate_all(
+    '(ns)=>ns.map(n=>[n.dataset.macro,parseInt(n.querySelector("small").textContent)])')
+   catalog_ids = set(page.evaluate('saporeVisibleRecipes().map(r=>r.id)'))
+   assert sum(count for _, count in macro_cards) == len(catalog_ids)
+   seen = set()
+   recipes = page.locator('#searchResults [data-openid]')
+   def displayed_ids():
+    return recipes.evaluate_all('(ns)=>ns.map(n=>n.dataset.openid)')
+   for macro, count in macro_cards:
+    if not count:
+     continue
+    page.locator(f'#indexCategories [data-macro="{macro}"]').click()
+    sub_cards = page.locator('#indexCategories [data-sub]')
+    if sub_cards.count():
+     assert recipes.count() == 0
+     children = sub_cards.evaluate_all('(ns)=>ns.map(n=>[n.dataset.sub,parseInt(n.querySelector("small").textContent)])')
+     assert sum(n for sub, n in children if sub != '*') == count
+     if macro == 'primi':
+      page.screenshot(path=str(out / f'primi-{width}.png'))
+      assert page.locator('[data-sub="Gnocchi"]').is_visible()
+      page.locator('#search').fill('risotto')
+      assert recipes.count() and page.locator('#indexCategories').is_hidden()
+      page.locator('#clearSearch').click()
+      assert page.locator('[data-sub="Pasta"]').is_visible()
+     partition = set()
+     for sub, n in children:
+      if sub == '*' or n == 0:
+       continue
+      page.locator(f'[data-sub="{sub}"]').click()
+      ids = displayed_ids()
+      assert len(ids) == len(set(ids)) == n
+      assert not partition.intersection(ids)
+      partition.update(ids)
+      if macro == 'primi' and sub == 'Gnocchi':
+       recipes.first.click()
+       assert page.evaluate('selected.id') == ids[0]
+       page.locator('#categoryToggle').click()
+       assert displayed_ids() == ids
+      page.locator('.indexTop [data-macro]').click()
+     page.locator('[data-sub="*"]').click()
+     assert set(displayed_ids()) == partition
+    ids = displayed_ids()
+    assert len(set(ids)) == len(ids) == count
+    assert not seen.intersection(ids)
+    seen.update(ids)
+    page.locator('#indexToggle').click()
+   assert seen == catalog_ids
+   expected_groups = {
+    'Moussaka greca con melanzane': ['unici',''],
+    'Risi e bisi veneti': ['primi','Riso e risotti'],
+    'Minestra di riso e patate': ['primi','Zuppe e minestre'],
+    'Gnocchi alla romana': ['primi','Gnocchi'],
+    'Fregola con baccalà': ['primi','Pasta'],
+    'Scampi alla busara': ['secondi','Pesce, molluschi e crostacei'],
+    'Frico friulano': ['secondi','Legumi, verdure e formaggi'],
+    'Butter chicken indiano': ['secondi','Carne'],
+    'Confettura di albicocche': ['basi','Confetture e conserve'],
+    'Pasta fresca all': ['basi','Impasti e sfoglie'],
+    'Sachertorte al cioccolato e confettura': ['dolci','Torte e biscotti'],
+   }
+   for prefix, expected in expected_groups.items():
+    assert page.evaluate('name=>saporeGroup(saporeVisibleRecipes().find(r=>r.name.startsWith(name)))',prefix) == expected
    page.locator('[data-macro="primi"]').click()
-   assert page.locator('.saporeChips button').count() == 4
-   page.locator('[data-sub="Riso e cereali"]').click()
-   assert page.locator('#searchResults [data-openid]').count() > 1
+   page.locator('[data-sub="Riso e risotti"]').click()
+   assert recipes.count() > 1
    page.locator('#countryFilter').select_option('__unknown')
    assert page.evaluate("[...document.querySelectorAll('#searchResults [data-openid]')].every(n=>!saporeRecipeCountry(RECIPES.find(r=>r.id===n.dataset.openid)))")
    page.locator('#indexToggle').click()

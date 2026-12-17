@@ -181,8 +181,10 @@ def run_mode(browser, label, width, height, mobile=False):
         record["categories"] = page.locator("#indexCategories [data-macro]").count()
         check(record["categories"] == 10, "wrong macrocategory count")
         page.locator('[data-macro="primi"]').click()
-        check(page.locator('.saporeChips button').count() == 4, 'missing first-course subcategories')
-        page.locator('[data-sub="Riso e cereali"]').click()
+        for sub in ('Pasta', 'Gnocchi', 'Riso e risotti', 'Couscous e altri cereali', 'Zuppe e minestre'):
+            check(page.locator(f'#indexCategories [data-sub="{sub}"]').is_visible(), 'missing first-course group ' + sub)
+        check(page.locator('#searchResults [data-openid]').count() == 0, 'expected subcategory index')
+        page.locator('[data-sub="Riso e risotti"]').click()
         check(page.locator('#searchResults button[data-openid]').count() > 0, 'rice group empty')
         page.locator('#indexToggle').click()
         page.locator('[data-country-index="open"]').click()
