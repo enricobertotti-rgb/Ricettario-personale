@@ -60,7 +60,7 @@ try:
     return {recipes:RECIPES.length,ids:ids.length,heldPhotoIds,problems};
    }''')
    assert not coverage['problems'],coverage
-   assert 'GZ-03640' in coverage['heldPhotoIds'], 'missing protected photo binding'
+   assert {'GZ-03640', 'GZ-03623'} <= set(coverage['heldPhotoIds']), 'missing protected photo binding'
    # Decoding verifies every unique bitmap; source URLs alone are insufficient.
    decoded={'passed':0,'failures':[]}
    if width==1440: decoded=page.evaluate('''async () => {

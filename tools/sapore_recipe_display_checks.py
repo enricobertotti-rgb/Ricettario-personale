@@ -47,13 +47,12 @@ def assert_recipe_display(page, recipe, expected=None, scope='.r3Recipe'):
     return result
 
 
-def assert_preserve_notice(page, url):
+def assert_preserve_notice(page, url, recipe_id='GZ-03640', title='Conserva di pomodorini'):
     """Cold deep link, search and print must show only the safety notice."""
-    recipe_id = 'GZ-03640'
     page.goto('about:blank')
     page.goto(url + '#recipe=' + recipe_id)
     page.wait_for_function("window.__saporePublicationImport?.status === 'loaded'")
-    assert page.locator('#recipeTitle').inner_text() == 'Conserva di pomodorini'
+    assert page.locator('#recipeTitle').inner_text() == title
     for media in ('screen', 'print'):
         page.emulate_media(media=media)
         assert page.locator('#safetyHoldTitle').is_visible()
@@ -72,7 +71,7 @@ def assert_preserve_notice(page, url):
         assert all(r.get('id') != recipe_id and r.get('aliasOf') != recipe_id
                    for r in response.json()['recipes']), 'protected identity found in ' + feed
     page.locator('#indexToggle').click()
-    page.locator('#search').fill('Conserva di pomodorini')
+    page.locator('#search').fill(title)
     page.locator(f'[data-openid="{recipe_id}"]').click()
     assert page.locator('#safetyHoldTitle').is_visible()
     return {'id': recipe_id, 'screen': True, 'print': True, 'search': True, 'pantry_excluded': True}
