@@ -83,9 +83,10 @@ try:
             page.emulate_media(media='screen')
             assert page.evaluate('JSON.stringify(RECIPES)') == snapshot
             notice = assert_preserve_notice(page, url)
+            apricot = assert_preserve_notice(page, url, 'GZ-03623', 'Confettura di albicocche')
             assert not errors, errors
             report.append({'viewport': [width, height], 'screen': screen, 'print': printed,
-                           'safety_hold': notice, 'fixture_groups': len(fixtures), 'recipes_unchanged': True, 'ok': True})
+                           'safety_hold': notice, 'apricot_hold': apricot, 'fixture_groups': len(fixtures), 'recipes_unchanged': True, 'ok': True})
             page.close()
         browser.close()
 finally:
