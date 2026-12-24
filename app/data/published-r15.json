@@ -52179,6 +52179,63 @@
       ],
       "temperature": "Forno statico 170 °C; crema limone 80 °C; burro a 40 °C; pasticcera 85 °C; infusione circa 4 °C",
       "variants": "La fonte propone cottura ventilata alla stessa temperatura per qualche minuto in meno e riposo delle cupole farcite in freezer durante la notte."
+    },
+    {
+      "author": null,
+      "baseRecordSha256": "219ac94afc7c3359b9b2511456dcce661a024ae9dcdf5cd1da41dec423a2a35d",
+      "categories": [
+        "Zuppe, minestre e vellutate"
+      ],
+      "category": "Zuppe, minestre e vellutate",
+      "cook": "1 h 45 min",
+      "description": "Crema di lenticchie di Castelluccio con verdure e curcuma, accompagnata da crostini.",
+      "id": "GZ-00989",
+      "ingredients": [
+        "Lenticchie secche di Castelluccio: 250 (unità da ricontrollare sull'etichetta visualizzata)",
+        "Carota: 1",
+        "Sedano: 1 costa",
+        "Scalogno: 1",
+        "Curcuma in polvere: 1 cucchiaino",
+        "Olio extravergine d'oliva: q.b.",
+        "Acqua: 1,5 l",
+        "Sale e pepe: q.b.",
+        "Pane: 8 fette",
+        "Origano per i crostini: q.b."
+      ],
+      "name": "Crema di lenticchie",
+      "notes": "La fonte originale riporta 250 senza unità; la fonte secondaria indica 250 g. Riscontro: Cucina Ricetta, https://cucinaricetta.com/recipes/crema-lenticchie-curcuma. L'unità della fonte primaria resta non attestata; il dato comparativo permette la preparazione, senza attribuirlo alla redazione originale. Tempi di preparazione e cottura dalla fonte primaria; totale calcolato, crostini in parallelo.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "1 h 45 min",
+        "prep": "15 min",
+        "rest": null,
+        "total": "2 h (grill in parallelo)"
+      },
+      "originalTitle": "Crema di lenticchie",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "15 min",
+      "publicationUpdate": {
+        "baseAppSha256": "a9a6d2d8bcabdeadebbf236ad113a3ee699ecb2dcc677818f0164823c13126ca",
+        "previousAppSha256": "a9a6d2d8bcabdeadebbf236ad113a3ee699ecb2dcc677818f0164823c13126ca",
+        "reviewedDigest": "ed1aeb036245ab423ae92cc3773a7f31a52638f1f85eca3023cf86a910f41f14"
+      },
+      "publisher": "GialloZafferano",
+      "rest": null,
+      "reviewedRecordSha256": "ed1aeb036245ab423ae92cc3773a7f31a52638f1f85eca3023cf86a910f41f14",
+      "serves": "4 persone",
+      "source": "https://ricette.giallozafferano.it/Crema-di-lenticchie.html",
+      "sourceOriginalId": "GZ-00989",
+      "sourceReviewRevision": "CUR-20261224-23H-GZ00989-PLAN08-V1",
+      "steps": [
+        "Sciacquare le lenticchie e tagliare grossolanamente carota, sedano e scalogno.",
+        "Rosolare le verdure in un tegame con poco olio per 4–5 minuti; incorporare la curcuma e poi le lenticchie, mescolando brevemente.",
+        "Versare 1,5 litri di acqua fredda. Coprire e lasciar sobbollire per circa un'ora.",
+        "Aggiustare di sale e pepe, lavorare con il frullatore a immersione e proseguire la cottura per circa 40 minuti, fino alla consistenza desiderata.",
+        "Nel frattempo condire le fette di pane con olio, sale e origano e dorarle con il grill a 240 °C per circa 3–4 minuti, sorvegliandole.",
+        "Distribuire la crema nelle fondine e accompagnare con i crostini."
+      ],
+      "temperature": "Grill 240 °C"
     }
   ]
 }
