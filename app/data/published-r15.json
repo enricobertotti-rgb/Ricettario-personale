@@ -52399,6 +52399,60 @@
         "Sarà mangiato volentieri anche fatto con un pugno di funghi secchi invece di quelli freschi."
       ],
       "temperature": null
+    },
+    {
+      "author": "Pellegrino Artusi",
+      "baseRecordSha256": "51408b0cf2a8a684084c1162372934b82a1d53c23caf001c0879ae16a29ef36c",
+      "categories": [
+        "Verdure e contorni"
+      ],
+      "category": "Verdure e contorni",
+      "cook": null,
+      "description": "Ricetta n. 384 di Pellegrino Artusi, La scienza in cucina e l’arte di mangiar bene. Fagioli lessati, ripassati con olio e salvia e completati con sugo semplice di pomodoro.",
+      "id": "SRC-d969065fc42dd782",
+      "ingredients": [
+        "Fagiuoli sgranati oppure secchi di buccia fine già lessati",
+        "Acqua",
+        "Olio in proporzione",
+        "Diverse foglie di salvia",
+        "Sale",
+        "Pepe",
+        "Poco sugo semplice di pomodoro"
+      ],
+      "name": "Fagiuoli a guisa d'uccellini",
+      "notes": "Artusi non quantifica le dosi, il numero di porzioni, i minuti né la temperatura; olio in proporzione, diverse foglie di salvia e poco sugo di pomodoro sono misure domestiche originali. Conservare entrambe le destinazioni: piatto a sé o contorno al lesso. Non aggiungere aglio, assente nella ricetta n.384. Nota di sicurezza complementare (EFSA, 28/01/2026): per i fagioli secchi crudi, ammollo 6–12 ore, sostituire l’acqua e bollire in acqua fresca almeno 30 minuti a 100 °C e comunque fino a completa morbidezza; non usare il solo soffritto per cuocere i legumi crudi. Anche i fagioli freschi vanno cotti completamente prima di saltarli. I tempi indicati riguardano la raccomandazione di sicurezza, non il testo storico; il tempo totale dipende dalla variante e include eventuale ammollo e lessatura. https://www.efsa.europa.eu/it/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa",
+      "origin": "Italia",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Fagiuoli a guisa d'uccellini",
+      "originalYield": "Non indicata nella fonte",
+      "photo": null,
+      "prep": null,
+      "publisher": "Pellegrino Artusi",
+      "rest": null,
+      "reviewedRecordSha256": "766834cda8c47870cf3d47aed42d93151eeb6a8b5f507d929aa2d5ce4d7d73d1",
+      "serves": "Non indicata nella fonte",
+      "source": "https://github.com/GITenberg/La-scienza-in-cucina-e-l-arte-di-mangiar-bene-Manuale-pratico-per-le-famiglie_59047/blob/bba0cad2009fdd793955798d9e6e38d3ab4f4ca9/59047-0.txt",
+      "sourceOriginalId": "SRC-d969065fc42dd782",
+      "sourceReviewRevision": "CUR-20261225-15H-ARTUSI-384-V1",
+      "steps": [
+        "Nelle trattorie di Firenze ho sentito chiamare _fagiuoli all'uccelletto_ i fagiuoli sgranati cucinati così:",
+        "Cuoceteli prima nell'acqua e levateli asciutti. Mettete un tegame al fuoco con l'olio in proporzione e diverse foglie di salvia; quando l'olio grilletta forte buttate giù i fagiuoli e conditeli con sale e pepe. Fateli soffriggere tanto che tirino l'unto e di quando in quando scuotete il vaso per mescolarli; poi versate sui medesimi un poco di sugo semplice di pomodoro e allorchè questo si sarà incorporato, levateli. Anche i fagiuoli secchi di buccia fine possono servire al caso dopo lessati.",
+        "Questi fagiuoli si prestano molto bene per contorno al lesso, se non si vogliono mangiar da soli."
+      ],
+      "temperature": null,
+      "publicationPreflight": {
+        "decision": "distinct_variant",
+        "reviewedDigest": "766834cda8c47870cf3d47aed42d93151eeb6a8b5f507d929aa2d5ce4d7d73d1",
+        "reason": "URL condiviso dell’intero libro Artusi, non della singola ricetta. Fonte n.384 (fagiuoli) e n.76 (risotto) sono due ricette distinte, non revisioni né alias. Confronto sui tre cataloghi pubblici al parent 30dd33e9d289b87b5c39e3857842a804d69d4f30 (478 originali,54 revisionate,994 feed): solo la n.76 ha URL coincidente, nessun match ID, titolo, alias o impronta culinaria. Categoria pubblica Verdure e contorni presente, coerente con Erbaggi e legumi e servizio a sé o come contorno, mantenuto nell’approvazione.",
+        "comparedAppIds": [
+          "SRC-fe6c4b62f74137ff"
+        ]
+      }
     }
   ]
 }
