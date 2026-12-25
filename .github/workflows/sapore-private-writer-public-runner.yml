@@ -1,7 +1,6 @@
 name: Sapore - private serial writer on public runner R28
 run-name: >-
-  R28-W${{ github.run_number }}-A${{ github.run_attempt }} ·
-  ${{ (github.event_name == 'workflow_dispatch' && inputs.mode) || ((github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process legacy maintenance R28') && 'repair-legacy') || (github.event_name == 'schedule' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process private inbox R28' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): refresh private capacity R28' && 'refresh-capacity') || 'audit' }}
+  ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'consent' && format('R28 consent {0}', inputs.mandate_digest) || format('R28-W{0}-A{1} · {2}', github.run_number, github.run_attempt, ((github.event_name == 'workflow_dispatch' && inputs.mode) || ((github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process legacy maintenance R28') && 'repair-legacy') || (github.event_name == 'schedule' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process private inbox R28' && 'apply') || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): refresh private capacity R28' && 'refresh-capacity') || 'audit')) }}
 on:
   push:
     branches: [main]
@@ -15,7 +14,11 @@ on:
         type: choice
         required: true
         default: audit
-        options: [status, audit, apply, finalize, refresh-capacity, repair-legacy]
+        options: [status, audit, apply, finalize, refresh-capacity, repair-legacy, consent]
+      mandate_digest:
+        description: 'Consent only. Opaque reviewed SHA256, no private data'
+        type: string
+        required: false
       qa_run_id:
         description: 'Exact successful QA run (finalize only)'
         type: string
@@ -36,12 +39,56 @@ permissions:
   actions: write
   pages: write
 concurrency:
-  group: sapore-r28-public-transport-single-writer
+  group: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'consent' && 'sapore-r28-consent-only' || 'sapore-r28-public-transport-single-writer' }}
   cancel-in-progress: false
   queue: max
 jobs:
+  request-review:
+    # One independently authorized scheduled slot. No forwarding of manual requests.
+    if: >-
+      github.event_name == 'schedule' && github.repository_id == '1442857182' &&
+      github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
+      vars.SAPORE_R28_ENABLED == 'true' && vars.R28_CONSENT_READY == 'verified' &&
+      vars.R28_CONSENT_SLOT != '' && vars.R28_CONSENT_SLOT == format('{0}', github.run_number) && vars.R28_BOT_AUTHORIZED == 'verified'
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: write
+    steps:
+      - name: Ask for review once without private checkout
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DIGEST: ${{ vars.R28_CONSENT_DIGEST }}
+        run: |
+          set -euo pipefail
+          [[ "$DIGEST" =~ ^[a-f0-9]{64}$ ]]
+          gh api --method POST repos/enricobertotti-rgb/Ricettario-personale/actions/workflows/sapore-private-writer-public-runner.yml/dispatches \
+            -f ref=main -f 'inputs[mode]=consent' -f "inputs[mandate_digest]=$DIGEST" >/dev/null
+  consent-check:
+    if: >-
+      github.event_name == 'workflow_dispatch' && inputs.mode == 'consent' &&
+      github.repository_id == '1442857182' && github.ref == 'refs/heads/main' &&
+      github.run_attempt == '1' && github.actor_id == '41898282' &&
+      vars.R28_BOT_AUTHORIZED == 'verified' && github.actor == 'github-actions[bot]' && github.triggering_actor == github.actor &&
+      vars.SAPORE_R28_ENABLED == 'true' && vars.R28_CONSENT_READY == 'verified'
+    permissions: {}
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Validate opaque scope before review
+        env:
+          DIGEST: ${{ inputs.mandate_digest }}
+          PIN: ${{ vars.R28_CONSENT_DIGEST }}
+        run: |
+          [[ "$DIGEST" =~ ^[a-f0-9]{64}$ && "$DIGEST" == "$PIN" ]]
+  consent-review:
+    needs: consent-check
+    permissions: {}
+    environment: sapore-r28-consent
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo 'Consent review completed. No private access or write.'
   private-writer:
     if: >-
+      (github.event_name != 'workflow_dispatch' || inputs.mode != 'consent') &&
       github.repository == 'enricobertotti-rgb/Ricettario-personale' &&
       github.ref == 'refs/heads/main' &&
       (github.event_name != 'workflow_dispatch' || inputs.mode != 'finalize' ||
@@ -135,6 +182,10 @@ jobs:
         working-directory: private
         shell: bash
         env:
+          R28_CONSENT_READY: ${{ vars.R28_CONSENT_READY }}
+          R28_CONSENT_DIGEST: ${{ vars.R28_CONSENT_DIGEST }}
+          R28_ACTOR: ${{ github.actor_id }}
+          R28_TRIGGER: ${{ github.triggering_actor }}
           SAPORE_INBOX_WRITER: 'YES'
           PYTHONPATH: '.'
           GH_TOKEN: ${{ github.token }}
