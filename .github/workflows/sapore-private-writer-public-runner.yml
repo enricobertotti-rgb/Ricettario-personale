@@ -198,7 +198,7 @@ jobs:
                       check(hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==oid.decode())
               pins['archived']=hashlib.sha256(json.dumps(archived,sort_keys=True,separators=(',',':')).encode()).hexdigest()
               value=hashlib.sha256(json.dumps(pins,sort_keys=True,separators=(',',':')).encode()).hexdigest()
-              check(value=='8aef966d977b07e280fbad0650ff5c6b0c35514b4aa0508f50ecc342c1485125')
+              check(value=='4fb65dee22cd0718ef24601a7c15318ac59412fec80f7311230b4766a538a45b')
               emit('R28_CODE_SHA256',value)
               check(re.fullmatch('[A-Za-z0-9_-]{43}',E['R28_VERIFY_KEY']))
               check(re.fullmatch('[A-Za-z0-9._:-]{1,128}',E['R28_MANDATE_ID']))
