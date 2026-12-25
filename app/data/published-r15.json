@@ -52347,6 +52347,58 @@
         "Copri e lascia sobbollire dolcemente per 25-30 minuti. Controlla il sale solo alla fine e servi con il suo sugo."
       ],
       "temperature": null
+    },
+    {
+      "author": "Pellegrino Artusi",
+      "baseRecordSha256": "45597d719b9dfb1a919819d6e76f752029826c80b83818e742d378b26a8a33a0",
+      "categories": [
+        "Risotti, riso e cereali"
+      ],
+      "category": "Risotti, riso e cereali",
+      "cook": null,
+      "description": "Ricetta n. 76 di Pellegrino Artusi, La scienza in cucina e l’arte di mangiar bene. Formulazione storica con porcini, soffritto passato, acqua calda e parmigiano.",
+      "id": "SRC-fe6c4b62f74137ff",
+      "ingredients": [
+        "Riso 300 g (per tre persone nell’esempio)",
+        "Porcini freschi 150 g prima della pulizia (metà peso del riso), oppure un pugno di funghi secchi",
+        "Olio 3 cucchiaiate",
+        "Poca cipolla",
+        "Prezzemolo",
+        "Sedano",
+        "Carota",
+        "Sugo di pomodoro",
+        "Acqua",
+        "Sale e pepe",
+        "Aglio 1 spicchio intero",
+        "Burro, un pezzo",
+        "Parmigiano"
+      ],
+      "name": "Risotto coi funghi",
+      "notes": "La fonte non indica minuti, temperature numeriche né quantità di burro, parmigiano, ortaggi, pomodoro e acqua; le misure domestiche e la tecnica originale restano valide. I 150 g di porcini freschi sono ricavati dal rapporto esplicito 1:2 prima della pulizia, non sono il peso dei funghi secchi. La fonte prescrive acqua calda, funghi cotti separatamente e aggiunti a metà cottura del riso; non sostituire con brodo o vino. Sicurezza alimentare: usare porcini commestibili controllati, in perfetto stato, e cuocerli bene; per quelli raccolti personalmente rivolgersi al micologo ASL. Il Ministero della Salute raccomanda inoltre consumo moderato e di non somministrare funghi a bambini o in gravidanza. Fonte ufficiale: https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/funghi-consumiamoli-sicurezza/ (agg. 11/06/2024).",
+      "origin": "Italia",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Risotto coi funghi",
+      "originalYield": "3 persone (esempio originale)",
+      "photo": null,
+      "prep": null,
+      "publisher": "Pellegrino Artusi",
+      "rest": null,
+      "reviewedRecordSha256": "ebca2b9ae27621bc18d76dc5f9b037296cc1984da5a97937a015768f7138e513",
+      "serves": "3 persone (esempio originale)",
+      "source": "https://github.com/GITenberg/La-scienza-in-cucina-e-l-arte-di-mangiar-bene-Manuale-pratico-per-le-famiglie_59047/blob/bba0cad2009fdd793955798d9e6e38d3ab4f4ca9/59047-0.txt",
+      "sourceOriginalId": "SRC-fe6c4b62f74137ff",
+      "sourceReviewRevision": "CUR-20261225-11H-ARTUSI-76-V1",
+      "steps": [
+        "Per questo risotto io mi servo dei funghi porcini, i quali in alcuni paesi chiamansi _morecci_.",
+        "Funghi in natura, perchè vanno poi nettati e scattivati, metà peso del riso. Fate un battuto con poca cipolla, prezzemolo, sedano, carota e mettetelo al fuoco con tre cucchiaiate d'olio, se il riso fosse grammi 300, da servirsi cioè a tre persone. Quando il battuto avrà preso colore, fermatelo con sugo di pomodoro e acqua, conditelo con sale e pepe e fatevi bollir dentro uno spicchio d'aglio intero, che poi getterete via prima di passare il soffritto, il quale rimetterete al fuoco, per cuocervi i funghi, prima tritati alla grossezza poco meno del granturco; cotti che sieno metteteli da parte. Il riso fatelo, così crudo, soffriggere con un pezzo di burro, poi tirate a cuocerlo con acqua calda versata a un ramaiuolo per volta; a mezza cottura mescolateci dentro i funghi e prima di servirlo dategli sapore col parmigiano.",
+        "Sarà mangiato volentieri anche fatto con un pugno di funghi secchi invece di quelli freschi."
+      ],
+      "temperature": null
     }
   ]
 }
