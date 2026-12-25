@@ -52453,6 +52453,64 @@
           "SRC-fe6c4b62f74137ff"
         ]
       }
+    },
+    {
+      "author": "Pellegrino Artusi",
+      "baseRecordSha256": "77537b685efba20781616edc50fa2d5b7ea1d063ebe354cd48b51e5daef8f4e5",
+      "categories": [
+        "Secondi di carne"
+      ],
+      "category": "Secondi di carne",
+      "cook": null,
+      "description": "Ricetta n. 304 di Pellegrino Artusi: fettine di vitella magra inizialmente disposte a strati su cipolla, poi separate e terminate in umido con vino e pomodoro. Servite con intingolo abbondante e pane arrostito oppure riso.",
+      "id": "SRC-20b33c5e0ff872b0",
+      "ingredients": [
+        "Vitella magra senz'osso, 500 g nell'esempio",
+        "Un quarto di cipolla media",
+        "Olio",
+        "Un pezzetto di burro",
+        "Sale e pepe",
+        "Un cucchiaino di farina",
+        "Un pizzico di prezzemolo",
+        "Mezzo spicchio d'aglio",
+        "Due dita scarse (di bicchiere) di vino bianco o Marsala",
+        "Acqua calda",
+        "Poco sugo di pomodoro o conserva",
+        "Pane arrostito, oppure riso cotto in acqua, burro e parmigiano per il contorno"
+      ],
+      "name": "Scaloppine alla genovese",
+      "notes": "La misura domestica del vino e la disposizione iniziale a strati appartengono alla formulazione storica; mantenere il cucchiaino di farina dell'edizione Gutenberg e di Casa Artusi. La fonte non precisa i minuti, la temperatura o le porzioni: il tempo complessivo comprende anche l'eventuale preparazione del contorno. Nota di sicurezza complementare: dopo aver separato le fettine, completare la cottura di tutte le scaloppine; utilizzare utensili puliti per i cibi cotti e non lasciarli a temperatura ambiente. Il sugo o la conserva di pomodoro è un ingrediente già preparato, non una procedura di conservazione. Ministero della Salute: https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/sicurezza-domestica-degli-alimenti/",
+      "origin": "Italia",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Scaloppine alla genovese",
+      "originalYield": "Non indicata nella fonte",
+      "photo": null,
+      "prep": null,
+      "publisher": "Pellegrino Artusi",
+      "rest": null,
+      "reviewedRecordSha256": "ad2d29a7e4861932b2710c567bad1549b9842b2c2a8971e643a79e28ccc419ce",
+      "serves": "Non indicata nella fonte",
+      "source": "https://github.com/GITenberg/La-scienza-in-cucina-e-l-arte-di-mangiar-bene-Manuale-pratico-per-le-famiglie_59047/blob/bba0cad2009fdd793955798d9e6e38d3ab4f4ca9/59047-0.txt",
+      "sourceOriginalId": "SRC-20b33c5e0ff872b0",
+      "sourceReviewRevision": "CUR-20261225-16H-ARTUSI-304-V1",
+      "steps": [
+        "Formate bracioline con carne magra di vitella e, dato che sia grammi 500 senz'osso, tritate un quarto di cipolla di mezzana grandezza e mettetela nel fondo di una cazzaruola con olio e un pezzetto di burro. Distendete sul battuto le bracioline, uno strato sopra l'altro, conditele con sale e pepe e mettetele al fuoco senza toccarle che così attaccandosi insieme non si aggrinzano. Quando avrà preso colore la parte di sotto, versate un cucchiaino di farina e dopo poco un pizzico di prezzemolo e mezzo spicchio d'aglio tritati e due dita scarse,(di bicchiere) di vino bianco buono, o, mancando questo, marsala. Poi distaccate le bracioline l'una dall'altra, mescolate, lasciatele tirar l'umido, indi versate acqua calda e un poco di sugo di pomodoro o conserva. Fatele bollire adagio e non molto per terminare di cuocerle e servitele con intinto abbondante, e con fette di pane arrostito sotto, oppure, se più vi piace, con un contorno di riso cotto nell'acqua, tirato asciutto e condito leggermente con burro, parmigiano e l'intinto medesimo. Anzi, il riso ci sta molto bene e così piacciono a tutti."
+      ],
+      "temperature": null,
+      "publicationPreflight": {
+        "decision": "distinct_variant",
+        "reviewedDigest": "ad2d29a7e4861932b2710c567bad1549b9842b2c2a8971e643a79e28ccc419ce",
+        "reason": "URL condiviso dell’intero libro Artusi, non della singola ricetta. Fonte n.304, n.76 e n.384: tre formulazioni indipendenti. Cataloghi pubblici al parent 362edda8ead1f400e7498ec13cc5491e18c6e39f (478 originali,54 revisionate,995 feed,1013 ID grezzi distinti): soli match URL delle n.76 e n.384, nessun ID/titolo corrispondente; formula e procedimento distinti. Categoria Secondi di carne presente. Fonte storica Casa Artusi e Liber Liber: un cucchiaino di farina; durata 40 min nella scheda moderna Casa Artusi non attribuita al testo storico. Nessuna modifica dell’approvazione.",
+        "comparedAppIds": [
+          "SRC-d969065fc42dd782",
+          "SRC-fe6c4b62f74137ff"
+        ]
+      }
     }
   ]
 }
