@@ -52236,6 +52236,117 @@
         "Distribuire la crema nelle fondine e accompagnare con i crostini."
       ],
       "temperature": "Grill 240 °C"
+    },
+    {
+      "author": null,
+      "baseRecordSha256": "d9f36be107a0992f5ab5cbde5da67eae1ade7c1175f0b7d7fdc5ea923ddd846f",
+      "categories": [
+        "Biscotti e piccola pasticceria"
+      ],
+      "category": "Biscotti e piccola pasticceria",
+      "cook": "30 min statico; 20 min ventilato",
+      "description": "Cubetti di torta morbida farciti di confettura di ribes, rivestiti di cioccolato fondente e cocco.",
+      "id": "SAP-GZ-EN-AUSTRALIAN-LAMINGTONS",
+      "ingredients": [
+        "Torta base: Burro 100 g",
+        "Torta base: Farina 00 200 g",
+        "Torta base: Uova medie 5",
+        "Torta base: Baccello di vaniglia 1",
+        "Torta base: Zucchero 130 g",
+        "Torta base: Lievito in polvere per dolci 16 g",
+        "Ripieno: Confettura di ribes rosso 170 g",
+        "Copertura: Cocco grattugiato 300 g",
+        "Copertura: Cioccolato fondente 500 g",
+        "Copertura: Panna fresca liquida 300 g"
+      ],
+      "name": "Lamingtons australiani al cioccolato e cocco",
+      "notes": "La scheda storica conserva 170 g di confettura di ribes rosso. Nella fonte EN (cattura 09/11/2025 e pagina riletta 25/12/2026) l'elenco indica cranberry (170 g), mentre il procedimento indica red currant; l'edizione IT del 31/10/2020 indica mirtilli rossi. Non sono specie equivalenti: si mantiene il ribes della scheda originale, senza attribuire una correzione definitiva all'editore. Nota di sicurezza: la copertura contiene panna fresca; dopo il rivestimento lasciare rapprendere al fresco e riporre prontamente in frigorifero, consumare in breve tempo; non conservare a temperatura ambiente. Fonte ISS: https://www.epicentro.iss.it/listeria/ (raccomandazioni per conservazione sicura).",
+      "origin": "Dolce tipico australiano associato al nome di Lord Lamington; la fonte presenta il racconto della sua creazione come leggenda, non fatto storico dimostrato.",
+      "originalTimes": {
+        "cook": "30 min statico; 20 min ventilato",
+        "prep": "20 min",
+        "rest": "10 min nello stampo; circa 2 h di raffreddamento della base; ulteriore tempo di rapprendimento della copertura",
+        "total": "Circa 3 h (statico) o 2 h 50 min (ventilato), più rapprendimento della copertura; stima additiva dei tempi indicati."
+      },
+      "originalTitle": "Australian Lamingtons",
+      "originalYield": "35 dolcetti; stampo rettangolare circa 30 × 23 cm",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "GialloZafferano",
+      "rest": "10 min nello stampo; circa 2 h di raffreddamento della base; ulteriore tempo di rapprendimento della copertura",
+      "reviewedRecordSha256": "990ac704662fd8fcece2e5af96552eb579c2422f185e44de9744136e20766925",
+      "serves": "35 dolcetti; stampo rettangolare circa 30 × 23 cm",
+      "source": "https://www.giallozafferano.com/recipes/australian-lamingtons.html",
+      "sourceOriginalId": "SAP-GZ-EN-AUSTRALIAN-LAMINGTONS",
+      "sourceReviewRevision": "CUR-20261225-03H-LAMINGTONS-FASEB-V1",
+      "steps": [
+        "Sciogliere il burro a fuoco basso e lasciarlo intiepidire. Montare uova e zucchero per almeno 10 minuti finché la massa è gonfia e chiara; unire il burro.",
+        "Setacciare farina e lievito, unire i semi di vaniglia e incorporarli delicatamente alla massa montata senza smontarla.",
+        "Imburrare e infarinare una teglia rettangolare di circa 30 × 23 cm, versare l’impasto e cuocere nel forno preriscaldato alle temperature indicate.",
+        "Fare riposare la base 10 minuti nello stampo, sformarla e raffreddarla completamente per circa due ore.",
+        "Scaldare la panna, tritare il cioccolato e scioglierlo a bagnomaria; incorporare lentamente la panna calda mantenendo la glassa fluida.",
+        "Tagliare la torta in quadratini di circa 4 × 4 cm e dividere ogni quadratino orizzontalmente; farcire con poca confettura e ricomporre i 35 pezzi.",
+        "Immergere i dolcetti nel cioccolato, fare sgocciolare la glassa in eccesso e passarli nel cocco grattugiato su tutti i lati.",
+        "Lasciare rapprendere su una gratella o carta forno in luogo fresco prima di servire."
+      ],
+      "temperature": "Forno statico 180 °C per 30 min; ventilato 160 °C per 20 min"
+    },
+    {
+      "author": null,
+      "baseRecordSha256": "15fde9f1196347176bd5ebd03ec5f4248d0e4c538bdc12411692f66d2a171cef",
+      "categories": [
+        "Secondi di pesce"
+      ],
+      "category": "Secondi di pesce",
+      "cook": "40 min",
+      "description": "Ricetta recuperata e verificata nel ricettario personale; ingredienti e procedimento rielaborati dalla fonte editoriale.",
+      "id": "GZ-01478",
+      "ingredients": [
+        "Baccalà dissalato 500 g",
+        "cipolle dorate 200 g",
+        "farina 00 50 g",
+        "passata di pomodoro 350 g",
+        "olio extravergine d'oliva q.b.",
+        "capperi sotto sale 30 g (da dissalare)",
+        "olive taggiasche 40 g",
+        "origano secco q.b.",
+        "vino bianco 50 g",
+        "pepe nero q.b.",
+        "sale fino q.b."
+      ],
+      "name": "Baccalà in umido",
+      "notes": "La formulazione storica è attestata nelle catture GialloZafferano ES del 13/08/2025 e IT del 05/10/2024: 500 g di baccalà, 350 g di passata e 50 g di vino bianco. L'edizione ES attuale indica 600 g di baccalà e 400 g di polpa di pomodoro, senza vino e con diversa sequenza di cottura. Non sostituire né fondere le due versioni. Tempo totale calcolato dai tempi storici; il baccalà è già dissalato.",
+      "origin": null,
+      "originalTimes": {
+        "cook": "40 min",
+        "prep": "20 min",
+        "rest": null,
+        "total": "1 h"
+      },
+      "originalTitle": "Baccalà in umido",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "20 min",
+      "publicationUpdate": {
+        "baseAppSha256": "6649a5baf7203d2f428d488992de85e42ced72998cab93a30a869f135ddb064b",
+        "previousAppSha256": "6649a5baf7203d2f428d488992de85e42ced72998cab93a30a869f135ddb064b",
+        "reviewedDigest": "25d9f8741811c72c0f5adb53023842025231bd07e939d1043e25fb8e06c96bd4"
+      },
+      "publisher": "GialloZafferano",
+      "rest": null,
+      "reviewedRecordSha256": "25d9f8741811c72c0f5adb53023842025231bd07e939d1043e25fb8e06c96bd4",
+      "serves": "4 persone",
+      "source": "https://www.giallozafferano.es/recetas/bacalao-guisado.html",
+      "sourceOriginalId": "GZ-01478",
+      "sourceReviewRevision": "CUR-20261225-03H-GZ-01478-FASEB-V1",
+      "steps": [
+        "Sciacqua i capperi sotto acqua corrente per eliminare il sale; affetta le cipolle e controlla che il baccalà non abbia lische.",
+        "Taglia il pesce in pezzi di circa 3 cm, lasciando la pelle per mantenerlo compatto. Fai appassire le cipolle in una casseruola con olio per 4-5 minuti e spostale ai lati.",
+        "Infarina leggermente il baccalà e rosolalo nella stessa casseruola per 1-2 minuti per lato.",
+        "Sfuma con il vino, poi aggiungi le cipolle, la passata, i capperi e le olive. Insaporisci con origano e pepe.",
+        "Copri e lascia sobbollire dolcemente per 25-30 minuti. Controlla il sale solo alla fine e servi con il suo sugo."
+      ],
+      "temperature": null
     }
   ]
 }
