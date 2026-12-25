@@ -53,6 +53,9 @@ jobs:
       SAPORE_MODE: >-
         ${{ ((github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process legacy maintenance R28') && 'repair-legacy') || (github.event_name == 'schedule' || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): process private inbox R28')) && 'apply' || (github.event_name == 'push' && github.event.head_commit.message == 'ops(sapore): refresh private capacity R28' && 'refresh-capacity') || inputs.mode || 'audit' }}
       SAPORE_R28_ENABLED: ${{ vars.SAPORE_R28_ENABLED }}
+      R28_REF_PROTECTED: ${{ github.ref_protected }}
+      R28_VERIFY_KEY: ${{ vars.R28_STUDIO_PUBLIC_KEY }}
+      R28_MANDATE_ID: ${{ vars.R28_STUDIO_MANDATE }}
       SAPORE_EXPECTED_PRIVATE_HEAD: ${{ inputs.expected_private_head }}
     steps:
       - name: Observe admission without private data or secrets
@@ -84,7 +87,7 @@ jobs:
               summary.write('R28 admission: gate=' + str(gate).lower() + ', mode=' + mode + '\n')
           PY
       - name: Preserve only public admission observation
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: sapore-admission-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/sapore-admission.json
@@ -102,29 +105,119 @@ jobs:
           fi
       - name: Checkout only private canonical repository
         if: steps.admission.outputs.execute == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: enricobertotti-rgb/Sapore-Archivio-Privato
           ref: main
           token: ${{ secrets.SAPORE_PRIVATE_WRITER_TOKEN }}
           path: private
-          # Writer persistence has depth-one Git regression coverage.
-          fetch-depth: 1
+          fetch-depth: ${{ vars.R28_STUDIO_V1 == '1' && 2 || 1 }}
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - name: Verify R28 code and origin before private execution
+        if: steps.admission.outputs.execute == 'true' && vars.R28_STUDIO_V1 == '1'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACTIVE: ${{ vars.R28_STUDIO_V1 }}
+        run: |
+          set -euo pipefail
+          python3 -I -B - <<'PY'
+          import hashlib, json, os, pathlib, re, subprocess, urllib.request, datetime
+          E=os.environ
+          def check(ok):
+              if not ok: raise SystemExit('R28 integrity or origin verification failed')
+          def emit(key,value):
+              check(re.fullmatch('[a-zA-Z0-9_.:-]{1,128}',value))
+              with open(E['GITHUB_ENV'],'a') as f: print(key+'='+value,file=f)
+          def git(*args):
+              return subprocess.check_output(['git','-C','private',*args],stderr=subprocess.DEVNULL)
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args): return None
+          def get(path):
+              req=urllib.request.Request('https://api.github.com/repos/enricobertotti-rgb/Ricettario-personale/'+path,
+                  headers={'Authorization':'Bearer '+E['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.build_opener(NoRedirect()).open(req,timeout=12) as resp:
+                  check(resp.status==200 and not resp.headers.get('Link'))
+                  return json.load(resp)
+          active=E['ACTIVE']=='1'
+          signal=''
+          if E['GITHUB_EVENT_NAME']=='push':
+              event=json.loads(pathlib.Path(E['GITHUB_EVENT_PATH']).read_text())
+              head=event['head_commit']
+              if head['message']=='ops(sapore): process private inbox R28':
+                  import base64
+                  sha=E['GITHUB_SHA']
+                  check(re.fullmatch('[0-9a-f]{40}',sha))
+                  path='config/sapore-r28-run.json'
+                  raw=get('contents/'+path+'?ref='+sha)
+                  obj=json.loads(base64.b64decode(raw['content']))
+                  signal=obj.get('nonce','')
+                  if signal.startswith('studio-v1-'):
+                      check(active and re.fullmatch('studio-v1-[a-f0-9]{64}',signal))
+                      check(obj=={'schema':'sapore.r28.run-signal.v1','nonce':signal})
+                      check(E['GITHUB_RUN_ATTEMPT']=='1' and E['GITHUB_ACTOR_ID']=='341165230'
+                            and E['GITHUB_TRIGGERING_ACTOR']==E['GITHUB_ACTOR'])
+                      parent=event['before']
+                      commit=get('commits/'+sha)
+                      check(event['forced'] is False and [p['sha'] for p in commit['parents']]==[parent])
+                      check([(p['filename'],p['status']) for p in commit['files']]==[(path,'modified')])
+                      check(get('git/ref/heads/main')['object']['sha']==sha)
+                      run=get('actions/runs/'+E['GITHUB_RUN_ID'])
+                      check(run['workflow_id']==425871837 and run['head_sha']==sha and run['event']=='push'
+                            and run['run_attempt']==1 and run['actor']['id']==341165230)
+                      emit('R28_RUN_CREATED',datetime.datetime.fromisoformat(run['created_at'].replace('Z','+00:00')).isoformat(timespec='milliseconds').replace('+00:00','Z'))
+                      emit('R28_SIGNAL_PARENT',parent)
+                      emit('R28_SIGNAL',signal)
+          if active:
+              check(E['R28_REF_PROTECTED']=='true' and E['GITHUB_REPOSITORY_ID']=='1442857182')
+              check(E['GITHUB_REF']=='refs/heads/main' and E['GITHUB_WORKFLOW_REF']=='enricobertotti-rgb/Ricettario-personale/.github/workflows/sapore-private-writer-public-runner.yml@refs/heads/main')
+              pins={}
+              for row in git('ls-tree','-z','HEAD').split(b'\0'):
+                  if not row: continue
+                  meta,path=row.split(b'\t',1)
+                  mode,kind,oid=meta.split()
+                  if kind==b'blob' or path in (b'tools',b'tests',b'config',b'.github'):
+                      pins[path.decode()]=oid.decode()
+              check(not git('status','--porcelain','--untracked-files=all','--ignored'))
+              base=pathlib.Path('private')
+              archived={}
+              for line in git('ls-tree','-r','-z','HEAD').split(b'\0'):
+                  if not line: continue
+                  meta,name=line.split(b'\t',1)
+                  mode,kind,oid=meta.split()
+                  path=name.decode()
+                  check(mode in (b'100644',b'100755') and kind==b'blob')
+                  if path.split('/')[0] not in pins:
+                      check('/' in path)
+                      if mode==b'100755' or path.lower().endswith(('.py','.pyc','.so','.pth','.pyd','.sh','.mjs','.js')):
+                          archived[path]=oid.decode()
+                      else:
+                          continue
+                  if path.split('/')[0] in pins or path in archived:
+                      raw=(base/path).read_bytes()
+                      check(hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==oid.decode())
+              pins['archived']=hashlib.sha256(json.dumps(archived,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+              value=hashlib.sha256(json.dumps(pins,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+              check(value=='8aef966d977b07e280fbad0650ff5c6b0c35514b4aa0508f50ecc342c1485125')
+              emit('R28_CODE_SHA256',value)
+              check(re.fullmatch('[A-Za-z0-9_-]{43}',E['R28_VERIFY_KEY']))
+              check(re.fullmatch('[A-Za-z0-9._:-]{1,128}',E['R28_MANDATE_ID']))
+              emit('R28_LEASE_ACTIVE','1')
+          PY
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         if: steps.admission.outputs.execute == 'true'
         with:
           python-version: '3.12'
       - name: Checkout exact public snapshot for explicit restore audit
         if: >-
           steps.admission.outputs.execute == 'true' && github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28'
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: ${{ github.sha }}
           path: restore-public
           fetch-depth: 1
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         if: >-
           steps.admission.outputs.execute == 'true' && github.event_name == 'push' && github.event.head_commit.message == 'audit(sapore): verify maintenance restore R28'
         with:
