@@ -52562,6 +52562,58 @@
           "SRC-fe6c4b62f74137ff"
         ]
       }
+    },
+    {
+      "author": "Accademia del Pizzocchero di Teglio",
+      "baseRecordSha256": "6772bf085f8fb639bbfaf27a0a28bdadf2048a177c285f1677cb81a9f24cf76e",
+      "categories": [
+        "Primi piatti, pasta e gnocchi"
+      ],
+      "category": "Primi piatti, pasta e gnocchi",
+      "cook": null,
+      "description": "Pasta fresca di grano saraceno e farina bianca, cotta con patate e verdure e condita a strati con Casera, grana e burro all’aglio.",
+      "id": "SRC-31ca266718407a17",
+      "ingredients": [
+        "Farina di grano saraceno 400 g",
+        "Farina bianca di frumento 100 g",
+        "Acqua potabile naturale q.b.",
+        "Burro 200 g",
+        "Valtellina Casera DOP 250 g",
+        "Grana da grattugiare 150 g",
+        "Verza 200 g (oppure coste o fagiolini secondo stagione)",
+        "Patate 250 g",
+        "Aglio 1 spicchio",
+        "Sale q.b. per l’acqua di cottura",
+        "Pepe q.b."
+      ],
+      "name": "Pizzoccheri di Teglio",
+      "notes": "La fonte Accademia non quantifica l’acqua dell’impasto: acqua potabile naturale q.b., senza introdurre una dose o idratazione arbitraria. La fonte indica circa 5 minuti di impasto e circa 15 minuti complessivi di lessatura delle verdure e della pasta (5 + 10); non quantifica l’intera preparazione, la rosolatura del burro o la durata totale. Non prescrive riposi. Variante stagionale della verdura esplicitamente ammessa, patate sempre presenti. Allergeni: frumento (glutine) e latte. Nessun testo o immagine della fonte riprodotto integralmente.",
+      "origin": "Italia — Valtellina, Lombardia",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Pizzoccheri di Teglio",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": null,
+      "publisher": "Accademia del Pizzocchero di Teglio",
+      "rest": null,
+      "reviewedRecordSha256": "ab298e58810691e3ed885fcf21b9f5db12b664c99076ad9b936fc287f6cd35cb",
+      "serves": "4 persone",
+      "source": "https://accademiadelpizzocchero.it/la-ricetta/",
+      "sourceOriginalId": "SRC-31ca266718407a17",
+      "sourceReviewRevision": "CUR-20261225-21H-DOSSIER12-P01-V1",
+      "steps": [
+        "Amalgamare le farine; aggiungere gradualmente l’acqua fino a ottenere una pasta omogenea da stendere, lavorandola per circa 5 minuti.",
+        "Stendere la pasta a 2–3 mm; ricavare strisce lunghe 7–8 cm e tagliarle in nastri larghi circa 5 mm.",
+        "Lessare la verza tagliata e le patate a cubetti in acqua salata; dopo circa 5 minuti aggiungere i pizzoccheri e continuare la cottura per altri 10 minuti circa.",
+        "Prelevare pasta e verdure con la schiumarola e disporle in una teglia calda, alternandole al grana grattugiato e al Casera in scaglie.",
+        "Far dorare l’aglio nel burro, versare il condimento sugli strati, completare con pepe e servire subito, senza mescolare."
+      ],
+      "temperature": null
     }
   ]
 }
