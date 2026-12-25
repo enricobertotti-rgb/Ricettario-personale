@@ -52511,6 +52511,57 @@
           "SRC-fe6c4b62f74137ff"
         ]
       }
+    },
+    {
+      "author": "Pellegrino Artusi",
+      "baseRecordSha256": "8b376539a45794fc5b06c224087f8112c353ae40b423a74a4dbf9db1906b3b9f",
+      "categories": [
+        "Verdure e contorni"
+      ],
+      "category": "Verdure e contorni",
+      "cook": null,
+      "description": "Ricetta n. 406 di Pellegrino Artusi: cardoni lessati, asciugati e conditi, quindi rosolati in gratella; contorno per carne o pesce.",
+      "id": "SRC-8bdf04b7d53548f3",
+      "ingredients": [
+        "Cardoni (costole lunghe un palmo)",
+        "Olio, generosamente",
+        "Pepe",
+        "Sale"
+      ],
+      "name": "Cardoni in gratella",
+      "notes": "La misura domestica «un palmo» indica la lunghezza delle costole, non il peso. La fonte non quantifica durata, temperatura, resa o quantità dei condimenti. Il tempo complessivo include lessatura e rosolatura; non è quantificabile dal testo. Nota complementare di igiene: lavare i cardoni con acqua potabile corrente prima della preparazione; se serviti con carne o pesce, tenere gli utensili dei prodotti crudi separati da quelli del contorno cotto. Servire appena preparati o refrigerare prontamente gli avanzi. ATS Brescia https://www.ats-brescia.it/frutta-e-verdura-sicurezza ; Ministero della Salute https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/sicurezza-domestica-degli-alimenti/ .",
+      "origin": "Italia",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Cardoni in gratella",
+      "originalYield": "Non indicata nella fonte",
+      "photo": null,
+      "prep": null,
+      "publisher": "Pellegrino Artusi",
+      "rest": null,
+      "reviewedRecordSha256": "5fd9ce545ff5cf9192b76781f2416f65163acbc0f1331878a54c607c1a7c5f46",
+      "serves": "Non indicata nella fonte",
+      "source": "https://github.com/GITenberg/La-scienza-in-cucina-e-l-arte-di-mangiar-bene-Manuale-pratico-per-le-famiglie_59047/blob/bba0cad2009fdd793955798d9e6e38d3ab4f4ca9/59047-0.txt",
+      "sourceOriginalId": "SRC-8bdf04b7d53548f3",
+      "sourceReviewRevision": "CUR-20261225-18H-ARTUSI-406-V1",
+      "steps": [
+        "Non è un piatto da raccomandarsi molto, ma se volete provarlo, dopo aver lessati i cardoni, asciugateli bene, lasciate le costole lunghe un palmo, conditeli generosamente con olio, pepe e sale e rosolateli in gratella. Possono servir per contorno a una bistecca o ad un pesce in gratella."
+      ],
+      "temperature": null,
+      "publicationPreflight": {
+        "decision": "distinct_variant",
+        "reviewedDigest": "5fd9ce545ff5cf9192b76781f2416f65163acbc0f1331878a54c607c1a7c5f46",
+        "reason": "URL condiviso dell'intero libro Artusi. Riletti i tre cataloghi pubblici al parent 6c2943c83f2a4f816d7fb8d8b45593f0159fd379 (478/54/996, 1014 ID grezzi distinti): nessun ID o titolo Cardoni e tre sole corrispondenze URL, ricette indipendenti. Categoria pubblica Verdure e contorni. Formula e note approvate immutate, foto null.",
+        "comparedAppIds": [
+          "SRC-20b33c5e0ff872b0",
+          "SRC-d969065fc42dd782",
+          "SRC-fe6c4b62f74137ff"
+        ]
+      }
     }
   ]
 }
