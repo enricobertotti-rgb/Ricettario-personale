@@ -52614,6 +52614,55 @@
         "Far dorare l’aglio nel burro, versare il condimento sugli strati, completare con pepe e servire subito, senza mescolare."
       ],
       "temperature": null
+    },
+    {
+      "author": "Dulcisss in forno",
+      "baseRecordSha256": "f2442c880d10237e2e42772e54a5800518b28e4a383755e8d897bc0371c184dc",
+      "categories": [
+        "Secondi di carne"
+      ],
+      "category": "Secondi di carne",
+      "cook": "3 min per turno; fondo alcuni minuti",
+      "description": "Fettine sottili di vitello con prosciutto crudo, salvia e fondo al vino.",
+      "id": "SRC-84866af71b46472e",
+      "ingredients": [
+        "Vitello 6 fette, circa 600 g",
+        "Prosciutto crudo 6 fette, circa 120 g",
+        "Salvia 12 foglie",
+        "Farina 00 30 g",
+        "Vino bianco 120 g",
+        "Burro 50 g",
+        "Olio EVO 2 cucchiai",
+        "Pepe nero q.b.",
+        "Acqua naturale potabile 3–4 cucchiai per il fondo"
+      ],
+      "name": "Saltimbocca alla romana",
+      "notes": "La fonte indica 3 minuti per turno, normalmente due turni; totale effettivo non quantificabile con esattezza. Acqua recuperata dal procedimento. Nota sicurezza: per tagli interi di vitello FoodSafety.gov indica almeno 63 °C al cuore e 3 minuti di riposo; non affidarsi solo al tempo (https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Nessuna fotografia.",
+      "origin": "Italia — Roma",
+      "originalTimes": {
+        "cook": "3 min per turno; fondo alcuni minuti",
+        "prep": "20 min",
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Saltimbocca alla romana",
+      "originalYield": "12 pezzi, 3–4 persone",
+      "photo": null,
+      "prep": "20 min",
+      "publisher": "Dulcisss in forno",
+      "rest": null,
+      "reviewedRecordSha256": "d3f301703422278cfb228f295ae5dd337de38d436e57b43823db4e13db63f051",
+      "serves": "12 pezzi, 3–4 persone",
+      "source": "https://blog.giallozafferano.it/dulcisinforno/saltimbocca-alla-romana/",
+      "sourceOriginalId": "SRC-84866af71b46472e",
+      "sourceReviewRevision": "CUR-20261226-12H-DOSSIER12-S01-V1",
+      "steps": [
+        "Dividere carne e prosciutto in dodici porzioni; assottigliare la carne e fissare sopra prosciutto e salvia con stecchini.",
+        "Infarinare solo la base della carne.",
+        "Per ciascun turno di sei pezzi, scaldare 20 g di burro e un cucchiaio d’olio, aggiungere metà vino e cuocere circa 3 minuti. Tenere al caldo.",
+        "Unire al fondo 10 g di burro e l’acqua, restringere a fuoco vivo. Servire con pepe, rimuovendo gli stecchini."
+      ],
+      "temperature": null
     }
   ]
 }
