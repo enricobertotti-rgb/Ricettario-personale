@@ -52870,6 +52870,200 @@
         "Riscaldare a parte gli udon in acqua bollente, distribuire nelle ciotole e aggiungere brodo e ingredienti. Completare a piacere con foglie di shungiku o altre verdure verdi."
       ],
       "temperature": null
+    },
+    {
+      "author": "Juls' Kitchen",
+      "baseRecordSha256": "297010627ebe5f3918fc47d989e9239c00ff31fbdfe6585b6f0944f1c5ef3c8e",
+      "categories": [
+        "Zuppe, minestre e vellutate"
+      ],
+      "category": "Zuppe, minestre e vellutate",
+      "cook": "circa 85 min (somma delle fasi)",
+      "description": "Zuppa toscana di cannellini, cavoli e pane raffermo, adatta anche al servizio del giorno seguente.",
+      "id": "SRC-3a96375af4ca5e82",
+      "ingredients": [
+        "Cannellini già cotti 750 g (4 tazze)",
+        "Acqua di cottura dei fagioli oppure acqua naturale potabile 7 tazze",
+        "Cipolla piccola 1",
+        "Aglio 1 spicchio",
+        "Carote 2",
+        "Sedano 1 costa",
+        "Patata 1",
+        "Cavolo nero 150 g",
+        "Verza 250 g",
+        "Concentrato di pomodoro 1 cucchiaio",
+        "Pane toscano raffermo 200 g",
+        "Olio extravergine di oliva 4 cucchiai per il fondo, altro q.b. per servire",
+        "Sale e pepe q.b."
+      ],
+      "name": "Ribollita",
+      "notes": "La fonte usa fagioli già cotti: eventuale ammollo e cottura iniziale sono esclusi. Le 7 tazze comprendono quella della purea. Nota sicurezza per il servizio differito: refrigerare rapidamente in contenitori bassi entro 2 ore, a 4 °C o meno; riscaldare a 74 °C. Nessuna immagine. Contiene frumento e sedano.",
+      "origin": "Italia — Toscana",
+      "originalTimes": {
+        "cook": "circa 85 min (somma delle fasi)",
+        "prep": null,
+        "rest": "facoltativo fino al giorno seguente, in frigorifero",
+        "total": "85 min di cottura più preparazione e, se prevista, attesa e riscaldamento"
+      },
+      "originalTitle": "Ribollita",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": null,
+      "publisher": "Visit Tuscany",
+      "rest": "facoltativo fino al giorno seguente, in frigorifero",
+      "reviewedRecordSha256": "b4045290cd0ec445cd7c49937bc2473f7dcdaf8c14804fe8c3069a1fb26b37f3",
+      "serves": "4 persone",
+      "source": "https://www.visittuscany.com/en/recipes/ribollita-recipe/",
+      "sourceOriginalId": "SRC-3a96375af4ca5e82",
+      "sourceReviewRevision": "CUR-20261226-15H-RIBOLLITA-V1",
+      "steps": [
+        "Preparare gli ortaggi: tritare cipolla e aglio, tagliare a cubetti carote, patata e sedano, mondare e affettare i cavoli. Frullare metà dei cannellini con una delle tazze di liquido.",
+        "In una pentola far appassire cipolla e aglio nell'olio con un poco di sale per circa 5 minuti a fuoco dolce.",
+        "Unire gli ortaggi, il liquido rimanente, il concentrato, sale e pepe; cuocere a leggero bollore circa 40 minuti.",
+        "Versare la purea di cannellini e proseguire per 20 minuti, mescolando; aggiungere i fagioli interi e cuocere ancora 10 minuti.",
+        "Unire il pane tagliato sottile e cuocere per altri 10 minuti. Servire con olio a crudo; se si sceglie la ribollitura del giorno dopo, raffreddare e conservare al freddo, quindi riscaldare bene prima di servire."
+      ],
+      "temperature": null
+    },
+    {
+      "author": "MAFF Miyazaki 223",
+      "baseRecordSha256": "dd29b961a563900b0c891ec6149450153d194e9e46dac407d3a64c9dc5416b22",
+      "categories": [
+        "Secondi di carne"
+      ],
+      "category": "Secondi di carne",
+      "cook": null,
+      "description": "Petto di pollo fritto, insaporito con condimento agrodolce e servito con salsa tartara.",
+      "id": "SRC-77544b27f1e383f1",
+      "ingredients": [
+        "Petto di pollo 240 g",
+        "Farina 20 g",
+        "Uovo 34 g",
+        "Sale 0,4 g",
+        "Pepe 0,4 g",
+        "Olio per friggere q.b.",
+        "Tartara: maionese 36 g, ketchup 2 g, zucchero 3 g, uovo sodo 10 g, cetriolo 20 g, cipolla 20 g",
+        "Agrodolce: salsa di soia 18 g, salsa di soia chiara 18 g, mirin 9 g, aceto 30 g, zucchero 30 g, shichimi togarashi un pizzico",
+        "Verdure di accompagnamento a piacere (servizio, dose non indicata)"
+      ],
+      "name": "Chicken nanban con tartara",
+      "notes": "Nota sicurezza: separare il pollo crudo dalla salsa pronta; verificare almeno 74 °C al cuore con termometro (USDA 165 °F), usare maionese con uova pastorizzate. Tempi non quantificati dalla fonte. Contiene uova, frumento e soia; controllare ingredienti della maionese e della soia. Nessuna foto.",
+      "origin": "Giappone — Miyazaki",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Chicken nanban con tartara",
+      "originalYield": "2 persone",
+      "photo": null,
+      "prep": null,
+      "publisher": "MAFF — Miyazaki",
+      "rest": null,
+      "reviewedRecordSha256": "6ff5b49a699d429aaed60b4b0d278771acb5b9fedd9196b1136683d96b967199",
+      "serves": "2 persone",
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/223/index.html",
+      "sourceOriginalId": "SRC-77544b27f1e383f1",
+      "sourceReviewRevision": "CUR-20261226-15H-NANBAN-V1",
+      "steps": [
+        "Tritare cetriolo, cipolla e uovo sodo; mescolarli agli altri ingredienti della tartara e tenerla al freddo.",
+        "Riunire gli ingredienti dell'agrodolce in un pentolino e portare a ebollizione.",
+        "Condire il pollo con sale e pepe, passarlo nella farina e nell'uovo battuto; friggere nell'olio a 170 °C fino a cottura completa.",
+        "Immergere il pollo fritto nell'agrodolce, far sgocciolare e servire con tartara e verdure."
+      ],
+      "temperature": "Olio 170 °C (fonte)"
+    },
+    {
+      "author": "GialloZafferano",
+      "baseRecordSha256": "2641e98dffb3e12d423564a9681aca0a3a335650f762527f127160604bf63f5e",
+      "categories": [
+        "Secondi di pesce"
+      ],
+      "category": "Secondi di pesce",
+      "cook": "25 min (scheda); 20–25 min nel procedimento",
+      "description": "Involtini di sarde con ripieno di pane, uvetta e pinoli e condimento all'arancia.",
+      "id": "SRC-9bd7450b813fea60",
+      "ingredients": [
+        "Sarde pulite e aperte a libretto 520 g",
+        "Alloro q.b.",
+        "Ripieno: pangrattato 50 g, uvetta 25 g, prezzemolo 10 g, pinoli 25 g, filetti di acciuga sott'olio 15 g, zucchero 15 g, sale e pepe q.b., olio extravergine 20 g",
+        "Emulsione: miele di acacia 35 g, olio extravergine 10 g, succo d'arancia 35 g",
+        "Acqua naturale potabile fredda q.b. per l'uvetta"
+      ],
+      "name": "Sarde a beccafico",
+      "notes": "La fonte propone separatamente la variante catanese: metà pangrattato sostituita da pari peso di pecorino, aglio o cipolla, due sarde sovrapposte, passaggio in uovo e pane e frittura; non confondere con la formula al forno. Nota sicurezza: mantenere il pesce al freddo, verificare cottura completa (63 °C al cuore per pesce, FoodSafety.gov); se conservato, refrigerare entro 2 ore a 4 °C o meno e rispettare il massimo di due giorni indicato dalla fonte. Contiene pesce, frumento e pinoli. Nessuna foto.",
+      "origin": "Italia — Sicilia",
+      "originalTimes": {
+        "cook": "25 min (scheda); 20–25 min nel procedimento",
+        "prep": "50 min",
+        "rest": null,
+        "total": "75 min dichiarati per somma; ammollo incluso nella preparazione"
+      },
+      "originalTitle": "Sarde a beccafico",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "50 min",
+      "publisher": "GialloZafferano",
+      "rest": null,
+      "reviewedRecordSha256": "c707bac3f69d0b269e59778e2a46caa91cc883a21012d6e88ed03cbe5bbc9f5f",
+      "serves": "4 persone",
+      "source": "https://ricette.giallozafferano.it/Sarde-a-beccafico.html",
+      "sourceOriginalId": "SRC-9bd7450b813fea60",
+      "sourceReviewRevision": "CUR-20261226-15H-SARDE-V1",
+      "steps": [
+        "Controllare che le sarde siano pulite e prive di lische residue. Sciacquare e ammollare l'uvetta in acqua fredda circa 10 minuti.",
+        "Tostare il pangrattato con poco olio per circa 2 minuti a fuoco medio; tritare il prezzemolo e le acciughe. Mescolare pane, uvetta scolata, pinoli, acciughe, prezzemolo, zucchero, sale e pepe.",
+        "Ungere una teglia di 20 × 20 cm, distribuire il ripieno sulle sarde, avvolgerle dalla parte della testa e sistemarle accostate, con alloro tra i rotolini. Distribuire il ripieno rimasto.",
+        "Emulsionare miele, succo d'arancia e olio; versare sul pesce e cuocere in forno statico preriscaldato a 200 °C per 20–25 minuti."
+      ],
+      "temperature": "Forno statico 200 °C"
+    },
+    {
+      "author": "MAFF Tottori 6249",
+      "baseRecordSha256": "0e6db18aa36e575dd884b12298920d1ad8c3ea5cf98169cd886cb44e8ce87634",
+      "categories": [
+        "Secondi di pesce"
+      ],
+      "category": "Secondi di pesce",
+      "cook": null,
+      "description": "Sgombro già grigliato stufato con cipolla e condimento alla soia.",
+      "id": "SRC-7c74b1f8b5740ad6",
+      "ingredients": [
+        "Sgombro già grigliato 1",
+        "Cipolla 1",
+        "Acqua naturale potabile 600 ml",
+        "Zenzero q.b.",
+        "Sake 100 ml",
+        "Zucchero 25 g",
+        "Salsa di soia 100 ml"
+      ],
+      "name": "Yaki-saba-no-nitsuke",
+      "notes": "Zenzero q.b. recuperato dalla fonte. Variante d'autore: per un gusto più ricco sostituire parte della soia con soia più densa e ridurre lo zucchero; per un gusto più netto usare soia chiara; si può unire zenzero in cottura. Nota sicurezza: mantenere catena del freddo dello sgombro; l'istamina già formata non viene eliminata dalla cottura. Non prolungare il riposo a temperatura ambiente. Tempi numerici non dichiarati. Contiene pesce e soia, possibile frumento. Nessuna foto.",
+      "origin": "Giappone — Tottori",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": "breve, non quantificato",
+        "total": null
+      },
+      "originalTitle": "Yaki-saba-no-nitsuke",
+      "originalYield": "2–3 persone",
+      "photo": null,
+      "prep": null,
+      "publisher": "MAFF — Food Capital Tottori Prefecture",
+      "rest": "breve, non quantificato",
+      "reviewedRecordSha256": "5665ee6719282d13e98435cefc308b5b4e224466cece7d737076109348a516a6",
+      "serves": "2–3 persone",
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6249/index.html",
+      "sourceOriginalId": "SRC-7c74b1f8b5740ad6",
+      "sourceReviewRevision": "CUR-20261226-15H-YAKISABA-V1",
+      "steps": [
+        "Dividere lo sgombro in bocconi, controllando le lische, e affettare la cipolla a mezzaluna.",
+        "Portare a ebollizione l'acqua con sake, zucchero e salsa di soia; unire pesce e cipolla e coprire con un coperchio interno.",
+        "Cuocere finché la cipolla è morbida; lasciare insaporire brevemente e servire con zenzero a julienne."
+      ],
+      "temperature": null
     }
   ]
 }
