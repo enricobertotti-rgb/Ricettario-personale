@@ -52663,6 +52663,213 @@
         "Unire al fondo 10 g di burro e l’acqua, restringere a fuoco vivo. Servire con pepe, rimuovendo gli stecchini."
       ],
       "temperature": null
+    },
+    {
+      "author": "Dassana Amit",
+      "baseRecordSha256": "346f752997ce14c87135f2957b31f519e9cc31705abbffa585832795b8a5d983",
+      "categories": [
+        "Uova e secondi vegetariani"
+      ],
+      "category": "Uova e secondi vegetariani",
+      "cook": "10 min",
+      "description": "Paneer in una crema di spinaci speziata, nella versione familiare dell’autrice.",
+      "id": "SRC-ab2fbbf239d6298e",
+      "ingredients": [
+        "Spinaci 250 g (oppure 5–6 tazze di spinaci tagliati grossolanamente)",
+        "Peperoncini verdi 1–2 (oppure 1 serrano o 1–2 Anaheim)",
+        "Aglio 1–2 spicchi facoltativi per la purea",
+        "Zenzero 1 pollice",
+        "Acqua naturale potabile 3 tazze per sbollentare",
+        "Sale ¼ cucchiaino per l’acqua; altro q.b.",
+        "Acqua naturale potabile 3 tazze e 8–10 cubetti di ghiaccio per raffreddare",
+        "Olio, ghee o burro 2 cucchiai",
+        "Semi di cumino ½ cucchiaino",
+        "Tej patta 1 foglia",
+        "Cipolla tritata ⅓ tazza (1 piccola-media)",
+        "Aglio tritato 1 cucchiaino (4–5 spicchi piccoli-medi secondo la fonte)",
+        "Pomodoro tritato ⅓ tazza (1 piccolo-medio)",
+        "Curcuma ¼ cucchiaino",
+        "Peperoncino rosso in polvere ½ cucchiaino (o caienna o paprica)",
+        "Assafetida 1 pizzico facoltativo",
+        "Acqua naturale potabile ½ tazza circa, regolabile",
+        "Garam masala ¼–½ cucchiaino, regolabile",
+        "Paneer 200–250 g (alternativa tofu)",
+        "Panna leggera 2 cucchiai (oppure panna da montare 1 cucchiaio)",
+        "Kasuri methi 1 cucchiaino facoltativo",
+        "Per guarnire, facoltativi: panna 1–2 cucchiaini o burro, zenzero ½–1 pollice a julienne, limone o lime"
+      ],
+      "name": "Palak paneer casalingo",
+      "notes": "Versione Homestyle, distinta da quella al ristorante. Tazza standard dichiarata di 240 ml. Conservate le alternative della fonte e le quantità dell’acqua nelle tre fasi; i tempi del fondo possono variare. Paneer e panna da latte contengono latte; alcune assafetide commerciali contengono frumento, verificare etichetta. Nessuna foto.",
+      "origin": "India settentrionale",
+      "originalTimes": {
+        "cook": "10 min",
+        "prep": "30 min",
+        "rest": null,
+        "total": "40 min (dichiarati)"
+      },
+      "originalTitle": "Palak paneer casalingo",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": "30 min",
+      "publisher": "Dassana’s Veg Recipes — Homestyle",
+      "rest": null,
+      "reviewedRecordSha256": "23c369244fb2ec93902b64dcae53c2a1ab93c5b3dc6439f50a0daf4a692317d3",
+      "serves": "4 persone",
+      "source": "https://www.vegrecipesofindia.com/palak-paneer/",
+      "sourceOriginalId": "SRC-ab2fbbf239d6298e",
+      "sourceReviewRevision": "CUR-20261226-14H-DOSSIER12-S03-V1",
+      "steps": [
+        "Lavare gli spinaci. Portare a bollore l’acqua con ¼ cucchiaino di sale, spegnere il fuoco, immergervi le foglie per circa 1 minuto; trasferirle per 1 minuto nel bagno di acqua e ghiaccio.",
+        "Scolare e frullare gli spinaci con zenzero, peperoncino e, se scelto, aglio, senza aggiungere altra acqua.",
+        "Nel grasso caldo aromatizzare con cumino e tej patta; far dorare la cipolla, aggiungere l’aglio tritato senza farlo brunire e poi il pomodoro, fino a ottenere un fondo morbido. Unire curcuma, peperoncino in polvere e l’eventuale assafetida.",
+        "Versare la purea e circa ½ tazza d’acqua, regolare il sale e lasciar sobbollire 6–7 minuti o più, fino alla consistenza desiderata. Unire il garam masala.",
+        "Aggiungere il paneer a cubetti, mescolare delicatamente e spegnere dopo circa 30–60 secondi; in alternativa rosolarlo prima a parte. Completare con l’eventuale kasuri methi sbriciolato e la panna. Servire caldo, con guarnizioni a scelta."
+      ],
+      "temperature": null
+    },
+    {
+      "author": "LuCake",
+      "baseRecordSha256": "163276fdcc24d7b256135edef93d6422f1558f72b07b42ec5df126d6eb60b9bb",
+      "categories": [
+        "Creme, impasti e preparazioni di base"
+      ],
+      "category": "Creme, impasti e preparazioni di base",
+      "cook": null,
+      "description": "Impasto neutro al burro, senza uova, per basi dolci e salate.",
+      "id": "SRC-a311decc471db0d3",
+      "ingredients": [
+        "Farina 00 200 g",
+        "Burro freddo 110 g",
+        "Acqua naturale potabile fredda 60 g",
+        "Sale 3 g"
+      ],
+      "name": "Pasta brisée",
+      "notes": "Base da cuocere secondo la preparazione finale. La fonte non fissa una cottura universale. Conservata la dose esatta di acqua fredda. Non assaggiare l’impasto crudo. Nessuna foto.",
+      "origin": "Francia",
+      "originalTimes": {
+        "cook": null,
+        "prep": "10 min",
+        "rest": "almeno 3 h in frigorifero",
+        "total": "almeno 3 h 10 min (impasto pronto, cottura esclusa)"
+      },
+      "originalTitle": "Pasta brisée",
+      "originalYield": "Dose per una tortiera da 26 cm",
+      "photo": null,
+      "prep": "10 min",
+      "publisher": "LuCake",
+      "rest": "almeno 3 h in frigorifero",
+      "reviewedRecordSha256": "0685296d4a792686a2a27f176c2b68b4083fdc0123d09b22e09bcd799bc17105",
+      "serves": "Dose per una tortiera da 26 cm",
+      "source": "https://www.lucake.it/pasta-brise/",
+      "sourceOriginalId": "SRC-a311decc471db0d3",
+      "sourceReviewRevision": "CUR-20261226-14H-DOSSIER12-B01-V1",
+      "steps": [
+        "Disporre la farina a fontana e riunire al centro il burro freddo tagliato a cubetti, il sale e l’acqua.",
+        "Impastare rapidamente fino a ottenere un panetto omogeneo, evitando di scaldarlo e lasciando visibili piccoli frammenti di burro.",
+        "Avvolgere il panetto e riporlo in frigorifero per almeno 3 ore.",
+        "Stendere secondo l’utilizzo previsto; per rivestire una tortiera la fonte consiglia uno spessore di 3–4 mm."
+      ],
+      "temperature": null
+    },
+    {
+      "author": "MAFF Fukui 5753",
+      "baseRecordSha256": "11b65f949b644cecd6d8505c2f246935dc7e935dd0d230b24f4e310e9e85d573",
+      "categories": [
+        "Primi piatti, pasta e gnocchi"
+      ],
+      "category": "Primi piatti, pasta e gnocchi",
+      "cook": null,
+      "description": "Soba fredde con daikon grattugiato, condimento al dashi e fiocchi di bonito.",
+      "id": "SRC-e64b63d06f031ed7",
+      "ingredients": [
+        "Soba crude 4 porzioni",
+        "Daikon 400 g",
+        "Dashi 3 tazze",
+        "Sake 1⅓ cucchiai",
+        "Mirin 1⅓ cucchiai",
+        "Salsa di soia chiara poco meno di 3 cucchiai",
+        "Cipollotto tritato 20 g",
+        "Hana-katsuo (fiocchi di bonito) 8 g",
+        "Acqua naturale potabile q.b. per la cottura",
+        "Peperoncino q.b. facoltativo"
+      ],
+      "name": "Oroshi soba",
+      "notes": "La fonte non quantifica i tempi. Conservate le porzioni locali di soba e le forme di servizio. Possibile presenza di frumento nelle soba e nella soia; verificare etichetta. Contiene pesce e soia nella formula. Nessuna foto.",
+      "origin": "Giappone — Fukui",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Oroshi soba",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": null,
+      "publisher": "Ministero giapponese MAFF — Shun-no-Sato Fukui",
+      "rest": null,
+      "reviewedRecordSha256": "436245e47f4174e27237fb96dbdc75cc21bfb9ec38c8236a18fb26fbe31585ac",
+      "serves": "4 persone",
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/5753/index.html",
+      "sourceOriginalId": "SRC-e64b63d06f031ed7",
+      "sourceReviewRevision": "CUR-20261226-14H-DOSSIER12-P06-V1",
+      "steps": [
+        "Scaldare il dashi e aggiungere sake, soia e mirin per preparare il condimento; lasciarlo raffreddare per il servizio.",
+        "Lessare le soba in abbondante acqua, scolarle e risciacquarle accuratamente per eliminare l’amido superficiale, quindi raffreddarle.",
+        "Grattugiare il daikon e servire le soba con il condimento, il cipollotto e i fiocchi di bonito; peperoncino a piacere.",
+        "Seguire una delle modalità tradizionali della fonte: daikon e dashi separati, daikon nel dashi oppure dashi mescolato al succo del daikon."
+      ],
+      "temperature": null
+    },
+    {
+      "author": "MAFF Kagawa 1540",
+      "baseRecordSha256": "0ed165c93ed5811f466f595d9c22491b786dc2a6ad5e244289f07744574859da",
+      "categories": [
+        "Primi piatti, pasta e gnocchi"
+      ],
+      "category": "Primi piatti, pasta e gnocchi",
+      "cook": null,
+      "description": "Udon serviti con brodo di pesce, ortaggi invernali e due tipi di tofu.",
+      "id": "SRC-fe1b3f91cde341b6",
+      "ingredients": [
+        "Udon già lessati 4 porzioni",
+        "Aburaage (tofu fritto) 1 foglio e mezzo",
+        "Daikon 300 g",
+        "Cipollotti 5",
+        "Carote 150 g",
+        "Tofu ½ panetto",
+        "Salsa di soia chiara 40 ml",
+        "Dashi di niboshi 5 tazze (in alternativa kombu o fiocchi di bonito, come da fonte)",
+        "Acqua naturale potabile q.b. per riscaldare gli udon",
+        "Verdure a foglia facoltative per finire"
+      ],
+      "name": "Shippoku udon",
+      "notes": "Tempi numerici non dichiarati. Mantenute le misure locali, senza conversioni arbitrarie. Contiene frumento, soia e pesce nella formulazione con niboshi; le alternative di dashi sono riportate dalla fonte. Nessuna foto.",
+      "origin": "Giappone — Kagawa",
+      "originalTimes": {
+        "cook": null,
+        "prep": null,
+        "rest": null,
+        "total": null
+      },
+      "originalTitle": "Shippoku udon",
+      "originalYield": "4 persone",
+      "photo": null,
+      "prep": null,
+      "publisher": "Ministero giapponese MAFF — ricetta della prefettura di Kagawa",
+      "rest": null,
+      "reviewedRecordSha256": "e4be2a1c0eb1da8183cb305bf523d4c51711e10dc05410cceca139ab4e316da7",
+      "serves": "4 persone",
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1540/index.html",
+      "sourceOriginalId": "SRC-fe1b3f91cde341b6",
+      "sourceReviewRevision": "CUR-20261226-14H-DOSSIER12-P05-V1",
+      "steps": [
+        "Tagliare daikon e carote a bastoncini di circa 3 cm; sgrassare il tofu fritto e affettarlo.",
+        "Ridurre i cipollotti a segmenti di 3–4 cm e il tofu fresco a bastoncini lunghi 3 cm e spessi circa 7 mm.",
+        "Portare il dashi a ebollizione e avviare la cottura di daikon, carote e aburaage; aggiungere in un secondo momento il tofu fresco, quindi insaporire con la soia. Unire per ultimi i cipollotti, poi spegnere.",
+        "Riscaldare a parte gli udon in acqua bollente, distribuire nelle ciotole e aggiungere brodo e ingredienti. Completare a piacere con foglie di shungiku o altre verdure verdi."
+      ],
+      "temperature": null
     }
   ]
 }
