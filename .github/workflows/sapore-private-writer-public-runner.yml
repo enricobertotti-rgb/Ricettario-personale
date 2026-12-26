@@ -58,10 +58,85 @@ jobs:
       R28_MANDATE_ID: ${{ vars.R28_STUDIO_MANDATE }}
       SAPORE_EXPECTED_PRIVATE_HEAD: ${{ inputs.expected_private_head }}
     steps:
-      - name: Observe admission without private data or secrets
-        id: admission
+      - name: Classify public signal before private access
+        id: route
         shell: bash
         env:
+          STUDIO_ACTIVE: ${{ vars.R28_STUDIO_V1 }}
+        run: |
+          python3 -I -B - <<'PY'
+          import json, os, pathlib, re, urllib.request
+          E = os.environ
+          def check(ok):
+              if not ok:
+                  raise ValueError()
+          def unique(pairs):
+              d = dict(pairs)
+              check(len(d) == len(pairs))
+              return d
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args): return None
+          def read(sha):
+              check(re.fullmatch('[a-f0-9]{40}', sha))
+              url = 'https://raw.githubusercontent.com/enricobertotti-rgb/Ricettario-personale/' + sha + '/config/sapore-r28-run.json'
+              client = urllib.request.build_opener(NoRedirect())
+              with client.open(url, timeout=10) as resp:
+                  check(resp.status == 200 and resp.geturl() == url and not resp.headers.get('Content-Encoding'))
+                  raw = resp.read(4097)
+                  check(len(raw) <= 4096 and int(resp.headers.get('Content-Length',len(raw))) == len(raw))
+              obj = json.loads(raw, object_pairs_hook=unique)
+              check(set(obj) == {'schema','nonce'} and obj['schema'] == 'sapore.r28.run-signal.v1')
+              check(re.fullmatch('[A-Za-z0-9_.:-]{1,192}',obj['nonce']))
+              return raw, obj['nonce']
+          def route():
+              if E['GITHUB_EVENT_NAME'] != 'push':
+                  check(E['GITHUB_EVENT_NAME'] in ('schedule','workflow_dispatch'))
+                  return 'ordinary', '', 'ordinary'
+              ev = json.loads(pathlib.Path(E['GITHUB_EVENT_PATH']).read_bytes())
+              sha = E['GITHUB_SHA']
+              check(ev['after'] == ev['head_commit']['id'] == sha)
+              raw, nonce = read(sha)
+              if not nonce.lower().startswith('studio'):
+                  return 'ordinary', '', 'ordinary'
+              check(re.fullmatch('studio-v1-[a-f0-9]{64}', nonce))
+              if E['SAPORE_MODE'] != 'apply':
+                  # A workflow-only change can leave a previous signal in the tree.
+                  check(read(ev['before'])[0] == raw)
+                  return 'ordinary', '', 'ordinary'
+              kind = 'standing' if E.get('R28_MANDATE_ID','').startswith('stand-') else 'studio'
+              if E.get('SAPORE_R28_ENABLED') != 'true':
+                  return kind, '', 'gate_closed'
+              if E.get('STUDIO_ACTIVE') != '1':
+                  return kind, '', 'studio_off'
+              check(ev['head_commit']['message'] == 'ops(sapore): process private inbox R28' and ev['forced'] is False)
+              check(E['GITHUB_RUN_ATTEMPT'] == '1' and E['GITHUB_ACTOR_ID'] == '341165230')
+              check(E['GITHUB_TRIGGERING_ACTOR'] == E['GITHUB_ACTOR'])
+              check(E['R28_REF_PROTECTED'] == 'true' and E['GITHUB_REPOSITORY_ID'] == '1442857182')
+              check(E['GITHUB_REF'] == 'refs/heads/main' and E['GITHUB_WORKFLOW_REF'] ==
+                    'enricobertotti-rgb/Ricettario-personale/.github/workflows/sapore-private-writer-public-runner.yml@refs/heads/main')
+              check(re.fullmatch('[A-Za-z0-9_-]{43}', E['R28_VERIFY_KEY']))
+              check(re.fullmatch('[A-Za-z0-9._:-]{1,128}', E['R28_MANDATE_ID']))
+              if kind == 'standing':
+                  check(re.fullmatch('stand-[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}', E['R28_MANDATE_ID']))
+              return kind, nonce, 'verified_route'
+          try:
+              kind, nonce, reason = route()
+          except Exception:
+              raise SystemExit('R28 route unverified; stopped before private access') from None
+          with open(E['GITHUB_OUTPUT'], 'a') as out:
+              print('kind='+kind, 'nonce='+nonce, 'reason='+reason, sep='\n', file=out)
+          with open(E['GITHUB_STEP_SUMMARY'], 'a') as out:
+              print('R28 route: '+kind+' / '+reason, file=out)
+          PY
+      - name: Observe admission without private data or secrets
+        id: admission
+        if: >-
+          (steps.route.outputs.kind == 'ordinary' && steps.route.outputs.reason == 'ordinary') ||
+          ((steps.route.outputs.kind == 'studio' || steps.route.outputs.kind == 'standing') &&
+           (steps.route.outputs.reason == 'gate_closed' || steps.route.outputs.reason == 'studio_off' || steps.route.outputs.reason == 'verified_route'))
+        shell: bash
+        env:
+          R28_ROUTE_REASON: ${{ steps.route.outputs.reason }}
           RUNNER_ADMISSION_PATH: ${{ runner.temp }}/sapore-admission.json
         run: |
           python - <<'PY'
@@ -69,6 +144,8 @@ jobs:
           gate = os.environ.get('SAPORE_R28_ENABLED') == 'true'
           mode = os.environ['SAPORE_MODE']
           execute = mode == 'audit' or (gate and mode in ('apply', 'finalize', 'refresh-capacity', 'repair-legacy'))
+          if os.environ.get('R28_ROUTE_REASON', 'ordinary') not in ('ordinary','verified_route'):
+              execute = False
           value = {
               'schema': 'sapore.runner-admission.v1',
               'repository': os.environ['GITHUB_REPOSITORY'],
@@ -78,7 +155,7 @@ jobs:
               'run_attempt': os.environ['GITHUB_RUN_ATTEMPT'],
               'observed_at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
               'mode': mode, 'gate_enabled': gate,
-              'writer_admitted': gate and mode in ('apply', 'finalize', 'refresh-capacity', 'repair-legacy'),
+              'writer_admitted': execute and gate and mode in ('apply', 'finalize', 'refresh-capacity', 'repair-legacy'),
           }
           pathlib.Path(os.environ['RUNNER_ADMISSION_PATH']).write_text(json.dumps(value) + '\n')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
@@ -87,12 +164,17 @@ jobs:
               summary.write('R28 admission: gate=' + str(gate).lower() + ', mode=' + mode + '\n')
           PY
       - name: Preserve only public admission observation
+        if: steps.route.outputs.kind == 'ordinary' || steps.route.outputs.kind == 'studio'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: sapore-admission-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/sapore-admission.json
           if-no-files-found: error
           retention-days: 7
+      - name: R28 Studio blocked before private access
+        if: steps.route.outputs.reason == 'gate_closed' || steps.route.outputs.reason == 'studio_off'
+        shell: bash
+        run: echo 'R28_STUDIO_BLOCKED'
       - name: Require existing private secret
         if: steps.admission.outputs.execute == 'true'
         shell: bash
@@ -119,6 +201,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ACTIVE: ${{ vars.R28_STUDIO_V1 }}
+          EXPECTED_SIGNAL: ${{ steps.route.outputs.nonce }}
         run: |
           set -euo pipefail
           python3 -I -B - <<'PY'
@@ -168,6 +251,7 @@ jobs:
                       emit('R28_RUN_CREATED',datetime.datetime.fromisoformat(run['created_at'].replace('Z','+00:00')).isoformat(timespec='milliseconds').replace('+00:00','Z'))
                       emit('R28_SIGNAL_PARENT',parent)
                       emit('R28_SIGNAL',signal)
+              check((signal if signal.startswith('studio-v1-') else '') == E['EXPECTED_SIGNAL'])
           if active:
               check(E['R28_REF_PROTECTED']=='true' and E['GITHUB_REPOSITORY_ID']=='1442857182')
               check(E['GITHUB_REF']=='refs/heads/main' and E['GITHUB_WORKFLOW_REF']=='enricobertotti-rgb/Ricettario-personale/.github/workflows/sapore-private-writer-public-runner.yml@refs/heads/main')
@@ -228,6 +312,8 @@ jobs:
         working-directory: private
         shell: bash
         env:
+          ROUTE_KIND: ${{ steps.route.outputs.kind }}
+          ROUTE_NONCE: ${{ steps.route.outputs.nonce }}
           SAPORE_INBOX_WRITER: 'YES'
           PYTHONPATH: '.'
           GH_TOKEN: ${{ github.token }}
@@ -239,6 +325,13 @@ jobs:
         run: |
           set -euo pipefail
           umask 077
+          case "$ROUTE_KIND" in
+            ordinary) [[ -z "${R28_SIGNAL:-}" && -z "$ROUTE_NONCE" ]] ;;
+            studio|standing)
+              [[ "$SAPORE_MODE" == apply && "$SAPORE_R28_ENABLED" == true && "${R28_LEASE_ACTIVE:-}" == 1 ]]
+              [[ "$ROUTE_NONCE" =~ ^studio-v1-[a-f0-9]{64}$ && "${R28_SIGNAL:-}" == "$ROUTE_NONCE" ]] ;;
+            *) exit 1 ;;
+          esac
           LOG="$RUNNER_TEMP/sapore-private-runner.log"
           BUDGET=600
           if [[ "$SAPORE_MODE" == repair-legacy ]]; then BUDGET=3600; fi
