@@ -53064,6 +53064,115 @@
         "Cuocere finché la cipolla è morbida; lasciare insaporire brevemente e servire con zenzero a julienne."
       ],
       "temperature": null
+    },
+    {
+      "author": "Sicilia In",
+      "baseRecordSha256": "bcb3993fed2afecb554ae49b88af104d9b3a4c099baa6e9a53a35f6b1449bab6",
+      "categories": [
+        "Primi piatti, pasta e gnocchi"
+      ],
+      "category": "Primi piatti, pasta e gnocchi",
+      "cook": "20 min (fonte)",
+      "description": "Spaghetti con salsa di pomodoro fresco, melanzane fritte e ricotta salata.",
+      "id": "SRC-ef8339a19f8efe27",
+      "ingredients": [
+        "Spaghetti 800 g",
+        "Pomodori per salsa 1 kg",
+        "Melanzane 4",
+        "Basilico 1 mazzetto",
+        "Aglio 2 spicchi",
+        "Ricotta salata infornata abbondante",
+        "Olio, sale e pepe q.b.",
+        "Acqua naturale potabile q.b. per la bollitura"
+      ],
+      "name": "Spaghetti alla Norma",
+      "notes": "La fonte dichiara 50 minuti ma prescrive anche qualche ora sotto sale; il totale non comprende esplicitamente tale attesa. Il tipo di olio e la temperatura di frittura non sono specificati. Conservare la ricotta salata infornata indicata nel procedimento. Contiene frumento e latte. Nessuna fotografia.",
+      "origin": "Italia — Sicilia, Catania",
+      "originalTimes": {
+        "cook": "20 min (fonte)",
+        "prep": "30 min (fonte)",
+        "rest": "qualche ora per lo spurgo delle melanzane (fonte, durata non quantificata)",
+        "total": "50 min dichiarati, oltre all'attesa per lo spurgo al netto di eventuali fasi sovrapposte; totale effettivo non quantificato"
+      },
+      "originalTitle": "Spaghetti alla Norma",
+      "originalYield": "8 persone",
+      "photo": null,
+      "prep": "30 min (fonte)",
+      "publisher": "Sicilia In",
+      "rest": "qualche ora per lo spurgo delle melanzane (fonte, durata non quantificata)",
+      "reviewedRecordSha256": "a958fe0d7ee1618afd115f295b87566e3f8fc1bff98f713b7b90b4d605bcfa17",
+      "serves": "8 persone",
+      "source": "https://www.siciliain.it/pasta-alla-norma/",
+      "sourceOriginalId": "SRC-ef8339a19f8efe27",
+      "sourceReviewRevision": "CUR-20261226-16H-NORMA-V1",
+      "steps": [
+        "Preparare la salsa di pomodori freschi con aglio e basilico.",
+        "Affettare le melanzane nel senso della lunghezza, disporle in uno scolapasta con sale e un peso e lasciarle spurgare per qualche ora.",
+        "Sciacquare e asciugare bene le fette, quindi friggerle in olio caldo.",
+        "Lessare gli spaghetti al dente, condirli con la salsa e basilico fresco. Distribuire sopra le melanzane e completare con abbondante ricotta salata infornata grattugiata al momento."
+      ],
+      "temperature": null
+    },
+    {
+      "author": "Akis Petretzikis",
+      "baseRecordSha256": "789ed2d7e6d21c15e4515443a761b1ea0ffdce9c0fefe165ec74154b80b75867",
+      "categories": [
+        "Secondi piatti"
+      ],
+      "category": "Secondi piatti",
+      "cook": "135 min dichiarati; circa 150 min per lessatura e forno sommate, oltre al fondo",
+      "description": "Fagioli giganti al forno con fondo di verdure, pomodoro, vino bianco ed erbe.",
+      "id": "SRC-315ab986c7efbdb1",
+      "ingredients": [
+        "Fagioli giganti secchi 500 g",
+        "Cipolla 1",
+        "Sedano 3 coste",
+        "Carote 2",
+        "Peperone rosso 1",
+        "Aglio 2 spicchi",
+        "Olio di oliva 70 g",
+        "Cannella 1 stecca",
+        "Alloro 2 foglie",
+        "Zucchero 1 cucchiaio",
+        "Concentrato di pomodoro 1 cucchiaio",
+        "Vino bianco 50 g",
+        "Pomodori in scatola 400 g",
+        "Acqua naturale potabile 300 g per il fondo; altra q.b. per ammollo e bollitura",
+        "Scorza di 1 limone",
+        "Rosmarino 1 rametto",
+        "Dado di pollo 1",
+        "Cipollotti 2",
+        "Foglie di sedano ½ mazzo",
+        "Sale e pepe q.b.",
+        "Per servire: prezzemolo, feta, pane, pepe, olio di oliva e peperoncino in fiocchi q.b. (facoltativi)"
+      ],
+      "name": "Gigantes al forno",
+      "notes": "Nota redazionale: i 300 g di acqua sono per il fondo, non per l'ammollo o la lessatura. Il riepilogo indica 135 minuti di cottura, ma 60 + 75 + 15 minuti descritti fanno circa 150, senza il fondo. Conservare entrambe le indicazioni senza imporre un totale. Sicurezza: seguire anche le istruzioni della confezione dei legumi e, secondo EFSA 28/01/2026, ammollare, cambiare acqua e bollire almeno 30 minuti a 100 °C, proseguendo fino a completa morbidezza. Il solo forno non sostituisce la bollitura. Il dado di pollo appartiene alla formula originale. Contiene sedano; controllare il dado e gli allergeni degli accompagnamenti. Nessuna foto.",
+      "origin": "Grecia",
+      "originalTimes": {
+        "cook": "135 min dichiarati; circa 150 min per lessatura e forno sommate, oltre al fondo",
+        "prep": "20 min (fonte)",
+        "rest": "12–24 ore di ammollo",
+        "total": "12–24 ore di ammollo, più preparazione e cottura; totale esatto non determinabile dalle durate discordanti della fonte"
+      },
+      "originalTitle": "Gigantes al forno",
+      "originalYield": "6–8 persone",
+      "photo": null,
+      "prep": "20 min (fonte)",
+      "publisher": "Akis Petretzikis",
+      "rest": "12–24 ore di ammollo",
+      "reviewedRecordSha256": "b6869212045ce4be9a71577e308a64a3757a21ea23214f129627a2a7481b39b9",
+      "serves": "6–8 persone",
+      "source": "https://akispetretzikis.com/en/recipe/greek-baked-giant-beans-gigantes",
+      "sourceOriginalId": "SRC-315ab986c7efbdb1",
+      "sourceReviewRevision": "CUR-20261226-16H-GIGANTES-V1",
+      "steps": [
+        "Ammollare i fagioli in acqua salata per 12–24 ore; scolare, sciacquare e trasferire in acqua fresca. Portare a bollore e, per sicurezza, mantenere l'ebollizione a 100 °C per almeno 30 minuti; continuare fino a fagioli morbidi (la fonte indica circa un'ora di lessatura complessiva). Scolare.",
+        "Scaldare l'olio e far insaporire cipolla, sedano, carote, peperone e aglio tagliati grossolanamente con cannella, alloro, zucchero e concentrato. Unire il vino e lasciarlo evaporare.",
+        "Aggiungere pomodori, 300 g di acqua, scorza di limone, rosmarino, dado, sale, pepe e fagioli; mescolare e togliere dal fuoco. Incorporare cipollotti e foglie di sedano tritati, con prezzemolo a piacere.",
+        "Trasferire in teglia 25 × 35 cm, coprire e cuocere in forno ventilato preriscaldato a 180 °C per circa 75 minuti. Controllare la morbidezza; quando i fagioli sono teneri, scoprire e proseguire per 15 minuti. Servire con i condimenti facoltativi."
+      ],
+      "temperature": "Forno ventilato 180 °C (fonte)"
     }
   ]
 }
