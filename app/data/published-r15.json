@@ -31682,7 +31682,7 @@
         "Gusto cioccolato: cioccolato fondente 80 g"
       ],
       "name": "Gelato al latte di cocco senza gelatiera",
-      "notes": "La fonte indica una settimana di conservazione in freezer. Possibili accompagnamenti: frutti rossi, scaglie di cioccolato, miele, muesli o torta al cioccolato. Il miele è un'aggiunta facoltativa non vegana. La redazione (21/06/2024) non garantisce il risultato sostituendo lo sciroppo con glucosio. I 550 g riguardano esclusivamente il gusto cocco; non attribuirli agli altri gusti. Autore individuale non indicato.",
+      "notes": "La fonte indica una settimana di conservazione in freezer. Possibili accompagnamenti: frutti rossi, scaglie di cioccolato, miele, muesli o torta al cioccolato. Il miele è un'aggiunta facoltativa non vegana. La redazione (21/06/2024) non garantisce il risultato sostituendo lo sciroppo con glucosio. I 550 g riguardano esclusivamente il gusto cocco; non attribuirli agli altri gusti. Autore individuale non indicato.\nNota editoriale: Equivalenza gastronomica con GZ-02736: stessi tre gusti, dosi e procedimento. La resa dichiarata di 19,5 oz (circa 550 g) riguarda il solo gusto cocco, non gli altri gusti.",
       "origin": null,
       "originalTimes": {
         "cook": "2 min",
@@ -31696,12 +31696,13 @@
       "prep": "10 min",
       "publicationUpdate": {
         "baseAppSha256": "552d9903939c0221f649d77fa4d445660e3054f78eb4ba3d4c62ea273d6b05ae",
-        "previousAppSha256": "552d9903939c0221f649d77fa4d445660e3054f78eb4ba3d4c62ea273d6b05ae",
-        "reviewedDigest": "a034d8e027b0e6b5eb02eb110c0af961fc0cacd35588f2a71e45a0b3189eed95"
+        "previousAppSha256": "1963111784d8633ac4822c89e390c07453cda318d908d5dc3005570324178ecd",
+        "reviewedDigest": "264873bd54cc15b23fd648bcee9a98718e6561e943d49578d8026fa8b58a3df0"
       },
       "publisher": "GialloZafferano",
       "rest": "Circa 10 ore iniziali per ogni gusto; altre 2 ore per il cocco, 2–3 ore per pistacchio o cioccolato.",
-      "reviewedRecordSha256": "a034d8e027b0e6b5eb02eb110c0af961fc0cacd35588f2a71e45a0b3189eed95",
+      "reviewedRecordSha256": "264873bd54cc15b23fd648bcee9a98718e6561e943d49578d8026fa8b58a3df0",
+      "safety_notes": "Mantenere congelato; evitare ricongelamento dopo scongelamento completo.",
       "serves": "Circa 550 g del gusto cocco (19,5 oz nella fonte inglese); 6 persone nella testata italiana, resa delle due varianti non dichiarata.",
       "source": "https://www.giallozafferano.com/recipes/Coconut-Milk-Ice-Cream-Without-an-Ice-Cream-Maker.html",
       "steps": [
@@ -31793,12 +31794,13 @@
         "Zucchero a velo q.b. (finitura)"
       ],
       "name": "Chiacchiere",
-      "notes": "Preferibili appena fatte; la fonte consente 2–3 giorni in un sacchetto di carta. Temperatura di lavoro 150–160 °C; il consiglio EN indica di non oltrepassare 170–180 °C. La grappa può essere sostituita da pari dose di succo d'arancia (IT), oppure da altri liquori (EN); possibile aroma di scorza di limone o arancia. La redazione sconsiglia di congelare l'impasto e ammette lavorazione a mano. L'origine romana delle frictilia è indicata come ipotesi, non certezza. Autore individuale non indicato.",
+      "notes": "Preferibili appena fatte; la fonte consente 2–3 giorni in un sacchetto di carta. Temperatura di lavoro 150–160 °C; il consiglio EN indica di non oltrepassare 170–180 °C. La grappa può essere sostituita da pari dose di succo d'arancia (IT), oppure da altri liquori (EN); possibile aroma di scorza di limone o arancia. La redazione sconsiglia di congelare l'impasto e ammette lavorazione a mano. L'origine romana delle frictilia è indicata come ipotesi, non certezza. Autore individuale non indicato. La formulazione coincide con quella pubblicata dalla stessa fonte come «Chiacchiere»; il tuorlo va incorporato al primo impasto e la temperatura di frittura è 150–160 °C. Non si tratta di una variante autonoma.",
       "origin": "Italia",
       "originalTimes": {
         "cook": "20 min",
         "prep": "60 min",
-        "rest": "Almeno 30 min a temperatura ambiente, poi qualche minuto per le sfoglie."
+        "rest": "Almeno 30 min a temperatura ambiente, poi qualche minuto per le sfoglie.",
+        "total": "Almeno 110 min sommando preparazione, cottura e riposo principale dichiarati; ulteriori riposi delle sfoglie e raffreddamento non quantificati."
       },
       "originalTitle": "Chiacchiere (Sweet fried dough)",
       "originalYield": "Circa 40 pezzi",
@@ -31807,12 +31809,12 @@
       "prep": "60 min",
       "publicationUpdate": {
         "baseAppSha256": "f4bb3b6fb68842b86a978aab6d354d42ae6d94911a8d2783f020b727aafa5d55",
-        "previousAppSha256": "f4bb3b6fb68842b86a978aab6d354d42ae6d94911a8d2783f020b727aafa5d55",
-        "reviewedDigest": "13cdd03d85304c2352dfabafd2dd082a1dbd0d1b206599437ac4dbc0755ade6f"
+        "previousAppSha256": "8c471eba75fe15dc16d9f2afc2d5a19644a8f6e1c8b1c4ec6add90d4441df6d3",
+        "reviewedDigest": "85ed74d22231ce1ad884528020c97eece372cea1a343c92ab627fc5b7f5ec9fb"
       },
       "publisher": "GialloZafferano",
       "rest": "Almeno 30 min a temperatura ambiente, poi qualche minuto per le sfoglie.",
-      "reviewedRecordSha256": "13cdd03d85304c2352dfabafd2dd082a1dbd0d1b206599437ac4dbc0755ade6f",
+      "reviewedRecordSha256": "85ed74d22231ce1ad884528020c97eece372cea1a343c92ab627fc5b7f5ec9fb",
       "serves": "Circa 40 pezzi",
       "source": "https://www.giallozafferano.com/recipes/chiacchiere-sweet-fried-dough.html",
       "steps": [
@@ -31854,7 +31856,7 @@
         "Guarnizione: pepe nero q.b."
       ],
       "name": "Gazpacho andaluso",
-      "notes": "La fonte indica 2 giorni di conservazione in frigorifero in recipiente ermetico. Possibili aceto di riso e crostini tostati a secco o con olio, aglio e peperoncino. Redazione 07/07/2026: possibile pelare i peperoni crudi. Ripartizione acqua 150/250 g esplicitata nella fonte IT; EN 5,3/8,8 oz. Autore individuale non dichiarato.",
+      "notes": "La fonte indica 2 giorni di conservazione in frigorifero in recipiente ermetico. Possibili aceto di riso e crostini tostati a secco o con olio, aglio e peperoncino. Redazione 07/07/2026: possibile pelare i peperoni crudi. Ripartizione acqua 150/250 g esplicitata nella fonte IT; EN 5,3/8,8 oz. Autore individuale non dichiarato.\nNota editoriale: La scheda storica indica pomodori ramati; la stessa fonte EN specifica Roma tomatoes (perini). Si conserva l'originale in archivio e si esplicita la traduzione della fonte. Equivalenza gastronomica con GZ-01000: non una variante autonoma.",
       "origin": "Spagna — Andalusia",
       "originalTimes": {
         "cook": "5 min (guarnizione)",
@@ -31868,12 +31870,13 @@
       "prep": "40 min",
       "publicationUpdate": {
         "baseAppSha256": "2368e0f21d436587ac6783f6307e8670d834d6337ad67554d17d3bc02543defa",
-        "previousAppSha256": "2368e0f21d436587ac6783f6307e8670d834d6337ad67554d17d3bc02543defa",
-        "reviewedDigest": "ba5ca1ae46e7376d53a3cf76207d407127c6b210700f534b67dc8bff6198d627"
+        "previousAppSha256": "4420d460d67072a1de85088207dcb3e2070d90ec076ceb3c8e9559c1bcdaa836",
+        "reviewedDigest": "7a98917cdc830af45f96acf9ee7aa13a60910d4b848a6c035746b361573b744f"
       },
       "publisher": "GialloZafferano",
       "rest": "Almeno 2 ore in frigorifero.",
-      "reviewedRecordSha256": "ba5ca1ae46e7376d53a3cf76207d407127c6b210700f534b67dc8bff6198d627",
+      "reviewedRecordSha256": "7a98917cdc830af45f96acf9ee7aa13a60910d4b848a6c035746b361573b744f",
+      "safety_notes": "Lavare accuratamente le verdure; mantenere il gazpacho refrigerato.",
       "serves": "4 persone",
       "source": "https://www.giallozafferano.com/recipes/Andalusian-Gazpacho.html",
       "steps": [
@@ -50585,7 +50588,7 @@
         "Olio per ungere i contenitori q.b."
       ],
       "name": "Pasta per la pizza",
-      "notes": "La fonte attribuisce a ciascuno dei tre panetti circa 250 g, mentre la formula base pesa circa 814 g prima delle perdite: ripartire uniformemente l'impasto ottenuto senza cambiare le dosi. Le misure in cup della traduzione sono riportate come dichiarate; privilegiare le quantità metriche in caso di divergenza. I tempi dipendono dalla temperatura e dal raddoppio effettivo. Stessa fonte e formulazione dell'ID GZ-02396: la scheda storica esplicita pieghe e riposo finale. Conservati entrambi gli ID e gli originali, senza fusione o variante implicita.",
+      "notes": "La fonte attribuisce a ciascuno dei tre panetti circa 250 g, mentre la formula base pesa circa 814 g prima delle perdite: ripartire uniformemente l'impasto ottenuto senza cambiare le dosi. Le misure in cup della traduzione sono riportate come dichiarate; privilegiare le quantità metriche in caso di divergenza. I tempi dipendono dalla temperatura e dal raddoppio effettivo. Stessa fonte e formulazione dell'ID GZ-02396: la scheda storica esplicita pieghe e riposo finale. Conservati entrambi gli ID e gli originali, senza fusione o variante implicita.\nStessa fonte e formulazione dell'ID GZ-02449: la scheda storica ha una procedura abbreviata. Conservati entrambi gli ID e gli originali, senza fusione o variante implicita.",
       "origin": null,
       "originalTimes": {
         "cook": null,
@@ -50598,11 +50601,11 @@
       "prep": "30 min dichiarati",
       "publicationUpdate": {
         "baseAppSha256": "00f64e8196bbf95255399b1a72c6f73c570e8176f31fc8e73dc5203071c79455",
-        "previousAppSha256": "00f64e8196bbf95255399b1a72c6f73c570e8176f31fc8e73dc5203071c79455",
-        "reviewedDigest": "4cc6d31eea9a6328979dfd5128466329c27333a9c466569484fe74b55df72cf9"
+        "previousAppSha256": "4ea42cfc6de0fea3b02a7c32931aea590d7a6dbb71f5eef56432436a78e39b21",
+        "reviewedDigest": "63393d52ada93c14f76fc14d72d2674e28da03374168e28a2d66287433621b5a"
       },
       "rest": "10 min iniziali, circa 6 h di lievitazione, 30 min finali",
-      "reviewedRecordSha256": "4cc6d31eea9a6328979dfd5128466329c27333a9c466569484fe74b55df72cf9",
+      "reviewedRecordSha256": "63393d52ada93c14f76fc14d72d2674e28da03374168e28a2d66287433621b5a",
       "safety_notes": "Contiene glutine.",
       "serves": "3 pizze",
       "source": "https://www.giallozafferano.com/recipes/Pizza-dough.html",
