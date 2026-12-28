@@ -32019,12 +32019,13 @@
         "Menta alcune foglie"
       ],
       "name": "Cous cous alle verdure",
-      "notes": "La fonte indica conservazione in frigorifero in recipiente chiuso per 3 giorni e sconsiglia il congelamento. Possibili pinoli o arachidi tostati, verdure stagionali e harissa. La fonte collega la tradizione del cous cous al Nord Africa, senza attribuire un Paese preciso a questa versione. Autore individuale non dichiarato.",
+      "notes": "La fonte indica conservazione in frigorifero in recipiente chiuso per 3 giorni e sconsiglia il congelamento. Possibili pinoli o arachidi tostati, verdure stagionali e harissa. La fonte collega la tradizione del cous cous al Nord Africa, senza attribuire un Paese preciso a questa versione. Autore individuale non dichiarato. La stessa ricetta compare anche con il titolo «Cous cous alle verdure»; il metodo originale prevede pepe e menta, non riportati integralmente nella precedente redazione. Non è una formulazione distinta. La versione con brodo, peperoni, piselli, mandorle e basilico è invece una ricetta diversa.",
       "origin": null,
       "originalTimes": {
         "cook": "15 min",
         "prep": "25 min",
-        "rest": "Circa 2 min di reidratazione."
+        "rest": "Circa 2 min di reidratazione.",
+        "total": "Preparazione 25 min e cottura 15 min dichiarate separatamente; reidratazione circa 2 min non sommata perché può sovrapporsi alla preparazione."
       },
       "originalTitle": "Vegetable couscous",
       "originalYield": "4 persone",
@@ -32033,12 +32034,13 @@
       "prep": "25 min",
       "publicationUpdate": {
         "baseAppSha256": "b2281e0061ba7b10d601b7a13c0e830e2782c7414fef86249bb900cda3d15ded",
-        "previousAppSha256": "b2281e0061ba7b10d601b7a13c0e830e2782c7414fef86249bb900cda3d15ded",
-        "reviewedDigest": "5a922d45a5d88afe8236a8798cb84c095265be234137e391a1b7e7b20529d3a8"
+        "previousAppSha256": "341b4d27efff5e2ded2f9b7eeea90e6c5b2072d77659c98a096db0c76c6def20",
+        "reviewedDigest": "2d6fc24645cc9e818408f6956731ebf6eddb6b9dfe0a48fe3284e0bc7d7216cf"
       },
       "publisher": "GialloZafferano",
       "rest": "Circa 2 min di reidratazione.",
-      "reviewedRecordSha256": "5a922d45a5d88afe8236a8798cb84c095265be234137e391a1b7e7b20529d3a8",
+      "reviewedRecordSha256": "2d6fc24645cc9e818408f6956731ebf6eddb6b9dfe0a48fe3284e0bc7d7216cf",
+      "safety_notes": "Indicazione del Curatore distinta dalla fonte: raffreddare rapidamente il couscous avanzato in contenitori bassi e refrigerarlo entro due ore; consumarlo prudentemente entro due giorni. La fonte dichiara tre giorni in frigorifero, durata non convalidata in modo indipendente. Riferimenti: https://www.bfr.bund.de/en/food-safety/assessment-of-microbial-risks-in-foods/bacteria/bacillus-cereus/ e https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html.",
       "serves": "4 persone",
       "source": "https://www.giallozafferano.com/recipes/Vegetable-couscous.html",
       "steps": [
